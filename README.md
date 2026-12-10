@@ -1,4 +1,4 @@
-# Moja kuchárka
+# Recepty
 
 Osobná online kuchárka: hľadanie podľa štítkov a ingrediencií, prepočet porcií,
 režim varenia, nákupný zoznam, obľúbené a poznámky.

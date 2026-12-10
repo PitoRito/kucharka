@@ -1,0 +1,149 @@
+{
+  "id": "stvorvrstvova-cokoladova-torta",
+  "nazov": "Štvorvrstvová čokoládová torta (bezlepková)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "bezlepkové",
+    "cheesecake"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (forma 23 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový cheesecake",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "krémový syr alebo mascarpone"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "holandské kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová pena",
+      "polozky": [
+        {
+          "mnozstvo": 375,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "aspoň 33 %"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu, maslo a kávu rozpustite a nechajte vychladnúť, vmiešajte žĺtky a vanilku.",
+    "Bielky vyšľahajte s cukrom a po častiach ich vmiešajte. Pečte pri 160–165 °C asi 25 minút; stred ostane mäkký.",
+    "Na cheesecake vyšľahajte syr s cukrom a kakaom, pridajte kyslú smotanu, vanilku, po jednom vajcia a rozpustenú čokoládu.",
+    "Pečte vo vyloženej forme pri 160–165 °C asi 30 minút, vychlaďte a nechajte niekoľko hodín v chladničke.",
+    "Na penu rozpustite čokoládu s kávou a nechajte úplne vychladnúť, potom ju vmiešajte do vyšľahanej smotany.",
+    "Na korpus položte cheesecake, natrite penu a nechajte niekoľko hodín chladiť.",
+    "Horúcou smotanou zalejte čokoládu, vymiešajte, nechajte mierne zhustnúť a tortu polejte.",
+    "Nechajte v chladničke cez noc. Krájajte nožom namočeným v horúcej vode."
+  ],
+  "tipy": [
+    "Ak chcete poliať len vrch, stačí 100 ml smotany a 100 g čokolády."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2014/05/ctyrvrstvy-cokoladovy-dort-bezlepkovy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

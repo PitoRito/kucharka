@@ -1,0 +1,76 @@
+{
+  "id": "kefirovy-nepeceny-zakusok",
+  "nazov": "Kefírový nepečený zákusok",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "ovocie",
+    "rýchle"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "tatranky"
+        },
+        {
+          "nazov": "zmäknuté maslo",
+          "poznamka": "3 cm plátok"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "kefír"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "sypká želatína"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "ľubovoľné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatínu nechajte napučať v teplom mlieku.",
+    "Tatranky nastrúhajte, spracujte s maslom a natlačte na dno formy na srnčí chrbát vyloženej fóliou.",
+    "Napučanú želatínu prešľahajte, pridajte kefír a cukor a znova dôkladne prešľahajte.",
+    "Vmiešajte nakrájané ovocie, nalejte na korpus a nechajte do druhého dňa stuhnúť.",
+    "Podávajte so šľahačkou a ovocím."
+  ],
+  "tipy": [
+    "Dá sa plniť aj do silikónových formičiek na muffiny bez korpusu."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/26761-kefirovy-nepeceny-zakusek/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

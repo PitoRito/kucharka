@@ -1,0 +1,99 @@
+{
+  "id": "nepecena-torta-s-cucoriedkami-a-jahodami",
+  "nazov": "Nepečená torta s čučoriedkami a jahodami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "nepečené",
+    "ovocie",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "čokoládové maslové sušienky"
+        },
+        {
+          "mnozstvo": 160,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "veľký čučoriedkový kompót",
+          "poznamka": "alebo čerstvé čučoriedky"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ks",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor",
+          "poznamka": "do šľahačky"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Formu vyložte alobalom. Rozdrvené sušienky zmiešajte s rozpusteným maslom, vytlačte nimi dno aj boky a aspoň 30 minút chlaďte.",
+    "Tvaroh vyšľahajte s citrónovou šťavou a polovicou cukru. Smotanu vyšľahajte s 2 lyžicami cukru.",
+    "Z kompótu zlejte tri štvrtiny šťavy a zvyšok rozmixujte. Čerstvé ovocie dosladte druhou polovicou cukru.",
+    "Želatínu nechajte 10 minút napučať v troche vody a rozpustite, nevarte.",
+    "Väčšiu časť vlažnej želatíny pridajte do tvarohu a rýchlo vmiešajte šľahačku.",
+    "Na korpus natrite tenkú vrstvu krému a poukladajte jahody.",
+    "Zvyšnú želatínu zmiešajte s čučoriedkovým pyré a väčšou časťou zalejte jahody do polovice výšky.",
+    "Natrite zvyšný krém, zvyšok pyré vlejte do špirály a špajdľou urobte mramor.",
+    "Nechajte v chladničke cez noc."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/26796-nepeceny-dort-s-boruvkami-a-jahodami/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

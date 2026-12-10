@@ -1,0 +1,108 @@
+{
+  "id": "malinove-rezy-s-mascarpone",
+  "nazov": "Malinové rezy s mascarpone",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "plechový koláč"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Piškótový plát (plech 40 × 30 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Smotanový krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "čerstvé maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinový krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "malinové pyré",
+          "poznamka": "a trochu na potretie"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s polovicou cukru a citrónovou kôrou, bielky so zvyškom cukru. Spojte a vmiešajte múku.",
+    "Rozotrite na vyložený plech a pečte pri 195 °C 8–10 minút. Otočte na papier posypaný cukrom a vychlaďte.",
+    "Plát rozrežte na polovice. Jednu natrite polovicou smotanového krému, zatlačte maliny, natrite zvyšok a priklopte.",
+    "Vrch potrite pyré a navrstvite malinový krém. Chlaďte najlepšie do druhého dňa.",
+    "Pred krájaním dajte asi na hodinu do mrazničky a nožík po každom reze utrite."
+  ],
+  "tipy": [
+    "Pyré urobte z mrazených malín: krátko povarte s trochou vody a cukru, preceďte a zredukujte."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2018/04/malinove-rezy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "jahodova-smotanova-torta-mousse",
+  "nazov": "Jahodová smotanová torta (mousse)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 55,
+  "ingrediencie": [
+    {
+      "skupina": "Piškót",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodový krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "plátok",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "horúca voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "jahody",
+          "poznamka": "aj viac"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "červená tortová želatína"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom, pridajte sneh z bielkov a opatrne vmiešajte múku so škrobom.",
+    "Pečte vo vyloženej forme pri 200 °C 8–10 minút a nechajte vychladnúť.",
+    "Želatínu namočte do studenej vody. Asi 120 g jahôd nakrájajte, zvyšok rozmixujte s cukrom.",
+    "Želatínu rozpustite v horúcej vode, vmiešajte 2 lyžice pyré, spojte so zvyškom a nechajte vychladnúť na izbovú teplotu.",
+    "Smotanu vyšľahajte, postupne do nej vlejte jahodovú zmes a pridajte kúsky jahôd.",
+    "Boky formy vyložte fóliou, na piškót nalejte penu a nechajte v chladničke cez noc.",
+    "Poukladajte plátky jahôd, zalejte tortovou želatínou podľa návodu a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/25519-jahodovy-smetanovy-dort-mousse/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

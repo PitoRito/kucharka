@@ -1,0 +1,118 @@
+{
+  "id": "nepecena-tvarohova-torta-s-malinami",
+  "nazov": "Nepečená tvarohová torta s malinami a ovocnou omáčkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "nepečené",
+    "ovocie",
+    "tvaroh",
+    "cheesecake"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 65,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "ml",
+          "nazov": "smotana na varenie",
+          "poznamka": "12 %"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "plátok",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "pomaranč",
+          "poznamka": "kôra"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "drobné letné ovocie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s rozpusteným maslom, upchajte na dno vyloženej formy a dajte do chladničky.",
+    "Želatínu nechajte napučať v 4 lyžiciach studenej vody.",
+    "Tvaroh vyšľahajte s cukrom, pomarančovou šťavou a kôrou.",
+    "Smotanu na varenie zohrejte takmer k varu, rozpustite v nej vytlačenú želatínu a nechajte vychladnúť.",
+    "Vmiešajte ju do tvarohu, pridajte dopolotuha vyšľahanú smotanu a nakoniec maliny.",
+    "Krém natrite na korpus a nechajte v chladničke cez noc.",
+    "Ovocie na omáčku zmiešajte so šťavou a cukrom, vychlaďte a tortu ním pred podávaním prelejte."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/34735-nepeceny-tvarohovy-dortik-a-malinova-omacka/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

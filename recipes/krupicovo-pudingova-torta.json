@@ -1,0 +1,96 @@
+{
+  "id": "krupicovo-pudingova-torta",
+  "nazov": "Krupicovo-pudingová letná torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "nepečené",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balenie",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "detská krupica",
+          "poznamka": "plné lyžice"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Želé",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "červené tortové želé"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda alebo jahodová šťava"
+        },
+        {
+          "nazov": "jahody"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte so zmäknutým maslom a upchajte na dno tortového kruhu.",
+    "Mlieko zmiešajte s cukrom, krupicou a pudingom a aspoň 5 minút varte na hustú kašu. Vmiešajte maslo.",
+    "Nalejte na korpus, uhlaďte a nechajte vychladnúť.",
+    "Na krém môžete poukladať jahody. Želé pripravte podľa návodu, ochlaďte a nalejte na tortu. Kruh musí dobre tesniť.",
+    "Po stuhnutí odstráňte kruh a ozdobte jahodami."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/48254-krupicovo-pudinkovy-letni-dort/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

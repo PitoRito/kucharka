@@ -1,0 +1,72 @@
+{
+  "id": "nepeceny-jogurtovy-rez-s-ribezlami",
+  "nazov": "Nepečený jogurtový rez s ríbezľami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "ovocie",
+    "leto",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "1 balenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želatínový stužovač"
+        },
+        {
+          "nazov": "piškóty",
+          "poznamka": "1 veľké balenie"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "ríbezle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte s cukrami, pridajte jogurt a krátko prešľahajte.",
+    "Stužovač pripravte podľa návodu, vmiešajte doň lyžicu krému a potom ho vlejte do zvyšku.",
+    "Formu vyložte fóliou a piškótami.",
+    "Do polovice krému vmiešajte ríbezle a natrite na piškóty.",
+    "Poukladajte ďalšiu vrstvu piškót a natrite zvyšný krém.",
+    "Prikryte a nechajte v chladničke cez noc."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/45860-nepeceny-jogurtovy-rez-s-rybizem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

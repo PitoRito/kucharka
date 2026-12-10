@@ -1,0 +1,195 @@
+{
+  "id": "tekvicova-torta-s-karamelom",
+  "nazov": "Tekvicová torta so syrovým krémom, pekanmi a karamelom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "karamel",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 105,
+  "ingrediencie": [
+    {
+      "skupina": "Tekvicové pyré",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "menšia tekvica Hokkaido"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Korpus (2 formy 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletý kardamóm"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "klinčeky",
+          "poznamka": "rozdrvené"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "Lučina alebo krémový syr"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "pekanové orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na zloženie",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "marhuľový lekvár"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Kandizovaná tekvica",
+      "polozky": [
+        {
+          "nazov": "tekvica Hokkaido",
+          "poznamka": "kúsok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tekvicu nakrájajte na 3 cm kocky (šúpať netreba), s maslom, soľou a 50 ml vody ju 15–20 minút duste pod pokrievkou a rozmixujte.",
+    "Múku preosejte s práškom, sódou a korením. Maslo roztopte a nechajte mierne vychladnúť.",
+    "Z bielkov so soľou vyšľahajte sneh, zašľahajte cukor, po jednom žĺtky a tenkým prúdom maslo.",
+    "Vmiešajte múku a 300 g vychladnutého pyré, rozdeľte do dvoch foriem a pečte pri 170 °C (teplovzduch) 35–40 minút.",
+    "Maslo s cukrami vymiešajte do peny, pridajte syr a nasekané orechy.",
+    "Korpusy prerežte na polovice, každý plát natrite štvrtinou lekváru a krému. Chlaďte aspoň hodinu.",
+    "Cukor s vodou skaramelizujte dozlatista, prilejte smotanu a varte do zhustnutia. Teplým karamelom tortu polejte.",
+    "Tenké paličky tekvice povarte 5 minút v cukrovom sirupe, nechajte odkvapkať a ozdobte tortu."
+  ],
+  "zdroj": {
+    "nazov": "rohlik.cz",
+    "url": "https://www.rohlik.cz/chef/1460-dynovy-dort-se-smetanovym-syrem-s-pekanovymi-orechy-a-karamelem"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

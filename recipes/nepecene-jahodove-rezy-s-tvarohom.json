@@ -1,0 +1,112 @@
+{
+  "id": "nepecene-jahodove-rezy-s-tvarohom",
+  "nazov": "Nepečené jahodové rezy s tvarohom a smotanou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "ovocie",
+    "tvaroh",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tučný tvaroh"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "plátok",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "plátok",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jahody"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte s rozpusteným maslom, natlačte na dno vyloženej formy a dajte do chladničky.",
+    "Želatínu nechajte 10 minút napučať vo vode a zohrejte, aby sa rozpustila.",
+    "Tvaroh zmiešajte s cukrom, soľou, citrónovou šťavou a kôrou. Želatínu najprv zmiešajte s lyžicou zmesi, potom vmiešajte.",
+    "Nalejte na korpus a nechajte stuhnúť.",
+    "Smotanu vyšľahajte, spojte s kyslou smotanou, cukrom, vanilkou, rozpustenou želatínou a nakrájanými jahodami.",
+    "Nalejte na tvarohovú vrstvu a nechajte v chladničke stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/nepecene-jahodove-rezy-s-tvarohem-a-smetanou-r6551"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

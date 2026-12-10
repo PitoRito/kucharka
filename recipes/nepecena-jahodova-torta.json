@@ -1,0 +1,123 @@
+{
+  "id": "nepecena-jahodova-torta",
+  "nazov": "Nepečená jahodová torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "nepečené",
+    "ovocie",
+    "tvaroh",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "mnozstvoDo": 220,
+          "jednotka": "g",
+          "nazov": "piškóty"
+        },
+        {
+          "mnozstvo": 50,
+          "mnozstvoDo": 80,
+          "jednotka": "ml",
+          "nazov": "ovocný sirup"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "šľahačka v prášku"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "prášková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "jahodový jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "tortové želé"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ozdobu",
+      "polozky": [
+        {
+          "nazov": "šľahačka"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Dno formy vyložte piškótami a pokvapkajte sirupom.",
+    "Mlieko vyšľahajte natuho so stužovačom a šľahačkou v prášku. Tvaroh vymiešajte s cukrom.",
+    "Želatínu pripravte podľa návodu a nechajte mierne vychladnúť.",
+    "Tri štvrtiny zapracujte do tvarohu (najprv s niekoľkými lyžicami zmesi), pridajte šľahačku a natrite na piškóty.",
+    "Jogurt zmiešajte so zvyškom želatíny a vanilkovým cukrom a rozotrite na krém.",
+    "Poukladajte jahody, zalejte vlažným želé a chlaďte aspoň 4 hodiny, najlepšie cez noc.",
+    "Ozdobte šľahačkou a čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/11563-dort-jahodovy-nepeceny/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

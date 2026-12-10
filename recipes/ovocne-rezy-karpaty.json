@@ -1,0 +1,112 @@
+{
+  "id": "ovocne-rezy-karpaty",
+  "nazov": "Ovocné rezy Karpaty",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Odpaľované cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie a vrch",
+      "polozky": [
+        {
+          "nazov": "jahody, maliny, čučoriedky"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "kukuričný škrob",
+          "poznamka": "na zahustenie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vodu so soľou a maslom priveďte k varu, vsypte múku a miešajte, kým sa cesto neodlepuje od hrnca. Mierne vychlaďte.",
+    "Vareškou postupne zapracujte po jednom vajcia.",
+    "Cesto rozdeľte na dve časti a každú upečte natenko pri 200 °C 15 minút.",
+    "Z mlieka, cukru a pudingov uvarte hustý puding, v teplom rozpustite maslo a natrite na prvý plát.",
+    "Ovocie s cukrom krátko povarte, zahustite škrobom a navrstvite na krém. Nechajte úplne vychladnúť.",
+    "Natrite vyšľahanú smotanu, priklopte druhým plátom a nechajte v chladničke stuhnúť. Posypte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/jahodovy-rezy-karpaty-r762"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
