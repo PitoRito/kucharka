@@ -1,0 +1,46 @@
+{
+  "id": "vianocne-hribiky",
+  "nazov": "Vianočné hríbiky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy, cukor a bielok spracujte na hmotu. Ak sa lepí, pridajte orechy alebo cukor.",
+    "Z kúskov vytvarujte nožičky a klobúčiky a nechajte preschnúť.",
+    "Klobúčiky spojte s nožičkami čokoládou.",
+    "Klobúčiky namočte do čokolády a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/fantasticke-vianocne-hribiky-r7434"
+  },
+  "pridane": "2026-12-10"
+}

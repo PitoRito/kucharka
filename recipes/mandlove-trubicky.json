@@ -1,0 +1,81 @@
+{
+  "id": "mandlove-trubicky",
+  "nazov": "Mandľové trubičky nepečené",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mandľová aróma"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte hmotu. Ak je riedka, pridajte sušené mlieko a cukor.",
+    "Vyvaľkajte natenko a jemne pocukrujte.",
+    "Nakrájajte obdĺžniky podľa šírky formičiek a oviňte ich okolo pocukrovaných trubičiek.",
+    "Nechajte do druhého dňa preschnúť a opatrne stiahnite.",
+    "Konce namočte do bielej čokolády a obaľte v kokose.",
+    "Salko vyšľahajte s maslom, naplňte trubičky a nechajte v chlade stuhnúť."
+  ],
+  "tipy": [
+    "Salko možno skaramelizovať deň vopred varením v zatvorenej konzerve, celý čas ponorenej vo vode."
+  ],
+  "zdroj": {
+    "nazov": "primainspirace.cz",
+    "url": "https://primainspirace.cz/2021/11/13/mandlove-trubicky-vanocni-cukrovi/"
+  },
+  "pridane": "2026-12-10"
+}

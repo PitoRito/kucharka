@@ -1,0 +1,91 @@
+{
+  "id": "parizske-rozky",
+  "nazov": "Parížske rožky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "preosiaty"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoláda na varenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte s práškovým cukrom a ďalej šľahajte nad parou asi 20 minút do zhustnutia.",
+    "Vmiešajte orechy a múku, odstavte a nechajte 10–15 minút odpočinúť.",
+    "Na papier na pečenie striekajte tyčinky.",
+    "Sušte v rúre pri 50 °C (najlepšie teplovzdušnej). Trvá to dlho.",
+    "Vajcia s cukrami vyšľahajte nad parou do zhustnutia, pridajte kakao a nechajte vychladnúť.",
+    "Maslo vyšľahajte a postupne doň pridávajte vychladnutý krém.",
+    "Plnku nastriekajte na usušené rožky a nechajte v chlade stuhnúť.",
+    "Namočte do čokolády roztopenej vo vodnom kúpeli."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/parizske-rozky-krok-za-krokom-r3849"
+  },
+  "pridane": "2026-12-10"
+}

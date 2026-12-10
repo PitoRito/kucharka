@@ -1,0 +1,53 @@
+{
+  "id": "tvarohove-gulocky",
+  "nazov": "Nepečené tvarohové guľôčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "kokos"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh s cukrom vymixujte dohladka a vmiešajte kokos.",
+    "Do polovice hmoty primiešajte kakao.",
+    "Tvarujte malé guľky a obaľte v kokose.",
+    "Nechajte vychladiť."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vianocne-nepecene-tvarohove-gulocky-z-3-surovin-za-10-minut-r7976"
+  },
+  "pridane": "2026-12-10"
+}

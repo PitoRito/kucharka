@@ -1,0 +1,84 @@
+{
+  "id": "orechove-nepecene-trubicky",
+  "nazov": "Orechové nepečené trubičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "piškóty",
+          "poznamka": "detské, podrvené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "biela alebo tmavá, na zdobenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy, cukor a piškóty zmiešajte, pridajte vajce a kakao a vypracujte rukou cesto.",
+    "Medzi dvoma fóliami ho vyvaľkajte asi na 0,5 cm.",
+    "Nakrájajte pásiky a oviňte ich okolo formičiek na trubičky.",
+    "Nechajte cez noc preschnúť pri izbovej teplote.",
+    "Namočte do čokolády, nechajte stuhnúť a naplňte smotanou vyšľahanou s cukrom a stužovačom.",
+    "Skladujte v chlade."
+  ],
+  "tipy": [
+    "Z tejto dávky je asi 20 trubičiek."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/orechove-nepecene-trubicky-r4776"
+  },
+  "pridane": "2026-12-10"
+}

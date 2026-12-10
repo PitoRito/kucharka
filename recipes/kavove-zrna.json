@@ -1,0 +1,64 @@
+{
+  "id": "kavove-zrna",
+  "nazov": "Kávové zrná",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 650,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kávu rozpustite v teplom mlieku.",
+    "Maslo s cukrom vyšľahajte do peny.",
+    "Pridajte smotanu, kakao, kávu a nakoniec múku a dobre premiešajte.",
+    "Z cesta tvarujte malé valčeky a špáradlom do každého vtlačte ryhu.",
+    "Pečte na plechu s papierom pri 180 °C asi 12–15 minút."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/kavove-zrna-pre-gurmanov-r2239"
+  },
+  "pridane": "2026-12-10"
+}

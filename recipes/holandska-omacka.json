@@ -1,0 +1,57 @@
+{
+  "id": "holandska-omacka",
+  "nazov": "Holandská omáčka",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "rýchle"
+  ],
+  "porcie": 4,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "môže byť prepustené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite v panvici (asi 100 °C).",
+    "Do nádoby na tyčový mixér dajte citrónovú šťavu, vodu, žĺtky, soľ a korenie a krátko premixujte pri dne.",
+    "Za stáleho mixovania prilievajte tenkým prúdom horúce maslo a mixér pomaly pohybujte hore a dole.",
+    "Ochutnajte, dochuťte a hneď podávajte."
+  ],
+  "tipy": [
+    "Ak treba omáčku udržať teplú, držte ju pri 50–63 °C."
+  ],
+  "zdroj": {
+    "nazov": "recepty.cuketka.cz",
+    "url": "https://recepty.cuketka.cz/holandska-omacka/"
+  },
+  "pridane": "2026-12-10"
+}

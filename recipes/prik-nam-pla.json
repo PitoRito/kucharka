@@ -1,0 +1,46 @@
+{
+  "id": "prik-nam-pla",
+  "nazov": "Prik nam pla – rybacia omáčka s chilli",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "ázijské"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "thajské chilli papričky",
+          "poznamka": "nakrájané"
+        },
+        {
+          "nazov": "rybacia omáčka",
+          "poznamka": "doplniť pohár asi 470 ml"
+        },
+        {
+          "nazov": "hnedý cukor",
+          "poznamka": "nemusí byť"
+        },
+        {
+          "nazov": "limetková šťava",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Papričky nakrájajte a dajte do pohára.",
+    "Doplňte rybacou omáčkou a uzavrite.",
+    "Nechajte asi týždeň odležať, použiť sa dá aj po pár dňoch.",
+    "Podľa chuti pridajte limetkovú šťavu alebo cukor."
+  ],
+  "zdroj": {
+    "nazov": "carrotsandspice.com",
+    "url": "http://carrotsandspice.com/2010/06/11/fish-sauce-with-thai-chilis-%E2%80%9Cprik-nam-pla%E2%80%9D-thai-condiment/"
+  },
+  "pridane": "2026-12-10"
+}

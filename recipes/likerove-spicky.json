@@ -1,0 +1,86 @@
+{
+  "id": "likerove-spicky",
+  "nazov": "Likérové špičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "alkohol"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "Zlatý klas",
+          "poznamka": "alebo vanilkový puding"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 15,
+          "jednotka": "ks",
+          "nazov": "piškóty"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na potretie piškót"
+        },
+        {
+          "nazov": "vaječný likér"
+        },
+        {
+          "nazov": "sušené mlieko",
+          "poznamka": "na zahustenie likéru"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty potrite roztopenou čokoládou.",
+    "Zlatý klas, kakao, cukor a vodu varte na miernom ohni asi 4 minúty na hustú kašu. Odstavte, rozpustite v nej čokoládu a nechajte vychladnúť.",
+    "Tuk vyšľahajte, pridajte čokoládovú zmes, vyšľahajte dohladka a krátko schlaďte.",
+    "Špeciálnou trubičkou nastriekajte krém na piškóty, časť krému nechajte na uzavretie.",
+    "Likér zahustite sušeným mliekom, naplňte špičky a uzavrite krémom.",
+    "Nechajte v chlade stuhnúť a namočte do polevy."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/likerove-spicky-fotopostup-r4690"
+  },
+  "pridane": "2026-12-10"
+}

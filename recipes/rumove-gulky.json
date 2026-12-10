@@ -1,0 +1,57 @@
+{
+  "id": "rumove-gulky",
+  "nazov": "Rumové guľky v kokose",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené"
+  ],
+  "porcie": 120,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "piškóty"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "alebo Hera"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa konzistencie"
+        },
+        {
+          "nazov": "kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty rozdrvte valčekom vo vrecku alebo nastrúhajte.",
+    "Pridajte kakao, cukor, zmäknuté maslo a rum.",
+    "Vypracujte hmotu, rum pridávajte postupne a skúšajte, či sa dá tvarovať.",
+    "Tvarujte guľky a obaľte v kokose."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/rumove-gulky-obalene-v-kokose-r6090"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "data-masala",
+  "nazov": "Data masala čaj",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "čaj"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Dávka (asi 500 ml):",
+  "ingrediencie": [
+    {
+      "skupina": "Čaj",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "zmes korenia"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "čierny čaj",
+          "poznamka": "najlepšie Assam CTC"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "polotučné mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Návrh zmesi korenia",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "kardamóm"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "biele korenie",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušený zázvor",
+          "poznamka": "drvený, nie mletý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "klinček"
+        },
+        {
+          "nazov": "škorica",
+          "poznamka": "asi 1 cm celej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Korenie rozdrvte (z kardamómu odstráňte šupky) a zmes nechajte ideálne do druhého dňa v uzavretej nádobe.",
+    "Vodu priveďte do varu, pridajte 2 lyžičky zmesi a varte aspoň 5, radšej 10 minút.",
+    "Pridajte čaj a povarte ďalších asi 5 minút.",
+    "Pridajte cukor a mlieko a zohrievajte, kým mlieko takmer nevykypí.",
+    "Odstavte, preceďte a podávajte horúci."
+  ],
+  "zdroj": {
+    "nazov": "cajovnabrno.cz",
+    "url": "https://cajovnabrno.cz/clanky/2014/10/07/data-masala/"
+  },
+  "pridane": "2026-12-10"
+}

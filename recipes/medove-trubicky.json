@@ -1,0 +1,82 @@
+{
+  "id": "medove-trubicky",
+  "nazov": "Medové trubičky v čokoláde",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 6,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "Hera",
+          "poznamka": "roztopená, na potretie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte hladké cesto, zabaľte do fólie a nechajte asi hodinu odpočinúť.",
+    "Vyvaľkajte natenko, nakrájajte kolieska alebo obdĺžniky a naviňte na formičky.",
+    "Položte na plech spojom dole, potrite roztopenou Herou a pečte pri 180 °C asi 6 minút.",
+    "Trochu vychlaďte, stiahnite z formičiek a namočte do čokolády.",
+    "Karamelové Salko vyšľahajte s maslom do peny a trubičky naplňte."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/medove-trubicky-macane-v-cokolade-r6860"
+  },
+  "pridane": "2026-12-10"
+}
