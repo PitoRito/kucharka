@@ -70,27 +70,38 @@
       ]
     },
     {
-      "skupina": "Plnka 2 a poleva",
+      "skupina": "Plnka 2",
+      "polozky": [
+        {
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva (karamel)",
       "polozky": [
         {
           "nazov": "smotana na šľahanie"
         },
         {
-          "nazov": "cukor",
-          "poznamka": "na karamel"
+          "nazov": "cukor"
         }
       ]
     }
   ],
   "postup": [
+    "Ako prvý pripravte karamel na polevu zo smotany a cukru podľa receptu [Karamel](recept:karamel).",
     "Vodu, olej a soľ priveďte do varu, postupne pridávajte múku a miešajte nad plameňom ešte 5–10 minút, kým nevznikne hladká hmota.",
     "Odstavte a postupne, ale rýchlo vmiešajte vajcia, aby sa nezrazili.",
     "Na plech s papierom (plech pod ním pokropte vodou) urobte malé kôpky. Na dno rúry dajte hrniec s vodou, v pare krajšie nafúknu.",
     "Pečte pri 170–180 °C a prekrojte ešte horúce, lepšie držia tvar.",
     "Z mlieka, Zlatého klasu a žĺtkov uvarte hustý puding a dajte do chladničky, ideálne cez noc.",
     "Maslo vyšľahajte so Salkom a po lyžiciach doň zašľahajte vychladnutý puding (maslo aj puding majú mať rovnakú teplotu).",
-    "Vyšľahajte tuhú šľahačku a veterníky naplňte.",
-    "Polejte [karamelom](recept:karamel) zo smotany a cukru alebo kúpenou polevou."
+    "Plnka 2: vyšľahajte mascarpone, zvlášť vyšľahajte šľahačku a potom ich spojte. Šľahačka je tak tuhšia a neroztečie sa tak ľahko. Veterníky naplňte.",
+    "Veterníky polejte [karamelom](recept:karamel) alebo kúpenou polevou."
   ],
   "tipy": [
     "Spracovanie žĺtkov, Salka a masla v pôvodnej poznámke chýbalo. Doplnený je bežný postup, po vyskúšaní ho prípadne upravte.",
