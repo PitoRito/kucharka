@@ -1,0 +1,93 @@
+{
+  "id": "pavlova-rolada-s-pistaciami",
+  "nazov": "Pavlova roláda s pistáciovým krémom a malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "roláda",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Sneh",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "ocot"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "pistáciové maslo",
+          "poznamka": "100 %"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky so soľou šľahajte 3 minúty, postupne pridajte cukor a šľahajte 5 minút. Primiešajte škrob a ocot, sneh má byť tuhý a lesklý.",
+    "Na plech 20 × 30 cm s papierom nastriekajte šikmé pásy.",
+    "Pečte 10 minút pri 180 °C a 25 minút pri 150 °C, rúru neotvárajte.",
+    "Plát preklopte, stiahnite papier, za tepla zrolujte a nechajte vychladnúť.",
+    "Smotanu vyšľahajte a spojte s mascarpone, pistáciovým maslom a cukrom.",
+    "Rozrolujte, natrite krémom, posypte malinami, zrolujte a nechajte aspoň hodinu v chlade.",
+    "Potrite zvyšným krémom, ozdobte pistáciami a malinami."
+  ],
+  "zdroj": {
+    "nazov": "varime.blog",
+    "url": "https://www.varime.blog/pavlova-rolada-s-pistaciovym-kremom-a-malinami/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

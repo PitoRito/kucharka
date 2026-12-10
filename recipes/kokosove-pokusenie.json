@@ -1,0 +1,131 @@
+{
+  "id": "kokosove-pokusenie",
+  "nazov": "Kokosové pokušenie s pudingovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "kokos"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 9,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s cukrom vymiešajte, pridajte kakao, múku s práškom a smotanu. Cesto rozdeľte na polovice.",
+    "Jednu rozvaľkajte na plech.",
+    "Bielky s cukrom vyšľahajte, vmiešajte kokos a rozotrite na cesto.",
+    "Navrch dajte druhý plát a pečte pri 180 °C asi 15 minút.",
+    "Uvarte hustý puding, za miešania vychlaďte, vmiešajte šľahačku a natrite na koláč.",
+    "Polejte čokoládou s maslom, posypte kokosom a nechajte aspoň 2 hodiny v chlade."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/kokosove-pokuseni-s-kremem-vlacny-dezert-ktery-zmizi-do-posledniho-drobku/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

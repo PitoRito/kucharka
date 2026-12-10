@@ -1,0 +1,165 @@
+{
+  "id": "pistaciovy-mousse-cake-s-mangom",
+  "nazov": "Pistáciový mousse cake s mangom a marakujou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "pistácie",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Mandľový korpus",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "zmes Pavlova & Meringue (Adveni)"
+        },
+        {
+          "mnozstvo": 108,
+          "jednotka": "g",
+          "nazov": "teplá voda",
+          "poznamka": "50–55 °C"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "zmes Bake a Cake (Adveni)"
+        }
+      ]
+    },
+    {
+      "skupina": "Mangový vklad",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mangové pyré"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "marakujové pyré"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "mango",
+          "poznamka": "na kocky"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová pena",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "teplá voda"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "zmes Pavlova & Meringue"
+        },
+        {
+          "mnozstvo": 54,
+          "jednotka": "g",
+          "nazov": "teplá voda"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 22,
+          "jednotka": "g",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Neutrálna poleva",
+      "polozky": [
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "perlivá voda"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "50 + 230 g"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "pektín NH"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zmes s teplou vodou a cukrom šľahajte aspoň 10 minút, vmiešajte mandle so zmesou Bake a Cake.",
+    "V 18 cm rámiku pečte pri 170 °C 20 minút a vychlaďte.",
+    "Pyré a mango zohrejte (nevarte), rozpustite želatinu a vlažné natrite na korpus v rámiku s fóliou.",
+    "Pre penu vyšľahajte smotanu do polotuha a pastu zmiešajte s teplou vodou.",
+    "Zo zmesi, vody a cukrového rozvaru (118 °C) vyšľahajte taliansky sneh.",
+    "Pastu s rozpustenou želatinou (asi 30 °C) zašľahajte do snehu a vmiešajte šľahačku.",
+    "Nalejte na vklad, vytraste bubliny a zmrazte aspoň 12 hodín.",
+    "Polevu: 230 g cukru, šťavu a vodu zohrejte na 35–40 °C, prisypte 50 g cukru s pektínom, minútu povarte, schlaďte a polejte zmrazenú tortu."
+  ],
+  "tipy": [
+    "Prípravu si rozložte na 2 dni."
+  ],
+  "zdroj": {
+    "nazov": "receptyadveni.cz",
+    "url": "https://receptyadveni.cz/recept/mousse-cake-pistaciovy-s-mangovo-maracujovym-vkladem"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

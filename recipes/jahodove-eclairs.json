@@ -1,0 +1,125 @@
+{
+  "id": "jahodove-eclairs",
+  "nazov": "Jahodové éclairy",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "odpaľované cesto",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "ml",
+          "nazov": "plnotučné mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "mäta"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vodu, mlieko, soľ, cukor a maslo priveďte do varu, vsypte múku a odpaľujte, kým sa na dne netvorí biela blana.",
+    "Po miernom vychladnutí zašľahajte vajcia a nechajte aspoň 30 minút v chlade.",
+    "Nastriekajte 10 cm tyčinky, poprášte cukrom a dajte do rúry vyhriatej na 230 °C, hneď znížte na 170 °C a pečte 30 minút.",
+    "Jahody (pár odložte) rozmixujte a so žĺtkami, cukrom a 25 ml smotany priveďte do varu.",
+    "Pridajte 100 ml smotany so škrobom, povarte, zašľahajte 20 g masla a vychlaďte.",
+    "Zvyšné maslo vyšľahajte a postupne pridajte jahodový krém.",
+    "Prerezané éclairy naplňte, priklopte, ozdobte šľahačkou, jahodami a mätou."
+  ],
+  "zdroj": {
+    "nazov": "mlekarna-kunin.cz",
+    "url": "https://www.mlekarna-kunin.cz/recept/nadychane-jahodove-eclairs/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "bielkova-rolada-s-malinami",
+  "nazov": "Bielková roláda s vanilkovým krémom a malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "roláda"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "sušené bielky"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "ríbezľový lekvár"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Zlatý klas bez varenia"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mascarpone",
+          "poznamka": "na vrch"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s vodou šľahajte aspoň 5 minút, postupne pridajte cukry a šťavu. Primiešajte múku so soľou.",
+    "Na plechu s papierom pečte pri 180 °C (teplovzdušne) asi 8 minút, vychlaďte a stiahnite papier.",
+    "Zlatý klas s cukrami sypte do mlieka a šľahajte 30 sekúnd pomaly a 3 minúty naplno, potom zašľahajte mascarpone.",
+    "Korpus potrite lekvárom a krémom, zviňte a nechajte aspoň 30 minút v chlade.",
+    "Potrite mascarpone a ozdobte malinami."
+  ],
+  "zdroj": {
+    "nazov": "varecha.pravda.sk",
+    "url": "https://varecha.pravda.sk/recepty/bielkova-rolada-s-vanilkovym-kremom-a-malinami-videorecept/87969-recept.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

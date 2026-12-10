@@ -1,0 +1,115 @@
+{
+  "id": "pruhovana-misa-torta",
+  "nazov": "Pruhovaná Míša torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaový plát",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh vo vaničke"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh v kocke"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 50,
+          "mnozstvoDo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 80,
+          "mnozstvoDo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "strúhaná čokoláda",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia s cukrom vyšľahajte do hustej peny a stierkou zapracujte múku s kakaom a práškom.",
+    "Rozotrite na plech (asi 28 × 36 cm) a pečte pri 200 °C 9–10 minút. Otočte na pocukrovaný papier a vychlaďte.",
+    "Tvarohy, mascarpone a cukor prešľahajte, pridajte vanilku a podľa potreby smotanu.",
+    "Odložte asi 270 g krému, zvyškom potrite plát a nakrájajte ho na 5–6 cm pruhy.",
+    "Prvý pruh zviňte, ďalšie ovíjajte okolo, stiahnite rámikom a schlaďte.",
+    "Potrite odloženým krémom a polejte čokoládou rozpustenou so smotanou."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2021/06/pruhovany-misa-dort/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

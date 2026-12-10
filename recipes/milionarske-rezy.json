@@ -1,0 +1,113 @@
+{
+  "id": "milionarske-rezy",
+  "nazov": "Milionárske rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 379,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "zlatý sirup"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "tmavý hnedý cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku s maslom rozmrvte, pridajte cukor, vanilku a soľ a natlačte na plech 20 × 30 cm s papierom.",
+    "Pečte pri 160 °C (teplovzdušne 140 °C) 45–50 minút a vychlaďte.",
+    "Suroviny na karamel priveďte do varu a za miešania varte 6 minút do zhustnutia.",
+    "Po 5 minútach nalejte na korpus a nechajte vychladnúť.",
+    "Tmavú čokoládu s maslom rozpustite a nalejte na karamel, bielou môžete nakresliť vzor.",
+    "Stuhnuté nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "apetitonline.cz",
+    "url": "https://www.apetitonline.cz/recept/milionarske-rezy"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

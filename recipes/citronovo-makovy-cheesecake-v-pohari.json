@@ -1,0 +1,113 @@
+{
+  "id": "citronovo-makovy-cheesecake-v-pohari",
+  "nazov": "Citrónovo-makový cheesecake s mandľovou mrveničkou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "citrón",
+    "mak",
+    "nepečené"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 480,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "40 %"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mak"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ozdobu",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "lemon curd"
+        },
+        {
+          "nazov": "maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múky, cukor a studené maslo rozmrvte, pridajte mandle a pečte pri 160 °C asi 15 minút. Vychlaďte.",
+    "Želatinu namočte. Syr vyšľahajte s kondenzovaným mliekom, šťavou a kôrou.",
+    "Želatinu rozpustite, zmiešajte s lyžicou krému a vmiešajte späť. Zapracujte šľahačku a mak.",
+    "Do pohárov dvakrát vrstvite mrveničku a krém a nechajte aspoň hodinu v chlade.",
+    "Ozdobte [lemon curdom](recept:lemon-curd) a malinami."
+  ],
+  "zdroj": {
+    "nazov": "apetitonline.cz",
+    "url": "https://www.apetitonline.cz/recept/citronovo-makovy-cheesecake-s-mandlovou-drobenkou"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Dezerty"
+  ]
+}

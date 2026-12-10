@@ -1,0 +1,92 @@
+{
+  "id": "makova-torta-s-citronovym-mascarpone",
+  "nazov": "Maková torta s citrónovým mascarpone",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "mak",
+    "citrón",
+    "bezlepkové"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "pár lyžíc podľa potreby"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "celý mak",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Dve 15 cm formy vyložte papierom, rúru vyhrejte na 160 °C.",
+    "Bielky so soľou šľahajte do polotuha, pridajte tretinu cukru a došľahajte.",
+    "Žĺtky so zvyškom cukru vyšľahajte, vmiešajte mak a natrikrát sneh.",
+    "Rozdeľte do foriem a pečte 30–35 minút.",
+    "Do mascarpone zašľahajte cukor, kôru a šťavu, podľa potreby zrieďte mliekom.",
+    "Korpusy prekrojte, štyri pláty spojte krémom a potrite aj zvonka. Posypte makom.",
+    "Nechajte v chlade, najlepšie do druhého dňa."
+  ],
+  "zdroj": {
+    "nazov": "devceuplotny.cz",
+    "url": "https://devceuplotny.cz/foodblog/makovy-dort-s-citronovym-mascarpone"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

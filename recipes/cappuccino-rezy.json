@@ -1,0 +1,99 @@
+{
+  "id": "cappuccino-rezy",
+  "nazov": "Cappuccino rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "cappuccino v prášku"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia s cukrom vyšľahajte do tuhej peny, pridajte olej a vodu a nakoniec kávu s múkou a práškom.",
+    "Na plechu 40 × 30 cm s papierom pečte pri 180 °C asi 20 minút.",
+    "Z mlieka, pudingu a cappuccina uvarte hustý puding a vychlaďte.",
+    "Maslo s cukrom vyšľahajte a postupne zašľahajte puding.",
+    "Plát prekrojte na polovice, potrite krémom, položte na seba, natrite vrch a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/sen-vsech-milovniku-kavy-cappuccino-rezy-r8089"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

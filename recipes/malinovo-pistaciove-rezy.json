@@ -1,0 +1,134 @@
+{
+  "id": "malinovo-pistaciove-rezy",
+  "nazov": "Malinovo-pistáciové rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "ovocie"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Mandľový korpus",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "vajcia"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová pena",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "malinové pyré"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "ruby čokoláda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciový krém (deň vopred)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "ruby čokoláda"
+        },
+        {
+          "mnozstvo": 30,
+          "mnozstvoDo": 35,
+          "jednotka": "g",
+          "nazov": "kakaové maslo"
+        },
+        {
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Deň vopred: polovicu smotany zohrejte, rozpustite v nej čokoládu, pridajte pastu a zvyšnú studenú smotanu, premixujte a nechajte cez noc v chlade.",
+    "Maslo s cukrom vyšľahajte, pridajte múky, vajcia a maliny. Pečte vo forme 20 × 20 cm pri 175 °C 18–20 minút.",
+    "Korpus vložte do rámika 18 × 18 cm.",
+    "Do teplého pyré (50 °C) rozpustite želatinu, vmiešajte do čokolády, ochlaďte na 40 °C a pridajte šľahačku.",
+    "Natrite na korpus, dajte na 2 hodiny do mrazničky a rozrežte na 8 obdĺžnikov.",
+    "Vyšľahaný pistáciový krém nastriekajte na kúsky a na pol hodiny zmrazte.",
+    "Namáčajte v poleve z čokolády a kakaového masla, posypte malinami a nechajte v chladničke rozmraziť."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2020/10/malinovo-pistaciove-dortiky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "jogurtove-mini-koblizky",
+  "nazov": "Jogurtové mini koblížky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "rýchle"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajce s cukrom vyšľahajte, pridajte jogurt, mlieko a kôru.",
+    "Postupne vmiešajte múku s práškom na hladké hustejšie cesto.",
+    "Lyžičkou dávajte malé kôpky do rozpáleného oleja a vyprážajte asi 2 minúty z každej strany.",
+    "Nechajte odkvapkať a teplé obaľte v cukre."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/jogurtove-mini-koblizky-rychly-a-chutny-zakusek-k-odpoledni-kave/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

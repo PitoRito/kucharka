@@ -1,0 +1,99 @@
+{
+  "id": "pistaciovy-kolac-s-ostruzinami",
+  "nazov": "Pistáciový koláč s černicami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "ovocie"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "špaldová hladká múka"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "grécky jogurt"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "pistáciové maslo"
+        },
+        {
+          "nazov": "lyofilizované černice"
+        },
+        {
+          "nazov": "jedlé kvety"
+        },
+        {
+          "nazov": "pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto, vtlačte do vymazanej formy a popichajte vidličkou.",
+    "Pečte pri 170 °C 25–30 minút a vychlaďte.",
+    "Suroviny na krém premiešajte a nechajte chvíľu odpočinúť.",
+    "Natrite na korpus a ozdobte pistáciami, kvetmi a černicami."
+  ],
+  "zdroj": {
+    "nazov": "svetplodu.cz",
+    "url": "https://www.svetplodu.cz/clanek/423/pistaciovy-kolac-s-ostruzinami/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

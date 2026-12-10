@@ -1,0 +1,102 @@
+{
+  "id": "cokoladovy-kolac-s-jahodami",
+  "nazov": "Čokoládový koláč s jahodami a vanilkovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a vrch",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky s cukrom vyšľahajte, pridajte rozpustené maslo a čokoládu, múku s práškom a sneh z bielkov.",
+    "Na plechu s papierom pečte pri 180 °C, kým sa okraje neoddeľujú, a vychlaďte.",
+    "Z mlieka, cukru a pudingu uvarte hustý puding, vychlaďte a zašľahajte do vymiešaného masla.",
+    "Krém natrite na korpus, poukladajte jahody a navrch šľahačku so stužovačom.",
+    "Nechajte najlepšie cez noc v chlade."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/cokoladovy-kolac-s-jahodami-vanilkovym-kremom-a-slahackou-r774"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

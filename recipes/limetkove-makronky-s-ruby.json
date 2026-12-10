@@ -1,0 +1,103 @@
+{
+  "id": "limetkove-makronky-s-ruby",
+  "nazov": "Limetkové makrónky s ruby čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "makrónky",
+    "citrusy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Náplň (deň vopred)",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "ruby čokoláda"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "limetková šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ks",
+          "nazov": "limetka",
+          "poznamka": "kôra"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Makrónky",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "2 × 55 g"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "gélové farbivo"
+        },
+        {
+          "nazov": "farebný cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kôru nechajte pár hodín lúhovať v smotane v chlade.",
+    "Čokoládu rozpustite, vmiešajte teplú smotanu (50 °C) a šťavu, premixujte, pridajte maslo a nechajte do druhého dňa v chlade.",
+    "Mandle s práškovým cukrom premixujte a s 55 g bielkov a farbivom utrite na pastu.",
+    "Cukor s vodou uvarte na 118 °C a pomaly vlejte do šľahaných zvyšných bielkov.",
+    "Sneh nadvakrát vmiešajte do pasty, kým cesto pomaly nesteká zo stierky.",
+    "Nastriekajte 4 cm kolieska, poklepte, posypte a nechajte zaschnúť.",
+    "Pečte po jednom plechu pri 140–150 °C (teplovzdušne) 13–15 minút.",
+    "Naplňte vychladnuté makrónky a nechajte do druhého dňa v chlade."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2022/06/limetkove-makronky-s-ruby-cokoladou/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

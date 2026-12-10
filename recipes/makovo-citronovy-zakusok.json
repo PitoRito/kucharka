@@ -1,0 +1,115 @@
+{
+  "id": "makovo-citronovy-zakusok",
+  "nazov": "Makovo-citrónový zákusok",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "mak",
+    "citrón"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (na jeden plát, pripravte 2×)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mak"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "balíček",
+          "nazov": "citrónový puding"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mak"
+        },
+        {
+          "nazov": "marhuľový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia s cukrom vyšľahajte, pridajte olej a vodu a vmiešajte múku, mak a prášok.",
+    "Upečte na plechu s papierom dva rovnaké pláty (zdroj neuvádza teplotu).",
+    "Z mlieka, pudingu a cukru uvarte hustý puding a za občasného miešania vychlaďte.",
+    "Zašľahajte maslo, kôru a šťavu. Časť krému odložte a vmiešajte doň mak.",
+    "Plát potrite džemom a polovicou krému, priklopte druhým a zopakujte.",
+    "Schlaďte, nakrájajte a každý rez ozdobte makovým krémom."
+  ],
+  "zdroj": {
+    "nazov": "varecha.pravda.sk",
+    "url": "https://varecha.pravda.sk/recepty/makovo-citronovy-zakusok/86844-recept.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

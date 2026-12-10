@@ -1,0 +1,73 @@
+{
+  "id": "chia-puding",
+  "nazov": "Chia puding",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "raňajky",
+    "zdravé",
+    "nepečené"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "aj rastlinné"
+        },
+        {
+          "mnozstvo": 8,
+          "mnozstvoDo": 10,
+          "jednotka": "ČL",
+          "nazov": "chia semienka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kokos"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "biely jogurt",
+          "poznamka": "malý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrsť",
+          "nazov": "mrazené lesné ovocie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "banán"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mlieka rozmiešajte med, kokos a chia semienka a rozdeľte do pohárov.",
+    "Po 15 minútach premiešajte (príliš riedke doplňte semienkami) a nechajte do rána v chlade.",
+    "Navrstvite vločky a jogurt.",
+    "Ovocie s banánom a trochou vody rozmixujte a dajte navrch."
+  ],
+  "zdroj": {
+    "nazov": "mycookingdiary.cz",
+    "url": "https://www.mycookingdiary.cz/recept/chia-puding/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Dezerty"
+  ]
+}

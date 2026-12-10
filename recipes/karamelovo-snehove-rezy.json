@@ -1,0 +1,115 @@
+{
+  "id": "karamelovo-snehove-rezy",
+  "nazov": "Karamelovo-snehové rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "karamel"
+  ],
+  "porcie": 16,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Kakaové pláty",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Snehový plát",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Zlatý klas alebo vanilkový puding"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte, pridajte žĺtky, vodu a múku s práškom a kakaom.",
+    "Upečte dva pláty, každý asi 20 minút pri 180 °C.",
+    "Bielky s cukrom vyšľahajte nad parou, rozotrite na papier a sušte asi hodinu pri 130 °C s pootvorenou rúrou.",
+    "Cukor skaramelizujte a opatrne prilejte smotanu.",
+    "Žĺtky a Zlatý klas rozmiešajte v mlieku, vlejte do karamelu a uvarte krém. Vychlaďte a zašľahajte maslo.",
+    "Vrstvite: kakaový plát, krém, snehový plát, krém, kakaový plát, krém.",
+    "Nechajte najlepšie cez noc v chlade."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/karamelove-snehove-rezy-luxusni-vrstveny-dezert/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

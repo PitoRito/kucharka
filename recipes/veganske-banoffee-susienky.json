@@ -1,0 +1,97 @@
+{
+  "id": "veganske-banoffee-susienky",
+  "nazov": "Vegánske banoffee sušienky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "vegánske",
+    "banán"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Sušienky",
+      "polozky": [
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "rastlinné maslo"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "rastlinné mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "roztlačený"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "vegánska karamelová omáčka"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "ml",
+          "nazov": "rastlinná smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vegánsky pudingový prášok"
+        },
+        {
+          "nazov": "banánové lupienky"
+        },
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "podrvené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s cukrom vyšľahajte do svetlej peny.",
+    "Pridajte mlieko a banán, potom preosiatu múku s práškom a sódou.",
+    "Tvarujte 40 g guľky a položte na plech s rozstupmi, nestláčajte ich.",
+    "Pečte pri 180 °C (teplovzdušne) 10–12 minút, ihneď ich upravte vykrajovačkou do kruhu a vychlaďte.",
+    "Natrite hustou vychladenou karamelovou omáčkou.",
+    "Smotanu vyšľahajte s pudingovým práškom, ozdobte sušienky a posypte lupienkami a drvinou."
+  ],
+  "zdroj": {
+    "nazov": "thelittleblogofvegan.com",
+    "url": "https://www.thelittleblogofvegan.com/2026/02/vegan-banoffee-pie-cookies.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "torta-s-pistaciovou-penou",
+  "nazov": "Torta s pistáciovou penou a černicovým želé",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "pistácie",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Mandľový piškót",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Černicové želé",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hustý černicový sirup"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová pena",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želatínový stužovač"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte a opatrne vmiešajte preosiate mandle, cukor a múku.",
+    "Upečte pri 170 °C, vychlaďte a vložte do rámika.",
+    "Do teplého sirupu rozmiešajte namočenú želatinu, nechajte trochu zhustnúť, nalejte na korpus a schlaďte.",
+    "Mascarpone s cukrom a pastou vyšľahajte a spojte so šľahačkou.",
+    "Pridajte asi dve tretiny stužovača, rozotrite na želé a nechajte najlepšie cez noc."
+  ],
+  "zdroj": {
+    "nazov": "kousekdortu.cz",
+    "url": "https://kousekdortu.cz/dort-s-pistaciovou-penou/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "makronky-zaklad-matt-adlard",
+  "nazov": "Makrónky – francúzska a talianska metóda",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "makrónky"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 16,
+  "ingrediencie": [
+    {
+      "skupina": "Francúzska metóda",
+      "polozky": [
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "preosiate"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "odležaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "vínny kameň"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "gélové farbivo"
+        }
+      ]
+    },
+    {
+      "skupina": "Talianska metóda",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "preosiate"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "odležaný, na dve polovice"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "vínny kameň"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "gélové farbivo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandle krátko rozmixujte, preosejte a zmiešajte s práškovým cukrom.",
+    "Francúzska metóda: bielky s vínnym kameňom šľahajte pomaly do bubliniek, postupne pridajte cukor a šľahajte do pevných špičiek, zafarbite.",
+    "Do snehu po polovici zapracujte mandľovú zmes, kým cesto netečie ako stuha.",
+    "Talianska metóda: mandľovú zmes spojte s 55 g bielkov a farbivom na pastu.",
+    "Cukor s vodou zahrejte na 118 °C, pomaly vlejte do šľahaných zvyšných bielkov a šľahajte asi 7 minút.",
+    "Sneh po tretinách vmiešajte do pasty.",
+    "Nastriekajte kolieska na silikónovú podložku, nechajte 20–30 minút obschnúť.",
+    "Pečte pri 155 °C 14–16 minút. Vychladnuté dajte na 10 minút do mrazničky, aby išli ľahko dole."
+  ],
+  "tipy": [
+    "Vyberte jednu z dvoch metód, množstvá sú pre každú zvlášť."
+  ],
+  "zdroj": {
+    "nazov": "mattadlard.com",
+    "url": "https://mattadlard.com/recipes/macaron-101/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

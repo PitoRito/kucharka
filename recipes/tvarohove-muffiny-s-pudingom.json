@@ -1,0 +1,75 @@
+{
+  "id": "tvarohove-muffiny-s-pudingom",
+  "nazov": "Tvarohové muffiny s vanilkovým pudingom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "tvaroh"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na formu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s cukrom vyšľahajte, pridajte vajcia, tvaroh, puding a múku s práškom.",
+    "Formu vymažte a na chvíľu dajte do chladu.",
+    "Naplňte do troch štvrtín.",
+    "Pečte pri 160 °C asi 40 minút dozlatista."
+  ],
+  "tipy": [
+    "Zdroj uvádza v postupe 40 minút, v údajoch 15 minút – skontrolujte špajdľou."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/babicciny-tvarohove-muffiny-s-vanilkovym-pudinkem-nadychane-a-neodolatelne/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

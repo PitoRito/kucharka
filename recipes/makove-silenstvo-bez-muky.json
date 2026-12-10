@@ -1,0 +1,96 @@
+{
+  "id": "makove-silenstvo-bez-muky",
+  "nazov": "Makový zákusok bez múky s vanilkovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "mak",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (na jeden plát, pripravte 2×)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "celý mak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte na tuhý sneh, pridajte žĺtky a ručne mak s práškom.",
+    "Pečte na plechu alebo v rámiku pri 180 °C asi 10 minút, po vychladnutí prekrojte. Rovnako upečte druhý plát.",
+    "Uvarte hustý puding a do teplého vmiešajte maslo a mascarpone. Vychlaďte.",
+    "Vrstvite 4 pláty s džemom a krémom, môžete zaťažiť.",
+    "Navrch natrite džem a polejte polevou."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/makove-sialenstvo-bez-muky-s-vanilkovym-kremom-a-dzemom-kto-ochutnal-hned-pytal-moj-r-r9930"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

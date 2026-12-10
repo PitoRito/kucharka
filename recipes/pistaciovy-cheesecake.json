@@ -1,0 +1,77 @@
+{
+  "id": "pistaciovy-cheesecake",
+  "nazov": "Pistáciový cheesecake s datľovým korpusom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "pistácie"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "ks",
+          "nazov": "datle"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "nesolené"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kokosový olej"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na korpus rozmixujte, natlačte do rozoberateľnej formy a dajte na hodinu do chladu.",
+    "Pistácie s olejom, vanilkou a medom rozmixujte takmer dohladka.",
+    "Pridajte syr, premixujte, nalejte na korpus a nechajte do druhého dňa v chlade.",
+    "Pred krájaním dajte na 30 minút do mrazničky."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/recepty/pistaciovy-cheesecake"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

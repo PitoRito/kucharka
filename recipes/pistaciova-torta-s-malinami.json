@@ -1,0 +1,103 @@
+{
+  "id": "pistaciova-torta-s-malinami",
+  "nazov": "Pistáciová torta s malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "pistácie",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "jemný tvaroh"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "nazov": "maliny"
+        },
+        {
+          "nazov": "pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte do tuha, pridajte žĺtky vyšľahané s olejom a vanilku.",
+    "Zapracujte múku s práškom.",
+    "Pečte vo forme pri 170 °C asi 35 minút, preklopte a vychlaďte.",
+    "Mascarpone, tvaroh, smotanu a cukor vyšľahajte a vmiešajte pastu.",
+    "Korpus rozrežte na 4 pláty a vrstvite s krémom a malinami.",
+    "Po hodine v chlade potrite zvyšným krémom, posypte pistáciami a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/pistaciovy-sen-s-malinami-dort-ktery-by-obstal-i-v-top-cukrarne-r10399"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "chrumkave-rezy-na-plechu",
+  "nazov": "Chrumkavé vrstvené rezy s pudingami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "jemný tvaroh"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Pudingové vrstvy",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "čokoládový puding"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "téglik",
+          "nazov": "kyslá smotana"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "horká a biela čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na korpus premiešajte, utlačte na plech a pečte pri 180 °C asi 20 minút dozlatista.",
+    "Tvaroh s cukrom vymixujte, vmiešajte šľahačku, natrite na vychladnutý korpus a schlaďte.",
+    "Uvarte vanilkový puding, vychlaďte, vmiešajte kyslú smotanu a natrite.",
+    "Rovnako pripravte čokoládovú vrstvu.",
+    "Navrch dajte šľahačku s vanilkovým cukrom a čokoládové hobliny.",
+    "Nechajte cez noc v chlade."
+  ],
+  "zdroj": {
+    "nazov": "receptar.online",
+    "url": "https://receptar.online/recept/chrumkavy-sex-na-plechu/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

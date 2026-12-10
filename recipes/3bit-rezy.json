@@ -1,0 +1,88 @@
+{
+  "id": "3bit-rezy",
+  "nazov": "Nepečené 3Bit rezy s karamelovým Salkom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "ks",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 74,
+          "jednotka": "g",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 16,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 10,
+          "mnozstvoDo": 15,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "30 %"
+        },
+        {
+          "mnozstvo": 32,
+          "jednotka": "g",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "2–3 kocky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mlieka, vanilkového cukru a pudingu uvarte hustý puding, prikryte fóliou na povrchu a vychlaďte.",
+    "Salko minútu zohrejte, aby sa dalo rozotierať.",
+    "Do formy s papierom dajte sušienky, karamel a ďalšie sušienky.",
+    "Maslo s cukrom vyšľahajte, postupne pridajte puding a krém natrite na sušienky. Prikryte ďalšou vrstvou sušienok.",
+    "Smotanu vyšľahajte so stužovačom, natrite navrch a posypte čokoládou.",
+    "Nechajte cez noc v chlade."
+  ],
+  "tipy": [
+    "Najlepšie chutia na tretí deň."
+  ],
+  "zdroj": {
+    "nazov": "varimedobroty.cz",
+    "url": "https://varimedobroty.cz/recept/nepecene-3bit-rezy-s-karamelovym-salkem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

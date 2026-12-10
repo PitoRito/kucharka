@@ -1,0 +1,102 @@
+{
+  "id": "malinovy-oblacik-s-mascarpone",
+  "nazov": "Malinový obláčik s mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "ovocie",
+    "rýchle"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "káva alebo mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Maliny",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 60,
+          "mnozstvoDo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "nazov": "mäta"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maliny premiešajte s cukrom a šťavou, časť roztlačte.",
+    "Mascarpone s cukrom a vanilkou premiešajte, prilejte smotanu a vyšľahajte do pevného krému.",
+    "Piškóty krátko namočte a poukladajte do formy (asi 20 × 20 cm).",
+    "Navrstvite maliny a krém.",
+    "Nechajte aspoň 2, ideálne 4 hodiny v chlade a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "viralopen.com",
+    "url": "https://viralopen.com/malinovy-oblacek-s-mascarpone-nepeceny-dezert-hotovy-za-20-minut/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "pernik-s-dzemom",
+  "nazov": "Perník s kvapkaným džemom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "perník",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "hrnček",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do perníka"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "najlepšie dva druhy"
+        },
+        {
+          "nazov": "orechy"
+        },
+        {
+          "nazov": "hrozienka"
+        },
+        {
+          "nazov": "slivky"
+        },
+        {
+          "nazov": "kokos",
+          "poznamka": "na vysypanie plechu"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pekáč 30 × 40 cm vymažte olejom a vysypte kokosom.",
+    "Zmiešajte sypké suroviny, pridajte tekuté a rýchlo premiešajte.",
+    "Vylejte na plech a lyžičkou nakvapkajte džemy, pridajte hrozienka, orechy a slivky.",
+    "Pečte pri 180 °C (teplovzdušne) 20–30 minút.",
+    "Vychladnutý nakrájajte a poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "kucharidodomu.cz",
+    "url": "https://www.kucharidodomu.cz/recepty/neodolatelny-pernik.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

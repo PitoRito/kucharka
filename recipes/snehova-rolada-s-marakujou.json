@@ -1,0 +1,85 @@
+{
+  "id": "snehova-rolada-s-marakujou",
+  "nazov": "Snehová roláda s marakujou a jahodami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "roláda",
+    "ovocie",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Plát",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "bielky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vínny ocot"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "marakujové pyré"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "jahody"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte do pevného snehu a vmiešajte ocot a škrob.",
+    "Rozotrite na plech (asi 40 × 30 cm) a pečte pri 150 °C (teplovzdušne) 20–25 minút.",
+    "Otočte na pocukrovaný papier a nechajte vychladnúť.",
+    "Suroviny na krém vyšľahajte.",
+    "Natrite, poukladajte ovocie, zviňte a krátko schlaďte. Podávajte v deň naplnenia."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2022/08/snehova-rolada-s-marakujou-a-jahodami/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

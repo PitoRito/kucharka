@@ -1,0 +1,116 @@
+{
+  "id": "puncovy-zakusok-trojfarebny",
+  "nazov": "Punčový zákusok s trojfarebným cestom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Tenké pláty",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Trojfarebné cesto",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "červené potravinárske farbivo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "ovocný sirup"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "pikantný džem"
+        },
+        {
+          "nazov": "poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte do lesklej peny, pridajte žĺtky, vodu a múku s práškom.",
+    "Rozdeľte na polovice a upečte dva tenké pláty pri 180 °C dozlatista.",
+    "Žĺtky s cukrom a maslom vymiešajte, pridajte múku s práškom a sneh z bielkov.",
+    "Cesto rozdeľte na tretiny (biela, kakaová, červená), striedavo naneste na plech a upečte pri 180 °C.",
+    "Tenký plát potrite džemom, položte farebný, popichajte a polejte sirupom s rumom.",
+    "Potrite džemom, priklopte druhým tenkým plátom, polejte polevou a nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/puncovy-zakusek-s-tribarevnym-testem-r4760"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

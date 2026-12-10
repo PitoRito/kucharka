@@ -1,0 +1,101 @@
+{
+  "id": "tasticky-s-pistaciami-a-citronom",
+  "nazov": "Taštičky s pistáciami a citrónom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "citrón"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "pistáciová múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, masla, soli, cukru a vanilky urobte mrveničku, pridajte žĺtky a smotanu a krátko spojte. Aspoň pol hodiny chlaďte.",
+    "Suroviny na plnku zmiešajte a nechajte 10 minút stáť.",
+    "Cesto rozvaľkajte na 2 mm, vykrojte 7–8 cm kolieska, naplňte, preložte a dobre stlačte.",
+    "Pečte pri 160 °C 20–25 minút dozlatista."
+  ],
+  "zdroj": {
+    "nazov": "diana-company.cz",
+    "url": "https://www.diana-company.cz/dianavkuchynirecepty/tasticky-s-pistaciemi-a-citronem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

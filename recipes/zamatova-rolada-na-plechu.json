@@ -1,0 +1,103 @@
+{
+  "id": "zamatova-rolada-na-plechu",
+  "nazov": "Zamatová roláda na plechu (rezy)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (na jeden plát, pripravte 3×)",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bielkov a cukru vyšľahajte tuhý lesklý sneh, po jednom pridajte žĺtky a vareškou múku, kakao a sódu.",
+    "Pečte pri 200 °C asi 10 minút. Upečte tri pláty.",
+    "Z mlieka, múky a žĺtkov uvarte hustú kašu a vychlaďte pod fóliou.",
+    "Prešľahajte ju s maslom a rozdeľte na polovice: do jednej vanilkový cukor, do druhej práškový cukor a kakao.",
+    "Pláty striedavo potierajte bielym a kakaovým krémom.",
+    "Navrch dajte polevu a sušené ovocie."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/popularna-zamatova-rolada-na-plechu-ktora-prekona-aj-tie-najlepsie-zakusky-r9041"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "nepecena-lotus-torta",
+  "nazov": "Nepečená Lotus torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "nepečené",
+    "lotus"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet tort:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "31 %"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "puding bez varenia"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "Lotus krém"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "nazov": "sušienky Lotus"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte s maslom, natlačte do formy vystlanej papierom a dajte do chladu.",
+    "Mascarpone, syr, smotanu a puding vyšľahajte na hustý krém s Lotus krémom.",
+    "Želatinu nechajte napučať, zlejte vodu, rozpustite, zmiešajte s dvoma lyžicami krému a zašľahajte do zvyšku.",
+    "Rozotrite na korpus a nechajte najlepšie cez noc v chlade.",
+    "Lotus krém mierne zohrejte, polejte tortu a ozdobte sušienkami."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/76463-nepeceny-lotus-dort/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

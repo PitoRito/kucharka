@@ -1,0 +1,156 @@
+{
+  "id": "karamelovy-toffee-cheesecake",
+  "nazov": "Karamelový cheesecake s toffee",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "cheesecake",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 80,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "hrnček",
+          "nazov": "mleté maslové sušienky"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "toffee kúsky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1.25,
+          "jednotka": "hrnček",
+          "nazov": "čokoládové perly"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 680,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "hrnček",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "hrnček",
+          "nazov": "karamel"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "svetlý kukuričný sirup"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "karamel"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "toffee kúsky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky, toffee, soľ, cukor a maslo premiešajte a natlačte na dno a boky 25 cm formy.",
+    "Posypte čokoládou, pečte 5 minút pri 150 °C, rozotrite a dajte do mrazničky.",
+    "Cukor so sirupom varte do tmavozlata, pridajte maslo a opatrne smotanu. Vychlaďte.",
+    "Syr, cukor a smotanu vyšľahajte, pridajte vanilku a karamel, nakoniec krátko vajcia.",
+    "Nalejte na korpus, formu obaľte vlhkou utierkou a pečte 1 hodinu 20 minút pri 150 °C.",
+    "Nechajte 30 minút v pootvorenej rúre, 30 minút pri izbovej teplote a aspoň 6 hodín v chlade.",
+    "Karamel zmiešaný s toffee rozotrite navrch, ozdobte šľahačkou a toffee."
+  ],
+  "tipy": [
+    "Prepočet z originálu: 1 hrnček = 240 ml."
+  ],
+  "zdroj": {
+    "nazov": "recipestower.com",
+    "url": "https://recipestower.com/caramel-toffee-crunch-cheesecake/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

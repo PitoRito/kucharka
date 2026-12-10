@@ -1,0 +1,74 @@
+{
+  "id": "arasidovy-tvarohovy-kolac",
+  "nazov": "Arašidovo-tvarohový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "cheesecake",
+    "arašidy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 70,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polotučný tvaroh"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "arašidy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte s maslom, natlačte do vyloženej formy a pečte 10 minút pri 160 °C.",
+    "Arašidy opražte nasucho, 200 g rozmixujte na maslo a zvyšok nasekajte.",
+    "Tvaroh vyšľahajte s cukrom a vanilkou, pomaly pridajte vajcia, žĺtok a arašidové maslo a vlejte na korpus.",
+    "Na dno rúry dajte pekáč s horúcou vodou, pečte 20 minút pri 180 °C a asi 40 minút pri 160 °C.",
+    "Vychlaďte vo forme, nechajte aspoň 2 hodiny v chladničke a posypte arašidmi."
+  ],
+  "zdroj": {
+    "nazov": "recepty.cz",
+    "url": "https://www.recepty.cz/recept/arasidovo-tvarohovy-kolac-161549?backlink=2gz3wrecept%2Fnejen-veprova-uzenarska-pecene-157379recept%2Fstaroceska-svickova-od-babicky-recept-pro-amatery-166127recept%2Fcukrove-motanky-cukrovi-pro-vsedni-den-%2F2recept%2Fpikantni-nadivane-zampiony-158518recept%2Fzampionove-placicky-a-zeleninovy-salat-s-medvedim-cesnekem-166960recept%2Ftvarohova-babovka-ii-167584recept%2Fsteakove-hranolky-167585recept%2Ftousty-do-skoly-167667recept%2Fburtgulas-z-utopencu-14198recept%2Fquinoa-salat-s-uzenym-lososem-166354recept%2Fuzena-krkovice-s-lepenici-s-kysanym-zelim-168123recept%2Ftestoviny-po-italsku-160667recept%2Fcheesecake-do-sklenicky-165501recept%2Fryzove-krokety-noky-zakladni-recept-168030recept%2Frychla-svickova-1089recept%2Fnejlepsi-horka-cokolada-143892recept%2Fmexicky-testovinovy-salat-166576recept%2Fdomaci-majoneza-164729recept%2Fledove-matcha-latte-168045recept%2Fvlacna-mramorova-babovka-s-cokoladovou-polevou-164940recept%2Fsyrova-omacka-60114recept%2Fhrnkova-babovka-s-vanilkou-165038recept%2Fmakovec-se-svestkami-168184recept%2Fmrkvove-placicky-164504recept%2Fcibulove-chutney-167959recept%2Fcuketove-lasagne-146525recept%2Fbataty-s-cizrnou-a-brokolici-164536recept%2Fchlebicky-s-hruskami-164823recept%2Fvegetariansky-burger-z-tofu-163517recept%2Flasagne-jednoduche-rychle-bajecne-14178"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

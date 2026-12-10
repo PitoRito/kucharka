@@ -1,0 +1,60 @@
+{
+  "id": "malinove-kokosove-gulicky",
+  "nazov": "Malinové guličky s mascarpone a kokosom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "kokos",
+    "ovocie"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kokos",
+          "poznamka": "+ na obalenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mascarpone zmiešajte s vanilkovým cukrom a vychladnutou rozpustenou čokoládou, pridajte kokos.",
+    "Zľahka vmiešajte maliny a dajte na 10 minút do chladu.",
+    "Tvarujte guličky a obaľte v kokose.",
+    "Nechajte aspoň hodinu v chlade."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/suchtballchen-maliny-v-kremovych-kulickach-obalenych-kokosem-dezert-ktery-si-zamiluje-kazdy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

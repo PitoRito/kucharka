@@ -1,0 +1,64 @@
+{
+  "id": "bezlepkovy-tortovy-korpus",
+  "nazov": "Bezlepkový tortový korpus",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "torta",
+    "bezlepkové",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Svetlý (18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "bezlepková múka Schär Mix B"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Kakaová verzia",
+      "polozky": [
+        {
+          "nazov": "40 g múky nahraďte 40 g kakaa"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte do veľmi pevného snehu.",
+    "Na najnižších otáčkach striedavo zašľahajte žĺtky a olej.",
+    "Metličkou zľahka vmiešajte múku (prípadne s kakaom alebo orechmi).",
+    "Nalejte do vymazanej a vysypanej formy a pečte pri 180 °C do suchej špajdle."
+  ],
+  "tipy": [
+    "Pomer na 1 vajce: 1 lyžica oleja, 40 g múky, 30 g cukru."
+  ],
+  "zdroj": {
+    "nazov": "lateta.cz",
+    "url": "https://lateta.cz/2019/02/24/korpus-na-bezlepkovy-dort/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Cesto"
+  ]
+}

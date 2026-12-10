@@ -1,0 +1,105 @@
+{
+  "id": "ovocny-mrvenickovy-kolac-bez-lepku",
+  "nazov": "Ovocný koláč s vločkovou mrveničkou bez cukru a lepku",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "bezlepkové",
+    "zdravé"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 55,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "bezlepkové ovsené vločky",
+          "poznamka": "rozmixované"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "gaštanová múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "čakankový sirup"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kefír alebo kyslá smotana"
+        },
+        {
+          "nazov": "ovocie"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        },
+        {
+          "nazov": "maslo alebo kokosový olej"
+        },
+        {
+          "nazov": "čakankový sirup"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 180 °C a formu vyložte papierom.",
+    "Vločky zmiešajte s maslom, vanilkou a sirupom na hrudky.",
+    "Z bielkov vyšľahajte sneh.",
+    "Zmiešajte múky, vanilku, sirup, kefír a žĺtky, pridajte prášok a sódu a zľahka sneh.",
+    "Vylejte do formy, posypte ovocím a mrveničkou.",
+    "Pečte 45–55 minút."
+  ],
+  "tipy": [
+    "Vegánska verzia: namiesto vajec 2 rozmixované banány a rastlinný kefír."
+  ],
+  "zdroj": {
+    "nazov": "wugi.cz",
+    "url": "https://www.wugi.cz/a/ovocny-drobenkovy-kolac-bez-cukru-a-bez-lepku-varianta-bez-mleka-vhodne-pro-vegany"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

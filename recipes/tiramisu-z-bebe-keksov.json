@@ -1,0 +1,65 @@
+{
+  "id": "tiramisu-z-bebe-keksov",
+  "nazov": "Tiramisu z BeBe keksov",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 5,
+          "jednotka": "balíček",
+          "nazov": "kakaové BeBe keksy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "Granko",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu na šľahanie vyšľahajte a spojte s kyslou smotanou a cukrami.",
+    "Do formy striedavo vrstvite keksy a krém, navrchu skončite krémom.",
+    "Posypte Grankom a nechajte v chlade, najlepšie cez noc."
+  ],
+  "tipy": [
+    "Zdroj uvádza len suroviny, postup je doplnený zvyčajný."
+  ],
+  "zdroj": {
+    "nazov": "mimibazar.sk",
+    "url": "https://www.mimibazar.sk/recept/14076/tiramisu-z-bebe-keksov"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Dezerty"
+  ]
+}

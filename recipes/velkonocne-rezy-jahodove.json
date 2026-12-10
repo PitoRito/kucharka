@@ -1,0 +1,141 @@
+{
+  "id": "velkonocne-rezy-jahodove",
+  "nazov": "Veľkonočné rezy s jahodovým sirupom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "veľká noc"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 16,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaové cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Svetlé cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Sirup a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "jahodový sirup"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Uvarte hustý puding s cukrom a vanilkou, vychlaďte pod fóliou a po lyžiciach zašľahajte do masla.",
+    "Pre kakaové cesto vyšľahajte bielky s cukrom, pridajte žĺtky a múku s kakaom a práškom.",
+    "Rozdeľte na dva plechy 33 × 29 cm a pečte pri 180 °C asi 6 minút.",
+    "Rovnako pripravte svetlý plát a pečte 10 minút.",
+    "Tmavý plát potrite krémom, položte svetlý a pokvapkajte sirupom rozmiešaným vo vode.",
+    "Natrite krém, priklopte tmavým plátom a potrite tenkou vrstvou krému.",
+    "Polejte čokoládou rozpustenou v horúcej smotane."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/velkonocne-rezy-podla-originalneho-vitazneho-receptu-pripravila-som-velky-plech-a-do--r8950"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

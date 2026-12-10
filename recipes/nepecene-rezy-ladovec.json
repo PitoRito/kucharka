@@ -1,0 +1,114 @@
+{
+  "id": "nepecene-rezy-ladovec",
+  "nazov": "Nepečené rezy Ľadovec",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "pohár",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "pohár",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrstvy",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "balíček",
+          "nazov": "okrúhle sušienky alebo piškóty"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "pohár",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "pohár",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "pohár",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Časť mlieka rozmiešajte s cukrom, múkou, žĺtkami a pudingom, vlejte do horúceho zvyšku mlieka a uvarte. Vychlaďte.",
+    "Maslo vyšľahajte a postupne zašľahajte puding.",
+    "Do formy 22 × 33 cm vrstvite kakaové sušienky, polovicu krému, sušienky, zvyšok krému a navrch nastojato okrúhle sušienky. Schlaďte.",
+    "Maslo, cukor a vodu priveďte do varu, trochu vychlaďte a vmiešajte 2 poháre sušeného mlieka.",
+    "Rozdeľte na polovice, do jednej pridajte lyžicu sušeného mlieka, do druhej kakao a striedavo lejte na rez.",
+    "Nechajte 2 hodiny v chlade."
+  ],
+  "zdroj": {
+    "nazov": "varimedobroty.cz",
+    "url": "https://varimedobroty.cz/recept/nepecene-rezy-ledovec/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "karamelovy-veternik-z-plechu",
+  "nazov": "Karamelový veterník z plechu",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "karamel",
+    "odpaľované cesto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "karamelový puding"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Šľahačka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "stužovač"
+        },
+        {
+          "nazov": "cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vodu s maslom a soľou zohrejte, naraz vsypte múku a miešajte, kým sa cesto neprestane lepiť (asi 10 minút).",
+    "Do vychladnutého cesta po jednom zašľahajte vajcia.",
+    "Rozdeľte na dva plechy a pečte pri 200 °C 30–40 minút do chrumkava, prvých 15 minút rúru neotvárajte.",
+    "Uvarte puding, vychlaďte a zašľahajte do masla vymiešaného s cukrom.",
+    "Na prvý plát natrite krém a šľahačku so stužovačom a priklopte druhým.",
+    "Cukor roztopte na karamel, opatrne prilejte horúcu smotanu, rozvarte a ihneď polejte. Schlaďte."
+  ],
+  "tipy": [
+    "Samostatný recept na karamel: [karamel](recept:karamel)."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/karamelovy-veternik-z-plechu-r5231"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

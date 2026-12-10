@@ -1,0 +1,72 @@
+{
+  "id": "kolac-s-malinami-a-bielou-cokoladou",
+  "nazov": "Koláč s malinami a bielou čokoládou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "čokoláda"
+  ],
+  "porcie": 16,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krehké alebo lístkové cesto"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cestom vyložte formu alebo menší pekáč, zakryte papierom so záťažou a predpečte 10 minút pri 160 °C (teplovzdušne 140 °C), potom 5 minút bez záťaže.",
+    "Zmiešajte mascarpone, cukor, mandle a vajcia, pridajte maliny a nasekanú čokoládu.",
+    "Nalejte na cesto a pečte 20–25 minút dosvetla.",
+    "Nechajte vychladnúť v otvorenej rúre a potom v chladničke."
+  ],
+  "tipy": [
+    "Vlastné krehké cesto: 75 g práškového cukru, 150 g masla, 220 g hladkej múky a žĺtok."
+  ],
+  "zdroj": {
+    "nazov": "apetitonline.cz",
+    "url": "https://www.apetitonline.cz/recept/kolac-na-plech-s-malinami-bilou-cokoladou"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

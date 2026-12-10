@@ -1,0 +1,84 @@
+{
+  "id": "makronky-jednoduche",
+  "nazov": "Jednoduché makrónky s čučoriedkovou náplňou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "makrónky"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Makrónky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "odležaný"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "farbivo",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mrazené čučoriedky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom zahrejte nad parou na 50 °C, kým sa cukor nerozpustí.",
+    "Šľahajte asi 8 minút do studeného, hustého a lesklého snehu.",
+    "Mandľovú múku s práškovým cukrom rozmixujte, preosejte do snehu a zapracujte, kým cesto netvorí osmičku bez pretrhnutia.",
+    "Nastriekajte kolieska, poklepte plechom a nechajte asi 30 minút zaschnúť.",
+    "Pečte pri 150 °C 18–20 minút.",
+    "Čučoriedky rozvarte, pridajte smotanu, rozmixujte, prepasírujte a 3–4 minúty povarte.",
+    "Horúcou omáčkou zalejte čokoládu, po 2 minútach vymiešajte, schlaďte a naplňte makrónky."
+  ],
+  "tipy": [
+    "Keď niečo nejde: [makrónky – riešenie problémov](recept:makronky-riesenie-problemov)."
+  ],
+  "zdroj": {
+    "nazov": "lzickacukru.cz",
+    "url": "https://lzickacukru.cz/jednoduche-makronky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

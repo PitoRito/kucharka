@@ -1,0 +1,109 @@
+{
+  "id": "koblizky-so-slanym-karamelom",
+  "nazov": "Koblížky so slaným karamelom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "kysnuté",
+    "karamel"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Slaný karamel",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "čokoládové perly",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z droždia, lyžice cukru, polovice vlažného mlieka a dvoch lyžíc múky nechajte vzísť kvások.",
+    "Rozpustené maslo so zvyšným cukrom, žĺtkami a rumom vyšľahajte, pridajte múku, soľ, mlieko a kvások a vypracujte vláčne cesto. Nechajte asi hodinu kysnúť.",
+    "Rozvaľkajte na 2 cm, vykrojte 6 cm kolieska a nechajte 20 minút kysnúť.",
+    "Vyprážajte pozvoľna z oboch strán a nechajte odkvapkať.",
+    "Cukor skaramelizujte, prilejte horúcu smotanu so soľou, krátko povarte a vychlaďte.",
+    "Maslo vyšľahajte, spojte s karamelom, naplňte koblížky a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "labuznik.cz",
+    "url": "https://www.labuznik.cz/recept/overeny-koblizky-se-slanym-karamelem-42985/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Cesto"
+  ]
+}

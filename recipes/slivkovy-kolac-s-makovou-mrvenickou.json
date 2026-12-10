@@ -1,0 +1,108 @@
+{
+  "id": "slivkovy-kolac-s-makovou-mrvenickou",
+  "nazov": "Slivkový koláč s makovou mrveničkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "mak"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 900,
+          "jednotka": "g",
+          "nazov": "slivky",
+          "poznamka": "odkôstkované"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhanka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte do polotuha, pridajte cukry a po jednom žĺtky.",
+    "Zapracujte múku s práškom a mlieko, potom sneh z bielkov a mandle.",
+    "Rozotrite na plech 30 × 40 cm a husto poukladajte polovice sliviek rezom hore.",
+    "Pečte pri 170 °C asi 15 minút.",
+    "Suroviny na mrveničku rozmrvte, posypte koláč a pečte ešte asi 10 minút."
+  ],
+  "zdroj": {
+    "nazov": "apetitonline.cz",
+    "url": "https://www.apetitonline.cz/recept/svestkovy-kolac-s-makovou-drobenkou"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

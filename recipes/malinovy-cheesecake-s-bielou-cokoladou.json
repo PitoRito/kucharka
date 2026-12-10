@@ -1,0 +1,107 @@
+{
+  "id": "malinovy-cheesecake-s-bielou-cokoladou",
+  "nazov": "Malinový cheesecake s bielou čokoládou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "cheesecake",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "prepustené maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 700,
+          "jednotka": "g",
+          "nazov": "smotanový syr"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinové pyré a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        },
+        {
+          "nazov": "pistácie"
+        },
+        {
+          "nazov": "biela čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte s maslom, natlačte do 24 cm formy a predpečte 10 minút pri 180 °C.",
+    "Syr so smotanou a cukrom vyšľahajte pomaly, pridajte vychladnutú rozpustenú čokoládu, vanilku a po jednom vajcia.",
+    "Nalejte na korpus. Pečte pri 150 °C s pekáčom vriacej vody pod formou 60–70 minút.",
+    "Nechajte hodinu vo vypnutej rúre a potom niekoľko hodín v chlade.",
+    "Maliny s cukrom a 30 ml vody povarte, pridajte rozpustenú namočenú želatinu a nechajte mierne zhustnúť.",
+    "Polejte cheesecake a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "diana-company.cz",
+    "url": "https://www.diana-company.cz/dianavkuchynirecepty/malinovy-cheesecake-s-bilou-cokoladou-diana-company-navidlickublog-diana-v-kuchyni/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

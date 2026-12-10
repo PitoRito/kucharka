@@ -1,0 +1,125 @@
+{
+  "id": "kinder-bueno-rezy",
+  "nazov": "Kinder Bueno rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sekané orechy"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "pohár",
+          "nazov": "Nutella"
+        },
+        {
+          "nazov": "BeBe sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bielkov, cukru, oleja, múky, piškót a prášku pripravte cesto, vylejte na plech, posypte orechmi a upečte.",
+    "Teplé cesto potrite Nutellou.",
+    "Z mlieka, žĺtkov, cukru, pudingu a múky uvarte krém a rozdeľte na polovice.",
+    "Do jednej vmiešajte rozpustenú čokoládu a obe vychlaďte.",
+    "Do oboch krémov zašľahajte po polovici masla.",
+    "Na Nutellu natrite vanilkový krém, poukladajte sušienky jemne pokvapkané mliekom a natrite čokoládový krém.",
+    "Navrch dajte vyšľahanú smotanu."
+  ],
+  "tipy": [
+    "Zdroj neuvádza množstvo mlieka ani teplotu a čas pečenia."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/20260-kinder-bueno/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

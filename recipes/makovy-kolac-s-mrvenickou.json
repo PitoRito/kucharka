@@ -1,0 +1,97 @@
+{
+  "id": "makovy-kolac-s-mrvenickou",
+  "nazov": "Makový koláč s mrveničkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "mak"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 170 °C a plech 30 × 35 cm vyložte papierom.",
+    "Prstami vypracujte mrveničku.",
+    "Suroviny na cesto zmiešajte, vylejte na plech a posypte mrveničkou.",
+    "Pečte 30–40 minút, kým mrvenička nezozlatne."
+  ],
+  "zdroj": {
+    "nazov": "vikendovacukrarka.sk",
+    "url": "https://www.vikendovacukrarka.sk/kolace/vyborny-makovy-kolac-s-drobenkou/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

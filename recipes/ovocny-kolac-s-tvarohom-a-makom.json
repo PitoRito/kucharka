@@ -1,0 +1,134 @@
+{
+  "id": "ovocny-kolac-s-tvarohom-a-makom",
+  "nazov": "Ovocný koláč s tvarohom a makom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "mak"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ČL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 21,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrstvy",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "nazov": "vanilkový a práškový cukor"
+        },
+        {
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "mak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "do maku"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "nazov": "slivkový lekvár"
+        },
+        {
+          "nazov": "marhule"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V teplom mlieku s cukrom nechajte vzísť kvások a so zvyškom surovín vymieste pevné cesto. Nenechávajte kysnúť.",
+    "Rozprestrite na plech.",
+    "Natrite tvaroh zmiešaný s cukrami a mliekom, potom mak s mliekom a cukrom a lekvár zriedený vodou.",
+    "Poukladajte štvrtky marhúľ a posypte mrveničkou.",
+    "Pečte pri 185 °C asi 20 minút."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/nadychany-ovocny-kolac-s-tvarohom-bez-kysnutia-r10231"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

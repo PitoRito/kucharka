@@ -1,0 +1,89 @@
+{
+  "id": "malinove-makronky-s-ganache",
+  "nazov": "Malinové makrónky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "makrónky",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 14,
+  "ingrediencie": [
+    {
+      "skupina": "Makrónky",
+      "polozky": [
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "prírodné farbivo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache (deň vopred)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "malinový prášok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu zohrejte tesne pod var, rozpustite v nej čokoládu, pridajte maliny a prášok a nechajte cez noc v chlade.",
+    "Práškový cukor zmiešajte s mandľovou múkou.",
+    "Bielky s cukrom a soľou vyšľahajte a vmiešajte sypkú zmes, kým cesto netečie ako láva. Pridajte farbivo.",
+    "Nastriekajte kolieska, plechom poklepte a nechajte asi 30 minút obschnúť.",
+    "Pečte pri 150 °C (teplovzdušne) 12–14 minút.",
+    "Vychladnuté naplňte ganache a zlepte."
+  ],
+  "zdroj": {
+    "nazov": "svetplodu.cz",
+    "url": "https://www.svetplodu.cz/clanek/98/recepty-malinove-makronky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

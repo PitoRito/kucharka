@@ -1,0 +1,97 @@
+{
+  "id": "babickin-smotanovy-kolac",
+  "nazov": "Babičkin smotanový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "babičkin recept"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "šťava a kôra"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte hladké cesto a dajte aspoň na pol hodiny do chladu.",
+    "Z mlieka, cukru a pudingu uvarte hustý puding a vychlaďte pod fóliou. Potom vmiešajte smotanu, šťavu a kôru.",
+    "Polovicu cesta rozvaľkajte na plech 20 × 30 cm a natrite krém.",
+    "Priklopte druhou polovicou a pečte pri 180 °C asi 30 minút.",
+    "Vychladnutý poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/bozsky-babickin-smotanovy-kolacik-ktory-je-neuveritelne-jednoduchy-r5553"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "kinder-maxi-king-rezy",
+  "nazov": "Kinder Maxi King rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "nazov": "maslové sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "práškovaná želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "lieskové orechy"
+        },
+        {
+          "nazov": "mandle"
+        },
+        {
+          "nazov": "kukuričné lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pekáčik vyložte sušienkami.",
+    "Cukor rozpustite na svetlý karamel, prilejte smotanu, premiešajte, pridajte maslo a soľ.",
+    "Smotanu zmiešajte s medom, sušeným mliekom, vanilkovým cukrom a želatínou pripravenou podľa návodu.",
+    "Na sušienky vrstvite polovicu krému, karamel a zvyšok krému.",
+    "Polejte polevou, posypte orechmi a lupienkami a nechajte aspoň 3 hodiny v chlade."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/56568-kinder-maxi-king-rezy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

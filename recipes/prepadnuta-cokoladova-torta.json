@@ -1,0 +1,86 @@
+{
+  "id": "prepadnuta-cokoladova-torta",
+  "nazov": "Prepadnutá čokoládová torta so smotanou a ovocím",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "čokoláda",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "slané maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "silná studená káva"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "čerstvé ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 160 °C (teplovzdušne) a 16 cm formu vyložte papierom vyšším ako okraj.",
+    "Maslo s čokoládou rozpustite nad parou, vmiešajte vanilku, kávu, cukor a soľ a nechajte 10 minút.",
+    "Z bielkov vyšľahajte tuhý sneh.",
+    "Do čokolády po jednom zašľahajte žĺtky, potom tretinu snehu a zvyšok zľahka vmiešajte.",
+    "Pečte nízko v rúre 40 minút, stred ostane mäkký.",
+    "Formu hneď po vybratí pustite z 5 cm na dosku, aby sa stred prepadol. Vychlaďte vo forme.",
+    "Do jamky dajte šľahačku s cukrom a ovocie."
+  ],
+  "zdroj": {
+    "nazov": "penguin.com.au",
+    "url": "https://www.penguin.com.au/recipes/3833-collapsing-chocolate-cake"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

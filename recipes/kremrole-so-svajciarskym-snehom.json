@@ -1,0 +1,95 @@
+{
+  "id": "kremrole-so-svajciarskym-snehom",
+  "nazov": "Kremrole so švajčiarskym snehom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "klasika"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "+ na formičky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potretie"
+        }
+      ]
+    },
+    {
+      "skupina": "Sneh",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobenie",
+      "polozky": [
+        {
+          "nazov": "pistácie"
+        },
+        {
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, masla, žĺtka a soli urobte mrveničku, pridajte smotanu a vypracujte cesto.",
+    "Nechajte v chlade aspoň 3 hodiny, najlepšie cez noc.",
+    "Vyvaľkajte natenko, nakrájajte pásiky, obtočte ich okolo vymastených kovových trubičiek a potrite vajcom.",
+    "Pečte pri 180 °C dozlatista, po vychladnutí vytiahnite formičky.",
+    "Bielky s cukrom šľahajte nad parou do asi 50 °C, potom mimo ohňa do pevného lesklého snehu.",
+    "Naplňte z oboch strán, ozdobte a poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "tchiboblog.cz",
+    "url": "https://tchiboblog.cz/domaci-kremrole/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

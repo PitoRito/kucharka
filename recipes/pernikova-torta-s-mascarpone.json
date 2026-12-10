@@ -1,0 +1,121 @@
+{
+  "id": "pernikova-torta-s-mascarpone",
+  "nazov": "Perníková torta s mascarpone a lekvárom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "perník"
+  ],
+  "porcie": 18,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "cmar"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "slivkový lekvár"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vyšľahajte s cukrom, soľou, kakaom a vajcami.",
+    "Pridajte cmar, múku, korenie a prášok do pečiva.",
+    "Rozdeľte do vymazaných foriem a pečte pri 180 °C asi 30 minút. Vychladnuté korpusy prekrojte.",
+    "Mascarpone vyšľahajte s cukrom a vmiešajte šľahačku.",
+    "Pláty potierajte lekvárom a krémom a ukladajte na seba.",
+    "Zvyšným krémom potrite povrch a boky."
+  ],
+  "zdroj": {
+    "nazov": "prozeny.cz",
+    "url": "https://www.prozeny.cz/clanek/pernikovy-dort-s-mascarpone-povidly-a-smetanou-60259"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

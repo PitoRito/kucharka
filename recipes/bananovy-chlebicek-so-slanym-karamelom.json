@@ -1,0 +1,95 @@
+{
+  "id": "bananovy-chlebicek-so-slanym-karamelom",
+  "nazov": "Banánový chlebíček s orechmi a slaným karamelom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "banán",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "na vrch"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "trstinový cukor",
+          "poznamka": "na vrch"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "slaný karamel"
+        },
+        {
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite a vychlaďte, vajcia nechajte zohriať na izbovú teplotu.",
+    "Vajcia s cukrom šľahajte asi 15 minút. Rúru vyhrejte na 170 °C.",
+    "Pridajte roztlačené banány, múku, prášok do pečiva, sódu, škoricu, maslo a nasekané orechy.",
+    "Vlejte do formy s papierom, navrch dajte rozpolený banán a posypte cukrom.",
+    "Pečte 35–40 minút. Vychladnutý polejte karamelom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/recepty/bananovy-chlebicek-s-orechy-a-slanym-karamelem"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

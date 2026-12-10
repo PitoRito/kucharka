@@ -1,0 +1,116 @@
+{
+  "id": "krehky-kolac-s-tvarohom-a-cucoriedkami",
+  "nazov": "Krehký koláčik s tvarohom a čučoriedkami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "téglik",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie",
+      "polozky": [
+        {
+          "nazov": "čučoriedky"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "maslové sušienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vymieste cesto a nechajte pol hodiny v chlade.",
+    "Suroviny na náplň len zmiešajte, nevaria sa.",
+    "Cesto (kúsok odložte na ozdoby) vyvaľkajte, vložte do vymastenej formy a urobte asi 3 cm okraj.",
+    "Dno posypte drvenými sušienkami a polovicou ovocia, nalejte náplň, pridajte zvyšné ovocie a ozdoby z cesta.",
+    "Pečte pri 170 °C asi 45 minút."
+  ],
+  "tipy": [
+    "Autorka použila formu s priemerom 22 cm."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/krehky-kolacik-s-tvarohom-a-cucoriedkami-r6517"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "metrovy-kolac",
+  "nazov": "Metrový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "babičkin recept"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Zlatý klas alebo vanilkový puding"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky s cukrom vyšľahajte, postupne pridajte olej a teplú vodu.",
+    "Vmiešajte sneh z bielkov a múku s práškom.",
+    "Polovicu cesta dajte do vymastenej formy na srnčí chrbát, do zvyšku pridajte kakao a dajte do druhej formy.",
+    "Pečte naraz pri 180 °C asi 30 minút, vyklopte a vychlaďte.",
+    "Uvarte hustý puding, vychlaďte a zašľahajte do masla.",
+    "Obe rolády nakrájajte na tenké plátky a striedavo ich zlepujte krémom. Potrite aj vrch a boky.",
+    "Po hodine v chlade polejte polevou a krájajte šikmo horúcim nožom."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/recept-na-metrovy-kolacik-nasich-babiciek-r3831"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "cokoladove-trubicky-s-parizskym-kremom",
+  "nazov": "Čokoládové trubičky s parížskou šľahačkou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "čokoláda"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rum",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bielkov so soľou vyšľahajte sneh. Žĺtky s cukrom vyšľahajte, pridajte olej a vodu.",
+    "Vmiešajte múku s kakaom a práškom a nakoniec sneh.",
+    "Na papier natrite 10–12 tenkých koliesok s priemerom asi 10 cm a pečte pri 180 °C 10–12 minút.",
+    "Ihneď ich zatočte okolo formičiek na trubičky a nechajte vychladnúť.",
+    "Čokoládu s maslom rozpustite a mierne vychlaďte.",
+    "Smotanu s cukrom vyšľahajte do polotuha a zašľahajte čokoládu (prípadne rum).",
+    "Naplňte trubičky z oboch strán a nechajte aspoň hodinu v chlade."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/ty-nejlepsi-cokoladove-trubicky-plnene-parizskou-slehackou/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné"
+  ]
+}

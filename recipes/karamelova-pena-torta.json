@@ -1,0 +1,78 @@
+{
+  "id": "karamelova-pena-torta",
+  "nazov": "Karamelová penová torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "karamel",
+    "nepečené"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "čokoládové piškótové omrvinky"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "karamelová omáčka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 480,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "nazov": "čokoládové hobliny a karamel",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Omrvinky zmiešajte s maslom a natlačte do vymastenej rozoberateľnej formy.",
+    "Syr vyšľahajte, pridajte cukor, vanilku a karamel.",
+    "Smotanu vyšľahajte do tuha a zľahka vmiešajte.",
+    "Vylejte na korpus a nechajte aspoň 4 hodiny v chlade.",
+    "Ozdobte čokoládou a karamelom."
+  ],
+  "tipy": [
+    "Prepočet z originálu: 1 hrnček = 240 ml."
+  ],
+  "zdroj": {
+    "nazov": "ruthrecipes.com",
+    "url": "https://ruthrecipes.com/caramel-mousse-cake/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

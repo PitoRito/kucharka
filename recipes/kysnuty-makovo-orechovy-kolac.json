@@ -1,0 +1,114 @@
+{
+  "id": "kysnuty-makovo-orechovy-kolac",
+  "nazov": "Trojvrstvový makovo-orechový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "kysnuté",
+    "mak",
+    "orechy",
+    "veľká noc"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "perlivá voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "slivkový džem"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "marhuľový džem"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "marhuľový džem"
+        },
+        {
+          "nazov": "mleté orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie nechajte 5 minút vo vlažnej perlivej vode, pridajte cukor, olej a múku. Cesto rozdeľte na tretiny.",
+    "Prvý plát dajte na vymastený plech, potrite slivkovým džemom a posypte makom s cukrom.",
+    "Priložte druhý plát, marhuľový džem a orechy s cukrom.",
+    "Priklopte tretím a nechajte 30 minút kysnúť.",
+    "Prepichajte špajdľou a pečte pri 180 °C asi 30 minút.",
+    "Otočte makom hore, horúci potrite džemom a posypte orechmi."
+  ],
+  "zdroj": {
+    "nazov": "babickinerady.sk",
+    "url": "https://babickinerady.sk/velkonocny-kolac-s-makom-a-orechmi-tradicna-chut-ktora-nikdy-neomrzi/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč"
+  ]
+}

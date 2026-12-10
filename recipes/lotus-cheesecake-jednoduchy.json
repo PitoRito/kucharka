@@ -1,0 +1,75 @@
+{
+  "id": "lotus-cheesecake-jednoduchy",
+  "nazov": "Jednoduchý nepečený Lotus cheesecake",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "lotus"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "Lotus krém"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "Lotus krém"
+        },
+        {
+          "nazov": "sušienky Lotus"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte s maslom, utlačte vo forme 20–22 cm a dajte aspoň na 30 minút do chladu.",
+    "Mascarpone s Lotus krémom a smotanou vyšľahajte a navrstvite na korpus.",
+    "Polejte mierne zohriatym Lotus krémom a ozdobte sušienkami.",
+    "Nechajte aspoň 4 hodiny, najlepšie cez noc, v chlade."
+  ],
+  "zdroj": {
+    "nazov": "muuw.cz",
+    "url": "https://www.muuw.cz/blog/nepeceny-lotus-cheesecake/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

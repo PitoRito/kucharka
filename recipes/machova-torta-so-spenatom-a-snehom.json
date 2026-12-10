@@ -1,0 +1,131 @@
+{
+  "id": "machova-torta-so-spenatom-a-snehom",
+  "nazov": "Machová torta so špenátom a malinovým džemom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "špenát"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "špenát"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "slnečnicový olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "šťava a kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "smotanový syr"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "malinový džem"
+        },
+        {
+          "nazov": "maliny, čučoriedky alebo granátové jablko"
+        },
+        {
+          "nazov": "marcipánové hríbiky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špenát sparte, hneď schlaďte a rozmixujte s citrónovou šťavou, kôrou a olejom.",
+    "Žĺtky s cukrami vyšľahajte, pridajte špenát, múku so soľou a práškom a nakoniec sneh z bielkov.",
+    "Pečte vo vymazanej forme pri 165 °C asi 40 minút a vychlaďte.",
+    "Mascarpone a syr utrite s cukrom a šťavou a spojte so šľahačkou.",
+    "Zrežte vrch korpusu a rozdrobte ho na „mach“.",
+    "Korpus prekrojte, potrite džemom a krémom, potrite zvonka, obsypte omrvinkami a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/clanky/5729-vyzkouseli-jsme-mechovy-dort-jako-z-masterchefa-s-kremem-z-mascarpone-a-malinami-chutna-fantasticky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

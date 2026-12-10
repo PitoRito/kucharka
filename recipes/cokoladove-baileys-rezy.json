@@ -1,0 +1,121 @@
+{
+  "id": "cokoladove-baileys-rezy",
+  "nazov": "Čokoládové Baileys rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "invertný cukor alebo med"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "55 %"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "invertný cukor alebo med"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "likér Baileys Chocolate"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "likér Baileys",
+          "poznamka": "na pokvapkanie"
+        },
+        {
+          "mnozstvo": 150,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "35–40 %"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky, vajcia a cukor vyšľahajte do peny a vmiešajte múku s kakaom.",
+    "Pečte vo vymastenom rámiku 18 × 18 cm pri 180 °C asi 25–30 minút.",
+    "Zo smotany, čokolády, medu, masla a likéru pripravte krém.",
+    "Vychladnutý korpus pokvapkajte likérom, natrite krém a nechajte v chlade stuhnúť.",
+    "Ozdobte vyšľahanou smotanou."
+  ],
+  "tipy": [
+    "Presný postup čokoládového krému si pozrite v zdroji, je tu skrátený."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2024/10/cokoladove-baileys-rezy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "machova-torta-so-spenatom",
+  "nazov": "Machová torta so špenátom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "špenát"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "baby špenát"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 170 °C a formu vymažte alebo vyložte papierom.",
+    "Umytý špenát rozmixujte dohladka s 80 ml oleja.",
+    "Vajcia s cukrom vyšľahajte, pridajte zvyšný olej, špenát, kôru, šťavu a múku s práškom.",
+    "Pečte 45–50 minút a vychlaďte na mriežke.",
+    "Mascarpone, smotanu a cukor vyšľahajte a dochuťte citrónom.",
+    "Zrežte vrch, korpus rozrežte na 3 pláty, spojte krémom a potrite aj zvonka.",
+    "Odrezok rozdrvte, obaľte ním tortu, schlaďte a ozdobte ovocím."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/68725-mechovy-dort-se-spenatem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Torty a koláče"
+  ]
+}
