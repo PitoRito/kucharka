@@ -1,0 +1,165 @@
+{
+  "id": "karamelka-s-orechami",
+  "nazov": "Karamelka s orechami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "karamel",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Svetlý korpus",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta bourbon"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechový korpus",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "balíček",
+          "nazov": "karamelový puding"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "orechy",
+          "poznamka": "jemne nasekané"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "marhuľový džem",
+          "poznamka": "na potretie"
+        },
+        {
+          "nazov": "pekanové orechy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na svetlý korpus vyšľahajte vajcia s cukrami do hustej peny, pridajte vodu, olej, vanilkovú pastu a múku s práškom do pečiva.",
+    "Rozotrite na papier na pečenie a upečte plát.",
+    "Orechový plát pripravte rovnako, do cesta pridajte aj mleté orechy.",
+    "Z mlieka, pudingov a cukru uvarte hustý puding a za občasného miešania ho vychlaďte.",
+    "Do vychladnutého pudingu zašľahajte zmäknuté maslo dohladka a vmiešajte nasekané orechy.",
+    "Orechový plát potrite džemom, natrite polovicu krému, priložte svetlý plát a natrite zvyšok.",
+    "Vychlaďte, nakrájajte na rezy a ozdobte pekanovými orechmi."
+  ],
+  "tipy": [
+    "Teplotu a čas pečenia zdroj neuvádza."
+  ],
+  "zdroj": {
+    "nazov": "tortyodmamy.sme.sk",
+    "url": "https://tortyodmamy.sme.sk/recept/recepty-na-zakusky/karamelka-s-orechami"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
