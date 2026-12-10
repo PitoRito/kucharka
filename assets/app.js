@@ -1,0 +1,449 @@
+"use strict";
+
+const obsah = document.getElementById("obsah");
+let recepty = [];
+const filter = { text: "", stitky: new Set(), kategoria: "", oblubene: false };
+let zamokObrazovky = null;
+let rezimVarenia = false;
+
+/* ---------- úložisko v prehliadači ---------- */
+
+function nacitaj(kluc, predvolene) {
+  try {
+    return JSON.parse(localStorage.getItem("kucharka." + kluc)) ?? predvolene;
+  } catch {
+    return predvolene;
+  }
+}
+
+function uloz(kluc, hodnota) {
+  localStorage.setItem("kucharka." + kluc, JSON.stringify(hodnota));
+}
+
+const mojeUdaje = (id) => nacitaj("moje", {})[id] ?? {};
+
+function ulozMoje(id, zmena) {
+  const vsetko = nacitaj("moje", {});
+  vsetko[id] = { ...vsetko[id], ...zmena };
+  uloz("moje", vsetko);
+}
+
+/* ---------- pomocné funkcie ---------- */
+
+// Text sa vkladá vždy ako textový uzol, nikdy ako HTML.
+function el(znacka, vlastnosti = {}, ...deti) {
+  const prvok = document.createElement(znacka);
+  for (const [nazov, hodnota] of Object.entries(vlastnosti)) {
+    if (hodnota === undefined || hodnota === null) continue;
+    if (nazov.startsWith("on")) prvok.addEventListener(nazov.slice(2), hodnota);
+    else if (nazov in prvok) prvok[nazov] = hodnota;
+    else prvok.setAttribute(nazov, hodnota);
+  }
+  prvok.append(...deti.flat().filter((d) => d !== null && d !== undefined && d !== false));
+  return prvok;
+}
+
+// Hľadanie bez ohľadu na diakritiku: "cucoriedky" nájde "čučoriedky".
+const bezDiakritiky = (t) => t.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+
+const cislo = (n) => n.toLocaleString("sk-SK", { maximumFractionDigits: 2 });
+
+function mnozstvo(p, nasobok) {
+  if (p.mnozstvo === undefined) return "";
+  let text = cislo(p.mnozstvo * nasobok);
+  if (p.mnozstvoDo !== undefined) text += "–" + cislo(p.mnozstvoDo * nasobok);
+  return p.jednotka ? text + " " + p.jednotka : text;
+}
+
+const polozkyReceptu = (r) => r.ingrediencie.flatMap((s) => s.polozky);
+const celkovyCas = (r) => (r.casPripravy ?? 0) + (r.casVarenia ?? 0);
+
+function pole(popis, prvok) {
+  return el("label", {}, popis + " ", prvok);
+}
+
+/* ---------- zoznam receptov ---------- */
+
+function vyhovuje(r) {
+  if (filter.kategoria && r.kategoria !== filter.kategoria) return false;
+  if (filter.oblubene && !mojeUdaje(r.id).oblubene) return false;
+  if (![...filter.stitky].every((s) => r.stitky.includes(s))) return false;
+  const kde = bezDiakritiky(
+    [r.nazov, r.popis ?? "", r.kategoria, ...r.stitky, ...polozkyReceptu(r).map((p) => p.nazov)].join(" ")
+  );
+  return bezDiakritiky(filter.text).split(/\s+/).every((slovo) => kde.includes(slovo));
+}
+
+function karta(r) {
+  const moje = mojeUdaje(r.id);
+  const info = [r.kategoria, celkovyCas(r) ? celkovyCas(r) + " min" : null, r.narocnost,
+    moje.hodnotenie ? "★".repeat(moje.hodnotenie) : null].filter(Boolean);
+  return el("a", { className: "karta", href: "#/recept/" + r.id },
+    r.foto ? el("img", { src: r.foto, alt: "", loading: "lazy" }) : null,
+    el("div", {},
+      el("h2", {}, (moje.oblubene ? "❤ " : "") + r.nazov),
+      el("p", { className: "tlmeny" }, info.join(" · ")),
+      el("div", { className: "stitky" }, r.stitky.map((s) => el("span", { className: "stitok" }, s)))
+    )
+  );
+}
+
+function zobrazZoznam() {
+  const vysledky = el("div", { className: "mriezka" });
+  const pocet = el("p", { className: "tlmeny", "aria-live": "polite" });
+
+  function prekresli() {
+    const najdene = recepty.filter(vyhovuje);
+    vysledky.replaceChildren(...najdene.map(karta));
+    pocet.textContent = najdene.length
+      ? `Zobrazené recepty: ${najdene.length} z ${recepty.length}`
+      : "Nič sa nenašlo. Skúste zrušiť niektorý filter.";
+  }
+
+  const kategorie = [...new Set(recepty.map((r) => r.kategoria))].sort((a, b) => a.localeCompare(b, "sk"));
+  const stitky = [...new Set(recepty.flatMap((r) => r.stitky))].sort((a, b) => a.localeCompare(b, "sk"));
+
+  obsah.replaceChildren(
+    el("input", {
+      type: "search", value: filter.text, placeholder: "Hľadať názov, ingredienciu alebo štítok…",
+      "aria-label": "Hľadať recept",
+      oninput: (e) => { filter.text = e.target.value; prekresli(); }
+    }),
+    el("div", { className: "filtre" },
+      el("select", {
+        "aria-label": "Kategória",
+        onchange: (e) => { filter.kategoria = e.target.value; prekresli(); }
+      },
+        el("option", { value: "" }, "Všetky kategórie"),
+        kategorie.map((k) => el("option", { value: k, selected: k === filter.kategoria }, k))
+      ),
+      el("button", {
+        "aria-pressed": String(filter.oblubene),
+        onclick: (e) => {
+          filter.oblubene = !filter.oblubene;
+          e.target.setAttribute("aria-pressed", String(filter.oblubene));
+          prekresli();
+        }
+      }, "❤ Obľúbené")
+    ),
+    el("div", { className: "stitky" }, stitky.map((s) =>
+      el("button", {
+        "aria-pressed": String(filter.stitky.has(s)),
+        onclick: (e) => {
+          if (!filter.stitky.delete(s)) filter.stitky.add(s);
+          e.target.setAttribute("aria-pressed", String(filter.stitky.has(s)));
+          prekresli();
+        }
+      }, s)
+    )),
+    pocet,
+    vysledky
+  );
+  prekresli();
+}
+
+/* ---------- jeden recept ---------- */
+
+async function prepniVarenie(tlacidlo) {
+  rezimVarenia = !rezimVarenia;
+  tlacidlo.setAttribute("aria-pressed", String(rezimVarenia));
+  obsah.classList.toggle("varenie", rezimVarenia);
+  if (rezimVarenia) await zamkniObrazovku();
+  else await uvolniObrazovku();
+}
+
+async function zamkniObrazovku() {
+  try {
+    zamokObrazovky = await navigator.wakeLock?.request("screen");
+  } catch {
+    zamokObrazovky = null; // napr. pri slabej batérii
+  }
+}
+
+async function uvolniObrazovku() {
+  await zamokObrazovky?.release();
+  zamokObrazovky = null;
+}
+
+// Prehliadač zámok uvoľní po prepnutí do inej aplikácie.
+document.addEventListener("visibilitychange", () => {
+  if (rezimVarenia && document.visibilityState === "visible") zamkniObrazovku();
+});
+
+function odskrtavaci(text) {
+  return el("li", {}, el("label", {}, el("input", { type: "checkbox" }), el("span", {}, text)));
+}
+
+function mojBlok(r) {
+  const blok = el("section", { className: "moje" });
+  function prekresli() {
+    const moje = mojeUdaje(r.id);
+    const zmen = (zmena) => { ulozMoje(r.id, zmena); prekresli(); };
+    blok.replaceChildren(
+      el("h2", {}, "Moje poznámky"),
+      el("div", { className: "akcie" },
+        el("button", { "aria-pressed": String(!!moje.oblubene), onclick: () => zmen({ oblubene: !moje.oblubene }) }, "❤ Obľúbené"),
+        el("button", { "aria-pressed": String(!!moje.vyskusane), onclick: () => zmen({ vyskusane: !moje.vyskusane }) }, "✓ Vyskúšané"),
+        el("span", { className: "hviezdy" }, [1, 2, 3, 4, 5].map((n) =>
+          el("button", {
+            "aria-label": `Hodnotenie ${n} z 5`,
+            onclick: () => zmen({ hodnotenie: moje.hodnotenie === n ? 0 : n })
+          }, n <= (moje.hodnotenie ?? 0) ? "★" : "☆")
+        ))
+      ),
+      el("textarea", {
+        rows: 3, value: moje.poznamka ?? "", placeholder: "Čo nabudúce zmeniť, komu chutilo…",
+        "aria-label": "Poznámka k receptu",
+        oninput: (e) => ulozMoje(r.id, { poznamka: e.target.value })
+      }),
+      el("p", { className: "tlmeny" }, "Uložené iba v tomto prehliadači. Prenos do iného zariadenia nájdete v časti Záloha.")
+    );
+  }
+  prekresli();
+  return blok;
+}
+
+function zobrazRecept(id) {
+  const r = recepty.find((x) => x.id === id);
+  if (!r) {
+    obsah.replaceChildren(el("p", {}, "Recept sa nenašiel. ", el("a", { href: "#/" }, "Späť na recepty")));
+    return;
+  }
+
+  let porcie = nacitaj("nakup", {})[r.id] ?? r.porcie;
+  const ingrediencie = el("div");
+
+  function prekresliIngrediencie() {
+    const zaskrtnute = [...ingrediencie.querySelectorAll("input")].map((i) => i.checked);
+    ingrediencie.replaceChildren(...r.ingrediencie.flatMap((skupina) => [
+      skupina.skupina ? el("h3", {}, skupina.skupina) : "",
+      el("ul", { className: "zoznam" }, skupina.polozky.map((p) =>
+        odskrtavaci([mnozstvo(p, porcie / r.porcie), p.nazov].filter(Boolean).join(" ") +
+          (p.poznamka ? ` (${p.poznamka})` : ""))
+      ))
+    ]));
+    ingrediencie.querySelectorAll("input").forEach((i, n) => { i.checked = !!zaskrtnute[n]; });
+  }
+
+  const doNakupu = el("button", { className: "hlavne" });
+  const popisNakupu = () => {
+    doNakupu.textContent = r.id in nacitaj("nakup", {}) ? "Odobrať z nákupu" : "Pridať do nákupu";
+  };
+  doNakupu.addEventListener("click", () => {
+    const nakup = nacitaj("nakup", {});
+    if (r.id in nakup) delete nakup[r.id];
+    else nakup[r.id] = porcie;
+    uloz("nakup", nakup);
+    popisNakupu();
+    pocitadlo();
+  });
+  popisNakupu();
+
+  const casy = [
+    r.casPripravy ? `Príprava: ${r.casPripravy} min` : null,
+    r.casVarenia ? `Varenie/pečenie: ${r.casVarenia} min` : null,
+    r.narocnost ? `Náročnosť: ${r.narocnost}` : null
+  ].filter(Boolean).join(" · ");
+
+  const zdroj = r.zdroj && el("p", { className: "tlmeny" }, "Zdroj: ",
+    /^https?:\/\//.test(r.zdroj.url ?? "")
+      ? el("a", { href: r.zdroj.url, target: "_blank", rel: "noopener noreferrer" }, r.zdroj.nazov)
+      : r.zdroj.nazov);
+
+  obsah.replaceChildren(
+    el("h1", {}, r.nazov),
+    r.popis ? el("p", {}, r.popis) : "",
+    el("p", { className: "tlmeny" }, casy),
+    el("div", { className: "stitky" }, r.stitky.map((s) => el("span", { className: "stitok" }, s))),
+    r.foto ? el("img", { className: "foto", src: r.foto, alt: r.nazov }) : "",
+    el("div", { className: "akcie" },
+      el("button", { "aria-pressed": "false", onclick: (e) => prepniVarenie(e.target) }, "👩‍🍳 Režim varenia"),
+      doNakupu,
+      el("button", { onclick: () => window.print() }, "Tlačiť")
+    ),
+    el("div", { className: "porcie" },
+      pole(r.jednotkaPorcii ?? "Porcie:", el("input", {
+        type: "number", min: 1, step: 1, value: porcie,
+        oninput: (e) => {
+          const nove = Number(e.target.value);
+          if (!(nove > 0)) return;
+          porcie = nove;
+          prekresliIngrediencie();
+          const nakup = nacitaj("nakup", {});
+          if (r.id in nakup) { nakup[r.id] = porcie; uloz("nakup", nakup); }
+        }
+      }))
+    ),
+    el("div", { className: "stlpce" },
+      el("section", {}, el("h2", {}, "Ingrediencie"), ingrediencie),
+      el("section", {},
+        el("h2", {}, "Postup"),
+        el("ul", { className: "zoznam" }, r.postup.map((krok, i) =>
+          el("li", {}, el("label", {},
+            el("input", { type: "checkbox" }),
+            el("span", {}, el("span", { className: "krok-cislo" }, `${i + 1}.`), krok)))
+        )),
+        r.tipy?.length ? [el("h2", {}, "Tipy"), el("ul", {}, r.tipy.map((t) => el("li", {}, t)))] : null
+      )
+    ),
+    zdroj || "",
+    mojBlok(r)
+  );
+  prekresliIngrediencie();
+}
+
+/* ---------- nákupný zoznam ---------- */
+
+// Spočíta rovnaké ingrediencie s rovnakou jednotkou.
+function zlozNakup(nakup) {
+  const spolu = new Map();
+  for (const [id, porcie] of Object.entries(nakup)) {
+    const r = recepty.find((x) => x.id === id);
+    if (!r) continue;
+    for (const p of polozkyReceptu(r)) {
+      const kluc = `${bezDiakritiky(p.nazov)}|${p.jednotka ?? ""}|${p.mnozstvo === undefined}`;
+      const polozka = spolu.get(kluc) ?? { nazov: p.nazov, jednotka: p.jednotka };
+      if (p.mnozstvo !== undefined) {
+        // Pri rozsahu sa nakupuje horná hranica.
+        polozka.mnozstvo = (polozka.mnozstvo ?? 0) + (p.mnozstvoDo ?? p.mnozstvo) * porcie / r.porcie;
+      }
+      spolu.set(kluc, polozka);
+    }
+  }
+  return [...spolu.entries()].sort((a, b) => a[1].nazov.localeCompare(b[1].nazov, "sk"));
+}
+
+function zobrazNakup() {
+  const nakup = nacitaj("nakup", {});
+  const vybrane = recepty.filter((r) => r.id in nakup);
+  if (!vybrane.length) {
+    obsah.replaceChildren(el("h1", {}, "Nákupný zoznam"),
+      el("p", {}, "Zoznam je prázdny. Otvorte recept a kliknite na „Pridať do nákupu“."));
+    return;
+  }
+  const kupene = new Set(nacitaj("kupene", []));
+  const polozky = zlozNakup(nakup);
+  const textPolozky = (p) => [mnozstvo(p, 1), p.nazov].filter(Boolean).join(" ");
+
+  obsah.replaceChildren(
+    el("h1", {}, "Nákupný zoznam"),
+    el("ul", {}, vybrane.map((r) => el("li", {},
+      el("a", { href: "#/recept/" + r.id }, r.nazov), ` – ${r.jednotkaPorcii ?? "Porcie:"} ${nakup[r.id]} `,
+      el("button", {
+        "aria-label": `Odobrať ${r.nazov}`,
+        onclick: () => { delete nakup[r.id]; uloz("nakup", nakup); pocitadlo(); zobrazNakup(); }
+      }, "✕")
+    ))),
+    el("ul", { className: "zoznam" }, polozky.map(([kluc, p]) => el("li", {}, el("label", {},
+      el("input", {
+        type: "checkbox", checked: kupene.has(kluc),
+        onchange: (e) => {
+          if (e.target.checked) kupene.add(kluc);
+          else kupene.delete(kluc);
+          uloz("kupene", [...kupene]);
+        }
+      }),
+      el("span", {}, textPolozky(p))
+    )))),
+    el("div", { className: "akcie" },
+      el("button", {
+        className: "hlavne",
+        onclick: async (e) => {
+          const text = polozky.filter(([k]) => !kupene.has(k)).map(([, p]) => textPolozky(p)).join("\n");
+          try {
+            await navigator.clipboard.writeText(text);
+            e.target.textContent = "Skopírované";
+          } catch {
+            e.target.textContent = "Kopírovanie zlyhalo";
+          }
+        }
+      }, "Kopírovať nekúpené"),
+      el("button", {
+        onclick: () => {
+          if (!confirm("Vymazať celý nákupný zoznam?")) return;
+          uloz("nakup", {}); uloz("kupene", []); pocitadlo(); zobrazNakup();
+        }
+      }, "Vymazať zoznam")
+    )
+  );
+}
+
+function pocitadlo() {
+  const n = Object.keys(nacitaj("nakup", {})).length;
+  document.getElementById("pocet-nakup").textContent = n ? `(${n})` : "";
+}
+
+/* ---------- záloha osobných údajov ---------- */
+
+function zobrazZalohu() {
+  const stav = el("p", { "aria-live": "polite" });
+  obsah.replaceChildren(
+    el("h1", {}, "Záloha"),
+    el("p", {}, "Obľúbené, hodnotenia, poznámky a nákupný zoznam sa ukladajú iba v tomto prehliadači. " +
+      "Stiahnite si zálohu a nahrajte ju na inom zariadení."),
+    el("div", { className: "akcie" },
+      el("button", {
+        className: "hlavne",
+        onclick: () => {
+          const data = { moje: nacitaj("moje", {}), nakup: nacitaj("nakup", {}), kupene: nacitaj("kupene", []) };
+          const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+          el("a", { href: url, download: "kucharka-zaloha.json" }).click();
+          URL.revokeObjectURL(url);
+        }
+      }, "Stiahnuť zálohu")
+    ),
+    el("p", {}, pole("Nahrať zálohu (prepíše údaje v tomto prehliadači):", el("input", {
+      type: "file", accept: "application/json",
+      onchange: async (e) => {
+        try {
+          const data = JSON.parse(await e.target.files[0].text());
+          if (!data.moje || !data.nakup || !Array.isArray(data.kupene)) throw new Error("format");
+          for (const kluc of ["moje", "nakup", "kupene"]) uloz(kluc, data[kluc]);
+          pocitadlo();
+          stav.textContent = "Záloha je nahratá.";
+        } catch {
+          stav.textContent = "Tento súbor nie je záloha kuchárky.";
+        }
+      }
+    }))),
+    stav
+  );
+}
+
+/* ---------- smerovanie a štart ---------- */
+
+function smeruj() {
+  rezimVarenia = false;
+  uvolniObrazovku();
+  obsah.classList.remove("varenie");
+  const [stranka, id] = location.hash.replace(/^#\/?/, "").split("/");
+  document.querySelectorAll("[data-nav]").forEach((a) =>
+    a.classList.toggle("aktivny", a.dataset.nav === (stranka === "nakup" || stranka === "zaloha" ? stranka : "recepty")));
+  if (stranka === "recept") zobrazRecept(id);
+  else if (stranka === "nakup") zobrazNakup();
+  else if (stranka === "zaloha") zobrazZalohu();
+  else zobrazZoznam();
+  window.scrollTo(0, 0);
+}
+
+async function nacitajJson(cesta) {
+  const odpoved = await fetch(cesta, { cache: "no-cache" });
+  if (!odpoved.ok) throw new Error(`${cesta}: ${odpoved.status}`);
+  return odpoved.json();
+}
+
+async function start() {
+  try {
+    const idcka = await nacitajJson("recipes/index.json");
+    recepty = await Promise.all(idcka.map((id) => nacitajJson(`recipes/${id}.json`)));
+    recepty.sort((a, b) => a.nazov.localeCompare(b.nazov, "sk"));
+  } catch (chyba) {
+    obsah.replaceChildren(el("p", {}, "Recepty sa nepodarilo načítať: " + chyba.message));
+    return;
+  }
+  window.addEventListener("hashchange", smeruj);
+  pocitadlo();
+  smeruj();
+}
+
+start();
