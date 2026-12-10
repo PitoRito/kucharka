@@ -10,7 +10,9 @@
     "alkohol",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 90,

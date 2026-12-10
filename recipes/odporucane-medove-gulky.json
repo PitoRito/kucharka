@@ -10,7 +10,9 @@
     "rýchle",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 40,
   "jednotkaPorcii": "Počet kusov:",
   "ingrediencie": [

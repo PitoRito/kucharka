@@ -10,7 +10,9 @@
     "kokos",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 40,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 40,

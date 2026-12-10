@@ -10,7 +10,9 @@
     "karamel",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 35,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 15,

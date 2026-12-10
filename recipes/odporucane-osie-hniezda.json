@@ -9,7 +9,9 @@
     "nepečené",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 30,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 60,

@@ -10,7 +10,9 @@
     "drobné",
     "cesto"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 12,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 35,

@@ -9,7 +9,9 @@
     "plnka",
     "karamel"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
   "ingrediencie": [

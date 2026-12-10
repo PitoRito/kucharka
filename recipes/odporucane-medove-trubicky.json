@@ -8,7 +8,9 @@
     "Vianoce",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 60,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 6,

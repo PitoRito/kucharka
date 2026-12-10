@@ -9,7 +9,9 @@
     "pistácie",
     "drobné"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 10,

@@ -10,7 +10,9 @@
     "orechy",
     "plechový koláč"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Sladké"
+  ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
   "casVarenia": 15,
