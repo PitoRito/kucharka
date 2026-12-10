@@ -91,9 +91,17 @@ ul.zoznam input:checked + span { text-decoration: line-through; color: var(--tlm
 
 .hviezdy button { border: 0; background: none; padding: 0 2px; font-size: 1.5rem; color: var(--akcent); }
 
+.odporucanie { color: var(--akcent); font-weight: 600; font-size: .9rem; margin: 4px 0; }
+input[type="text"], input[type="password"] { font: inherit; color: inherit; background: var(--karta); border: 1px solid var(--ciara); border-radius: 8px; padding: 8px 12px; }
+.stitky input.novy-stitok { font-size: .85rem; width: 9em; padding: 2px 12px; border-radius: 999px; }
+.stitky button.vlastny { border-color: var(--akcent); }
+.uprava { display: grid; gap: 12px; }
+.uprava > label { display: grid; gap: 4px; }
+.uprava fieldset { border: 1px solid var(--ciara); border-radius: 8px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+
 .varenie { font-size: 1.15rem; }
 
 @media print {
-  header, .akcie, .moje, .filtre, input[type="checkbox"] { display: none !important; }
+  header, .akcie, .moje, .filtre, .novy-stitok, .stitky button, input[type="checkbox"] { display: none !important; }
   body { background: #fff; color: #000; font-size: 12pt; }
 }

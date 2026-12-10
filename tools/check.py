@@ -39,6 +39,8 @@ def check():
                 for key in ("mnozstvo", "mnozstvoDo"):
                     if key in item and not isinstance(item[key], (int, float)):
                         errors.append(f"{name}.json: '{key}' musí byť číslo")
+    for group in json.loads((ROOT / "assets" / "verzie.json").read_text(encoding="utf-8")):
+        errors += [f"verzie.json: neznámy recept '{i}'" for i in group["verzie"] + [group["odporucany"]] if i not in files]
     return errors, len(files)
 
 

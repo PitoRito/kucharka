@@ -1,0 +1,96 @@
+{
+  "id": "odporucane-makova-torta",
+  "nazov": "Maková torta – odporúčaný recept",
+  "popis": "Šťavnatý makový korpus s minimom múky, krém s bielou čokoládou osviežený citrónom a čerešne.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "mak",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "hladká špaldová múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čerešňový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky s polovicou cukru vyšľahajte, pridajte mak, múku a kôru.",
+    "Bielky so soľou a zvyšným cukrom vyšľahajte na sneh a natrikrát vmiešajte.",
+    "Pečte pri 170 °C asi 35 minút, vychlaďte a rozrežte na 3 pláty.",
+    "Čokoládu rozpustite a nechajte vlažnú.",
+    "Mascarpone so smotanou vyšľahajte, vmiešajte čokoládu a citrónovú šťavu.",
+    "Pláty plňte džemom a krémom, potrite zvonka a nechajte cez noc v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

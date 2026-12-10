@@ -1,0 +1,52 @@
+{
+  "id": "odporucane-cokoladova-poleva",
+  "nazov": "Čokoládová poleva – odporúčaný recept",
+  "popis": "Lesklá poleva na torty a rezy, ktorá po stuhnutí nepraská pri krájaní.",
+  "odporucanie": true,
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva",
+    "čokoláda",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Poleva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu zohrejte tesne pod var.",
+    "Zalejte ňou nasekanú čokoládu, po 2 minútach miešajte od stredu do hladka.",
+    "Vmiešajte maslo.",
+    "Nechajte vychladnúť asi na 32–35 °C a polejte."
+  ],
+  "tipy": [
+    "Rezy krájajte nožom nahriatym v horúcej vode.",
+    "Na namáčanie drobného pečiva sa viac hodí [poleva so stuženým tukom](recept:poleva-s-rastlinnym-tukom)."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

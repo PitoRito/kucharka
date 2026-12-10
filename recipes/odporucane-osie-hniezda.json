@@ -1,0 +1,104 @@
+{
+  "id": "odporucane-osie-hniezda",
+  "nazov": "Osie hniezda – odporúčaný recept",
+  "popis": "Orechy aj kakao v ceste a krém bez surového žĺtka, takže hniezda vydržia dlhšie.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a spodky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto spracujte na hmotu, ktorá sa nelepí, a na 30 minút ju schlaďte.",
+    "Maslo s cukrami vyšľahajte a postupne pridajte rum.",
+    "Formičku vysypte práškovým cukrom, vtlačte do nej cesto a urobte jamku.",
+    "Naplňte krémom, priklopte piškótou a vyklopte.",
+    "Nechajte 1–2 dni v chlade, aby piškóta zmäkla."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

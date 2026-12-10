@@ -1,0 +1,97 @@
+{
+  "id": "odporucane-lotus-cheesecake",
+  "nazov": "Lotus cheesecake – odporúčaný recept",
+  "popis": "Medzi jednoduchou a veľkou verziou: pevný, ale krémový, vo forme 22 cm.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "lotus",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (22 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "smotanový syr"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte s maslom, utlačte do formy a dajte do chladu.",
+    "Želatinu namočte do studenej vody.",
+    "Syr, mascarpone, Lotus krém a cukor krátko vyšľahajte.",
+    "Želatinu rozpustite v 3 PL horúcej smotany, spojte s lyžicou krému a potom vmiešajte do celej dávky.",
+    "Zvyšnú smotanu vyšľahajte a zapracujte. Rozotrite na korpus a nechajte 4 hodiny v chlade.",
+    "Lotus krém na polevu mierne zohrejte, polejte, ozdobte a nechajte do druhého dňa."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

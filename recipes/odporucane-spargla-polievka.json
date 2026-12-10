@@ -1,0 +1,91 @@
+{
+  "id": "odporucane-spargla-polievka",
+  "nazov": "Špargľová polievka – odporúčaný recept",
+  "popis": "Vývar zo šupiek dodá výraznejšiu chuť a hlavičky ostanú chrumkavé na ozdobu.",
+  "odporucanie": true,
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "špargľa",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Polievky"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 20,
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "biela špargľa"
+        },
+        {
+          "mnozstvo": 900,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "šalotka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "zemiaky"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "biele korenie"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "sušená šunka",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špargľu ošúpte. Šupky a odlomené konce varte 20 minút vo vode so soľou a cukrom a vývar sceďte.",
+    "Hlavičky odrežte, 3 minúty povarte vo vývare a odložte.",
+    "Na masle speňte šalotku, pridajte nakrájané stonky a zemiak a krátko orestujte.",
+    "Zalejte vývarom a varte domäkka, asi 20 minút.",
+    "Rozmixujte, pre hladkosť prepasírujte, vlejte smotanu a prehrejte.",
+    "Dochuťte soľou, bielym korením, muškátovým orieškom a citrónovou šťavou.",
+    "Šunku vysušte v rúre pri 150 °C dochrumkava a polievku ňou ozdobte spolu s hlavičkami."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

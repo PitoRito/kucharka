@@ -1,0 +1,141 @@
+{
+  "id": "odporucane-kinder-bueno-rezy",
+  "nazov": "Kinder Bueno rezy – odporúčaný recept",
+  "popis": "Obe verzie sú takmer rovnaké. Tu sú lieskové orechy (ako v Kinder Bueno), menej cukru v kréme a presne uvedené mlieko.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "čokoláda",
+    "orechy",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Plechový koláč"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Nutella"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "nazov": "BeBe sušienky"
+        },
+        {
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte, vmiešajte olej, múku, piškóty a prášok do pečiva.",
+    "Rozotrite na plech s papierom, posypte orechmi a pečte pri 180 °C asi 15 minút.",
+    "Na teplý plát rozotrite Nutellu.",
+    "Žĺtky, cukor, puding, múku a mlieko uvarte na hustý krém a rozdeľte na polovice. Do jednej vmiešajte čokoládu.",
+    "Oba krémy vychlaďte pod fóliou a do každého zašľahajte polovicu zmäknutého masla.",
+    "Na Nutellu natrite vanilkový krém, poukladajte sušienky navlhčené mliekom a natrite čokoládový krém.",
+    "Navrch rozotrite šľahačku so stužovačom a nechajte aspoň 4 hodiny v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

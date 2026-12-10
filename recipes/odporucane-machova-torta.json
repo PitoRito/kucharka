@@ -1,0 +1,106 @@
+{
+  "id": "odporucane-machova-torta",
+  "nazov": "Machová torta – odporúčaný recept",
+  "popis": "Surový baby špenát rozmixovaný s olejom (bez blanšírovania), menej cukru a kyslé maliny, ktoré vyvážia mascarpone.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "špenát",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "baby špenát"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 170 °C a formu vyložte papierom.",
+    "Špenát umyte, dobre osušte a rozmixujte s olejom úplne dohladka.",
+    "Vajcia s cukrom a soľou vyšľahajte do svetlej peny, vmiešajte špenát, citrónovú kôru a 1 PL šťavy.",
+    "Stierkou zapracujte preosiatu múku s práškom do pečiva.",
+    "Pečte 40–45 minút, kým špajdľa nevyjde suchá, a úplne vychlaďte.",
+    "Zrežte vrch, ten rozdrobte na „mach“ a korpus rozrežte na 2–3 pláty.",
+    "Mascarpone so smotanou a cukrom vyšľahajte a dochuťte citrónovou šťavou.",
+    "Pláty spojte krémom a malinami, potrite zvonka, obsypte omrvinkami a schlaďte aspoň 3 hodiny."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "odporucane-pistaciovy-cheesecake",
+  "nazov": "Pistáciový cheesecake – odporúčaný recept",
+  "popis": "Nepečený, s väčším podielom pistácie a trochou želatíny, aby sa dal čisto krájať.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "nepečené",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "pistácie"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotanový syr"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "plát",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "pistácie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky s pistáciami rozmixujte, spojte s maslom, utlačte do formy a schlaďte.",
+    "Želatinu namočte do studenej vody.",
+    "Syr s cukrom, pastou a soľou krátko vyšľahajte.",
+    "Vyžmýkanú želatinu rozpustite v 3 PL horúcej smotany, vmiešajte lyžicu krému a potom všetko spojte.",
+    "Zvyšnú smotanu vyšľahajte a opatrne zapracujte.",
+    "Natrite na korpus a nechajte aspoň 8 hodín v chlade. Ozdobte pistáciami."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

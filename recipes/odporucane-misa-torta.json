@@ -1,0 +1,110 @@
+{
+  "id": "odporucane-misa-torta",
+  "nazov": "Míša torta – odporúčaný recept",
+  "popis": "Šľahané maslo namiesto rozpusteného drží náplň hladkú a pevnú, cukru je menej.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "tučný tvaroh"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia s cukrom vyšľahajte do hustej peny, zapracujte múku s kakaom a práškom a olej.",
+    "Pečte pri 180 °C asi 15 minút a vychlaďte vo forme.",
+    "Maslo s cukrom a vanilkou vyšľahajte, po lyžiciach pridajte tvaroh izbovej teploty.",
+    "Prilejte smotanu a krátko došľahajte. Natrite na korpus a hodinu chlaďte.",
+    "Horúcou smotanou zalejte čokoládu, vymiešajte a vlažnou polejte tortu.",
+    "Nechajte aspoň 4 hodiny, najlepšie cez noc, v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

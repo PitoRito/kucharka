@@ -1,0 +1,351 @@
+"use strict";
+// Synchronizácia osobných údajov a úpravy receptov cez GitHub.
+// Bez prístupového kľúča sa nič neposiela a všetko ostáva iba v prehliadači.
+
+const GH = { majitel: "PitoRito", web: "kucharka", udaje: "kucharka-data", subor: "udaje.json" };
+const prihlasena = () => !!nacitaj("kluc", "");
+let stavSync = "";
+let casovacSync = null;
+let radSync = Promise.resolve();
+
+/* ---------- GitHub API ---------- */
+
+async function github(repo, cesta, volby = {}) {
+  const odpoved = await fetch(`https://api.github.com/repos/${GH.majitel}/${repo}${cesta}`, {
+    ...volby,
+    cache: "no-store",
+    headers: { Accept: "application/vnd.github+json", Authorization: "Bearer " + nacitaj("kluc", "") }
+  });
+  if (!odpoved.ok) throw Object.assign(new Error(`GitHub ${odpoved.status}`), { status: odpoved.status });
+  return odpoved.json();
+}
+
+const naBase64 = (text) => btoa(Array.from(new TextEncoder().encode(text), (b) => String.fromCharCode(b)).join(""));
+const zBase64 = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, "")), (c) => c.charCodeAt(0)));
+
+async function citajSubor(repo, cesta) {
+  try {
+    const odpoved = await github(repo, "/contents/" + cesta);
+    return { data: JSON.parse(zBase64(odpoved.content)), sha: odpoved.sha };
+  } catch (chyba) {
+    if (chyba.status === 404) return { data: null };
+    throw chyba;
+  }
+}
+
+function zapisSubor(repo, cesta, data, sha, sprava) {
+  return github(repo, "/contents/" + cesta, {
+    method: "PUT",
+    body: JSON.stringify({ message: sprava, content: naBase64(JSON.stringify(data, null, 2) + "\n"), sha })
+  });
+}
+
+/* ---------- zlúčenie údajov z dvoch zariadení ---------- */
+
+// Pri každom údaji vyhráva novšia zmena.
+function zlucUdaje(tu, tam) {
+  const moje = {};
+  for (const id of new Set([...Object.keys(tu.moje ?? {}), ...Object.keys(tam.moje ?? {})])) {
+    const a = tu.moje?.[id] ?? {};
+    const b = tam.moje?.[id] ?? {};
+    const spolu = {};
+    const casy = {};
+    for (const pole of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      if (pole === "_t") continue;
+      const ta = a._t?.[pole] ?? 0;
+      const tb = b._t?.[pole] ?? 0;
+      const zTam = !(pole in a) || (pole in b && tb > ta);
+      spolu[pole] = zTam ? b[pole] : a[pole];
+      casy[pole] = zTam ? tb : ta;
+    }
+    moje[id] = { ...spolu, _t: casy };
+  }
+  const vysledok = { moje, casy: {} };
+  for (const kluc of ["nakup", "kupene"]) {
+    const ta = tu.casy?.[kluc] ?? 0;
+    const tb = tam.casy?.[kluc] ?? 0;
+    const zTam = tam[kluc] !== undefined && (tu[kluc] === undefined || tb > ta);
+    vysledok[kluc] = zTam ? tam[kluc] : tu[kluc];
+    vysledok.casy[kluc] = zTam ? tb : ta;
+  }
+  return vysledok;
+}
+
+const lokalneUdaje = () => ({
+  moje: nacitaj("moje", {}),
+  nakup: nacitaj("nakup", undefined),
+  kupene: nacitaj("kupene", undefined),
+  casy: nacitaj("casy", {})
+});
+
+// Porovnanie bez ohľadu na poradie kľúčov.
+const odtlacok = (x) => JSON.stringify(x, (_, v) =>
+  v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort()) : v);
+
+function nastavStav(text) {
+  stavSync = text;
+  document.querySelectorAll(".stav-sync").forEach((p) => { p.textContent = text; });
+}
+
+async function jednaSynchronizacia() {
+  for (let pokus = 0; pokus < 3; pokus++) {
+    const tam = await citajSubor(GH.udaje, GH.subor);
+    // Od prečítania po uloženie sa nečaká, aby sa nestratila práve písaná poznámka.
+    const predtym = lokalneUdaje();
+    const spolu = zlucUdaje(predtym, tam.data ?? {});
+    for (const [kluc, hodnota] of Object.entries(spolu)) {
+      if (hodnota !== undefined) localStorage.setItem("kucharka." + kluc, JSON.stringify(hodnota));
+    }
+    const zmeneneTu = odtlacok(zlucUdaje(predtym, {})) !== odtlacok(spolu);
+    if (!tam.data || odtlacok(zlucUdaje(tam.data, {})) !== odtlacok(spolu)) {
+      try {
+        await zapisSubor(GH.udaje, GH.subor, spolu, tam.sha, "Zmena údajov");
+      } catch (chyba) {
+        if (chyba.status === 409 || chyba.status === 422) continue; // medzitým zapísalo iné zariadenie
+        throw chyba;
+      }
+    }
+    return zmeneneTu;
+  }
+  throw new Error("údaje sa stále menia");
+}
+
+function synchronizuj() {
+  clearTimeout(casovacSync);
+  casovacSync = null;
+  if (!prihlasena()) return Promise.resolve();
+  radSync = radSync.then(async () => {
+    nastavStav("Synchronizujem…");
+    try {
+      const zmeneneTu = await jednaSynchronizacia();
+      nastavStav("Synchronizované ✓");
+      pocitadlo();
+      // Prekresliť, len keď používateľka práve nepíše.
+      if (zmeneneTu && !document.activeElement?.matches("textarea, input")) smeruj(true);
+    } catch (chyba) {
+      nastavStav(chyba.status === 401 || chyba.status === 403
+        ? "Kľúč neplatí alebo vypršal – zadajte nový v Nastaveniach."
+        : "Neuložené na GitHub (" + chyba.message + "). V tomto prehliadači údaje ostávajú.");
+    }
+  });
+  return radSync;
+}
+
+function naplanujSync() {
+  if (!prihlasena()) return;
+  clearTimeout(casovacSync);
+  casovacSync = setTimeout(synchronizuj, 2500);
+  nastavStav("Čaká na uloženie…");
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" || casovacSync) synchronizuj();
+});
+
+/* ---------- nastavenia ---------- */
+
+function blokSynchronizacie() {
+  const blok = el("section");
+  const hlaska = el("p", { "aria-live": "polite" });
+
+  if (prihlasena()) {
+    const komentare = recepty.filter((r) => mojeUdaje(r.id).komentar?.trim());
+    blok.append(
+      el("h2", {}, "Synchronizácia"),
+      el("p", {}, "Toto zariadenie je prihlásené."),
+      el("p", { className: "tlmeny stav-sync" }, stavSync),
+      el("div", { className: "akcie" },
+        el("button", { className: "hlavne", onclick: () => synchronizuj() }, "Synchronizovať teraz"),
+        el("button", {
+          onclick: () => { localStorage.removeItem("kucharka.kluc"); smeruj(); }
+        }, "Odhlásiť toto zariadenie")
+      ),
+      el("h2", {}, `Komentáre pre Claude (${komentare.length})`),
+      komentare.length
+        ? el("ul", {}, komentare.map((r) => el("li", {},
+            el("a", { href: "#/recept/" + r.id }, r.nazov), ": " + mojeUdaje(r.id).komentar)))
+        : el("p", { className: "tlmeny" }, "Žiadne nevybavené komentáre.")
+    );
+    return blok;
+  }
+
+  const vstup = el("input", { type: "password", autocomplete: "off", placeholder: "github_pat_…", "aria-label": "Prístupový kľúč" });
+  blok.append(
+    el("h2", {}, "Synchronizácia"),
+    el("p", {}, "Po vložení prístupového kľúča sa obľúbené, vyskúšané, poznámky, vlastné štítky a nákupný zoznam " +
+      "ukladajú do súkromného úložiska a uvidíte ich na každom prihlásenom zariadení. " +
+      "Pribudne aj pole pre komentáre a úprava receptov."),
+    el("div", { className: "akcie" }, vstup,
+      el("button", {
+        className: "hlavne",
+        onclick: async () => {
+          uloz("kluc", vstup.value.trim());
+          hlaska.textContent = "Overujem…";
+          try {
+            await github(GH.udaje, "");
+            await synchronizuj();
+            smeruj();
+          } catch {
+            localStorage.removeItem("kucharka.kluc");
+            hlaska.textContent = "Kľúč nefunguje. Skontrolujte, či má prístup k obom úložiskám.";
+          }
+        }
+      }, "Prihlásiť")
+    ),
+    hlaska,
+    el("p", { className: "tlmeny" }, "Kľúč ostáva uložený v tomto prehliadači. Nevkladajte ho na cudzom alebo spoločnom počítači.")
+  );
+  return blok;
+}
+
+/* ---------- úprava receptu ---------- */
+
+const cisloDoTextu = (n) => String(n).replace(".", ",");
+
+function ingrediencieNaText(skupiny) {
+  return skupiny.flatMap((s) => [
+    ...(s.skupina ? ["## " + s.skupina] : []),
+    ...s.polozky.map((p) => {
+      if (p.mnozstvo === undefined && !p.jednotka) return [p.nazov, p.poznamka].filter(Boolean).join(" | ");
+      let mn = p.mnozstvo === undefined ? "" : cisloDoTextu(p.mnozstvo);
+      if (p.mnozstvoDo !== undefined) mn += "-" + cisloDoTextu(p.mnozstvoDo);
+      return [mn, p.jednotka ?? "", p.nazov, ...(p.poznamka ? [p.poznamka] : [])].join(" | ");
+    })
+  ]).join("\n");
+}
+
+function textNaIngrediencie(text) {
+  const skupiny = [];
+  for (const riadok of text.split("\n").map((r) => r.trim()).filter(Boolean)) {
+    if (riadok.startsWith("##")) {
+      skupiny.push({ skupina: riadok.replace(/^#+\s*/, ""), polozky: [] });
+      continue;
+    }
+    if (!skupiny.length) skupiny.push({ polozky: [] });
+    const casti = riadok.split("|").map((c) => c.trim());
+    const polozka = {};
+    if (casti.length >= 3) {
+      const [mn, jednotka, nazov, ...poznamka] = casti;
+      if (mn) {
+        const cisla = mn.split(/\s*[-–]\s*/).map((c) => Number(c.replace(",", ".")));
+        if (cisla.length > 2 || cisla.some((c) => !(c > 0))) throw new Error(`Množstvo „${mn}“ nie je číslo.`);
+        [polozka.mnozstvo] = cisla;
+        if (cisla.length === 2) polozka.mnozstvoDo = cisla[1];
+      }
+      if (jednotka) polozka.jednotka = jednotka;
+      polozka.nazov = nazov;
+      if (poznamka.join(" ")) polozka.poznamka = poznamka.join(" | ");
+    } else {
+      polozka.nazov = casti[0];
+      if (casti[1]) polozka.poznamka = casti[1];
+    }
+    if (!polozka.nazov) throw new Error(`V riadku „${riadok}“ chýba názov.`);
+    skupiny.at(-1).polozky.push(polozka);
+  }
+  return skupiny;
+}
+
+const riadky = (text) => text.split("\n").map((r) => r.trim()).filter(Boolean);
+
+async function zobrazUpravu(id) {
+  const spat = el("a", { href: "#/recept/" + id }, "Späť na recept");
+  if (!prihlasena()) {
+    obsah.replaceChildren(el("p", {}, "Upravovať sa dá po prihlásení v Nastaveniach. ", spat));
+    return;
+  }
+  obsah.replaceChildren(el("p", {}, "Načítavam…"));
+  const cesta = `recipes/${id}.json`;
+  let subor;
+  try {
+    subor = await citajSubor(GH.web, cesta);
+    if (!subor.data) throw new Error("recept sa nenašiel");
+  } catch (chyba) {
+    obsah.replaceChildren(el("p", {}, "Recept sa nepodarilo načítať: " + chyba.message + " ", spat));
+    return;
+  }
+  if (location.hash !== "#/upravit/" + id) return; // medzitým sa otvorila iná stránka
+  const r = subor.data;
+
+  const text = (value) => el("input", { type: "text", value: value ?? "" });
+  const velky = (value, rows) => el("textarea", { rows, value });
+  const cele = (value) => el("input", { type: "number", min: 0, step: 1, value: value ?? "" });
+  const vstupy = {
+    nazov: text(r.nazov), popis: text(r.popis), porcie: cele(r.porcie), jednotkaPorcii: text(r.jednotkaPorcii),
+    casPripravy: cele(r.casPripravy), casVarenia: cele(r.casVarenia), stitky: text(r.stitky.join(", ")),
+    ingrediencie: velky(ingrediencieNaText(r.ingrediencie), 14), postup: velky(r.postup.join("\n"), 12),
+    tipy: velky((r.tipy ?? []).join("\n"), 4)
+  };
+  const zalozkyVstup = zalozky.map((z) => el("label", {},
+    el("input", { type: "checkbox", value: z, checked: r.zalozky.includes(z) }), " " + z));
+  const hlaska = el("p", { "aria-live": "polite" });
+  const ulozit = el("button", { className: "hlavne" }, "Uložiť");
+
+  ulozit.addEventListener("click", async () => {
+    const novy = { ...r };
+    try {
+      novy.nazov = vstupy.nazov.value.trim();
+      novy.porcie = Number(vstupy.porcie.value);
+      novy.stitky = vstupy.stitky.value.split(",").map((s) => s.trim()).filter(Boolean);
+      novy.zalozky = zalozkyVstup.map((l) => l.firstChild).filter((i) => i.checked).map((i) => i.value);
+      novy.ingrediencie = textNaIngrediencie(vstupy.ingrediencie.value);
+      novy.postup = riadky(vstupy.postup.value);
+      novy.tipy = riadky(vstupy.tipy.value);
+      for (const k of ["popis", "jednotkaPorcii"]) novy[k] = vstupy[k].value.trim();
+      for (const k of ["casPripravy", "casVarenia"]) novy[k] = Number(vstupy[k].value);
+      for (const k of ["popis", "jednotkaPorcii", "casPripravy", "casVarenia"]) if (!novy[k]) delete novy[k];
+      if (!novy.tipy.length) delete novy.tipy;
+      const chyba = !novy.nazov ? "Chýba názov." : !(novy.porcie > 0) ? "Počet porcií musí byť aspoň 1."
+        : !novy.stitky.length ? "Zadajte aspoň jeden štítok." : !novy.zalozky.length ? "Vyberte aspoň jednu záložku."
+        : !novy.ingrediencie.length ? "Chýbajú ingrediencie." : !novy.postup.length ? "Chýba postup." : "";
+      if (chyba) throw new Error(chyba);
+    } catch (chyba) {
+      hlaska.textContent = chyba.message;
+      return;
+    }
+    ulozit.disabled = true;
+    hlaska.textContent = "Ukladám…";
+    try {
+      await zapisSubor(GH.web, cesta, novy, subor.sha, "Úprava receptu: " + novy.nazov);
+    } catch (chyba) {
+      ulozit.disabled = false;
+      hlaska.textContent = chyba.status === 409
+        ? "Recept sa medzitým zmenil. Obnovte stránku a upravte ho znova."
+        : "Uloženie zlyhalo: " + chyba.message;
+      return;
+    }
+    // Zverejnená stránka sa obnoví až o chvíľu, dovtedy sa ukazuje uložená verzia.
+    const upravy = nacitaj("upravy", {});
+    upravy[id] = { recept: novy, cas: Date.now() };
+    uloz("upravy", upravy);
+    recepty[recepty.findIndex((x) => x.id === id)] = novy;
+    location.hash = "#/recept/" + id;
+  });
+
+  obsah.replaceChildren(
+    el("h1", {}, "Upraviť recept"),
+    el("p", { className: "tlmeny" }, "Pozor: recepty sú verejné, nepíšte do nich osobné údaje."),
+    el("div", { className: "uprava" },
+      pole("Názov", vstupy.nazov), pole("Krátky popis", vstupy.popis),
+      pole("Porcie (počet)", vstupy.porcie), pole("Označenie porcií, napr. „Počet kusov:“", vstupy.jednotkaPorcii),
+      pole("Príprava (min)", vstupy.casPripravy), pole("Varenie/pečenie (min)", vstupy.casVarenia),
+      pole("Štítky (oddelené čiarkou)", vstupy.stitky),
+      el("fieldset", {}, el("legend", {}, "Záložky"), zalozkyVstup),
+      pole("Ingrediencie – riadok: množstvo | jednotka | názov | poznámka; skupina: ## Názov", vstupy.ingrediencie),
+      pole("Postup – jeden krok na riadok", vstupy.postup),
+      pole("Tipy – jeden na riadok", vstupy.tipy)
+    ),
+    el("div", { className: "akcie" }, ulozit, spat),
+    hlaska
+  );
+}
+
+// Nedávno upravené recepty, kým sa neobnoví zverejnená stránka.
+function pouziUpravy() {
+  const upravy = nacitaj("upravy", {});
+  for (const [id, uprava] of Object.entries(upravy)) {
+    const i = recepty.findIndex((r) => r.id === id);
+    if (i < 0 || Date.now() - uprava.cas > 15 * 60 * 1000) delete upravy[id];
+    else recepty[i] = uprava.recept;
+  }
+  uloz("upravy", upravy);
+}

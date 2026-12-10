@@ -1,0 +1,134 @@
+{
+  "id": "odporucane-lasagne",
+  "nazov": "Lasagne – odporúčaný recept",
+  "popis": "Mix hovädzieho a bravčového mäsa, dlhšie dusené ragú a hladký bešamel.",
+  "odporucanie": true,
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "cestoviny",
+    "mleté mäso",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Hlavné jedlá"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 30,
+  "casVarenia": 100,
+  "ingrediencie": [
+    {
+      "skupina": "Ragú",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mleté hovädzie mäso"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté bravčové mäso"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "paradajkový pretlak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "červené víno"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "g",
+          "nazov": "sekané paradajky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "talianske bylinky"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Bešamel a vrstvenie",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "eidam"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "parmezán"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "lasagne pláty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na oleji opečte nadrobno nakrájanú cibuľu a mrkvu, pridajte cesnak.",
+    "Pridajte mäso a opekajte na silnom ohni, kým nezhnedne. Vmiešajte pretlak a zalejte vínom.",
+    "Keď sa víno odparí, pridajte paradajky a bylinky a pomaly duste aspoň 45 minút. Dochuťte.",
+    "Maslo rozpustite, 2 minúty v ňom opražte múku, postupne zašľahajte mlieko a varte do zhustnutia. Dochuťte soľou a muškátovým orieškom.",
+    "Do pekáča dajte trochu bešamelu a vrstvite pláty, ragú, bešamel a syr. Navrch patrí bešamel a syr.",
+    "Zakryté pečte pri 180 °C 25 minút, odkryté ešte 15 minút.",
+    "Pred krájaním nechajte 15 minút odpočinúť."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

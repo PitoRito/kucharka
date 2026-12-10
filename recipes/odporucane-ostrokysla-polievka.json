@@ -1,0 +1,127 @@
+{
+  "id": "odporucane-ostrokysla-polievka",
+  "nazov": "Ostrokyslá polievka – odporúčaný recept",
+  "popis": "Poctivá chuť bez dochucovadiel: ocot a korenie sa pridávajú až na konci, aby nevyprchali.",
+  "odporucanie": true,
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "ázijské",
+    "kuracie",
+    "huby",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Polievky"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 20,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1200,
+          "jednotka": "ml",
+          "nazov": "slepačí vývar"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kuracie prsia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "solamyl",
+          "poznamka": "na mäso"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "judášovo ucho",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "sušené huby shiitake"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bambusové výhonky"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "tofu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "čerstvý zázvor",
+          "poznamka": "nastrúhaný"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "sójová omáčka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "ocot",
+          "poznamka": "najlepšie ryžový"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "biele korenie"
+        },
+        {
+          "nazov": "chilli pasta"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "solamyl",
+          "poznamka": "na zahustenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sezamový olej"
+        },
+        {
+          "nazov": "pór"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Huby namočte na 30 minút do horúcej vody a nakrájajte na pásiky.",
+    "Mäso nakrájajte na tenké rezance a obaľte v lyžičke solamylu.",
+    "Do vriaceho vývaru dajte zázvor, mrkvu, huby a bambus a varte 5 minút.",
+    "Pridajte mäso a tofu a varte ďalších 5 minút.",
+    "Dochuťte sójovou omáčkou a chilli pastou.",
+    "Solamyl rozmiešajte v 5 PL studenej vody, vlejte a nechajte polievku zhustnúť.",
+    "Za pomalého miešania tenkým prúdom vlejte rozšľahané vajcia.",
+    "Odstavte, pridajte ocot, biele korenie a sezamový olej. Posypte pórom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

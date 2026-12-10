@@ -1,0 +1,194 @@
+[
+ {
+  "nazov": "Makrónky",
+  "odporucany": "odporucane-makronky",
+  "verzie": [
+   "makronky-jednoduche",
+   "makronky-zaklad-matt-adlard",
+   "malinove-makronky-s-ganache",
+   "limetkove-makronky-s-ruby",
+   "makronky-so-slanym-arasidom",
+   "makronky-riesenie-problemov"
+  ]
+ },
+ {
+  "nazov": "Machová torta",
+  "odporucany": "odporucane-machova-torta",
+  "verzie": [
+   "machova-torta-so-spenatom",
+   "machova-torta-so-spenatom-a-snehom",
+   "machova-torta-s-jogurtovym-kremom"
+  ]
+ },
+ {
+  "nazov": "Veterníky",
+  "odporucany": "odporucane-veterniky",
+  "verzie": [
+   "andreine-veterniky",
+   "karamelove-veterniky-vikendove-pecenie",
+   "karamelovy-veternik-z-plechu"
+  ]
+ },
+ {
+  "nazov": "Karamelový krém",
+  "odporucany": "odporucane-karamelovy-krem",
+  "verzie": [
+   "karamelovy-krem-do-veternikov",
+   "karamelovy-krem-na-tortu",
+   "karamelovy-krem-z-3-surovin",
+   "karamelovy-krem-zo-salka",
+   "salko-maslovy-krem"
+  ]
+ },
+ {
+  "nazov": "Lasagne",
+  "odporucany": "odporucane-lasagne",
+  "verzie": [
+   "lasagne-bolonske",
+   "lasagne-bravcove-s-hribmi",
+   "lasagne-pre-zaciatocnikov",
+   "lasagne-telacie-so-salviou"
+  ]
+ },
+ {
+  "nazov": "Ostrokyslá polievka",
+  "odporucany": "odporucane-ostrokysla-polievka",
+  "verzie": [
+   "ostrokysla-pekingska",
+   "ostrokysla-polievka",
+   "ostrokysla-rychla"
+  ]
+ },
+ {
+  "nazov": "Špargľová polievka",
+  "odporucany": "odporucane-spargla-polievka",
+  "verzie": [
+   "spargla-kremova-polievka",
+   "spargla-polievka-s-medvedim-cesnakom",
+   "spargla-polievka-so-susenou-sunkou"
+  ]
+ },
+ {
+  "nazov": "Osie hniezda",
+  "odporucany": "odporucane-osie-hniezda",
+  "verzie": [
+   "osie-hniezda-kakaove",
+   "osie-hniezda-orechove",
+   "osie-hniezda-so-zltkovym-kremom"
+  ]
+ },
+ {
+  "nazov": "Cesto na pizzu",
+  "odporucany": "odporucane-cesto-na-pizzu",
+  "verzie": [
+   "pizza-anestis",
+   "pizza-cesto-den-vopred",
+   "pizza-cesto-z-chladnicky",
+   "pizza-tenka"
+  ]
+ },
+ {
+  "nazov": "Dukátové buchtičky",
+  "odporucany": "odporucane-dukatove-buchticky",
+  "verzie": [
+   "dukatove-buchticky",
+   "dukatove-buchticky-s-hrozienkami"
+  ]
+ },
+ {
+  "nazov": "Laskonky",
+  "odporucany": "odporucane-laskonky",
+  "verzie": [
+   "domace-laskonky",
+   "erhartove-laskonky"
+  ]
+ },
+ {
+  "nazov": "Domáca kinderláda",
+  "odporucany": "odporucane-kinderlada",
+  "verzie": [
+   "domaca-kinderlada",
+   "domaca-kinderlada-orieskova"
+  ]
+ },
+ {
+  "nazov": "Kinder Bueno rezy",
+  "odporucany": "odporucane-kinder-bueno-rezy",
+  "verzie": [
+   "kinder-bueno-rez",
+   "kinder-bueno-rezy"
+  ]
+ },
+ {
+  "nazov": "Pistáciová torta",
+  "odporucany": "odporucane-pistaciova-torta",
+  "verzie": [
+   "pistaciova-torta-s-malinami",
+   "pistaciova-torta-vikendove-pecenie",
+   "nepecena-pistaciova-torta",
+   "torta-s-pistaciovou-penou",
+   "pistaciovy-entremet",
+   "pistaciovy-mousse-cake-s-mangom"
+  ]
+ },
+ {
+  "nazov": "Pistáciový cheesecake",
+  "odporucany": "odporucane-pistaciovy-cheesecake",
+  "verzie": [
+   "pistaciovy-cheesecake",
+   "nepeceny-pistaciovy-cheesecake"
+  ]
+ },
+ {
+  "nazov": "Lotus cheesecake",
+  "odporucany": "odporucane-lotus-cheesecake",
+  "verzie": [
+   "lotus-cheesecake-jednoduchy",
+   "nepecena-lotus-torta"
+  ]
+ },
+ {
+  "nazov": "Míša torta",
+  "odporucany": "odporucane-misa-torta",
+  "verzie": [
+   "tvarohova-torta-misa",
+   "pruhovana-misa-torta",
+   "nepecena-misa-torticka"
+  ]
+ },
+ {
+  "nazov": "Banánový chlebíček",
+  "odporucany": "odporucane-bananovy-chlebicek",
+  "verzie": [
+   "bananovy-chlebicek-so-slanym-karamelom",
+   "kakaovy-bananovy-chlebicek"
+  ]
+ },
+ {
+  "nazov": "Maková torta",
+  "odporucany": "odporucane-makova-torta",
+  "verzie": [
+   "makova-torta-s-bielou-cokoladou",
+   "makova-torta-s-citronovym-mascarpone"
+  ]
+ },
+ {
+  "nazov": "Čokoládová poleva",
+  "odporucany": "odporucane-cokoladova-poleva",
+  "verzie": [
+   "poleva-zo-smotany",
+   "maslova-cokoladova-poleva",
+   "kakaova-poleva",
+   "poleva-s-rastlinnym-tukom",
+   "domaca-mliecna-poleva"
+  ]
+ },
+ {
+  "nazov": "Citrónový krém",
+  "odporucany": "odporucane-citronovy-krem",
+  "verzie": [
+   "lemon-curd",
+   "citronovy-krem-s-maslom"
+  ]
+ }
+]

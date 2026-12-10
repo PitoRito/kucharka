@@ -1,0 +1,97 @@
+{
+  "id": "odporucane-bananovy-chlebicek",
+  "nazov": "Banánový chlebíček – odporúčaný recept",
+  "popis": "Viac zrelých banánov a menej cukru: vláčnejší a menej sladký. Netreba dlho šľahať.",
+  "odporucanie": true,
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "banán",
+    "karamel",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Torty a koláče"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "veľmi zrelé"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru vyhrejte na 170 °C a formu na chlebík vyložte papierom.",
+    "Banány roztlačte, vmiešajte rozpustené maslo, cukor a vajcia.",
+    "Pridajte múku s práškom, sódou, škoricou a soľou a miešajte len dovtedy, kým sa suroviny spoja.",
+    "Vmiešajte nasekané orechy a čokoládu.",
+    "Pečte 55–65 minút, kým špajdľa nevyjde takmer suchá.",
+    "Nechajte 10 minút vo forme a vychlaďte na mriežke."
+  ],
+  "tipy": [
+    "Môžete poliať slaným karamelom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

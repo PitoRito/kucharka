@@ -1,0 +1,98 @@
+{
+  "id": "odporucane-makronky",
+  "nazov": "Makrónky – odporúčaný recept",
+  "popis": "Talianska metóda, lebo sneh z horúceho sirupu je najstabilnejší, a jednoduchá malinová ganache, ktorú pripravíte deň vopred.",
+  "odporucanie": true,
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "makrónky",
+    "ovocie",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Náplň (deň vopred)",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "malinový prášok"
+        }
+      ]
+    },
+    {
+      "skupina": "Makrónky",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "rozdeliť na 2 × 55 g"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "gélové farbivo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu zohrejte, zalejte ňou čokoládu, vymiešajte, pridajte maslo a malinový prášok. Nechajte cez noc v chlade.",
+    "Mandľovú múku s práškovým cukrom krátko premixujte, preosejte a s 55 g bielkov a farbivom utrite na pastu.",
+    "Krupicový cukor s vodou zahrievajte na 118 °C. Zvyšných 55 g bielkov začnite šľahať, keď má sirup asi 110 °C.",
+    "Sirup lejte tenkým prúdom do bielkov a šľahajte, kým sneh nie je lesklý a vlažný.",
+    "Sneh nadvakrát vmiešajte do pasty, kým cesto nesteká zo stierky v súvislej stuhe.",
+    "Nastriekajte 4 cm kolieska, silno poklepte plechom a nechajte zaschnúť, kým sa nelepia na prst.",
+    "Pečte po jednom plechu pri 145 °C (teplovzdušne) 13–15 minút a nechajte úplne vychladnúť.",
+    "Naplňte ganache, zlepte a nechajte 24 hodín uležať v chladničke."
+  ],
+  "tipy": [
+    "Prvé pečenie berte ako skúšku rúry: ak makrónky hnednú, uberte 5 °C.",
+    "Ak sa niečo nepodarí, pozrite [riešenie problémov](recept:makronky-riesenie-problemov)."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

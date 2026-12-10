@@ -1,0 +1,112 @@
+{
+  "id": "odporucane-dukatove-buchticky",
+  "nazov": "Dukátové buchtičky – odporúčaný recept",
+  "popis": "Vláčne maslové cesto so žĺtkami a poctivý vanilkový krém.",
+  "odporucanie": true,
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "dezert",
+    "kysnuté",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Dezerty"
+  ],
+  "porcie": 5,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 40,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "vlažné"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "na potieranie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z droždia, lyžičky cukru a časti mlieka nechajte vzísť kvások.",
+    "Pridajte múku, zvyšné mlieko, cukor, žĺtky, soľ, kôru a rozpustené maslo a vymieste hladké cesto.",
+    "Nechajte kysnúť asi hodinu, kým zdvojnásobí objem.",
+    "Vyšúľajte valčeky, nakrájajte na 2–3 cm kúsky, každý obaľte v rozpustenom masle a uložte tesne do pekáča.",
+    "Nechajte ešte 20 minút podkysnúť a pečte pri 180 °C asi 20 minút dozlatista.",
+    "Žĺtky, puding a cukor rozmiešajte v troche mlieka, vlejte do vriaceho zvyšku a za miešania krátko povarte.",
+    "Ochuťte vanilkou a teplé buchtičky polejte krémom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

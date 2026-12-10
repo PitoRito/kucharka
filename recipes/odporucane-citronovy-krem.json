@@ -1,0 +1,66 @@
+{
+  "id": "odporucane-citronovy-krem",
+  "nazov": "Citrónový krém – odporúčaný recept",
+  "popis": "Celé vajcia aj žĺtky: hustý, hladký a výrazne citrónový, s menším množstvom cukru.",
+  "odporucanie": true,
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "citrón",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor s citrónovou kôrou pretrite prstami, aby pustila vôňu.",
+    "Pridajte vajcia, žĺtky a šťavu a rozšľahajte.",
+    "Zahrievajte nad parou za stáleho miešania do zhustnutia (82 °C).",
+    "Prepasírujte, po vychladnutí na asi 50 °C zapracujte maslo.",
+    "Uložte do pohára do chladničky a spotrebujte do týždňa."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

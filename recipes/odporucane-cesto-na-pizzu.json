@@ -1,0 +1,90 @@
+{
+  "id": "odporucane-cesto-na-pizzu",
+  "nazov": "Cesto na pizzu – odporúčaný recept",
+  "popis": "Málo droždia a dlhé kysnutie v chlade: cesto je chutnejšie, ľahšie sa naťahuje a má bublinkaté okraje.",
+  "odporucanie": true,
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "večera",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Pizza",
+    "Cesto"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet pizz:",
+  "casPripravy": 20,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "najlepšie typ 00"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "droždie",
+          "poznamka": "čerstvé"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Paradajkový základ",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "lúpané paradajky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čerstvá bazalka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie rozpustite vo vode, pridajte múku a premiešajte. Po 20 minútach pridajte soľ a olej.",
+    "Mieste asi 10 minút do hladkého pružného cesta.",
+    "Rozdeľte na 4 bochníky, uložte do zatvorenej nádoby a nechajte 24–72 hodín v chladničke.",
+    "Cesto vyberte 2 hodiny pred pečením.",
+    "Paradajky roztlačte rukou so soľou, olejom a bazalkou, základ nevarte.",
+    "Rúru s plechom alebo kameňom vyhrejte na maximum aspoň 30 minút.",
+    "Cesto roztiahnite rukami od stredu, okraje nechajte hrubšie. Nepoužívajte valček.",
+    "Potrite, obložte striedmo a pečte 7–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

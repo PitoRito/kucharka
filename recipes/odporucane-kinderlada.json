@@ -1,0 +1,73 @@
+{
+  "id": "odporucane-kinderlada",
+  "nazov": "Domáca kinderláda – odporúčaný recept",
+  "popis": "Opražené lieskové orechy dodajú výraznejšiu chuť, cukru je len toľko ako v jemnejšej verzii.",
+  "odporucanie": true,
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "nátierka",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Dezerty"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy opražte pri 160 °C 10–12 minút, ošúpte a pomeľte najemno.",
+    "Cukry zalejte vriacou vodou, pridajte maslo a miešajte, kým sa nerozpustí.",
+    "Pridajte sušené mlieko a orechy a šľahajte asi 5 minút do hladka.",
+    "Do polovice vmiešajte kakao.",
+    "Naplňte do čistých pohárov svetlý a tmavý krém, zatvorte a uložte do chladničky."
+  ],
+  "tipy": [
+    "Spotrebujte do týždňa."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

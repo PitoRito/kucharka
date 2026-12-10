@@ -1,0 +1,83 @@
+{
+  "id": "odporucane-laskonky",
+  "nazov": "Laskonky – odporúčaný recept",
+  "popis": "Švajčiarsky sneh je istejší ako šľahanie zo studených bielkov a nevyžaduje cukrový sirup.",
+  "odporucanie": true,
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "karamel",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Dezerty"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 90,
+  "ingrediencie": [
+    {
+      "skupina": "Laskonky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "asi 3 kusy"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté orechy alebo kokos"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s krupicovým cukrom miešajte nad parou, kým sa cukor nerozpustí (asi 60 °C).",
+    "Odstavte a šľahajte do vychladnutia na tuhý lesklý sneh.",
+    "Ručne vmiešajte orechy alebo kokos s práškovým cukrom.",
+    "Na papier natrite cez šablónu alebo nastriekajte 30 oválov.",
+    "Sušte pri 100 °C asi 90 minút, kým sa nedajú čisto odlepiť.",
+    "Maslo so soľou vyšľahajte, po lyžiciach pridajte Salko a vychladnuté laskonky zlepte."
+  ],
+  "tipy": [
+    "Rovnaký krém vo väčšej dávke: [karamelový krém zo Salka](recept:karamelovy-krem-zo-salka)."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}
