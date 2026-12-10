@@ -1,0 +1,63 @@
+{
+  "id": "pomarancovy-krem",
+  "nazov": "Pomarančový krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "cukor",
+          "poznamka": "na pomarančovú kôru"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilínový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "pomarančová kôra"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vanilínový cukor zmiešajte s múkou, pridajte mlieko a potom cukor.",
+    "Zahrievajte za stáleho miešania do zhustnutia, od varu ešte 2–3 minúty.",
+    "Do horúceho krému vmiešajte kôru zmiešanú so 40 g cukru a miešajte do úplného vychladnutia.",
+    "Do studeného krému vmiešajte maslo."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

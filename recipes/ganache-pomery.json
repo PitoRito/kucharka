@@ -1,0 +1,44 @@
+{
+  "id": "ganache-pomery",
+  "nazov": "Čokoládová ganache – pomery",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "poleva",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "aspoň 60 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu zohrejte a zalejte ňou nalámanú čokoládu.",
+    "Miešajte, kým sa čokoláda úplne nerozpustí."
+  ],
+  "tipy": [
+    "Poleva a fondue: čokoláda a smotana 1 : 1.",
+    "Krém a plnka do praliniek: 2 : 1.",
+    "Čokoládová pena: 1 : 2.",
+    "Na lesk vmiešajte na konci trochu masla alebo kukuričného sirupu."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/clanky/1725-cokoladova-poleva-ganache-naucte-se-ji-delat-jako-profik-a-vase-dorty-budou-luxusni/"
+  },
+  "pridane": "2026-12-10"
+}

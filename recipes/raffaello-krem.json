@@ -1,0 +1,62 @@
+{
+  "id": "raffaello-krem",
+  "nazov": "Raffaello krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko",
+          "poznamka": "nevarené"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "kokos",
+          "poznamka": "jemne strúhaný"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "nazov": "vanilkový struk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s čokoládou rozpustite vo vodnom kúpeli.",
+    "Pridajte Salko a intenzívne vyšľahajte.",
+    "Vmiešajte kokos, mandle a vanilku.",
+    "Nechajte vychladnúť, prípadne krátko schlaďte."
+  ],
+  "tipy": [
+    "Koláče s týmto krémom skladujte v chlade."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vyborna-a-jednoducha-raffaello-plnka-skvelo-chuti-a-je-vhodna-do-vsetkych-vianocnych--r9679"
+  },
+  "pridane": "2026-12-10"
+}

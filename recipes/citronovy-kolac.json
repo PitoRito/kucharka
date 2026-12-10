@@ -1,0 +1,98 @@
+{
+  "id": "citronovy-kolac",
+  "nazov": "Citrónový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "studená voda",
+          "poznamka": "ak treba"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "citrón"
+        },
+        {
+          "nazov": "citrónový olej alebo kôra"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku, soľ a studené maslo rozmrvte, pridajte cukor, žĺtky a prípadne vodu. Cesto nechajte hodinu v chlade.",
+    "Vyložte ním formu s priemerom 23–25 cm a chlaďte ďalších 30 minút.",
+    "Zakryte papierom so záťažou a pečte pri 190 °C 10 minút, bez záťaže pri 170 °C ešte 8–10 minút.",
+    "Vajce, bielky a cukor vyšľahajte, pridajte šťavu, kôru alebo olej a smotanu a nechajte 5 minút stáť.",
+    "Nalejte tri štvrtiny na korpus, nechajte v rúre krátko stuhnúť, dolejte zvyšok a pečte 25–30 minút."
+  ],
+  "tipy": [
+    "Zdroj neuvádza teplotu pre náplň; autorka v diskusii odporúča 170 °C."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2014/02/citronovy-kolac/"
+  },
+  "pridane": "2026-12-10"
+}

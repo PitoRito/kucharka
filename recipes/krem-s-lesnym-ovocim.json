@@ -1,0 +1,59 @@
+{
+  "id": "krem-s-lesnym-ovocim",
+  "nazov": "Krém s lesným ovocím",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lesné ovocie"
+        },
+        {
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu priveďte do varu a zašľahajte do nej žĺtky zmiešané s cukrom.",
+    "Varte za stáleho miešania.",
+    "Odstavte a miešajte, kým krém nevychladne.",
+    "Vmiešajte lesné ovocie a čokoládu."
+  ],
+  "tipy": [
+    "Zdroj neuvádza, kedy pridať vanilkovú esenciu."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

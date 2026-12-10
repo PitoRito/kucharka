@@ -1,0 +1,57 @@
+{
+  "id": "karamelovy-krem-do-veternikov",
+  "nazov": "Karamelový krém do veterníkov",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "karamel"
+  ],
+  "porcie": 10,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "uvarená instantná káva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "v zdroji chýba jednotka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor za stáleho miešania skaramelizujte dozlatista, prilejte kávu a miešajte, kým sa karamel nerozpustí.",
+    "Puding rozmiešajte vo vode, vlejte a miešajte do zhustnutia.",
+    "Prikryte fóliou priamo na povrchu a nechajte vychladnúť na izbovú teplotu.",
+    "Po lyžiciach zašľahajte do vyšľahaného masla. Maslo aj karamel musia mať rovnakú teplotu."
+  ],
+  "tipy": [
+    "Môžete pridať pár kvapiek rumovej arómy."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/karamelovy-krem-na-dorty-do-zakusku-a-nejlepsi-je-do-vetrniku-recept/"
+  },
+  "pridane": "2026-12-10"
+}

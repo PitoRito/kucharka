@@ -1,0 +1,55 @@
+{
+  "id": "kakaova-poleva",
+  "nazov": "Kakaová poleva",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "holandské kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "solamyl"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk roztopte vo vodnom kúpeli.",
+    "Kakao, cukor a solamyl zmiešajte a pridajte k tuku.",
+    "Zahrievajte bez varu a postupne prilievajte mlieko, kým nie je poleva hladká a lesklá."
+  ],
+  "tipy": [
+    "Poleva nemá prekročiť 40 °C. Príliš hustú zriedite tukom alebo smotanou, riedku zahustite čokoládou alebo kakaom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/magazin/jak-na-to-tipy-a-triky-v-kuchyni/cokoladova-poleva-6-receptu-a-podrobny-navod-jak-ji-dokonale-pripravit"
+  },
+  "pridane": "2026-12-10"
+}

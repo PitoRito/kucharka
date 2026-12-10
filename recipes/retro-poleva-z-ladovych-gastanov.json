@@ -1,0 +1,43 @@
+{
+  "id": "retro-poleva-z-ladovych-gastanov",
+  "nazov": "Retro poleva z ľadových gaštanov",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "ľadové gaštany"
+        },
+        {
+          "nazov": "tuk",
+          "poznamka": "kúsok, ak treba"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu a ľadové gaštany roztopte vo vodnom kúpeli.",
+    "Na väčší lesk pridajte kúsok tuku."
+  ],
+  "tipy": [
+    "Poleva nemá prekročiť 40 °C. Príliš hustú zriedite tukom alebo smotanou, riedku zahustite čokoládou alebo kakaom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/magazin/jak-na-to-tipy-a-triky-v-kuchyni/cokoladova-poleva-6-receptu-a-podrobny-navod-jak-ji-dokonale-pripravit"
+  },
+  "pridane": "2026-12-10"
+}

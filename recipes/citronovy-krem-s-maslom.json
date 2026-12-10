@@ -1,0 +1,51 @@
+{
+  "id": "citronovy-krem-s-maslom",
+  "nazov": "Citrónový krém s maslom",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "citrón"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia zmiešajte s cukrom a nastrúhaným citrónom a pridajte maslo.",
+    "Varte za stáleho miešania.",
+    "Odstavte a miešajte, kým krém nevychladne."
+  ],
+  "tipy": [
+    "Zdroj nespresňuje, či z citrónov použiť kôru, šťavu alebo oboje."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

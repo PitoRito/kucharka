@@ -1,0 +1,46 @@
+{
+  "id": "karamelovy-krem-z-3-surovin",
+  "nazov": "Karamelový krém z 3 surovín",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor na strednom ohni roztopte bez miešania na karamel.",
+    "Pridajte maslo a nechajte rozpustiť.",
+    "Opatrne pomaly prilejte smotanu (prudko bublá) a asi 2 minúty miešajte.",
+    "Prelejte do studeného hrnca, po 15 minútach dajte dobre vychladiť.",
+    "Studený krém vyšľahajte mixérom na najvyššom stupni dohladka."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/ako-pripravit-dokonaly-karamelovy-krem-len-z-troch-surovin-skvely-k-oblubenym-vianocn-r8645"
+  },
+  "pridane": "2026-12-10"
+}

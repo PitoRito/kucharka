@@ -1,0 +1,71 @@
+{
+  "id": "domace-laskonky",
+  "nazov": "Domáce laskonky s karamelovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 165,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "mleté orechy alebo kokos"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na ozdobu, nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s krupicovým cukrom šľahajte nad parou asi 15 minút na veľmi tuhý sneh, trochu vychlaďte a vmiešajte orechy s práškovým cukrom.",
+    "Nastriekajte alebo natrite cez šablónu na papier a pečte pri 120 °C asi 15 minút.",
+    "Znížte na 80 °C a sušte asi 30 minút s pootvorenou rúrou.",
+    "Cukor roztopte na karamel, po minúte od odstavenia vlejte smotanu a miešajte na ohni, kým sa karamel nerozpustí.",
+    "Nechajte cez noc stuhnúť a vyšľahajte.",
+    "Laskonky zlepte krémom, prípadne ozdobte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/41414-domaci-laskonky-aneb-krehke-bilkove-pokuseni/"
+  },
+  "pridane": "2026-12-10"
+}

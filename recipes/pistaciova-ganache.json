@@ -1,0 +1,49 @@
+{
+  "id": "pistaciova-ganache",
+  "nazov": "Pistáciová ganache",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "pistácie",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "40 %"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "štipka až štvrť lyžičky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu nasekajte a pridajte pistáciovú pastu.",
+    "Smotanu priveďte do varu, po pár sekundách ju vlejte na čokoládu.",
+    "Po asi 20 sekundách rozmixujte dohladka a osoľte.",
+    "Dajte do cukrárskeho vrecka a nechajte pár hodín tuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "undercakepressure.cz",
+    "url": "https://undercakepressure.cz/pistaciova-ganache/"
+  },
+  "pridane": "2026-12-10"
+}

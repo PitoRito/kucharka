@@ -1,0 +1,51 @@
+{
+  "id": "salko-maslovy-krem",
+  "nazov": "Salko maslový krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 200,
+          "mnozstvoDo": 397,
+          "jednotka": "g",
+          "nazov": "Salko",
+          "poznamka": "asi 300 g, na zdobenie viac"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo šľahajte aspoň 10 minút na vysokých otáčkach do svetlej peny, stierajte steny misy.",
+    "Na stredných otáčkach po lyžiciach pridávajte Salko podľa chuti.",
+    "Pridajte soľ a vanilku a šľahajte 3–5 minút.",
+    "Farbivo alebo príchuť vmiešajte na najnižšom stupni."
+  ],
+  "zdroj": {
+    "nazov": "nejedle-recepty.blogspot.com",
+    "url": "https://nejedle-recepty.blogspot.com/2025/02/salko-maslovy-krem.html"
+  },
+  "pridane": "2026-12-10"
+}

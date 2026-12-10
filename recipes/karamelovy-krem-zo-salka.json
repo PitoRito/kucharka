@@ -1,0 +1,39 @@
+{
+  "id": "karamelovy-krem-zo-salka",
+  "nazov": "Karamelový krém zo Salka",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Obyčajné kondenzované mlieko najprv varte 3 hodiny v zatvorenej konzerve, celú ponorenú vo vode, a nechajte úplne vychladnúť.",
+    "Maslo vyšľahajte dohladka a po lyžiciach doň na nízkych otáčkach pridávajte Salko. Pri rýchlom šľahaní sa môže zraziť.",
+    "Pred plnením dajte na 30 minút do chladu."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/tip/najjednoduchsi-a-najlepsi-karamelovy-krem-pripraveny-za-par-minut-r2807"
+  },
+  "pridane": "2026-12-10"
+}

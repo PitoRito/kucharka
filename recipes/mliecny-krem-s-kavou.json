@@ -1,0 +1,61 @@
+{
+  "id": "mliecny-krem-s-kavou",
+  "nazov": "Mliečny krém s kávou",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mletá pražená káva"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kávu povarte v pohári mlieka 8–10 minút na miernom až strednom ohni.",
+    "Múku zmiešajte s cukrom a žĺtkami, mierne zohrievajte a postupne prilievajte kávu a zvyšné mlieko.",
+    "Pridajte maslo.",
+    "Odstavte a miešajte, kým krém nevychladne."
+  ],
+  "tipy": [
+    "Zdroj nepíše, či sa káva precedí."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "karamelove-a-citronove-tartaletky",
+  "nazov": "Karamelové a citrónové tartaletky",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "karamel",
+    "citrón",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpusy",
+      "polozky": [
+        {
+          "nazov": "hotové tartaletky"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónový krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "citrón"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        }
+      ]
+    },
+    {
+      "skupina": "Tmavá ganache",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Biela ganache",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor s maslom rozpustite vo vodnom kúpeli a pridajte kôru a šťavu z citrónov.",
+    "Za stáleho miešania pomaly vlejte rozšľahané vajcia a varte asi 10 minút.",
+    "Maslo vymiešajte s mascarpone, pridajte Salko a nastriekajte do korpusov.",
+    "Ganache: horúcou (nie vriacou) smotanou zalejte nalámanú čokoládu, po chvíli vymiešajte a polejte tartaletky. Tmavú aj bielu rovnako.",
+    "Ozdobte lyofilizovaným ovocím a čokoládovými hoblinami."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.sk",
+    "url": "https://najrecept.topky.sk/recept/karamelove-aj-citronove-luxusne-tartaletky-zvladne-s-tymto-postupom-kazdy-zaciatocnik-r10392"
+  },
+  "pridane": "2026-12-10"
+}

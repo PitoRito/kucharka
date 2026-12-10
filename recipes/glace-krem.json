@@ -1,0 +1,57 @@
+{
+  "id": "glace-krem",
+  "nazov": "Glace krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "na sirup"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "vanilínový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "koňak alebo dezertné víno"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor s vodou povarte na sirup, kým sa nerozpustí.",
+    "Vajcia vyšľahajte a vmiešajte do nich sirup.",
+    "Pridajte vanilínový cukor, maslo a koňak alebo víno."
+  ],
+  "tipy": [
+    "Podľa chuti možno pridať čokoládu."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

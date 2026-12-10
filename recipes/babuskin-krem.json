@@ -1,0 +1,56 @@
+{
+  "id": "babuskin-krem",
+  "nazov": "Babuškin krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "šálka",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "vanilínový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku zmiešajte s cukrom, vajcami a vanilínovým cukrom.",
+    "Mlieko priveďte do varu a vlejte doň vaječnú zmes.",
+    "Varte 7–10 minút a potom rozmixujte.",
+    "Pridajte maslo a vyšľahajte na hladký krém."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

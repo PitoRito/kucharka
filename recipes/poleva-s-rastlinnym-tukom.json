@@ -1,0 +1,39 @@
+{
+  "id": "poleva-s-rastlinnym-tukom",
+  "nazov": "Čokoládová poleva s rastlinným tukom",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu roztopte vo vodnom kúpeli.",
+    "Za miešania postupne pridajte tuk a nechajte vychladnúť na správnu hustotu."
+  ],
+  "tipy": [
+    "Poleva nemá prekročiť 40 °C. Príliš hustú zriedite tukom alebo smotanou, riedku zahustite čokoládou alebo kakaom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/magazin/jak-na-to-tipy-a-triky-v-kuchyni/cokoladova-poleva-6-receptu-a-podrobny-navod-jak-ji-dokonale-pripravit"
+  },
+  "pridane": "2026-12-10"
+}

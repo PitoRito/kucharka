@@ -1,0 +1,43 @@
+{
+  "id": "malinova-napln-do-makroniek",
+  "nazov": "Malinová náplň z bielej čokolády",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "plnka",
+    "ganache",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "malinové pyré",
+          "poznamka": "nesladené"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do horúceho pyré vmiešajte čokoládu, kým sa neroztopí.",
+    "Rozmixujte dohladka, prikryte fóliou na povrchu a schlaďte.",
+    "Použite na druhý deň."
+  ],
+  "tipy": [
+    "Vystačí asi na 30–40 makróniek, v chladničke vydrží 3–5 dní.",
+    "Rovnako sa dá použiť pyré z lesných plodov."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2015/04/makronky-naplne-z-bile-cokolady/"
+  },
+  "pridane": "2026-12-10"
+}

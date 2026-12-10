@@ -1,0 +1,51 @@
+{
+  "id": "domaca-mliecna-poleva",
+  "nazov": "Domáca mliečna čokoládová poleva",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušené mlieko",
+          "poznamka": "plnotučné"
+        },
+        {
+          "mnozstvo": 280,
+          "mnozstvoDo": 300,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk roztopte vo vodnom kúpeli.",
+    "Postupne vmiešajte ostatné suroviny, kým sa nespoja dohladka."
+  ],
+  "tipy": [
+    "Dá sa naliať do formičiek a nechať stuhnúť.",
+    "Poleva nemá prekročiť 40 °C. Príliš hustú zriedite tukom alebo smotanou, riedku zahustite čokoládou alebo kakaom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/magazin/jak-na-to-tipy-a-triky-v-kuchyni/cokoladova-poleva-6-receptu-a-podrobny-navod-jak-ji-dokonale-pripravit"
+  },
+  "pridane": "2026-12-10"
+}

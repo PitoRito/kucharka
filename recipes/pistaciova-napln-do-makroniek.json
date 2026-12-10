@@ -1,0 +1,47 @@
+{
+  "id": "pistaciova-napln-do-makroniek",
+  "nazov": "Pistáciová náplň z bielej čokolády",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "plnka",
+    "pistácie",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu s pastou zalejte horúcou smotanou a miešajte, kým sa neroztopí.",
+    "Rozmixujte dohladka, prikryte fóliou na povrchu a schlaďte.",
+    "Na druhý deň opatrne vyšľahajte, ľahko sa prešľahá."
+  ],
+  "tipy": [
+    "Vystačí asi na 30–40 makróniek, v chladničke vydrží 3–5 dní."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2015/04/makronky-naplne-z-bile-cokolady/"
+  },
+  "pridane": "2026-12-10"
+}

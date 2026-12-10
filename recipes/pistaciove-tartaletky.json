@@ -1,0 +1,139 @@
+{
+  "id": "pistaciove-tartaletky",
+  "nazov": "Pistáciové tartaletky s malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "holandské kakao"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinový gél",
+      "polozky": [
+        {
+          "mnozstvo": 135,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "NH pektín"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciový krém",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mandľový extrakt"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ozdobu",
+      "polozky": [
+        {
+          "nazov": "maliny"
+        },
+        {
+          "nazov": "pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vymieste cesto a nechajte hodinu v chlade.",
+    "Vyvaľkajte na 3 mm, vykrojte 10 cm kolieska a vyložte nimi 7 cm obruče.",
+    "Popichajte, dajte na 10 minút do mrazničky a pečte pri 170 °C asi 20 minút.",
+    "Gél: maliny roztlačte, pri 40 °C pridajte cukor s pektínom, povarte na 103 °C a nechajte aspoň hodinu v chlade.",
+    "Krém: bielky s cukrom šľahajte nad vodným kúpeľom do zhustnutia, do teplých vmiešajte roztopenú čokoládu a pastu, vychlaďte.",
+    "Vmiešajte vyšľahanú smotanu a mandľový extrakt.",
+    "Korpusy potrite gélom, naplňte krémom a nechajte aspoň 2 hodiny v chlade. Ozdobte malinami a pistáciami."
+  ],
+  "zdroj": {
+    "nazov": "diana-company.cz",
+    "url": "https://www.diana-company.cz/dianavkuchynirecepty/pistaciove-tartaletky-s-malinami-diana-company-utytyny-diana-v-kuchyni/"
+  },
+  "pridane": "2026-12-10"
+}

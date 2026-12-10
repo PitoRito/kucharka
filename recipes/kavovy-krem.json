@@ -1,0 +1,63 @@
+{
+  "id": "kavovy-krem",
+  "nazov": "Kávový krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "silná káva"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "na sirup"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "šálka",
+          "nazov": "smotana 20 %"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor roztopte, s vodou z neho urobte sirup a vmiešajte ho do kávy.",
+    "Žĺtky zmiešajte s múkou, pridajte smotanu a kávu.",
+    "Varte za stáleho miešania.",
+    "Odstavte a miešajte, kým krém nevychladne.",
+    "Vmiešajte maslo."
+  ],
+  "zdroj": {
+    "nazov": "receptyodbabky.sk",
+    "url": "https://receptyodbabky.sk/toto-si-ukladam-na-vsetky-mozne-prilezitosti-15-najchutnejsich-kremov-do-vsetkych-zakuskov/"
+  },
+  "pridane": "2026-12-10"
+}

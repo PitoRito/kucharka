@@ -1,0 +1,57 @@
+{
+  "id": "svajciarsky-cokoladovy-maslovy-krem",
+  "nazov": "Švajčiarsky čokoládový maslový krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené, izbovej teploty"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "aspoň 55 % kakaa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom miešajte nad vodným kúpeľom, kým sa cukor nerozpustí a zmes nemá asi 65 °C.",
+    "Mimo kúpeľa šľahajte do lesklého tuhého snehu a nechajte misu vychladnúť.",
+    "Po kockách zašľahajte maslo. Ak sa zmes zrazí, šľahajte ďalej, kým nebude krémová.",
+    "Vmiešajte roztopenú, trochu vychladnutú čokoládu a vanilku."
+  ],
+  "zdroj": {
+    "nazov": "viralopen.com",
+    "url": "https://viralopen.com/svycarsky-cokoladovy-maslovy-krem-na-napln-a-ozdobu/"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "francuzske-tartaletky",
+  "nazov": "Francúzske tartaletky s krémom a ovocím",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "leto"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 6,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citróna"
+        }
+      ]
+    },
+    {
+      "skupina": "Cukrársky krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt",
+          "poznamka": "alebo 1 struk"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ozdobu",
+      "polozky": [
+        {
+          "nazov": "ovocie"
+        },
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "orechy"
+        },
+        {
+          "nazov": "želatína",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor, múku a kôru zmiešajte a vmrvte studené maslo. Pridajte žĺtok a vodu a vypracujte hladké cesto.",
+    "Nechajte aspoň 15 minút v chlade.",
+    "Vyvaľkajte natenko, vyložte formičky, popichajte a pečte pri 180 °C asi 10 minút.",
+    "Mlieko s vanilkou zohrejte. Žĺtky s cukrom a škrobom rozmiešajte, zlejte s trochou horúceho mlieka, vráťte do hrnca a varte do zhustnutia.",
+    "Korpusy naplňte, ozdobte ovocím a orechmi, prípadne potrite želatínou a vychlaďte."
+  ],
+  "tipy": [
+    "Do horúceho krému môžete rozpustiť kúsok bielej čokolády."
+  ],
+  "zdroj": {
+    "nazov": "ochutnejtesvet.cz",
+    "url": "https://ochutnejtesvet.cz/francouzske-tartaletky/"
+  },
+  "pridane": "2026-12-10"
+}

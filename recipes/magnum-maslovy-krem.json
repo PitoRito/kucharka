@@ -1,0 +1,49 @@
+{
+  "id": "magnum-maslovy-krem",
+  "nazov": "Maslový krém z nanuku Magnum",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené, zmäknuté"
+        },
+        {
+          "mnozstvo": 395,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "nanuk Magnum Double Caramel",
+          "poznamka": "pre výraznejšiu chuť 2–3"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Nanuk zložte z paličky, nakrájajte, roztopte nad parou a nechajte vychladnúť na izbovú teplotu.",
+    "Maslo vyšľahajte do peny.",
+    "Pridajte kondenzované mlieko a miešajte dohladka.",
+    "Vmiešajte roztopený nanuk.",
+    "Ešte asi minútu miešajte, aby zmizli vzduchové bubliny."
+  ],
+  "tipy": [
+    "V chladničke vydrží týždeň, v mrazničke 2 mesiace. Pred použitím nechajte zohriať a prešľahajte."
+  ],
+  "zdroj": {
+    "nazov": "cupcakesavvyskitchen.com",
+    "url": "https://cupcakesavvyskitchen.com/magnum-ice-cream-buttercream/"
+  },
+  "pridane": "2026-12-10"
+}

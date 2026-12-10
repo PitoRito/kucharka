@@ -1,0 +1,56 @@
+{
+  "id": "domaci-pribinacek",
+  "nazov": "Domáci pribináčik",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "cukor alebo med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "Granko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte natuho.",
+    "Krátko vmiešajte cukor alebo med a vanilkový cukor.",
+    "Tvaroh krátko prešľahajte a opatrne vmiešajte do šľahačky.",
+    "Do polovice primiešajte Granko.",
+    "Rozdeľte do pohárov a podávajte vychladené."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/clanky/12831-domaci-pribinacek-z-tvarohu-a-smetany-mate-hotovy-za-par-minut/"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kokosova-ganache",
+  "nazov": "Kokosová ganache z bielej čokolády",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "krém",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "kokosový krém",
+          "poznamka": "nie kokosové mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu nasekajte do vysokej nádoby.",
+    "Smotanu zohrejte takmer do varu, zalejte ňou čokoládu, po minúte rozmixujte dohladka.",
+    "Pridajte kokosový krém a krátko premixujte.",
+    "Prikryte fóliou priamo na povrchu a nechajte v chlade aspoň 2–4 hodiny, najlepšie cez noc.",
+    "Pred použitím vyšľahajte do nadýchana."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://irecept.cz/recept/kremova-kokosova-ganache-z-bile-cokolady-ze-3-surovin/"
+  },
+  "pridane": "2026-12-10"
+}

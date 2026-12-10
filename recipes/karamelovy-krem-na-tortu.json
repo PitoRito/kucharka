@@ -1,0 +1,44 @@
+{
+  "id": "karamelovy-krem-na-tortu",
+  "nazov": "Karamelový krém na tortu",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "karamel",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko",
+          "poznamka": "397 g"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zatvorenú konzervu varte 2 hodiny v mierne vriacej vode, stále ponorenú.",
+    "Nechajte ju vychladnúť vo vode a otvorte až studenú.",
+    "Maslo vyšľahajte do peny a po častiach pridávajte karamelové Salko."
+  ],
+  "tipy": [
+    "Stačí na jeden veľký korpus."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/20567-karamelovy-krem-na-dort/"
+  },
+  "pridane": "2026-12-10"
+}

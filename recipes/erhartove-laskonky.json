@@ -1,0 +1,72 @@
+{
+  "id": "erhartove-laskonky",
+  "nazov": "Erhartove laskonky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "karamel",
+    "kokos"
+  ],
+  "porcie": 12,
+  "casVarenia": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Laskonky",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "kokos"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zatvorenú konzervu Salka varte 3 hodiny vo vode, dobre vychlaďte a vyšľahajte s maslom na [karamelový krém](recept:karamelovy-krem-zo-salka).",
+    "Bielky vyšľahajte s tretinou krupicového cukru.",
+    "Zvyšný cukor povarte s vodou na vlákno a horúci tenkým prúdom zašľahajte do bielkov, šľahajte do vychladnutia.",
+    "Ručne vmiešajte kokos a práškový cukor.",
+    "Na papier striekajte ovály a sušte pri 100 °C asi 2 hodiny.",
+    "Zlepte po dvoch krémom."
+  ],
+  "zdroj": {
+    "nazov": "fresh.iprima.cz",
+    "url": "https://fresh.iprima.cz/erhartovy-vyhlasene-laskonky"
+  },
+  "pridane": "2026-12-10"
+}

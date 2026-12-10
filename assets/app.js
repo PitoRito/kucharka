@@ -74,7 +74,7 @@ function sOdkazmi(text) {
 }
 
 const SYMBOLY = {
-  "Dezerty": "🍨", "Hlavné jedlá": "🍽️", "Koláče a torty": "🍰", "Nápoje": "🍹", "Omáčky a prílohy": "🥣",
+  "Dezerty": "🍨", "Krémy a plnky": "🧁", "Polevy a ganache": "🍫", "Hlavné jedlá": "🍽️", "Koláče a torty": "🍰", "Nápoje": "🍹", "Omáčky a prílohy": "🥣",
   "Pečivo a cestá": "🍞", "Pizza": "🍕", "Polievky": "🍲", "Raňajky a večere": "🥗",
   "Sladké jedlá": "🥞", "Vianočné pečivo": "🎄"
 };

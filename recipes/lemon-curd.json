@@ -1,0 +1,52 @@
+{
+  "id": "lemon-curd",
+  "nazov": "Citrónový krém (lemon curd)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "plnka",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "citrónová kôra alebo olej"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetko okrem masla zahrievajte nad parou a miešajte do zhustnutia ako krupicová kaša (nad 70 °C).",
+    "Odstavte, nechajte trochu vychladnúť a ručne zašľahajte maslo.",
+    "Uložte do zatvoreného pohára v chladničke, vydrží asi týždeň."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2017/10/citronovy-krem-lemon-curd/"
+  },
+  "pridane": "2026-12-10"
+}
