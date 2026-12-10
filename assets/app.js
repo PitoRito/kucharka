@@ -3,6 +3,7 @@
 const obsah = document.getElementById("obsah");
 let recepty = [];
 let zalozky = [];
+let chybajuce = 0; // recepty, ktoré sa nepodarilo stiahnuť
 let verzie = []; // skupiny receptov na to isté jedlo
 const filter = { text: "", stitky: new Set(), zalozka: "", oblubene: false, vyskusane: false };
 let zamokObrazovky = null;
@@ -177,9 +178,10 @@ function zobrazZoznam() {
   function prekresli() {
     const najdene = recepty.filter(vyhovuje);
     vysledky.replaceChildren(...najdene.map(karta));
-    pocet.textContent = najdene.length
+    pocet.textContent = (najdene.length
       ? `Zobrazené recepty: ${najdene.length} z ${recepty.length}`
-      : "Nič sa nenašlo. Skúste zrušiť niektorý filter.";
+      : "Nič sa nenašlo. Skúste zrušiť niektorý filter.") +
+      (chybajuce ? ` (Nenačítané: ${chybajuce}, obnovte stránku.)` : "");
   }
 
   const stitky = vsetkyStitky();
@@ -594,10 +596,33 @@ function smeruj(pozicia) {
   if (pozicia !== true) window.scrollTo(0, 0);
 }
 
+// GitHub Pages občas na chvíľu odmietne požiadavku (503, 429), preto sa skúša znova.
 async function nacitajJson(cesta) {
-  const odpoved = await fetch(cesta, { cache: "no-cache" });
-  if (!odpoved.ok) throw new Error(`${cesta}: ${odpoved.status}`);
-  return odpoved.json();
+  for (let pokus = 1; ; pokus++) {
+    const odpoved = await fetch(cesta, { cache: "no-cache" }).catch(() => null);
+    if (odpoved?.ok) return odpoved.json();
+    const docasne = !odpoved || odpoved.status === 429 || odpoved.status >= 500;
+    if (!docasne || pokus === 4) throw new Error(`${cesta}: ${odpoved?.status ?? "bez spojenia"}`);
+    await new Promise((hotovo) => setTimeout(hotovo, pokus * 700));
+  }
+}
+
+// Recepty sa sťahujú po niekoľkých naraz. Ktorý sa nepodarí, ten sa vynechá a ostatné sa ukážu.
+async function nacitajRecepty(idcka) {
+  const hotove = [];
+  const rad = [...idcka];
+  let chyba = null;
+  await Promise.all(Array.from({ length: 12 }, async () => {
+    while (rad.length) {
+      try {
+        hotove.push(await nacitajJson(`recipes/${rad.shift()}.json`));
+      } catch (e) {
+        chyba = e;
+      }
+    }
+  }));
+  if (!hotove.length && chyba) throw chyba;
+  return hotove;
 }
 
 async function start() {
@@ -605,7 +630,8 @@ async function start() {
     zalozky = await nacitajJson("assets/zalozky.json");
     verzie = await nacitajJson("assets/verzie.json");
     const idcka = await nacitajJson("recipes/index.json");
-    recepty = await Promise.all(idcka.map((id) => nacitajJson(`recipes/${id}.json`)));
+    recepty = await nacitajRecepty(idcka);
+    chybajuce = idcka.length - recepty.length;
     recepty.sort((a, b) => a.nazov.localeCompare(b.nazov, "sk"));
     pouziUpravy();
   } catch (chyba) {
