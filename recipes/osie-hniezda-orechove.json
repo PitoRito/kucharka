@@ -72,5 +72,9 @@
     "nazov": "recepty.vareni.cz",
     "url": "https://recepty.vareni.cz/vanocni-vosi-hnizda/"
   },
-  "pridane": "2026-12-10"
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
 }

@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RECIPES = ROOT / "recipes"
-REQUIRED = ("id", "nazov", "kategoria", "stitky", "porcie", "ingrediencie", "postup")
+REQUIRED = ("id", "nazov", "kategoria", "stitky", "porcie", "ingrediencie", "postup", "zalozky")
 
 
 def check():
@@ -18,6 +18,7 @@ def check():
     if len(index) != len(set(index)):
         errors.append("index.json obsahuje duplicity")
 
+    tabs = json.loads((ROOT / "assets" / "zalozky.json").read_text(encoding="utf-8"))
     for name in sorted(files):
         try:
             r = json.loads((RECIPES / f"{name}.json").read_text(encoding="utf-8"))
@@ -25,6 +26,7 @@ def check():
             errors.append(f"{name}.json: neplatný JSON ({e})")
             continue
         errors += [f"{name}.json: chýba '{k}'" for k in REQUIRED if not r.get(k)]
+        errors += [f"{name}.json: neznáma záložka '{z}'" for z in r.get("zalozky", []) if z not in tabs]
         if r.get("id") != name:
             errors.append(f"{name}.json: 'id' sa nezhoduje s názvom súboru")
         for path in r.get("fotky", []) + ([r["obrazok"]] if r.get("obrazok") else []):

@@ -2,7 +2,8 @@
 
 const obsah = document.getElementById("obsah");
 let recepty = [];
-const filter = { text: "", stitky: new Set(), kategoria: "", oblubene: false };
+let zalozky = [];
+const filter = { text: "", stitky: new Set(), zalozka: "", oblubene: false };
 let zamokObrazovky = null;
 let rezimVarenia = false;
 const odskrtnute = {}; // odškrtnuté riadky receptov, kým je stránka otvorená
@@ -102,7 +103,7 @@ function galeria(r) {
 /* ---------- zoznam receptov ---------- */
 
 function vyhovuje(r) {
-  if (filter.kategoria && r.kategoria !== filter.kategoria) return false;
+  if (filter.zalozka && !r.zalozky.includes(filter.zalozka)) return false;
   if (filter.oblubene && !mojeUdaje(r.id).oblubene) return false;
   if (![...filter.stitky].every((s) => r.stitky.includes(s))) return false;
   const kde = bezDiakritiky(
@@ -137,23 +138,27 @@ function zobrazZoznam() {
       : "Nič sa nenašlo. Skúste zrušiť niektorý filter.";
   }
 
-  const kategorie = [...new Set(recepty.map((r) => r.kategoria))].sort((a, b) => a.localeCompare(b, "sk"));
   const stitky = [...new Set(recepty.flatMap((r) => r.stitky))].sort((a, b) => a.localeCompare(b, "sk"));
 
+  const lista = el("div", { className: "zalozky", role: "group", "aria-label": "Záložky" },
+    ["", ...zalozky].map((z) => el("button", {
+      "aria-pressed": String(filter.zalozka === z),
+      onclick: (e) => {
+        filter.zalozka = z;
+        lista.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.target)));
+        prekresli();
+      }
+    }, z || "Všetko"))
+  );
+
   obsah.replaceChildren(
+    lista,
     el("input", {
       type: "search", value: filter.text, placeholder: "Hľadať názov, ingredienciu alebo štítok…",
       "aria-label": "Hľadať recept",
       oninput: (e) => { filter.text = e.target.value; prekresli(); }
     }),
     el("div", { className: "filtre" },
-      el("select", {
-        "aria-label": "Kategória",
-        onchange: (e) => { filter.kategoria = e.target.value; prekresli(); }
-      },
-        el("option", { value: "" }, "Všetky kategórie"),
-        kategorie.map((k) => el("option", { value: k, selected: k === filter.kategoria }, k))
-      ),
       el("button", {
         "aria-pressed": String(filter.oblubene),
         onclick: (e) => {
@@ -480,6 +485,7 @@ async function nacitajJson(cesta) {
 
 async function start() {
   try {
+    zalozky = await nacitajJson("assets/zalozky.json");
     const idcka = await nacitajJson("recipes/index.json");
     recepty = await Promise.all(idcka.map((id) => nacitajJson(`recipes/${id}.json`)));
     recepty.sort((a, b) => a.nazov.localeCompare(b.nazov, "sk"));

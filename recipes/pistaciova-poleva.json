@@ -1,0 +1,56 @@
+{
+  "id": "pistaciova-poleva",
+  "nazov": "Pistáciová poleva",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "poleva",
+    "pistácie",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta",
+          "poznamka": "100 %"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "nesolené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu s čokoládou zohrejte a miešajte, kým sa čokoláda nerozpustí.",
+    "Vmiešajte pistáciovú pastu a nasekané pistácie.",
+    "Nechajte trochu vychladnúť, aby veľmi netiekla, a rozotrite."
+  ],
+  "tipy": [
+    "Recept som vybral ja za vyhľadávanie z vášho zoznamu. Množstvá sú z výsledku vyhľadávania, samotná stránka sa nedala otvoriť."
+  ],
+  "zdroj": {
+    "nazov": "forbes.cz",
+    "url": "https://forbes.cz/kral-mezi-cheesecaky-pistaciovy-s-bilou-cokoladou-podle-nepokazitelneho-receptu/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Poleva"
+  ]
+}
