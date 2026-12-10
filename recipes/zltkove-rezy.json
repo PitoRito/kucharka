@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "Vianoce",
-    "orechy"
+    "orechy",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -76,8 +77,5 @@
     "url": "https://varecha.pravda.sk/recepty/zltkove-rezy/85347-recept.html"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

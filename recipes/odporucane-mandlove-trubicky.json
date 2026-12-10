@@ -6,13 +6,9 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "linecké",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 25,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 10,

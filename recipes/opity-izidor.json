@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "orechy",
-    "alkohol"
+    "alkohol",
+    "plechový koláč"
   ],
   "porcie": 24,
   "jednotkaPorcii": "Porcie:",
@@ -171,7 +172,5 @@
     "url": "https://kuchynalidla.sk/recepty/opity-izidor"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

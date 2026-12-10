@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "káva"
+    "káva",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -93,7 +94,5 @@
     "url": "https://www.nejrecept.cz/recept/sen-vsech-milovniku-kavy-cappuccino-rezy-r8089"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

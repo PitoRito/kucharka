@@ -6,13 +6,10 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "makrónky",
     "ovocie",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné"
-  ],
+  "zalozky": [],
   "porcie": 35,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 15,

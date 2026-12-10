@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "nepečené",
-    "kokos"
+    "kokos",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -66,8 +67,5 @@
     "url": "https://najrecept.topky.sk/recept/nepecene-muslicky-s-jemnym-maslovo-pudingovym-kremom-po-naplneni-vydrzia-az-2-tyzdne-r9667"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "orechy",
-    "alkohol"
+    "alkohol",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -138,8 +139,5 @@
     "url": "https://najrecept.topky.sk/recept/moj-overeny-vianocny-recept-na-vyborne-kosicky-izidor-r8548"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RECIPES = ROOT / "recipes"
-REQUIRED = ("id", "nazov", "kategoria", "stitky", "porcie", "ingrediencie", "postup", "zalozky")
+REQUIRED = ("id", "nazov", "kategoria", "stitky", "porcie", "ingrediencie", "postup")
 
 
 def check():
@@ -26,6 +26,8 @@ def check():
             errors.append(f"{name}.json: neplatný JSON ({e})")
             continue
         errors += [f"{name}.json: chýba '{k}'" for k in REQUIRED if not r.get(k)]
+        if not isinstance(r.get("zalozky"), list):
+            errors.append(f"{name}.json: chýba zoznam 'zalozky' (môže byť prázdny)")
         errors += [f"{name}.json: neznáma záložka '{z}'" for z in r.get("zalozky", []) if z not in tabs]
         if r.get("id") != name:
             errors.append(f"{name}.json: 'id' sa nezhoduje s názvom súboru")

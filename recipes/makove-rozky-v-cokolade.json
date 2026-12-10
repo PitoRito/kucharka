@@ -4,7 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "mak"
+    "mak",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -65,8 +66,5 @@
     "url": "https://www.nejrecept.cz/recept/krehke-makove-rohlicky-v-cokolade-jakmile-je-ochutnate-budete-je-pect-kazde-vanoce-r10389"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

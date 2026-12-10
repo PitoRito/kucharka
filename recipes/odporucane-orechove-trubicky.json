@@ -8,12 +8,9 @@
     "Vianoce",
     "orechy",
     "karamel",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 35,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 15,

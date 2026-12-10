@@ -4,7 +4,7 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "linecké"
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -58,8 +58,5 @@
     "url": "https://www.toprecepty.cz/recept/24336-pudinkove-cukrovi/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

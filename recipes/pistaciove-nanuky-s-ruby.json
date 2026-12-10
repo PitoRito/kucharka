@@ -4,7 +4,8 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "pistácie"
+    "pistácie",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -107,7 +108,5 @@
     "url": "https://www.diana-company.cz/dianavkuchynirecepty/pistaciove-nanuky-s-ruby-cokoladou-diana-company-utytyny-diana-v-kuchyni/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

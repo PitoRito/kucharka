@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "orechy"
+    "orechy",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -127,7 +128,5 @@
     "url": "https://receptar.online/recept/chrumkavy-sex-na-plechu/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

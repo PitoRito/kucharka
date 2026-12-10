@@ -4,7 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "nepečené"
+    "nepečené",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -81,8 +82,5 @@
     "url": "https://najrecept.topky.sk/recept/orechove-nepecene-trubicky-r4776"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

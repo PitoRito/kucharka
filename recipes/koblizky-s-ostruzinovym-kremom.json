@@ -3,7 +3,8 @@
   "nazov": "Koblížky s černicovým mascarpone krémom",
   "kategoria": "Dezerty",
   "stitky": [
-    "dezert"
+    "dezert",
+    "drobné"
   ],
   "porcie": 6,
   "jednotkaPorcii": "Porcie:",
@@ -78,7 +79,5 @@
     "url": "https://www.labuznik.cz/recept/overeny-koblizky-plnene-ostruzinovym-kremem-44257/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

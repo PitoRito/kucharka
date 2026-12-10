@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "nepečené",
-    "ovocie"
+    "ovocie",
+    "drobné"
   ],
   "porcie": 25,
   "jednotkaPorcii": "Počet kusov:",
@@ -83,8 +84,5 @@
     "url": "https://www.lzickacukru.cz/malinove-vceli-ulky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

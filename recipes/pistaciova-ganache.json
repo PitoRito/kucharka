@@ -5,7 +5,9 @@
   "stitky": [
     "ganache",
     "pistácie",
-    "čokoláda"
+    "čokoláda",
+    "krém",
+    "poleva"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -46,8 +48,5 @@
     "url": "https://undercakepressure.cz/pistaciova-ganache/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Krém",
-    "Poleva"
-  ]
+  "zalozky": []
 }

@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "mak"
+    "mak",
+    "plechový koláč"
   ],
   "porcie": 20,
   "jednotkaPorcii": "Porcie:",
@@ -91,7 +92,5 @@
     "url": "https://www.vikendovacukrarka.sk/kolace/vyborny-makovy-kolac-s-drobenkou/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

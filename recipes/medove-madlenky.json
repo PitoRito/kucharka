@@ -4,7 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "med"
+    "med",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -75,8 +76,5 @@
     "url": "https://www.diana-company.cz/dianavkuchynirecepty/medove-madlenky-s-gold-cokoladou-diana-company-marzicake-diana-v-kuchyni/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

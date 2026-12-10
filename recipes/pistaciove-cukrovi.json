@@ -4,7 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "pistácie"
+    "pistácie",
+    "drobné"
   ],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
@@ -100,8 +101,5 @@
     "url": "https://www.vikendovepeceni.cz/2021/11/pistaciove-cukrovi/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

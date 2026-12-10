@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "nepečené",
-    "veľká noc"
+    "veľká noc",
+    "drobné"
   ],
   "porcie": 20,
   "jednotkaPorcii": "Počet kusov:",
@@ -65,7 +66,5 @@
     "url": "https://prodejny.kaufland.cz/recepty/vyhledat-recept/recept.velikonocni-dortova-vajicka.r_id=Recipe_10610995.html?cid=CZ%3Asocial%3Afacebook_1690976722522"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

@@ -295,7 +295,7 @@ async function zobrazUpravu(id) {
       for (const k of ["popis", "jednotkaPorcii", "casPripravy", "casVarenia"]) if (!novy[k]) delete novy[k];
       if (!novy.tipy.length) delete novy.tipy;
       const chyba = !novy.nazov ? "Chýba názov." : !(novy.porcie > 0) ? "Počet porcií musí byť aspoň 1."
-        : !novy.stitky.length ? "Zadajte aspoň jeden štítok." : !novy.zalozky.length ? "Vyberte aspoň jednu záložku."
+        : !novy.stitky.length ? "Zadajte aspoň jeden štítok."
         : !novy.ingrediencie.length ? "Chýbajú ingrediencie." : !novy.postup.length ? "Chýba postup." : "";
       if (chyba) throw new Error(chyba);
     } catch (chyba) {

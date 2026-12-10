@@ -6,7 +6,8 @@
     "ganache",
     "krém",
     "kokos",
-    "čokoláda"
+    "čokoláda",
+    "poleva"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -45,8 +46,5 @@
     "url": "https://irecept.cz/recept/kremova-kokosova-ganache-z-bile-cokolady-ze-3-surovin/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Krém",
-    "Poleva"
-  ]
+  "zalozky": []
 }

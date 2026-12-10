@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "ovocie",
-    "čokoláda"
+    "čokoláda",
+    "plechový koláč"
   ],
   "porcie": 16,
   "jednotkaPorcii": "Porcie:",
@@ -66,7 +67,5 @@
     "url": "https://www.apetitonline.cz/recept/kolac-na-plech-s-malinami-bilou-cokoladou"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

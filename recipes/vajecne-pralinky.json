@@ -7,7 +7,8 @@
     "nepečené",
     "alkohol",
     "kokos",
-    "rýchle"
+    "rýchle",
+    "drobné"
   ],
   "porcie": 20,
   "jednotkaPorcii": "Počet kusov:",
@@ -62,8 +63,5 @@
     "url": "https://www.irecept.cz/recept/pralinky-z-vajecneho-likeru-hotove-za-pul-hodinky-neuveritelne-jemne-a-rychle/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

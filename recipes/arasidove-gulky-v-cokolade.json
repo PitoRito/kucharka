@@ -6,7 +6,8 @@
     "Vianoce",
     "nepečené",
     "arašidy",
-    "čokoláda"
+    "čokoláda",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -54,8 +55,5 @@
     "url": "https://www.nejrecept.cz/recept/arasidove-kulicky-v-cokolade-hotove-za-10-minut-r3306"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

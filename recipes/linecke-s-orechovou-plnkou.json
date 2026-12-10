@@ -4,8 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "linecké",
-    "orechy"
+    "orechy",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -90,8 +90,5 @@
     "url": "https://najrecept.topky.sk/recept/linecke-kolaciky-obliate-cokoladou-namiesto-dzemu-ich-naplnte-touto-netradicnou-plnko-r9640"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

@@ -4,7 +4,7 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "makrónky"
+    "drobné"
   ],
   "porcie": 20,
   "jednotkaPorcii": "Počet kusov:",
@@ -78,7 +78,5 @@
     "url": "https://lzickacukru.cz/jednoduche-makronky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

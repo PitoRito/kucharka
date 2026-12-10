@@ -5,8 +5,8 @@
   "stitky": [
     "Vianoce",
     "orechy",
-    "linecké",
-    "sneh"
+    "sneh",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -82,8 +82,5 @@
     "url": "https://www.toprecepty.cz/recept/78268-orechovo-linecke-cukrovi/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

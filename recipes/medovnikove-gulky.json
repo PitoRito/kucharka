@@ -4,7 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "med"
+    "med",
+    "drobné"
   ],
   "porcie": 60,
   "jednotkaPorcii": "Počet kusov:",
@@ -75,8 +76,5 @@
     "url": "https://www.toprecepty.cz/tipy-triky/jak-udelat-medovnikove-kulicky-rady-a-tipy/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "nepečené",
-    "rýchle"
+    "rýchle",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -47,8 +48,5 @@
     "url": "https://www.nejrecept.cz/recept/jen-tri-suroviny-piskoty-susenky-a-salko-chuda-vanocni-kolecka-s-bohatou-chuti-r8261"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

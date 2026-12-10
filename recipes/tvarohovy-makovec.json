@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "mak"
+    "mak",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -92,7 +93,5 @@
     "url": "https://najrecept.topky.sk/recept/oblubeny-tvarohovy-makovec-r3847"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

@@ -17,7 +17,8 @@ Rules:
 - `mnozstvo` is a number (`mnozstvoDo` for ranges). Omit both for "to taste".
 - Name the same ingredient the same way everywhere, so the shopping list can add it up.
 - Reuse existing `stitky` and `kategoria` values before creating new ones.
-- Every recipe needs `zalozky` (home page tabs, one or more), taken from `assets/zalozky.json`.
+- The user removed these tags; don't use them again: babičkin recept, citrusy, linecké, makrónky, odpaľované cesto, odporúčané, oslava.
+- `zalozky` (home page tabs, from `assets/zalozky.json`) must be a list and may be empty. Pizza, cesto, plechový koláč, drobné, krém, poleva and Vianoce are `stitky`, not tabs (the user's choice).
 - The user's own photos are sent to Claude. Add each with `python tools/add_photo.py <id> <file>`, which resizes it, removes metadata such as GPS location, and appends it to `fotky`. The first one is the preview on the home page. Look at the photo first: the site is public, so ask before publishing one that shows people or documents.
 - Generated illustrations go in `obrazok` (the page labels them as AI); own photos take precedence.
 - A recipe that uses another recipe (e.g. caramel) keeps its own ingredients, and the step links it as `[karamelom](recept:karamel)`. The link shows as plain text until that recipe exists, so when adding a recipe, check whether others use it and use the id they already point to.

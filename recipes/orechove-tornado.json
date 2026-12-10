@@ -4,7 +4,8 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "orechy"
+    "orechy",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -87,7 +88,5 @@
     "url": "https://najrecept.topky.sk/recept/orechove-tornado-z-kyslej-smotany-r7562"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

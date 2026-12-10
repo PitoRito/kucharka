@@ -7,7 +7,8 @@
     "kysnuté",
     "mak",
     "orechy",
-    "veľká noc"
+    "veľká noc",
+    "plechový koláč"
   ],
   "porcie": 12,
   "jednotkaPorcii": "Porcie:",
@@ -108,7 +109,5 @@
     "url": "https://babickinerady.sk/velkonocny-kolac-s-makom-a-orechmi-tradicna-chut-ktora-nikdy-neomrzi/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

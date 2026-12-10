@@ -7,12 +7,9 @@
   "stitky": [
     "Vianoce",
     "pistácie",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 10,

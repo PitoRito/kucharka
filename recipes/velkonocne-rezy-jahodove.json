@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "veľká noc"
+    "veľká noc",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -135,7 +136,5 @@
     "url": "https://najrecept.topky.sk/recept/velkonocne-rezy-podla-originalneho-vitazneho-receptu-pripravila-som-velky-plech-a-do--r8950"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

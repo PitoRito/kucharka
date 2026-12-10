@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "nepečené",
-    "karamel"
+    "karamel",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -47,8 +48,5 @@
     "url": "https://www.toprecepty.cz/recept/62355-nepecene-kulicky-lotusky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

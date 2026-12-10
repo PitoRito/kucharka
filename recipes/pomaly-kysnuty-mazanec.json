@@ -4,7 +4,8 @@
   "kategoria": "Pečivo a cestá",
   "stitky": [
     "kysnuté",
-    "veľká noc"
+    "veľká noc",
+    "cesto"
   ],
   "porcie": 2,
   "jednotkaPorcii": "Počet kusov:",
@@ -133,7 +134,5 @@
     "url": "https://www.marsalkovo.cz/recepty/marsalkovo-pomalu-kynuty-mazanec-aromaticky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Cesto"
-  ]
+  "zalozky": []
 }

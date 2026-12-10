@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "med"
+    "med",
+    "plechový koláč"
   ],
   "porcie": 12,
   "jednotkaPorcii": "Porcie:",
@@ -120,7 +121,5 @@
     "url": "https://irecept.cz/recept/nejjednodussi-medove-rezy-podle-starodavneho-receptu-vzdy-se-povedou/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

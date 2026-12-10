@@ -4,7 +4,8 @@
   "kategoria": "Krémy a plnky",
   "stitky": [
     "Vianoce",
-    "karamel"
+    "karamel",
+    "krém"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -99,8 +100,5 @@
     "url": "https://www.vikendovepeceni.cz/2022/12/cukrovi-s-extra-slanym-karamelem/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Krém",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

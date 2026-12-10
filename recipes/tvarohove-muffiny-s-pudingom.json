@@ -4,7 +4,8 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "tvaroh"
+    "tvaroh",
+    "drobné"
   ],
   "porcie": 12,
   "jednotkaPorcii": "Počet kusov:",
@@ -69,7 +70,5 @@
     "url": "https://irecept.cz/recept/babicciny-tvarohove-muffiny-s-vanilkovym-pudinkem-nadychane-a-neodolatelne/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

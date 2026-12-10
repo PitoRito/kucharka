@@ -7,12 +7,9 @@
   "stitky": [
     "Vianoce",
     "nepečené",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 30,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 60,

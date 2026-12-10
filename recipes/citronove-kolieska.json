@@ -4,7 +4,7 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "linecké"
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -59,8 +59,5 @@
     "url": "https://najrecept.topky.sk/recept/vianocne-citronove-kolieska-zo-starej-kucharky-z-roku-1983-r9600"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

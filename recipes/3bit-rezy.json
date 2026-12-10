@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "nepečené",
-    "karamel"
+    "karamel",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -82,7 +83,5 @@
     "url": "https://varimedobroty.cz/recept/nepecene-3bit-rezy-s-karamelovym-salkem/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

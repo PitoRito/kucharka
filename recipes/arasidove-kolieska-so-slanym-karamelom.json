@@ -6,7 +6,8 @@
     "Vianoce",
     "arašidy",
     "karamel",
-    "čokoláda"
+    "čokoláda",
+    "drobné"
   ],
   "porcie": 80,
   "jednotkaPorcii": "Počet kusov:",
@@ -89,8 +90,5 @@
     "url": "https://www.vikendovepeceni.cz/2015/12/arasidova-kolecka-se-slanym-karamelem/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

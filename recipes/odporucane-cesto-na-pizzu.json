@@ -7,12 +7,9 @@
   "stitky": [
     "pizza",
     "večera",
-    "odporúčané"
+    "cesto"
   ],
-  "zalozky": [
-    "Pizza",
-    "Cesto"
-  ],
+  "zalozky": [],
   "porcie": 4,
   "jednotkaPorcii": "Počet pizz:",
   "casPripravy": 20,

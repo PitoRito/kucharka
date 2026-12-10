@@ -4,8 +4,8 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "odpaľované cesto",
-    "ovocie"
+    "ovocie",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -119,7 +119,5 @@
     "url": "https://www.mlekarna-kunin.cz/recept/nadychane-jahodove-eclairs/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

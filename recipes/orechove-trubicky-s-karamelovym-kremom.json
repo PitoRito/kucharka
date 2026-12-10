@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "orechy",
-    "karamel"
+    "karamel",
+    "drobné"
   ],
   "porcie": 35,
   "jednotkaPorcii": "Počet kusov:",
@@ -94,8 +95,5 @@
     "url": "https://www.irecept.cz/recept/orechove-trubicky-s-karamelovym-kremem-krehka-vanocni-klasika-ktera-se-rozplyva-na-jazyku/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

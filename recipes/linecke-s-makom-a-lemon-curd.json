@@ -4,8 +4,8 @@
   "kategoria": "Vianočné pečivo",
   "stitky": [
     "Vianoce",
-    "linecké",
-    "mak"
+    "mak",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -69,8 +69,5 @@
     "url": "https://www.kitchenette.cz/clanek/linecke-cukrovi-s-makem"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

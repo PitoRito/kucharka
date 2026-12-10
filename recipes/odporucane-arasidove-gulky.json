@@ -9,12 +9,9 @@
     "nepečené",
     "arašidy",
     "čokoláda",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 20,
   "jednotkaPorcii": "Počet kusov:",
   "ingrediencie": [

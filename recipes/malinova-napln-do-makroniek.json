@@ -5,7 +5,8 @@
   "stitky": [
     "plnka",
     "ganache",
-    "čokoláda"
+    "čokoláda",
+    "krém"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -40,7 +41,5 @@
     "url": "https://vikendovepeceni.cz/2015/04/makronky-naplne-z-bile-cokolady/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Krém"
-  ]
+  "zalozky": []
 }

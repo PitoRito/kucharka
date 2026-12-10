@@ -3,7 +3,8 @@
   "nazov": "Medovníky od Larisky",
   "kategoria": "Vianočné pečivo",
   "stitky": [
-    "Vianoce"
+    "Vianoce",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -71,8 +72,5 @@
     "url": "https://www.povarenok.ru/recipes/show/49207/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

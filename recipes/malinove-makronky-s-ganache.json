@@ -4,8 +4,8 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "makrónky",
-    "ovocie"
+    "ovocie",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -83,7 +83,5 @@
     "url": "https://www.svetplodu.cz/clanek/98/recepty-malinove-makronky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

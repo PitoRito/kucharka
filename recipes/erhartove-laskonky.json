@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "karamel",
-    "kokos"
+    "kokos",
+    "drobné"
   ],
   "porcie": 12,
   "casVarenia": 120,
@@ -70,7 +71,6 @@
   },
   "pridane": "2026-12-10",
   "zalozky": [
-    "Drobné",
     "Dezerty"
   ]
 }

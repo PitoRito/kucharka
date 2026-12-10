@@ -4,7 +4,7 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "citrusy"
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -120,7 +120,5 @@
     "url": "https://dobruchut.aktuality.sk/recept/81396/sunquickove-rezy-fantasticky-stavnaty-zakusok-na-velku-noc-fotorecept/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

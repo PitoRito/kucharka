@@ -6,7 +6,8 @@
     "dezert",
     "karamel",
     "citrón",
-    "rýchle"
+    "rýchle",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -109,7 +110,6 @@
   },
   "pridane": "2026-12-10",
   "zalozky": [
-    "Torty a koláče",
-    "Drobné"
+    "Torty a koláče"
   ]
 }

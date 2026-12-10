@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "čokoláda"
+    "čokoláda",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -97,7 +98,5 @@
     "url": "https://najrecept.topky.sk/recept/popularna-zamatova-rolada-na-plechu-ktora-prekona-aj-tie-najlepsie-zakusky-r9041"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

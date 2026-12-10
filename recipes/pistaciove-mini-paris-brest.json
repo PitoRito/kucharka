@@ -5,7 +5,7 @@
   "stitky": [
     "dezert",
     "pistácie",
-    "odpaľované cesto"
+    "drobné"
   ],
   "porcie": 26,
   "jednotkaPorcii": "Počet kusov:",
@@ -143,7 +143,5 @@
     "url": "https://www.diana-company.cz/dianavkuchynirecepty/pistaciove-mini-paris-brest-diana-company-mrs-palacinka-diana-v-kuchyni/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

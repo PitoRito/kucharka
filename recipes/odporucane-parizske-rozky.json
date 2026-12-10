@@ -7,12 +7,9 @@
   "stitky": [
     "Vianoce",
     "orechy",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 40,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 60,

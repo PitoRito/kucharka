@@ -5,7 +5,7 @@
   "stitky": [
     "dezert",
     "orechy",
-    "odpaľované cesto"
+    "drobné"
   ],
   "porcie": 8,
   "jednotkaPorcii": "Počet kusov:",
@@ -104,7 +104,5 @@
     "url": "https://vikendovepeceni.cz/2018/03/venecky-s-liskooriskovym-kremem-paris/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

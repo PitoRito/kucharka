@@ -4,7 +4,7 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "makrónky"
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -104,7 +104,5 @@
     "url": "https://mattadlard.com/recipes/macaron-101/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

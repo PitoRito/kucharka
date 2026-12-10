@@ -6,7 +6,8 @@
     "Vianoce",
     "nepečené",
     "orechy",
-    "čokoláda"
+    "čokoláda",
+    "drobné"
   ],
   "porcie": 25,
   "jednotkaPorcii": "Počet kusov:",
@@ -91,8 +92,5 @@
     "url": "https://www.irecept.cz/recept/suhajdy-s-orechovou-naplni-tradicni-nepeceny-dezert-ktery-se-rozplyva-na-jazyku/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

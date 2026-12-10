@@ -5,7 +5,8 @@
   "stitky": [
     "Vianoce",
     "orechy",
-    "alkohol"
+    "alkohol",
+    "drobné"
   ],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
@@ -113,8 +114,5 @@
     "url": "https://najrecept.topky.sk/recept/orechove-kosicky-na-styl-opity-izidor-rychle-chutne-a-ako-stvorene-na-vianoce-r10365"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

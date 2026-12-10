@@ -3,8 +3,8 @@
   "nazov": "Makrónky – riešenie problémov",
   "kategoria": "Dezerty",
   "stitky": [
-    "makrónky",
-    "rady"
+    "rady",
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -42,7 +42,5 @@
     "url": "https://nuselskakuchta.blogspot.com/2014/02/strilime-problemy-s-makronkami-ergo.html?m=1"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

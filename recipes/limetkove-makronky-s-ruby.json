@@ -4,8 +4,7 @@
   "kategoria": "Dezerty",
   "stitky": [
     "dezert",
-    "makrónky",
-    "citrusy"
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -97,7 +96,5 @@
     "url": "https://vikendovepeceni.cz/2022/06/limetkove-makronky-s-ruby-cokoladou/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné"
-  ]
+  "zalozky": []
 }

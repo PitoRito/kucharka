@@ -5,7 +5,7 @@
   "stitky": [
     "dezert",
     "karamel",
-    "odpaľované cesto"
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -114,7 +114,5 @@
     "url": "https://najrecept.topky.sk/recept/karamelovy-veternik-z-plechu-r5231"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "čokoláda",
-    "nepečené"
+    "nepečené",
+    "krém"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -51,7 +52,6 @@
   },
   "pridane": "2026-12-10",
   "zalozky": [
-    "Dezerty",
-    "Krém"
+    "Dezerty"
   ]
 }

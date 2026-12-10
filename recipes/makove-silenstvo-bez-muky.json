@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "mak",
-    "bezlepkové"
+    "bezlepkové",
+    "plechový koláč"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -90,7 +91,5 @@
     "url": "https://najrecept.topky.sk/recept/makove-sialenstvo-bez-muky-s-vanilkovym-kremom-a-dzemom-kto-ochutnal-hned-pytal-moj-r-r9930"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

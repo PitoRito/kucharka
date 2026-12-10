@@ -5,7 +5,7 @@
   "stitky": [
     "Vianoce",
     "pistácie",
-    "linecké"
+    "drobné"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -74,8 +74,5 @@
     "url": "https://varecha.pravda.sk/recepty/pistaciove-linecke-pecivo-/87259-recept.html"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ]
+  "zalozky": []
 }

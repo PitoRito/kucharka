@@ -5,7 +5,8 @@
   "stitky": [
     "dezert",
     "karamel",
-    "odpaľované cesto"
+    "drobné",
+    "cesto"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
@@ -148,8 +149,5 @@
     "url": "https://vikendovepeceni.cz/2026/02/karamelove-vetrniky/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Drobné",
-    "Cesto"
-  ]
+  "zalozky": []
 }

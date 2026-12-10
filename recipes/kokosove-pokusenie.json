@@ -4,7 +4,8 @@
   "kategoria": "Koláče a torty",
   "stitky": [
     "dezert",
-    "kokos"
+    "kokos",
+    "plechový koláč"
   ],
   "porcie": 12,
   "jednotkaPorcii": "Porcie:",
@@ -125,7 +126,5 @@
     "url": "https://irecept.cz/recept/kokosove-pokuseni-s-kremem-vlacny-dezert-ktery-zmizi-do-posledniho-drobku/"
   },
   "pridane": "2026-12-10",
-  "zalozky": [
-    "Plechový koláč"
-  ]
+  "zalozky": []
 }

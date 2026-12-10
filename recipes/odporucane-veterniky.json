@@ -7,13 +7,10 @@
   "stitky": [
     "dezert",
     "karamel",
-    "odpaľované cesto",
-    "odporúčané"
+    "drobné",
+    "cesto"
   ],
-  "zalozky": [
-    "Drobné",
-    "Cesto"
-  ],
+  "zalozky": [],
   "porcie": 12,
   "jednotkaPorcii": "Počet kusov:",
   "casVarenia": 35,

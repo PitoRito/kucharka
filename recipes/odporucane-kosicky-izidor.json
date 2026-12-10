@@ -8,12 +8,9 @@
     "Vianoce",
     "orechy",
     "alkohol",
-    "odporúčané"
+    "drobné"
   ],
-  "zalozky": [
-    "Drobné",
-    "Vianoce"
-  ],
+  "zalozky": [],
   "porcie": 50,
   "jednotkaPorcii": "Počet kusov:",
   "casPripravy": 90,
