@@ -1,0 +1,83 @@
+{
+  "id": "zltkove-rezy",
+  "nazov": "Žĺtkové rezy s orechmi",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "Vianoce",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bielkov so soľou vyšľahajte tuhý sneh.",
+    "Heru vymiešajte s cukrom a striedavo vmiešajte orechy, múku a sneh.",
+    "Vylejte na plech s papierom a pečte pri 180 °C asi 45 minút.",
+    "Žĺtky s cukrom vymiešajte dohladka.",
+    "Polevu rýchlo rozotrite na horúci koláč, nechajte stuhnúť a nakrájajte."
+  ],
+  "tipy": [
+    "Poleva obsahuje surové žĺtky."
+  ],
+  "zdroj": {
+    "nazov": "varecha.pravda.sk",
+    "url": "https://varecha.pravda.sk/recepty/zltkove-rezy/85347-recept.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Plechový koláč",
+    "Vianoce"
+  ]
+}

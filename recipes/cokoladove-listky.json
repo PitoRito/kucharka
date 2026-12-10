@@ -1,0 +1,89 @@
+{
+  "id": "cokoladove-listky",
+  "nazov": "Čokoládové lístky s Nutellou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "čokoláda",
+    "linecké"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "solamyl"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "Nutella"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "stužený tuk",
+          "poznamka": "po 50 g do každej polevy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto a nechajte cez noc odpočinúť.",
+    "Rozvaľkajte, vykrojte lístky a pečte pri 170 °C 6–10 minút.",
+    "Polovicu vychladnutých lístkov namočte do tmavej polevy a polovicu do bielej.",
+    "Po stuhnutí spojte po dvoch Nutellou."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/vianocne-cokoladove-listky-moj-recept-na-vynikajuce-vianocne-pecivo-r8616"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

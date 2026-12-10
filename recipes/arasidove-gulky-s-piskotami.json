@@ -1,0 +1,61 @@
+{
+  "id": "arasidove-gulky-s-piskotami",
+  "nazov": "Arašidové guľky s piškótami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "arašidy",
+    "rýchle"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidové maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "piškóty"
+        },
+        {
+          "nazov": "arašidy",
+          "poznamka": "rozmixované"
+        },
+        {
+          "nazov": "lyofilizované jahody, slaný karamel alebo kakao",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Arašidové maslo rozmiešajte so škoricou a vanilkou.",
+    "Pridajte rozdrvené piškóty a rozmixované arašidy a vypracujte hmotu.",
+    "Po chvíli tvarujte guľky a obaľte ich."
+  ],
+  "zdroj": {
+    "nazov": "svetplodu.cz",
+    "url": "https://www.svetplodu.cz/clanek/273/arasidove-kulicky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

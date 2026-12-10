@@ -1,0 +1,98 @@
+{
+  "id": "suhajdy-s-orechovou-naplnou",
+  "nazov": "Šuhajdy s orechovou náplňou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie",
+          "poznamka": "100 g horkej a 50 g mliečnej"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "holandské kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "silná káva"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "stužený tuk",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 25,
+          "jednotka": "ks",
+          "nazov": "papierové košíčky"
+        },
+        {
+          "nazov": "nasekané orechy alebo lentilky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kávu s cukrom zohrejte do rozpustenia, pridajte orechy a krátko povarte.",
+    "Vmiešajte tuk a rum a nechajte vychladnúť.",
+    "Tuk roztopte, pridajte čokoládu a kakao a miešajte dohladka, nevarte.",
+    "Do košíčkov nalejte trochu čokolády, nakloňte po stenách a nechajte zatuhnúť.",
+    "Vložte náplň, zalejte čokoládou, ozdobte a nechajte stuhnúť."
+  ],
+  "tipy": [
+    "Koľko tuku ide do náplne, zdroj neuvádza zvlášť."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://www.irecept.cz/recept/suhajdy-s-orechovou-naplni-tradicni-nepeceny-dezert-ktery-se-rozplyva-na-jazyku/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

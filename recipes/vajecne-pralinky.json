@@ -1,0 +1,69 @@
+{
+  "id": "vajecne-pralinky",
+  "nazov": "Guľky s vaječným likérom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "alkohol",
+    "kokos",
+    "rýchle"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "mnozstvoDo": 100,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte najemno a zmiešajte s cukrami a kokosom.",
+    "Pridajte zmäknuté maslo a likér a spracujte na tvárnu hmotu.",
+    "Tvarujte guľky, obaľte v kokose a nechajte aspoň 30 minút v chlade."
+  ],
+  "zdroj": {
+    "nazov": "irecept.cz",
+    "url": "https://www.irecept.cz/recept/pralinky-z-vajecneho-likeru-hotove-za-pul-hodinky-neuveritelne-jemne-a-rychle/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

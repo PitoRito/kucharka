@@ -1,0 +1,106 @@
+{
+  "id": "slany-karamel-do-cukrovia",
+  "nazov": "Extra slaný karamel do cukrovia (krém a poleva)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "Vianoce",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Slaný karamel",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Maslový krém so slaným karamelom",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 120,
+          "jednotka": "g",
+          "nazov": "karamelová čokoláda"
+        },
+        {
+          "mnozstvo": 10,
+          "mnozstvoDo": 12,
+          "jednotka": "g",
+          "nazov": "kakaové maslo"
+        },
+        {
+          "nazov": "vločková soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na karamel roztopte cukor, po častiach prilejte horúcu smotanu so soľou, vmiešajte maslo a vychlaďte pod fóliou.",
+    "Na krém urobte rovnako karamel zo smotany a soli a nechajte vychladnúť a mierne zhustnúť.",
+    "Po častiach doň zašľahajte studené maslo, ku koncu na najvyšších otáčkach, do svetlého krému.",
+    "Krém nastriekajte po obvode koliesok, do stredu dajte karamel a priklopte.",
+    "Na polevu rozpustite dve tretiny čokolády s kakaovým maslom a vmiešajte zvyšok.",
+    "Namočte cukroví, posypte soľou a nechajte stuhnúť."
+  ],
+  "tipy": [
+    "Množstvo stačí asi na 80 kusov s priemerom 3,5–4 cm. Hodí sa k [arašidovým kolieskam](recept:arasidove-kolieska-so-slanym-karamelom).",
+    "Plňte pár dní pred sviatkami a skladujte v chlade."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://www.vikendovepeceni.cz/2022/12/cukrovi-s-extra-slanym-karamelem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Krém",
+    "Vianoce"
+  ]
+}

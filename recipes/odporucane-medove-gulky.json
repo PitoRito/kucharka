@@ -1,0 +1,69 @@
+{
+  "id": "odporucane-medove-gulky",
+  "nazov": "Medové guľky – odporúčaný recept",
+  "popis": "Z kúpených medových plátov (bez pečenia), s karamelovým Salkom a trochou rumu.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "rýchle",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "medové pláty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "mleté, na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pláty a orechy rozmixujte.",
+    "Pridajte Salko, zmäknuté maslo, kakao a rum a spracujte.",
+    "Hmotu nechajte aspoň 2 hodiny v chladničke.",
+    "Tvarujte guľky a obaľte v mletých orechoch."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

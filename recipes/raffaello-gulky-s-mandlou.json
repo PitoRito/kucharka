@@ -1,0 +1,64 @@
+{
+  "id": "raffaello-gulky-s-mandlou",
+  "nazov": "Raffaello guľky s mandľou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "mnozstvoDo": 10,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tortové oblátky"
+        },
+        {
+          "nazov": "lúpané mandle"
+        },
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite nad parou, vmiešajte sušené mlieko a cukor podľa chuti a nechajte trochu vychladnúť.",
+    "Primiešajte rozdrvené oblátky.",
+    "Tvarujte guľky s mandľou vnútri a dajte na chvíľu do mrazničky.",
+    "Namočte do rozpustenej bielej čokolády, obaľte v kokose a uložte do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/50993-vymazlene-raffaello/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

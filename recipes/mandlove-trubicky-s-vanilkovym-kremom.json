@@ -1,0 +1,97 @@
+{
+  "id": "mandlove-trubicky-s-vanilkovym-kremom",
+  "nazov": "Mandľové trubičky s vanilkovým krémom a bielou čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "linecké"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s cukrom, smotanou a vajcom vyšľahajte (všetko izbovej teploty), pridajte múku, mandle a vanilku.",
+    "Cesto nechajte aspoň 2 hodiny, najlepšie cez noc, v chladničke.",
+    "Natenko ho vytvarujte okolo trubičiek, okraje formičky nechajte voľné.",
+    "Pečte pri 180 °C asi 10 minút a ešte teplé stiahnite.",
+    "Konce namočte do bielej čokolády s tukom.",
+    "Nevarené Salko vyšľahajte s maslom a vanilkou a trubičky naplňte."
+  ],
+  "zdroj": {
+    "nazov": "jidelniplan.cz",
+    "url": "https://www.jidelniplan.cz/recepty/mandlove-trubicky-s-vanilkovym-kremem-a-bilou-cokoladou"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

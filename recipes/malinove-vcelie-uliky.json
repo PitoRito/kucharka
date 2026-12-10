@@ -1,0 +1,90 @@
+{
+  "id": "malinove-vcelie-uliky",
+  "nazov": "Malinové včelie úliky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "ovocie"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "piškóty"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "malinový džem"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "pomarančová kôra"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty a maliny rozmixujte na prášok (maliny preosejte), pridajte cukor, maslo a mlieko a spracujte.",
+    "Cesto dajte na 10 minút do chladu.",
+    "Maslo vyšľahajte, pridajte prepasírovaný džem, šťavu a kôru a šľahajte 2 minúty.",
+    "Cesto vtláčajte do formičky vysypanej práškovým cukrom a urobte jamku.",
+    "Naplňte, priklopte piškótou, vyklopte a nechajte aspoň deň v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "lzickacukru.cz",
+    "url": "https://www.lzickacukru.cz/malinove-vceli-ulky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

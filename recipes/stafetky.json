@@ -1,0 +1,121 @@
+{
+  "id": "stafetky",
+  "nazov": "Retro štafetky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "káva"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Plát (plech 41 × 33 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 105,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "kvapka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky so soľou vyšľahajte, postupne pridajte cukor a vareškou zapracujte orechy a múku.",
+    "Rozotrite na papier posypaný práškovým cukrom a pečte pri 200 °C 7–8 minút.",
+    "Z 20 g masla a múky urobte svetlú zápražku, zalejte mliekom s kávou a cukrom, uvarte kašu a vychlaďte.",
+    "Zašľahajte do nej maslo a rum.",
+    "Vychladnutý plát rozrežte na 3 pásy, natrite a zviňte po dĺžke.",
+    "Každú rolku nakrájajte na 5 kusov a namočte do polevy."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/nesmrtelne-retro-stafetky-jednoduche-vianocne-pecivo-s-nadychanym-kremom-a-cokoladou-r9576"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

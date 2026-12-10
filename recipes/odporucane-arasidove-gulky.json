@@ -1,0 +1,73 @@
+{
+  "id": "odporucane-arasidove-gulky",
+  "nazov": "Arašidové guľky – odporúčaný recept",
+  "popis": "Arašidové maslo drží hmotu pohromade, opražené arašidy dodajú chrumkavosť.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "arašidy",
+    "čokoláda",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "arašidové maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nesolené, opražené"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Arašidy a sušienky nahrubo rozsekajte.",
+    "Zmiešajte s arašidovým maslom, medom, maslom a soľou.",
+    "Hmotu dajte na 30 minút do chladu a tvarujte guľky.",
+    "Na 10 minút ich dajte do mrazničky.",
+    "Namočte do rozpustenej čokolády a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

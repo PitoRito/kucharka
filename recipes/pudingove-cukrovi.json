@@ -1,0 +1,65 @@
+{
+  "id": "pudingove-cukrovi",
+  "nazov": "Pudingové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "linecké"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 630,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "nazov": "marmeláda"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku s cukrom preosejte, pridajte Heru, žĺtky a pudingy a vypracujte cesto.",
+    "Nechajte v chladničke, najlepšie do druhého dňa.",
+    "Rozvaľkajte na 2 mm a vykrojte tyčinky alebo tvary.",
+    "Pečte pri 160 °C asi 8 minút.",
+    "Zlepte marmeládou a namočte do čokolády."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/24336-pudinkove-cukrovi/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

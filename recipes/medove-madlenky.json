@@ -1,0 +1,82 @@
+{
+  "id": "medove-madlenky",
+  "nazov": "Medové madlenky s čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené a vychladnuté"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "pomaranč",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "karamelová čokoláda",
+          "poznamka": "na dokončenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do masla vmiešajte cukry, med, pomarančovú kôru a šťavu a potom rozšľahané vajcia.",
+    "Zapracujte múku s práškom do pečiva, prikryte fóliou a nechajte aspoň 1,5 hodiny v chladničke.",
+    "Formu na madlenky vymastite a naplňte do troch štvrtín.",
+    "Pečte 5 minút pri 190 °C a ďalších 5 minút pri 150 °C.",
+    "Do umytej formy dajte po lyžičke rozpustenej čokolády, vtlačte madlenky a po 10 minútach v chlade vyklopte."
+  ],
+  "zdroj": {
+    "nazov": "diana-company.cz",
+    "url": "https://www.diana-company.cz/dianavkuchynirecepty/medove-madlenky-s-gold-cokoladou-diana-company-marzicake-diana-v-kuchyni/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

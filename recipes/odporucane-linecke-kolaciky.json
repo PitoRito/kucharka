@@ -1,0 +1,78 @@
+{
+  "id": "odporucane-linecke-kolaciky",
+  "nazov": "Linecké koláčiky – odporúčaný recept",
+  "popis": "Klasický pomer 3 : 2 : 1 (múka, maslo, cukor): krehké cesto, ktoré drží tvar.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "linecké",
+    "orechy",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Studené suroviny rýchlo spracujte na cesto, nehnette dlho.",
+    "Zabaľte a nechajte v chladničke do druhého dňa.",
+    "Vyvaľkajte na 3 mm a vykrojte kolieska, do polovice aj otvor.",
+    "Pečte pri 170 °C 8–10 minút, len do zružovenia okrajov.",
+    "Vrchné kolieska pocukrujte a zlepte džemom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

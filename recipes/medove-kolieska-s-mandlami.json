@@ -1,0 +1,102 @@
+{
+  "id": "medove-kolieska-s-mandlami",
+  "nazov": "Medové kolieska s kašovým krémom a mandľami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "sekané mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk, cukor, med, vajcia a sódu priveďte za miešania do varu a varte asi 5 minút.",
+    "Do vychladnutej zmesi pridajte múku a nechajte cesto 2 hodiny v chlade.",
+    "Rozvaľkajte, vykrojte kolieska a pečte pri 160 °C do zružovenia okrajov.",
+    "Uvarte hustú kašu z mlieka, múky a cukrov, rozpustite v nej maslo, vychlaďte a vyšľahajte.",
+    "Polovicu koliesok namočte do polevy a posypte mandľami.",
+    "Zlepte krémom."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/67579-medova-kolecka-s-kremem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

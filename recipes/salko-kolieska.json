@@ -1,0 +1,54 @@
+{
+  "id": "salko-kolieska",
+  "nazov": "Čokoládové kolieska z piškót, keksov a Salka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "dlhé detské piškóty"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "BeBe sušienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "orechy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty a sušienky rozmixujte na prášok a so Salkom spracujte na hmotu.",
+    "Vytvarujte valec, zabaľte do fólie a nechajte aspoň 2 hodiny v chladničke.",
+    "Nakrájajte na kolieska, namočte do polevy a ozdobte orechom."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/jen-tri-suroviny-piskoty-susenky-a-salko-chuda-vanocni-kolecka-s-bohatou-chuti-r8261"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

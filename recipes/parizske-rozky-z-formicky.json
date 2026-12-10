@@ -1,0 +1,90 @@
+{
+  "id": "parizske-rozky-z-formicky",
+  "nazov": "Parížske rožky z formičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "malé"
+        },
+        {
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "kakao alebo káva"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Spracujte cesto, po kúskoch ho vtláčajte do formičky a hneď vyklepávajte na plech.",
+    "Pomaly upečte pri miernej teplote.",
+    "Vajcia s cukrom šľahajte v pare na hustú penu.",
+    "Zvlášť vyšľahajte maslo a po troškách doň zašľahajte penu, rum a kakao alebo kávu.",
+    "Krém nastriekajte na rožky a polejte polevou."
+  ],
+  "tipy": [
+    "Teplotu a čas pečenia zdroj neuvádza."
+  ],
+  "zdroj": {
+    "nazov": "mamincinyrecepty.cz",
+    "url": "https://www.mamincinyrecepty.cz/cukrovi/parizske-rohlicky"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

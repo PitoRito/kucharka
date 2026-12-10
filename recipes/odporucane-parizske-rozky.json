@@ -1,0 +1,104 @@
+{
+  "id": "odporucane-parizske-rozky",
+  "nazov": "Parížske rožky – odporúčaný recept",
+  "popis": "Orechové cesto bez dlhého šľahania nad parou a poctivý parížsky krém z vajec tepelne upravených v pare.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto vymiešajte a na plech s papierom nastriekajte rožky s rozostupmi.",
+    "Pečte pri 160 °C asi 15 minút a nechajte vychladnúť.",
+    "Vajcia s cukrom a kakaom šľahajte nad parou, kým zmes nezhustne a nemá aspoň 72 °C. Vychlaďte.",
+    "Maslo vyšľahajte do peny a po troškách pridávajte vajcovú zmes, nakoniec rum.",
+    "Krém nastriekajte na rožky a dajte aspoň na hodinu do chladu.",
+    "Namočte do čokolády rozpustenej s tukom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

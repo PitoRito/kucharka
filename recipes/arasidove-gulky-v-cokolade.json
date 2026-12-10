@@ -1,0 +1,61 @@
+{
+  "id": "arasidove-gulky-v-cokolade",
+  "nazov": "Arašidové guľky v čokoláde",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "arašidy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nesolené"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "čajové sušienky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Arašidy opražte nasucho a so sušienkami rozmixujte nahrubo.",
+    "Med s maslom priveďte do varu a hneď vmiešajte do zmesi.",
+    "Mokrými rukami tvarujte guľky a dajte na 3 minúty do mrazničky.",
+    "Obaľte v rozpustenej čokoláde a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/arasidove-kulicky-v-cokolade-hotove-za-10-minut-r3306"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

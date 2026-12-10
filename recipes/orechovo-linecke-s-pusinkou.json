@@ -1,0 +1,89 @@
+{
+  "id": "orechovo-linecke-s-pusinkou",
+  "nazov": "Orechovo-linecké cukroví s pusinkou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "linecké",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké kolieska",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Pusinky a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "malinový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte linecké cesto a nechajte aspoň 2 hodiny v chladničke.",
+    "Bielky s cukrom šľahajte asi 10 minút, vmiešajte orechy a nastriekajte malé pusinky.",
+    "Pečte pri 150 °C 15 minút a pri 100 °C sušte 20 minút.",
+    "Cesto rozvaľkajte na 2–3 mm, vykrojte kolieska a pečte pri 180 °C 7–8 minút.",
+    "Kolieska potrite džemom a prilepte pusinku."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/78268-orechovo-linecke-cukrovi/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

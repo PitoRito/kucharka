@@ -1,0 +1,97 @@
+{
+  "id": "linecke-s-orechovou-plnkou",
+  "nazov": "Linecké koláčiky s orechovou plnkou v čokoláde",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "linecké",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a poleva",
+      "polozky": [
+        {
+          "nazov": "marmeláda"
+        },
+        {
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "stužený tuk"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto a nechajte v chladničke, najlepšie do druhého dňa.",
+    "Rozvaľkajte, vykrojte kolieska a pečte pri 180 °C 10–15 minút.",
+    "Marmeládu zmiešajte s orechmi a rumom a kolieska zlepte.",
+    "Namočte do čokolády rozpustenej s tukom a hneď ozdobte orechom."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/linecke-kolaciky-obliate-cokoladou-namiesto-dzemu-ich-naplnte-touto-netradicnou-plnko-r9640"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

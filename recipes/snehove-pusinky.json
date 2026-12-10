@@ -1,0 +1,76 @@
+{
+  "id": "snehove-pusinky",
+  "nazov": "Snehové pusinky (s krémom na plnenie)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Pusinky",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "nazov": "gélové farbivo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletý mak",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém (voliteľný)",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "hustý vanilkový puding"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom miešajte vo vodnom kúpeli, kým sa cukor nerozpustí.",
+    "Vyšľahajte dotuha, podľa chuti časť zafarbite alebo vmiešajte mak.",
+    "Nastriekajte na plech a sušte pri 100 °C asi 2 hodiny, kým pri ťuknutí necinknú.",
+    "Na krém vyšľahajte maslo s cukrom a vychladnutým pudingom a pusinky zlepte."
+  ],
+  "tipy": [
+    "Nenaplnené vydržia týždne v suchu, naplnené zjedzte čo najskôr."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/najlepsie-snehove-pusinky-ktore-sa-vzdy-podaria-recept-ktory-nikdy-nesklame-r10475"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

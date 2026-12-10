@@ -1,0 +1,82 @@
+{
+  "id": "medovnikove-gulky",
+  "nazov": "Medovníkové guľky s karamelovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "med"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Medový plát",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "lúpané mandle alebo hrozienka v rume"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite, so zvyšnými surovinami vypracujte cesto a rozvaľkajte na plech.",
+    "Pečte pri 180 °C asi 10 minút, vychlaďte a rozmixujte. Časť omrviniek odložte na obaľovanie.",
+    "Maslo utrite so Salkom, primiešajte omrvinky a nechajte 2 hodiny v chlade.",
+    "Tvarujte guľky, vložte do nich mandľu alebo hrozienko a obaľte v omrvinkách."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/tipy-triky/jak-udelat-medovnikove-kulicky-rady-a-tipy/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

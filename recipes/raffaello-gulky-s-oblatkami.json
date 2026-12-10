@@ -1,0 +1,71 @@
+{
+  "id": "raffaello-gulky-s-oblatkami",
+  "nazov": "Raffaello guľky s oblátkami a orieškom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Hera alebo Helia"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "teplá"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tortové oblátky"
+        },
+        {
+          "nazov": "lieskové orechy"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Oblátky postrúhajte, zmiešajte s preosiatym cukrom a sušeným mliekom a pridajte vodu.",
+    "Pridajte zmäknutý tuk a kokos a spracujte.",
+    "Tvarujte guľky veľké ako orech s lieskovcom vnútri.",
+    "Obaľte v kokose a uložte do papierových košíčkov."
+  ],
+  "zdroj": {
+    "nazov": "varecha.pravda.sk",
+    "url": "https://varecha.pravda.sk/recepty/rafaelo-gulky-fotorecept/22959-recept.html"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

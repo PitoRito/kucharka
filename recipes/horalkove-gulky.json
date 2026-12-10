@@ -1,0 +1,70 @@
+{
+  "id": "horalkove-gulky",
+  "nazov": "Horalkové guľky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "orechy",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "Horalky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "mleté orechy",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo izbovej teploty vyšľahajte s cukrom do peny.",
+    "Primiešajte rozdrvené Horalky, kakao, orechy a rum.",
+    "Tvarujte guľky, obaľte v mletých orechoch a nechajte v chladničke stuhnúť."
+  ],
+  "tipy": [
+    "Pre deti použite namiesto rumu rumovú arómu."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/recept-na-nepecene-vanocni-kulicky-s-horalkami-hotove-za-10-minut-r8699"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "odporucane-raffaello-gulky",
+  "nazov": "Raffaello guľky – odporúčaný recept",
+  "popis": "Pevná mliečna hmota s chrumkavými oblátkami a mandľou, bez vody, takže oblátky ostanú chrumkavé.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "kokos",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tortové oblátky"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ks",
+          "nazov": "lúpané mandle"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite nad parou, vmiešajte cukor a sušené mlieko.",
+    "Pridajte kokos, nechajte trochu vychladnúť a vmiešajte rozdrvené oblátky.",
+    "Dajte na 30 minút do chladu.",
+    "Tvarujte guľky s mandľou vnútri a obaľte v kokose.",
+    "Skladujte v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vianocne-hviezdicky-s-orechmi",
+  "nazov": "Vianočné hviezdičky s orechovou nádivkou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "voda",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Nádivka a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto a nechajte 2 hodiny v chlade.",
+    "Rozvaľkajte, vykrojte hviezdičky a uložte na plech s papierom.",
+    "Orechy, cukor a vajce zmiešajte a na každú hviezdičku dajte kôpku.",
+    "Pečte pri 180 °C dozlatista.",
+    "Pocukrujte a pokvapkajte polevou."
+  ],
+  "zdroj": {
+    "nazov": "mamincinyrecepty.cz",
+    "url": "https://www.mamincinyrecepty.cz/cukrovi/vanocni-hvezdicky"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

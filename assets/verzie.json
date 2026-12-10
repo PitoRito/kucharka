@@ -74,7 +74,9 @@
   "verzie": [
    "osie-hniezda-kakaove",
    "osie-hniezda-orechove",
-   "osie-hniezda-so-zltkovym-kremom"
+   "osie-hniezda-so-zltkovym-kremom",
+   "vosie-hniezda-piskotove",
+   "malinove-vcelie-uliky"
   ]
  },
  {
@@ -189,6 +191,103 @@
   "verzie": [
    "lemon-curd",
    "citronovy-krem-s-maslom"
+  ]
+ },
+ {
+  "nazov": "Parížske rožky",
+  "odporucany": "odporucane-parizske-rozky",
+  "verzie": [
+   "parizske-rozky",
+   "parizske-rozky-orechove",
+   "parizske-rozky-s-maslovym-kremom",
+   "parizske-rozky-z-formicky"
+  ]
+ },
+ {
+  "nazov": "Medové trubičky",
+  "odporucany": "odporucane-medove-trubicky",
+  "verzie": [
+   "medove-trubicky",
+   "medove-trubicky-s-pudingovo-karamelovym-kremom"
+  ]
+ },
+ {
+  "nazov": "Orechové trubičky",
+  "odporucany": "odporucane-orechove-trubicky",
+  "verzie": [
+   "orechove-nepecene-trubicky",
+   "nepecene-trubicky-s-karamelovym-salkom",
+   "orechove-trubicky-s-karamelovym-kremom"
+  ]
+ },
+ {
+  "nazov": "Mandľové trubičky",
+  "odporucany": "odporucane-mandlove-trubicky",
+  "verzie": [
+   "mandlove-trubicky",
+   "marcipanove-trubicky",
+   "mandlove-trubicky-s-vanilkovym-kremom"
+  ]
+ },
+ {
+  "nazov": "Košíčky Izidor",
+  "odporucany": "odporucane-kosicky-izidor",
+  "verzie": [
+   "orechove-kosicky-s-kremom",
+   "kosicky-izidor-s-citronom",
+   "kosicky-izidor-kakaove",
+   "orechove-kosicky-v-cokolade"
+  ]
+ },
+ {
+  "nazov": "Raffaello guľky",
+  "odporucany": "odporucane-raffaello-gulky",
+  "verzie": [
+   "raffaello-gulky-s-mandlou",
+   "raffaello-gulky-s-oblatkami"
+  ]
+ },
+ {
+  "nazov": "Linecké koláčiky",
+  "odporucany": "odporucane-linecke-kolaciky",
+  "verzie": [
+   "kavove-linecke",
+   "linecke-s-orechovou-plnkou",
+   "pudingove-cukrovi",
+   "linecke-s-makom-a-lemon-curd",
+   "citronove-kolieska"
+  ]
+ },
+ {
+  "nazov": "Pistáciové cukroví",
+  "odporucany": "odporucane-pistaciove-cukrovi",
+  "verzie": [
+   "pistaciove-linecke",
+   "pistaciove-cukrovi"
+  ]
+ },
+ {
+  "nazov": "Linecké s pusinkou",
+  "odporucany": "odporucane-linecke-s-pusinkou",
+  "verzie": [
+   "lieskovoorieskove-pecivo",
+   "orechovo-linecke-s-pusinkou"
+  ]
+ },
+ {
+  "nazov": "Arašidové guľky",
+  "odporucany": "odporucane-arasidove-gulky",
+  "verzie": [
+   "arasidove-gulky-s-piskotami",
+   "arasidove-gulky-v-cokolade"
+  ]
+ },
+ {
+  "nazov": "Medové guľky",
+  "odporucany": "odporucane-medove-gulky",
+  "verzie": [
+   "medove-gulky",
+   "medovnikove-gulky"
   ]
  }
 ]

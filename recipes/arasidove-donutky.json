@@ -1,0 +1,80 @@
+{
+  "id": "arasidove-donutky",
+  "nazov": "Arašidové „donutky“",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "arašidy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 480,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "arašidové maslo"
+        },
+        {
+          "nazov": "nesolené arašidy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto a nechajte do druhého dňa odpočinúť.",
+    "Rozvaľkajte, vykrojte kolieska s otvorom a pečte pri 180 °C dozlata.",
+    "Zlepte po dvoch arašidovým maslom, navrch ho tiež nastriekajte a pritlačte nasekané arašidy.",
+    "Nechajte stuhnúť v chladničke a namočte do polevy."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/recept-na-vanocni-pecivo-arasidove-donutky-r8627"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

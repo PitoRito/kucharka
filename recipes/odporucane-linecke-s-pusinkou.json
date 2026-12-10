@@ -1,0 +1,100 @@
+{
+  "id": "odporucane-linecke-s-pusinkou",
+  "nazov": "Linecké s pusinkou – odporúčaný recept",
+  "popis": "Opražené lieskové orechy v pusinke a čokoládová ganache, ktorá spojí obe vrstvy.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "linecké",
+    "sneh",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké kolieska",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Pusinky",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy",
+          "poznamka": "opražené"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cesto vypracujte a nechajte hodinu v chlade.",
+    "Bielky s cukrom vyšľahajte do tuha a vmiešajte orechy.",
+    "Nastriekajte 3 cm kôpky a pečte pri 150 °C 15 minút a pri 100 °C ďalších 20 minút.",
+    "Cesto vyvaľkajte na 2–3 mm, vykrojte 3 cm kolieska a pečte pri 180 °C 8 minút.",
+    "Horúcou smotanou zalejte čokoládu, vymiešajte a nechajte zhustnúť.",
+    "Kolieska spojte ganache s pusinkami a nechajte deň odležať."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

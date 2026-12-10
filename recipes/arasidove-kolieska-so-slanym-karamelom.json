@@ -1,0 +1,96 @@
+{
+  "id": "arasidove-kolieska-so-slanym-karamelom",
+  "nazov": "Arašidové kolieska so slaným karamelom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "arašidy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 80,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté arašidy"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "nazov": "sekané arašidy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte cesto a nechajte odležať v chladničke.",
+    "Rozvaľkajte natenko, vykrojte kolieska a pečte pri 175 °C asi 7 minút.",
+    "Cukor skaramelizujte, prilejte teplú smotanu, pridajte soľ a vychlaďte na 45 °C.",
+    "Po kúskoch zašľahajte zmäknuté maslo do svetlého pevného krému.",
+    "Kolieska zlepte, vychlaďte, namočte do temperovanej čokolády a posypte arašidmi.",
+    "Nechajte pár dní rozležať v chlade."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://www.vikendovepeceni.cz/2015/12/arasidova-kolecka-se-slanym-karamelem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

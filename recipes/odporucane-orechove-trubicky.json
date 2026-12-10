@@ -1,0 +1,91 @@
+{
+  "id": "odporucane-orechove-trubicky",
+  "nazov": "Orechové trubičky – odporúčaný recept",
+  "popis": "Pečené orechové cesto (bez surového vajca) a krém len z masla a karamelového Salka.",
+  "odporucanie": true,
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "karamel",
+    "odporúčané"
+  ],
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "karamelové Salko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čokoláda na varenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, cukru, orechov a masla urobte mrvenicu, pridajte rum a vajce a nechajte 2 hodiny v chlade.",
+    "Vyvaľkajte natenko, nakrájajte obdĺžniky a omotajte okolo trubičiek.",
+    "Pečte spojom dole pri 180 °C 10–15 minút a vychladnuté stiahnite.",
+    "Maslo so soľou vyšľahajte a po lyžiciach pridajte Salko.",
+    "Konce namočte do čokolády a naplňte krémom."
+  ],
+  "zdroj": {
+    "nazov": "Claude – zostavené z verzií v tejto kuchárke"
+  },
+  "pridane": "2026-12-10"
+}

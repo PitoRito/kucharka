@@ -1,0 +1,54 @@
+{
+  "id": "lotusove-gulky",
+  "nazov": "Nepečené Lotus guľky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zatvorenú konzervu Salka ponorenú vo vode varte 2–3 hodiny a nechajte úplne vychladnúť.",
+    "Sušienky rozdrvte najemno, preosejte a časť odložte na obalenie.",
+    "Karamelové Salko vyšľahajte s maslom, vmiešajte sušienky a rum.",
+    "Tvarujte guľky, obaľte a uchovávajte v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/recept/62355-nepecene-kulicky-lotusky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}

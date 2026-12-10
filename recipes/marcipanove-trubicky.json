@@ -1,0 +1,68 @@
+{
+  "id": "marcipanove-trubicky",
+  "nazov": "Marcipánové trubičky zo sušeného mlieka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "mandľová aróma",
+          "poznamka": "pár kvapiek"
+        },
+        {
+          "nazov": "krém na plnenie",
+          "poznamka": "maslový, Salkový alebo čokoládový"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na konce"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetko okrem krému a čokolády spracujte na cesto.",
+    "Rozvaľkajte, nakrájajte na štvorce a obtočte okolo trubičiek alebo rukoväte varešky obalenej v práškovom cukre.",
+    "Nechajte do druhého dňa zaschnúť a stiahnite.",
+    "Naplňte obľúbeným krémom a konce namočte do čokolády."
+  ],
+  "zdroj": {
+    "nazov": "mimibazar.cz",
+    "url": "https://www.mimibazar.cz/recept/59173/marcipanove-trubicky"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Drobné",
+    "Vianoce"
+  ]
+}
