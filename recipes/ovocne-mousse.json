@@ -1,0 +1,63 @@
+{
+  "id": "ovocne-mousse",
+  "nazov": "Ovocné mousse",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "ovocie",
+    "do pohára",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "malinové pyré",
+          "poznamka": "z mrazených malín"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "práškovaná želatína"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mrazené maliny povarte a za tepla prepasírujte, pyré nechajte vychladnúť.",
+    "Želatínu nechajte 10 minút napučať vo vode a potom ju rozpustite.",
+    "Smotanu s cukrom vyšľahajte do polotuha, spojte s kyslou smotanou a pyré a pridajte rozpustenú želatínu.",
+    "Rozdeľte do pohárov a nechajte v chladničke stuhnúť."
+  ],
+  "tipy": [
+    "Je to pena z receptu [Malinové mini tortičky](recept:malinove-mini-torticky), tam sa mrazí v silikónovej forme."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2015/11/malinove-mini-dortiky/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -185,11 +185,46 @@ function zobrazZoznam() {
   const stitky = vsetkyStitky();
   filter.stitky.forEach((s) => { if (!stitky.includes(s)) filter.stitky.delete(s); });
 
+  // Štítok patrí do každej skupiny, v ktorej ho má aspoň jeden recept.
+  const tlacidlaStitkov = [];
+  const stitkySkupiny = (patri) => stitky.filter((s) => recepty.some((r) => patri(r) && stitkyReceptu(r).includes(s)));
+  const sladke = stitkySkupiny((r) => r.zalozky.includes("Sladké"));
+  const slane = stitkySkupiny((r) => r.zalozky.includes("Slané"));
+  const ostatne = stitky.filter((s) => !sladke.includes(s) && !slane.includes(s));
+  const skupiny = el("div", {});
+
+  function tlacidloStitku(s) {
+    const tlacidlo = el("button", {
+      "aria-pressed": String(filter.stitky.has(s)),
+      onclick: () => {
+        if (!filter.stitky.delete(s)) filter.stitky.add(s);
+        tlacidlaStitkov.filter(([n]) => n === s)
+          .forEach(([, b]) => b.setAttribute("aria-pressed", String(filter.stitky.has(s))));
+        prekresli();
+      }
+    }, s);
+    tlacidlaStitkov.push([s, tlacidlo]);
+    return tlacidlo;
+  }
+
+  // Pri záložke Sladké alebo Slané sa ukážu len jej štítky.
+  function prekresliStitky() {
+    const vybrana = ["Sladké", "Slané"].includes(filter.zalozka) ? filter.zalozka : "";
+    tlacidlaStitkov.length = 0;
+    skupiny.replaceChildren(...[["Sladké", sladke], ["Slané", slane], ["Ostatné", ostatne]]
+      .filter(([nazov, zoznam]) => zoznam.length && (!vybrana || nazov === vybrana))
+      .map(([nazov, zoznam]) => el("div", { className: "stitky" },
+        el("strong", { className: "skupina-stitkov" }, nazov), zoznam.map(tlacidloStitku))));
+  }
+
   const lista = el("div", { className: "zalozky", role: "group", "aria-label": "Záložky" },
     ["", ...zalozky].map((z) => el("button", {
       "aria-pressed": String(filter.zalozka === z),
       onclick: (e) => {
         filter.zalozka = z;
+        const skryte = z === "Sladké" ? sladke : z === "Slané" ? slane : null;
+        if (skryte) filter.stitky.forEach((s) => { if (!skryte.includes(s)) filter.stitky.delete(s); });
+        prekresliStitky();
         lista.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.target)));
         prekresli();
       }
@@ -221,19 +256,11 @@ function zobrazZoznam() {
         }
       }, "✓ Vyskúšané")
     ),
-    el("div", { className: "stitky" }, stitky.map((s) =>
-      el("button", {
-        "aria-pressed": String(filter.stitky.has(s)),
-        onclick: (e) => {
-          if (!filter.stitky.delete(s)) filter.stitky.add(s);
-          e.target.setAttribute("aria-pressed", String(filter.stitky.has(s)));
-          prekresli();
-        }
-      }, s)
-    )),
+    skupiny,
     pocet,
     vysledky
   );
+  prekresliStitky();
   prekresli();
 }
 

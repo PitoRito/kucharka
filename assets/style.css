@@ -93,6 +93,7 @@ ul.zoznam input:checked + span { text-decoration: line-through; color: var(--tlm
 
 .odporucanie { color: var(--akcent); font-weight: 600; font-size: .9rem; margin: 4px 0; }
 input[type="text"], input[type="password"] { font: inherit; color: inherit; background: var(--karta); border: 1px solid var(--ciara); border-radius: 8px; padding: 8px 12px; }
+.skupina-stitkov { min-width: 5em; align-self: center; }
 .stitky input.novy-stitok { font-size: .85rem; width: 9em; padding: 2px 12px; border-radius: 999px; }
 .stitky button.vlastny { border-color: var(--akcent); }
 .uprava { display: grid; gap: 12px; }

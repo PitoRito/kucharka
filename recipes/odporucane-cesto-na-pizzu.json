@@ -9,7 +9,9 @@
     "večera",
     "cesto"
   ],
-  "zalozky": [],
+  "zalozky": [
+    "Slané"
+  ],
   "porcie": 4,
   "jednotkaPorcii": "Počet pizz:",
   "casPripravy": 20,
