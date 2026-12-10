@@ -174,7 +174,7 @@ function blokSynchronizacie() {
     el("h2", {}, "Synchronizácia"),
     el("p", {}, "Po vložení prístupového kľúča sa obľúbené, vyskúšané, poznámky, vlastné štítky a nákupný zoznam " +
       "ukladajú do súkromného úložiska a uvidíte ich na každom prihlásenom zariadení. " +
-      "Pribudne aj pole pre komentáre a úprava receptov."),
+      "Pribudne aj pole pre komentáre, úprava a pridávanie receptov."),
     el("div", { className: "akcie" }, vstup,
       el("button", {
         className: "hlavne",
@@ -198,7 +198,7 @@ function blokSynchronizacie() {
   return blok;
 }
 
-/* ---------- úprava receptu ---------- */
+/* ---------- úprava a pridanie receptu ---------- */
 
 const cisloDoTextu = (n) => String(n).replace(".", ",");
 
@@ -247,30 +247,72 @@ function textNaIngrediencie(text) {
 
 const riadky = (text) => text.split("\n").map((r) => r.trim()).filter(Boolean);
 
+const idZNazvu = (nazov) => bezDiakritiky(nazov).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+// Zapíše nový recept do zoznamu. Pri súbežnej zmene to skúsi znova.
+async function pridajDoZoznamu(id) {
+  for (let pokus = 0; ; pokus++) {
+    const zoznam = await citajSubor(GH.web, "recipes/index.json");
+    if (!zoznam.data) throw new Error("zoznam receptov sa nenašiel");
+    if (zoznam.data.includes(id)) return;
+    try {
+      await zapisSubor(GH.web, "recipes/index.json", [...zoznam.data, id], zoznam.sha, "Nový recept v zozname: " + id);
+      return;
+    } catch (chyba) {
+      if (chyba.status !== 409 || pokus === 2) throw chyba;
+    }
+  }
+}
+
+// Vytvorí súbor nového receptu a vráti jeho id; obsadené meno dostane číslo.
+async function vytvorRecept(recept) {
+  const zaklad = idZNazvu(recept.nazov);
+  for (let n = 1; n <= 20; n++) {
+    const id = n === 1 ? zaklad : `${zaklad}-${n}`;
+    if (id === "index" || (await citajSubor(GH.web, `recipes/${id}.json`)).data) continue;
+    await zapisSubor(GH.web, `recipes/${id}.json`, { id, ...recept }, undefined, "Nový recept: " + recept.nazov);
+    return id;
+  }
+  throw new Error("receptov s týmto názvom je priveľa, zmeňte názov");
+}
+
+// Bez id sa otvorí prázdny formulár na nový recept.
 async function zobrazUpravu(id) {
-  const spat = el("a", { href: "#/recept/" + id }, "Späť na recept");
+  const adresa = id ? "#/upravit/" + id : "#/novy";
+  const spat = id
+    ? el("a", { href: "#/recept/" + id }, "Späť na recept")
+    : el("a", { href: "#/" }, "Späť na recepty");
   if (!prihlasena()) {
-    obsah.replaceChildren(el("p", {}, "Upravovať sa dá po prihlásení v Nastaveniach. ", spat));
+    obsah.replaceChildren(el("p", {}, "Pridávať a upravovať sa dá po prihlásení v Nastaveniach. ", spat));
     return;
   }
-  obsah.replaceChildren(el("p", {}, "Načítavam…"));
   const cesta = `recipes/${id}.json`;
-  let subor;
-  try {
-    subor = await citajSubor(GH.web, cesta);
-    if (!subor.data) throw new Error("recept sa nenašiel");
-  } catch (chyba) {
-    obsah.replaceChildren(el("p", {}, "Recept sa nepodarilo načítať: " + chyba.message + " ", spat));
-    return;
+  let subor = { data: { porcie: 1, stitky: [], zalozky: [], ingrediencie: [], postup: [] } };
+  if (id) {
+    obsah.replaceChildren(el("p", {}, "Načítavam…"));
+    try {
+      subor = await citajSubor(GH.web, cesta);
+      if (!subor.data) throw new Error("recept sa nenašiel");
+    } catch (chyba) {
+      obsah.replaceChildren(el("p", {}, "Recept sa nepodarilo načítať: " + chyba.message + " ", spat));
+      return;
+    }
   }
-  if (location.hash !== "#/upravit/" + id) return; // medzitým sa otvorila iná stránka
+  if (location.hash !== adresa) return; // medzitým sa otvorila iná stránka
   const r = subor.data;
+  let vytvorene = null; // id už zapísaného nového receptu, ak zlyhal zápis do zoznamu
 
   const text = (value) => el("input", { type: "text", value: value ?? "" });
   const velky = (value, rows) => el("textarea", { rows, value });
   const cele = (value) => el("input", { type: "number", min: 0, step: 1, value: value ?? "" });
   const vstupy = {
-    nazov: text(r.nazov), popis: text(r.popis), porcie: cele(r.porcie), jednotkaPorcii: text(r.jednotkaPorcii),
+    nazov: text(r.nazov), popis: text(r.popis),
+    kategoria: el("select", {},
+      el("option", { value: "" }, "– vyberte –"),
+      [...new Set([...recepty.map((x) => x.kategoria), r.kategoria].filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b, "sk"))
+        .map((k) => el("option", { value: k, selected: k === r.kategoria }, k))),
+    zdrojNazov: text(r.zdroj?.nazov), zdrojUrl: text(r.zdroj?.url), porcie: cele(r.porcie), jednotkaPorcii: text(r.jednotkaPorcii),
     casPripravy: cele(r.casPripravy), casVarenia: cele(r.casVarenia), stitky: text(r.stitky.join(", ")),
     ingrediencie: velky(ingrediencieNaText(r.ingrediencie), 14), postup: velky(r.postup.join("\n"), 12),
     tipy: velky((r.tipy ?? []).join("\n"), 4)
@@ -285,6 +327,12 @@ async function zobrazUpravu(id) {
     try {
       novy.nazov = vstupy.nazov.value.trim();
       novy.porcie = Number(vstupy.porcie.value);
+      novy.kategoria = vstupy.kategoria.value;
+      const url = vstupy.zdrojUrl.value.trim();
+      if (url && !/^https?:\/\/\S+$/.test(url)) throw new Error("Odkaz na zdroj musí začínať http:// alebo https://.");
+      const zdroj = vstupy.zdrojNazov.value.trim() || (url ? new URL(url).hostname.replace(/^www\./, "") : "");
+      if (zdroj) novy.zdroj = url ? { nazov: zdroj, url } : { nazov: zdroj };
+      else delete novy.zdroj;
       novy.stitky = vstupy.stitky.value.split(",").map((s) => s.trim()).filter(Boolean);
       novy.zalozky = zalozkyVstup.map((l) => l.firstChild).filter((i) => i.checked).map((i) => i.value);
       novy.ingrediencie = textNaIngrediencie(vstupy.ingrediencie.value);
@@ -294,7 +342,7 @@ async function zobrazUpravu(id) {
       for (const k of ["casPripravy", "casVarenia"]) novy[k] = Number(vstupy[k].value);
       for (const k of ["popis", "jednotkaPorcii", "casPripravy", "casVarenia"]) if (!novy[k]) delete novy[k];
       if (!novy.tipy.length) delete novy.tipy;
-      const chyba = !novy.nazov ? "Chýba názov." : !(novy.porcie > 0) ? "Počet porcií musí byť aspoň 1."
+      const chyba = !idZNazvu(novy.nazov) ? "Chýba názov." : !novy.kategoria ? "Vyberte kategóriu." : !(novy.porcie > 0) ? "Počet porcií musí byť aspoň 1."
         : !novy.stitky.length ? "Zadajte aspoň jeden štítok."
         : !novy.ingrediencie.length ? "Chýbajú ingrediencie." : !novy.postup.length ? "Chýba postup." : "";
       if (chyba) throw new Error(chyba);
@@ -304,8 +352,16 @@ async function zobrazUpravu(id) {
     }
     ulozit.disabled = true;
     hlaska.textContent = "Ukladám…";
+    let ulozene = novy;
     try {
-      await zapisSubor(GH.web, cesta, novy, subor.sha, "Úprava receptu: " + novy.nazov);
+      if (id) {
+        await zapisSubor(GH.web, cesta, novy, subor.sha, "Úprava receptu: " + novy.nazov);
+      } else {
+        novy.pridane = new Date().toISOString().slice(0, 10);
+        if (!vytvorene) vytvorene = await vytvorRecept(novy);
+        await pridajDoZoznamu(vytvorene);
+        ulozene = { id: vytvorene, ...novy };
+      }
     } catch (chyba) {
       ulozit.disabled = false;
       hlaska.textContent = chyba.status === 409
@@ -315,24 +371,25 @@ async function zobrazUpravu(id) {
     }
     // Zverejnená stránka sa obnoví až o chvíľu, dovtedy sa ukazuje uložená verzia.
     const upravy = nacitaj("upravy", {});
-    upravy[id] = { recept: novy, cas: Date.now() };
+    upravy[ulozene.id] = { recept: ulozene, cas: Date.now(), novy: !id || upravy[ulozene.id]?.novy };
     uloz("upravy", upravy);
-    recepty[recepty.findIndex((x) => x.id === id)] = novy;
-    location.hash = "#/recept/" + id;
+    pouziUpravy();
+    location.hash = "#/recept/" + ulozene.id;
   });
 
   obsah.replaceChildren(
-    el("h1", {}, "Upraviť recept"),
+    el("h1", {}, id ? "Upraviť recept" : "Nový recept"),
     el("p", { className: "tlmeny" }, "Pozor: recepty sú verejné, nepíšte do nich osobné údaje."),
     el("div", { className: "uprava" },
-      pole("Názov", vstupy.nazov), pole("Krátky popis", vstupy.popis),
+      pole("Názov", vstupy.nazov), pole("Krátky popis", vstupy.popis), pole("Kategória", vstupy.kategoria),
       pole("Porcie (počet)", vstupy.porcie), pole("Označenie porcií, napr. „Počet kusov:“", vstupy.jednotkaPorcii),
       pole("Príprava (min)", vstupy.casPripravy), pole("Varenie/pečenie (min)", vstupy.casVarenia),
       pole("Štítky (oddelené čiarkou)", vstupy.stitky),
-      el("fieldset", {}, el("legend", {}, "Záložky"), zalozkyVstup),
+      el("fieldset", {}, el("legend", {}, "Záložky (označte Sladké alebo Slané)"), zalozkyVstup),
       pole("Ingrediencie – riadok: množstvo | jednotka | názov | poznámka; skupina: ## Názov", vstupy.ingrediencie),
       pole("Postup – jeden krok na riadok", vstupy.postup),
-      pole("Tipy – jeden na riadok", vstupy.tipy)
+      pole("Tipy – jeden na riadok", vstupy.tipy),
+      pole("Zdroj (stránka, kniha, od koho)", vstupy.zdrojNazov), pole("Odkaz na zdroj", vstupy.zdrojUrl)
     ),
     el("div", { className: "akcie" }, ulozit, spat),
     hlaska
@@ -344,8 +401,10 @@ function pouziUpravy() {
   const upravy = nacitaj("upravy", {});
   for (const [id, uprava] of Object.entries(upravy)) {
     const i = recepty.findIndex((r) => r.id === id);
-    if (i < 0 || Date.now() - uprava.cas > 15 * 60 * 1000) delete upravy[id];
+    if (Date.now() - uprava.cas > 15 * 60 * 1000 || (i < 0 && !uprava.novy)) delete upravy[id];
+    else if (i < 0) recepty.push(uprava.recept);
     else recepty[i] = uprava.recept;
   }
+  recepty.sort((a, b) => a.nazov.localeCompare(b.nazov, "sk"));
   uloz("upravy", upravy);
 }

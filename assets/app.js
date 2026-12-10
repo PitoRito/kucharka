@@ -254,7 +254,8 @@ function zobrazZoznam() {
           e.target.setAttribute("aria-pressed", String(filter.vyskusane));
           prekresli();
         }
-      }, "✓ Vyskúšané")
+      }, "✓ Vyskúšané"),
+      prihlasena() ? el("button", { onclick: () => { location.hash = "#/novy"; } }, "+ Nový recept") : null
     ),
     skupiny,
     pocet,
@@ -577,7 +578,7 @@ function zobrazZalohu() {
 
 // pozicia = true: len prekresliť po synchronizácii, bez posunu na začiatok.
 function smeruj(pozicia) {
-  if (pozicia === true && location.hash.startsWith("#/upravit/")) return;
+  if (pozicia === true && /^#\/(upravit|novy)/.test(location.hash)) return;
   rezimVarenia = false;
   uvolniObrazovku();
   obsah.classList.remove("varenie");
@@ -588,6 +589,7 @@ function smeruj(pozicia) {
   else if (stranka === "nakup") zobrazNakup();
   else if (stranka === "zaloha") zobrazZalohu();
   else if (stranka === "upravit") zobrazUpravu(id);
+  else if (stranka === "novy") zobrazUpravu();
   else zobrazZoznam();
   if (pozicia !== true) window.scrollTo(0, 0);
 }
