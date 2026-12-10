@@ -1,0 +1,51 @@
+{
+  "id": "jahodove-nanuky",
+  "nazov": "Jahodové nanuky s čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pochúťková smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh vymiešajte s cukrom a smotanou.",
+    "Jahody rozmixujte, pridajte tvarohovú zmes a premixujte.",
+    "Nalejte do foriem na nanuky, vložte paličky a zamrazte.",
+    "Hotové nanuky namočte do rozpustenej čokolády."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

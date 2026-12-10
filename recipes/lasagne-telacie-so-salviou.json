@@ -1,0 +1,112 @@
+{
+  "id": "lasagne-telacie-so-salviou",
+  "nazov": "Lasagne s teľacím mäsom a šalviou",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "cestoviny",
+    "mleté mäso",
+    "huby"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 24,
+          "jednotka": "ks",
+          "nazov": "lasagne pláty"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mleté teľacie mäso"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "lístok",
+          "nazov": "čerstvá šalvia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "sekané paradajky"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "paradajkové pyré"
+        },
+        {
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "cherry paradajky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tvrdý syr"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "šampiňóny"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Bešamel",
+      "polozky": [
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "mlieko"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cibuľu a cesnak nakrájajte nadrobno, opražte na oleji a orestujte s nimi mäso.",
+    "Pridajte paradajky a pyré, dochuťte korením, soľou a nakrájanou šalviou.",
+    "Z masla, múky a mlieka urobte bešamel, dochuťte muškátovým orieškom, soľou a korením.",
+    "Dno plechu potrite olejom a bešamelom a vrstvite pláty, mäsovú omáčku, šampiňóny, paradajky, bešamel a syr. Najviac štyri vrstvy cestovín.",
+    "Navrch dajte bešamel, syr a šampiňóny a pečte pri 180 °C asi hodinu.",
+    "Podávajte s čerstvými cherry paradajkami."
+  ],
+  "tipy": [
+    "Pláty netreba predvárať, zmäknú v omáčke.",
+    "Hodí sa k nim biele suché víno."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

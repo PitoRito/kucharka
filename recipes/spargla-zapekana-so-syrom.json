@@ -1,0 +1,77 @@
+{
+  "id": "spargla-zapekana-so-syrom",
+  "nazov": "Špargľa zapekaná so syrom",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "večera",
+    "špargľa"
+  ],
+  "porcie": 5,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "špargľa"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicová múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "plátkový syr"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "šunka"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "na plech"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Očistenú špargľu uvarte v osolenej vode a nechajte odkvapkať.",
+    "Z masla a múky urobte bledú zápražku, zalejte mliekom a varte na hustú kašu.",
+    "Do vychladnutej zmesi vmiešajte žĺtok, sneh z bielka a citrónovú šťavu.",
+    "Špargľu uložte do maslom vymastenej misy, zalejte zmesou, navrch dajte šunku a syr a zapečte v rúre."
+  ],
+  "tipy": [
+    "Bielu špargľu šúpte od 2 cm pod hlavičkou, zelenú len v spodnej tretine. Drevnaté konce odrežte. Biela sa varí asi 12–14 minút, zelená 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

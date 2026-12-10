@@ -1,0 +1,111 @@
+{
+  "id": "lasagne-bravcove-s-hribmi",
+  "nazov": "Lasagne s bravčovým mäsom a hríbmi",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "cestoviny",
+    "mleté mäso"
+  ],
+  "porcie": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Mäsová zmes",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "g",
+          "nazov": "bravčové stehno"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "väčšie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "paradajková pasta"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "konzerva",
+          "nazov": "sekané paradajky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "sušené hríby"
+        },
+        {
+          "nazov": "mletá sladká paprika"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "oregano"
+        },
+        {
+          "nazov": "chilli"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Bešamel a vrstvenie",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "hladká múka",
+          "poznamka": "vrchovaté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "eidam"
+        },
+        {
+          "nazov": "lasagne pláty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mäso očistite a pomeľte. Hríby zatiaľ sparte v troche vody.",
+    "Cibuľu nadrobno nakrájajte a na väčšom množstve oleja nechajte skaramelizovať.",
+    "Pridajte mäso, orestujte a keď sa zatiahne, okoreňte a osoľte.",
+    "Pridajte paradajkovú pastu a sekané paradajky, podlejte vodou, aby bolo mäso ponorené, pridajte nakrájané hríby a duste bez pokrievky, kým sa väčšina tekutiny nevyparí.",
+    "Na bešamel opražte múku na oleji tak, aby nezhnedla, zalejte studeným mliekom, osoľte a za stáleho miešania varte do zhustnutia. Dochuťte muškátovým orieškom.",
+    "Do vymasteného pekáča vrstvite: trochu mäsa, pláty, mäso, syr, bešamel a znova od plátov. Navrch dajte pláty, bešamel a syr.",
+    "Pečte zakryté asi hodinu (teplovzdušná rúra 180 °C, klasická 200 °C), posledných 10 minút odkryté."
+  ],
+  "tipy": [
+    "Vyjde na 10–12 porcií.",
+    "Pláty, ktoré treba predvariť, uvarte vopred v osolenej vode."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

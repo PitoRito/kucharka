@@ -1,0 +1,86 @@
+{
+  "id": "kura-so-sampinonmi",
+  "nazov": "Kura so šampiňónmi na smotane",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "kuracie",
+    "huby"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "kuracie prsia"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "šampiňóny"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "šunka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "čerstvo mleté"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "solčanka",
+          "poznamka": "polovica do marinády, polovica do omáčky"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá sladká paprika"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z oleja, korenia, papriky, soli a polovice solčanky urobte marinádu, obaľte v nej mäso a nechajte aspoň hodinu v chladničke.",
+    "Šampiňóny a šunku nakrájajte nadrobno.",
+    "Šampiňóny duste na kúsku masla 5–7 minút, pridajte zvyšok solčanky a trochu korenia, podľa chuti dosoľte.",
+    "Pridajte šunku a duste ďalších 5 minút.",
+    "Zalejte smotanou a nechajte omáčku zredukovať.",
+    "Kuracie prsia opečte na rozpálenej panvici asi 3 minúty z každej strany, bez ďalšieho oleja."
+  ],
+  "tipy": [
+    "Ak treba viac omáčky alebo nie je čas ju redukovať, rozmiešajte pol lyžice polohrubej múky v 100 ml mlieka a zahustite ňou.",
+    "Výborné s chrumkavými opekanými zemiakmi."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "pizza-cesto-den-vopred",
+  "nazov": "Pizza z cesta pripraveného deň vopred",
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "večera"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet pizz:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 42,
+          "jednotka": "g",
+          "nazov": "droždie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obloženie",
+      "polozky": [
+        {
+          "nazov": "kečup"
+        },
+        {
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "bazalka"
+        },
+        {
+          "nazov": "oregano"
+        },
+        {
+          "nazov": "tymian"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "eidam"
+        },
+        {
+          "nazov": "kukurica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "paprika"
+        },
+        {
+          "nazov": "šunka"
+        },
+        {
+          "nazov": "chilli papričky"
+        },
+        {
+          "nazov": "niva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "klobása"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vymieste cesto ručne alebo v domácej pekárni.",
+    "Nechajte ho do druhého dňa v chladničke.",
+    "Z cesta ručne vytvarujte 4 veľké pizze.",
+    "Do kečupu vmiešajte roztlačený cesnak, bazalku, oregano a tymian a potrite pizze.",
+    "Obložte, napríklad kukuricou, paprikou, šunkou, chilli a nivou, navrch dajte eidam.",
+    "Rúru dôkladne vyhrejte (asi 230 °C, spodný teplovzdušný ohrev), pizzu dajte čo najnižšie a pečte asi 10 minút."
+  ],
+  "tipy": [
+    "Cesto sa dá použiť aj v ten istý deň, odležané je však lepšie.",
+    "„Bratislavská“ verzia: paradajkový základ, cibuľa, klobása a slanina."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

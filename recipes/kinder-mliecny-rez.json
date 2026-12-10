@@ -1,0 +1,84 @@
+{
+  "id": "kinder-mliecny-rez",
+  "nazov": "Kinder mliečny rez",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 0.33,
+          "jednotka": "balíček",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "maslo a múka na plechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "smotana alebo biely jogurt"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte do peny, pridajte cukor a olej.",
+    "Primiešajte kakao a nakoniec múku s práškom do pečiva.",
+    "Cesto rozdeľte na dva vymastené a vysypané plechy a pečte pri 180 °C 7–8 minút. Nechajte vychladnúť.",
+    "Tvaroh vyšľahajte so smotanou, maslom a cukrom do peny.",
+    "Jeden plát natrite krémom, prikryte druhým a dajte vychladiť. Môžete poliať čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

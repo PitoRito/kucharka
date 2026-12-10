@@ -1,0 +1,71 @@
+{
+  "id": "spargla-kremova-polievka",
+  "nazov": "Krémová špargľová polievka",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "špargľa"
+  ],
+  "porcie": 4,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "biela špargľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "zemiaky",
+          "poznamka": "stredné"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "jarná cibuľka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "vývar"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "biele korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Očistenú špargľu nakrájajte na kúsky a dajte variť do vody.",
+    "Chvíľu poduste, pridajte kocky zemiakov a biele časti cibuľky, zalejte vývarom a uvarte domäkka.",
+    "Osoľte, okoreňte, vlejte smotanu a rozmixujte.",
+    "Nechajte prevrieť, podľa potreby zahustite múkou alebo škrobom.",
+    "Podávajte s muškátovým orieškom, krutónmi a nasekanou zelenou časťou cibuľky."
+  ],
+  "tipy": [
+    "Na zjemnenie a zahustenie môžete použiť tavený syr.",
+    "Bielu špargľu šúpte od 2 cm pod hlavičkou, zelenú len v spodnej tretine. Drevnaté konce odrežte. Biela sa varí asi 12–14 minút, zelená 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

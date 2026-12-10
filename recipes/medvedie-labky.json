@@ -1,0 +1,62 @@
+{
+  "id": "medvedie-labky",
+  "nazov": "Kakaové medvedie labky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo všetkých surovín vypracujte cesto a nechajte ho hodinu v chladničke.",
+    "Odtŕhajte kúsky a plňte nimi formičky na medvedie labky.",
+    "Pečte pri 180 °C asi 15 minút.",
+    "Vyklopte a pocukrujte."
+  ],
+  "zdroj": {
+    "nazov": "dobruchut.aktuality.sk",
+    "url": "https://dobruchut.aktuality.sk/recept/68193/kakaove-medvedie-labky/"
+  },
+  "pridane": "2026-12-10"
+}

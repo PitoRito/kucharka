@@ -1,0 +1,110 @@
+{
+  "id": "lasagne-bolonske",
+  "nazov": "Lasagne s bolonskou omáčkou",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "cestoviny",
+    "mleté mäso"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Bolonská omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mleté bravčové mäso"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "lúpané paradajky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "červené víno"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sušená bazalka"
+        },
+        {
+          "nazov": "kečup",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "olej"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Syrový bešamel a vrstvenie",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "syr"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "lasagne pláty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na oleji opražte nadrobno nakrájanú cibuľu a cesnak, pridajte mäso a orestujte.",
+    "Keď sa mäso zatiahne, pridajte paradajky, kečup, víno, bazalku, soľ a korenie. Varte 20–25 minút.",
+    "Maslo rozpustite, opražte v ňom múku, zalejte mliekom a za stáleho miešania priveďte do varu. Odstavte, primiešajte muškátový oriešok a nastrúhaný syr.",
+    "Pláty na chvíľu namočte do veľmi teplej vody, lepšie sa ukladajú.",
+    "Do olejom potretej misy vrstvite pláty, bolonskú omáčku a bešamel, spolu asi 4 poschodia. Navrch dajte pláty a zvyšok bešamelu.",
+    "Zapekajte pri 200 °C asi 30–35 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

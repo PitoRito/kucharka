@@ -1,0 +1,95 @@
+{
+  "id": "ostrokysla-pekingska",
+  "nazov": "Pekingská ostrokyslá polievka",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "ázijské",
+    "kuracie",
+    "huby"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kuracie prsia"
+        },
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "slepačí vývar"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "solamyl"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "sušené čierne huby"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hlávková kapusta"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sójová omáčka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ČL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "glutasol"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "mletá štipľavá paprika"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Huby vopred namočte.",
+    "Mäso nakrájajte na rezance, osoľte, okoreňte a obaľte v solamyle.",
+    "Do vriaceho vývaru dajte mäso, mrkvu na kolieska, huby a kapustu na rezance a prudko varte 5 minút.",
+    "Primiešajte sójovú omáčku, korenie, ocot, vodu a glutasol.",
+    "Vlejte rozšľahané žĺtky, pridajte štipľavú papriku, povarte 3–4 minúty a dochuťte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

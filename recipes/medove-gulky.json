@@ -1,0 +1,65 @@
+{
+  "id": "medove-gulky",
+  "nazov": "Medové guľky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "medové pláty",
+          "poznamka": "1 balík"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "konzerva",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao",
+          "poznamka": "nemusí byť"
+        },
+        {
+          "nazov": "orechy",
+          "poznamka": "na obaľovanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy zomeľte alebo rozmixujte, v mixéri môžete naraz rozdrviť aj medové pláty.",
+    "Pridajte kondenzované mlieko, zmäknuté maslo, med a kakao a krátko spracujte.",
+    "Hmotu nechajte pár hodín v chladničke.",
+    "Tvarujte guľky a obaľte v nahrubo mletých orechoch."
+  ],
+  "zdroj": {
+    "nazov": "nanicmama.sme.sk",
+    "url": "https://nanicmama.sme.sk/drobne-pecivo/rychle-medove-gulicky"
+  },
+  "pridane": "2026-12-10"
+}

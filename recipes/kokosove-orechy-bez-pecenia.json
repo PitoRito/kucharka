@@ -1,0 +1,109 @@
+{
+  "id": "kokosove-orechy-bez-pecenia",
+  "nazov": "Kokosové oriešky bez pečenia",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "dezert"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Stred",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "ks",
+          "nazov": "menšie sušené figy"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ks",
+          "nazov": "lieskové orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Biela hmota",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kokos"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Hnedá hmota",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Figy namočte na 15–20 minút do teplej vody, sceďte, osušte a do každej vložte orech.",
+    "Biela hmota: cukor s vodou priveďte do varu, rozpustite v ňom maslo, pridajte sušené mlieko a kokos a spracujte.",
+    "Hnedá hmota: cukor s vodou priveďte do varu, rozpustite maslo a čokoládu, pridajte rozmixované sušienky a nechajte vychladnúť.",
+    "Obe hmoty rozdeľte na 20 častí.",
+    "Každú figu obaľte bielou a potom hnedou hmotou, vytvarujte guľku a obaľte v kokose."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/fenomenalni-kokosove-orisky-bez-peceni-r2458"
+  },
+  "pridane": "2026-12-10"
+}

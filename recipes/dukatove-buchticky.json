@@ -1,0 +1,89 @@
+{
+  "id": "dukatove-buchticky",
+  "nazov": "Dukátové buchtičky",
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "dezert",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Zlatý klas"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, droždia, vajca, soli, cukru, oleja a teplého mlieka vymieste cesto a nechajte vykysnúť.",
+    "Rozdeľte asi na 11 častí a z každej vyvaľkajte šúľanec.",
+    "Šúľance ukladajte na plech vedľa seba a každý potrite olejom. Nechajte ešte podkysnúť.",
+    "Obracačkou šúľance nakrájajte na kúsky a upečte dočervena.",
+    "700 ml mlieka povarte s cukrami. Zlatý klas rozmiešajte vo zvyšných 100 ml, vlejte do vriaceho mlieka a uvarte riedky krém."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

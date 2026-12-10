@@ -1,0 +1,123 @@
+{
+  "id": "dukatove-buchticky-s-hrozienkami",
+  "nazov": "Dukátové buchtičky s hrozienkami a škoricou",
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "dezert",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "100 g do cesta, zvyšok na potretie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "50 g do cesta, zvyšok na posypanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilínový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hrozienka"
+        },
+        {
+          "nazov": "mletá škorica"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "tuk na plech"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilínový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "nazov": "rum"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z droždia, mlieka a trochy cukru urobte kvások a vlejte ho do múky.",
+    "Pridajte cukor, vanilínový cukor, žĺtky, maslo, rum, citrónovú kôru a soľ. Vypracujte hladké, nie príliš mäkké cesto a nechajte 30 minút kysnúť.",
+    "Rozvaľkajte na 5 mm, potrite maslom, posypte cukrom, škoricou a hrozienkami.",
+    "Prerežte na polovice, každú zviňte a krájajte na 2 cm kúsky.",
+    "Uložte na vymastený plech, každý potrite maslom, nechajte 15 minút stáť a pečte pri 180 °C.",
+    "Na krém rozmiešajte v troche studeného mlieka žĺtky, puding a cukry, vlejte do vriaceho mlieka a uvarte riedky krém. Ochuťte rumom.",
+    "Buchtičky posypte cukrom a polejte krémom."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

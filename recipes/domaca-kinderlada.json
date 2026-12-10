@@ -1,0 +1,59 @@
+{
+  "id": "domaca-kinderlada",
+  "nazov": "Domáca kinderláda",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "nátierka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kryštálový a vanilkový cukor zalejte vriacou vodou a pridajte nakrájané maslo. Miešajte, kým sa nerozpustí.",
+    "Pridajte sušené mlieko a šľahajte mixérom asi 5 minút na jemnú hmotu bez hrudiek.",
+    "Polovicu oddeľte a primiešajte do nej kakao.",
+    "Naplňte do pohárov, na jednu stranu svetlý a na druhú tmavý krém. Skladujte uzavreté v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/domaci-kinderlada-r2405"
+  },
+  "pridane": "2026-12-10"
+}

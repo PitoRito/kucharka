@@ -1,0 +1,70 @@
+{
+  "id": "kura-z-rimskeho-hrnca",
+  "nazov": "Kura z rímskeho hrnca",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "kuracie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "celé kura"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žltá cibuľa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "jarná cibuľka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "mletá sladká paprika"
+        },
+        {
+          "nazov": "olej"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "med"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rímsky hrniec aj s vrchnákom namočte na 15–25 minút do vody.",
+    "Kura umyte a osušte. Zmiešajte med, olej, papriku, korenie a soľ a potrite ním kura zvonka aj zvnútra.",
+    "Cibuľu nakrájajte na menšie kúsky a cesnak na hrubšie plátky.",
+    "Kura vložte do hrnca, podlejte trochou vody, posypte cibuľou a cesnakom a prikryte.",
+    "Pečte v stredne vyhriatej rúre asi hodinu, posledných 10–15 minút odkryté, aby koža sčervenala."
+  ],
+  "zdroj": {
+    "nazov": "mojreceptarik.blogspot.com",
+    "url": "https://mojreceptarik.blogspot.com/2015/01/jednoduche-kura-z-rimskeho-hrnca.html"
+  },
+  "pridane": "2026-12-10"
+}

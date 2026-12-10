@@ -1,0 +1,109 @@
+{
+  "id": "pizza-anestis",
+  "nazov": "Pizza podľa Anestisa z Grécka",
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "alebo celozrnná"
+        },
+        {
+          "nazov": "vlažná voda",
+          "poznamka": "šálka na kvások, ďalšia podľa potreby"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie",
+          "poznamka": "pri celozrnnej múke 30 g"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "šálka",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "šálka",
+          "nazov": "olivový olej"
+        },
+        {
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Paradajkový základ",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "lúpané paradajky",
+          "poznamka": "alebo 2–3 veľké čerstvé"
+        },
+        {
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "oregano a bazalka",
+          "poznamka": "v pomere 2 : 1"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obloženie",
+      "polozky": [
+        {
+          "nazov": "syr a obľúbené suroviny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do šálky vlažnej vody rozdrobte droždie, pridajte cukor a nechajte nakvasiť.",
+    "Na základ opražte cibuľu na oleji, pridajte paradajky a cukor a varte do zhustnutia. Pridajte oregano a bazalku, soľ a korenie až na konci.",
+    "Do stredu múky dajte soľ, kvások, mlieko a olej, vypracujte cesto a prilievajte vlažnú vodu podľa potreby. Nechajte odpočinúť.",
+    "Rozdeľte na časti a nechajte ešte chvíľu kysnúť.",
+    "Vyvaľkajte, dajte do vymastených foriem a potrite základom.",
+    "Posypte syrom a obložte, pečte dozlatista."
+  ],
+  "tipy": [
+    "Keď cesto začne robiť bublinky, je to dobré znamenie."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

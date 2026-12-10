@@ -1,0 +1,76 @@
+{
+  "id": "osie-hniezda-orechove",
+  "nazov": "Osie hniezda orechové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončenie",
+      "polozky": [
+        {
+          "nazov": "piškóty",
+          "poznamka": "na spodky"
+        },
+        {
+          "nazov": "marmeláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty najemno nastrúhajte a orechy zomeľte.",
+    "Všetko na cesto spracujte do tuhšej hmoty, ktorá sa nelepí. Ak sa lepí, pridajte strúhané piškóty.",
+    "Hmotu tlačte do formičiek na osie hniezda vysypaných piškótami alebo práškovým cukrom.",
+    "Po preschnutí prilepte hniezda marmeládou na piškóty. Môžete pocukrovať alebo namočiť do polevy."
+  ],
+  "zdroj": {
+    "nazov": "recepty.vareni.cz",
+    "url": "https://recepty.vareni.cz/vanocni-vosi-hnizda/"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zmrzlina-z-kondenzovaneho-mlieka",
+  "nazov": "Domáca zmrzlina bez zmrzlinovača",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "rýchle",
+    "nepečené",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "príchuť podľa chuti",
+          "poznamka": "ovocie, čokoláda, sušienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kondenzované mlieko dobre vychlaďte.",
+    "Smotanu vyšľahajte a postupne do nej pridávajte kondenzované mlieko.",
+    "Vmiešajte príchuť, ktorú máte radi, a dajte zamraziť."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

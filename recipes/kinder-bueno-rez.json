@@ -1,0 +1,132 @@
+{
+  "id": "kinder-bueno-rez",
+  "nazov": "Kinder Bueno rez",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "nutella"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "nazov": "Hera"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "BB keksy"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "na namáčanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "stužovač šľahačky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte do peny s cukrom a olejom.",
+    "Zľahka vmiešajte múku s práškom do pečiva a postrúhané piškóty.",
+    "Rozotrite na vymastený a vysypaný plech, posypte posekanými orechmi a pečte pri 180 °C dozlatista. Pokles cesta je v poriadku, má byť tenké.",
+    "Na upečený plát rozotrite zohriatu nutellu.",
+    "Zo žĺtkov, cukru, pudingu, mlieka a múky uvarte za stáleho miešania hustý krém a rozdeľte na polovice. Do jednej vmiešajte rozpustenú čokoládu a nechajte vychladnúť.",
+    "Heru rozdeľte na polovice a vymiešajte do oboch krémov.",
+    "Na nutellu natrite vanilkový krém, poukladajte BB keksy namočené vo vlažnom mlieku a natrite čokoládový krém.",
+    "Navrch rozotrite šľahačku vyšľahanú so stužovačom a nechajte 1–2 hodiny v chlade."
+  ],
+  "zdroj": {
+    "nazov": "mimibazar.sk",
+    "url": "https://www.mimibazar.sk/recept/38092/kinder-bueno"
+  },
+  "pridane": "2026-12-10"
+}

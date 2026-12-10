@@ -1,0 +1,79 @@
+{
+  "id": "pizza-havaj",
+  "nazov": "Pizza Havaj",
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "droždie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obloženie",
+      "polozky": [
+        {
+          "nazov": "kečup"
+        },
+        {
+          "nazov": "šunka"
+        },
+        {
+          "nazov": "kukurica"
+        },
+        {
+          "nazov": "ananás"
+        },
+        {
+          "nazov": "syr"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do vlažnej vody dajte cukor a droždie, zamiešajte a nechajte vzísť kvások.",
+    "Do preosiatej múky pridajte soľ a zmäknutý tuk a vtrite ho do múky.",
+    "Pridajte kvások, vypracujte cesto a nechajte asi 30 minút kysnúť.",
+    "Rozvaľkajte natenko, preneste na plech, potrite kečupom a obložte.",
+    "Upečte vo vyhriatej rúre."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

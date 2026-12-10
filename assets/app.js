@@ -76,7 +76,7 @@ function vyhovuje(r) {
 
 function karta(r) {
   const moje = mojeUdaje(r.id);
-  const info = [r.kategoria, celkovyCas(r) ? celkovyCas(r) + " min" : null, r.narocnost,
+  const info = [r.kategoria, r.casPripravy && r.casVarenia ? celkovyCas(r) + " min" : r.casVarenia ? `varenie/pečenie ${r.casVarenia} min` : null, r.narocnost,
     moje.hodnotenie ? "★".repeat(moje.hodnotenie) : null].filter(Boolean);
   return el("a", { className: "karta", href: "#/recept/" + r.id },
     r.foto ? el("img", { src: r.foto, alt: "", loading: "lazy" }) : null,

@@ -1,0 +1,55 @@
+{
+  "id": "sweet-dreams",
+  "nazov": "Sweet Dreams",
+  "popis": "Sladký drink, niečo ako biely medveď, ale sladší.",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "drink",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet drinkov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "Baileys"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "Kahlúa"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "Malibu"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "nazov": "šľahačka"
+        },
+        {
+          "nazov": "kokos a kakao",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Baileys, Kahlúu, Malibu a smotanu rozmixujte.",
+    "Nalejte do pohára na martini a pridajte kopček šľahačky.",
+    "Posypte kakaom a kokosom a hneď podávajte."
+  ],
+  "zdroj": {
+    "nazov": "manusmenu.com",
+    "url": "https://www.manusmenu.com/sweet-dreams"
+  },
+  "pridane": "2026-12-10"
+}

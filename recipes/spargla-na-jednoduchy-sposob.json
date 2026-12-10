@@ -1,0 +1,53 @@
+{
+  "id": "spargla-na-jednoduchy-sposob",
+  "nazov": "Špargľa na jednoduchý spôsob",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "špargľa"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "biela špargľa"
+        },
+        {
+          "nazov": "zemiaky"
+        },
+        {
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "šunka"
+        },
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špargľu dôkladne ošúpte a odrežte drevnaté konce. Šupky odložte.",
+    "Varte ju vo vode so soľou a trochou cukru asi 8 minút, potom nechajte v zakrytom hrnci mimo ohňa postáť asi 15 minút. Čas závisí od hrúbky.",
+    "Uvarte zemiaky a vajcia, nakrájajte šunku a roztopte maslo.",
+    "Špargľu opatrne vyberte na predhriaty tanier, posypte vajcami a šunkou, pridajte zemiaky a polejte maslom."
+  ],
+  "tipy": [
+    "Z vody a šupiek sa dá uvariť polievka.",
+    "Šunku môžete nahradiť údeným lososom.",
+    "Nespotrebovanú špargľu zabaľte do vlhkej utierky a dajte do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

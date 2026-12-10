@@ -1,0 +1,53 @@
+{
+  "id": "pizza-cesto-z-chladnicky",
+  "nazov": "Pizza – jednoduché cesto z chladničky",
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "cesto"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Počet častí cesta:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie rozmiešajte vo vlažnej vode.",
+    "Zmiešajte s múkou, olejom a soľou a vypracujte cesto.",
+    "Rozdeľte na dve časti, zabaľte do fólie a nechajte pol dňa v chladničke.",
+    "Rozvaľkajte, obložte a upečte."
+  ],
+  "tipy": [
+    "Ak sa ponáhľate, stačí cesto nechať odležať, kým pripravíte oblohu."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

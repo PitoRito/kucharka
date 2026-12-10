@@ -1,0 +1,95 @@
+{
+  "id": "spargla-polievka-so-susenou-sunkou",
+  "nazov": "Špargľová polievka so sušenou šunkou",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "špargľa"
+  ],
+  "porcie": 4,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "špargľa"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "šalotka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana 30 %"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "sušená šunka",
+          "poznamka": "typu prosciutto"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "na penu"
+        },
+        {
+          "nazov": "citrón"
+        },
+        {
+          "nazov": "mäta"
+        },
+        {
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špargľu očistite a zo šupiek a koncov uvarte vývar.",
+    "Na masle speňte šalotku a cesnak.",
+    "Špargľu nakrájajte, hlavičky odložte na ozdobu. Zvyšok orestujte so šalotkou.",
+    "Pridajte soľ, korenie, muškátový oriešok a pár lístkov mäty a zalejte vývarom.",
+    "Chvíľu povarte, rozmixujte a prepasírujte.",
+    "Vmiešajte smotanu a mascarpone, dochuťte cukrom a citrónovou šťavou.",
+    "Ozdobte mliečnou penou, hlavičkami špargle a čipsami zo šunky vysušenej v rúre na nízkej teplote."
+  ],
+  "tipy": [
+    "Bielu špargľu šúpte od 2 cm pod hlavičkou, zelenú len v spodnej tretine. Drevnaté konce odrežte. Biela sa varí asi 12–14 minút, zelená 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

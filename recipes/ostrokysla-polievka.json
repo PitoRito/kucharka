@@ -1,0 +1,147 @@
+{
+  "id": "ostrokysla-polievka",
+  "nazov": "Ostrokyslá polievka",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "ázijské",
+    "kuracie",
+    "huby"
+  ],
+  "porcie": 8,
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "kurací bujón"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "kuracie prsia",
+          "poznamka": "alebo 1 kačacie"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "pór",
+          "poznamka": "kúsok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "petržlen"
+        },
+        {
+          "nazov": "červená paprika",
+          "poznamka": "kúsok, pre farbu"
+        },
+        {
+          "nazov": "sójové klíčky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "bambusové výhonky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "šampiňóny"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "ks",
+          "nazov": "judášovo ucho"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "sušené huby shiitake"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balenie",
+          "nazov": "tofu"
+        },
+        {
+          "nazov": "chilli pasta alebo 2 štipľavé papričky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "čerstvý zázvor"
+        },
+        {
+          "nazov": "sójová omáčka"
+        },
+        {
+          "nazov": "ocot",
+          "poznamka": "najlepšie destilovaný"
+        },
+        {
+          "nazov": "olivový olej"
+        },
+        {
+          "nazov": "sezamový olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "tapioková múčka",
+          "poznamka": "alebo solamyl"
+        },
+        {
+          "nazov": "čínske korenie 5 vôní"
+        },
+        {
+          "nazov": "mletý koriander"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "pažítka",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Huby shiitake vopred namočte do vriacej vody.",
+    "Zeleninu nakrájajte na tenké pásiky, šampiňóny a shiitake na malé kúsky, tofu na čo najmenšie kocky a mäso na väčšie kusy.",
+    "Na oleji opražte cibuľu so zeleninou a mäsom a asi po minúte zalejte vodou.",
+    "Po zovretí pridajte bujón, huby, tofu a ostatné suroviny, dochuťte korením, sójovou omáčkou, octom, sezamovým olejom a zázvorom. Varte 20 minút.",
+    "Uvarené mäso vyberte, nakrájajte nadrobno a vráťte späť.",
+    "Múčku rozmiešajte v studenej vode, postupne vmiešajte do polievky a povarte ešte 5 minút.",
+    "Odstavte a za stáleho miešania vlejte vajce rozšľahané s čiernym korením. Posypte pažítkou."
+  ],
+  "tipy": [
+    "Vyjde na 8–10 porcií.",
+    "Chutí aj bez mäsa, nahradí ho tofu.",
+    "Zahustenie lejte postupne, inak vznikne hrča."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

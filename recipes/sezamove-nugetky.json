@@ -1,0 +1,53 @@
+{
+  "id": "sezamove-nugetky",
+  "nazov": "Sezamové nugetky",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "kuracie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 700,
+          "jednotka": "g",
+          "nazov": "kuracie prsia"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sezamové semienka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kuracie prsia očistite a nakrájajte na nugetky.",
+    "Nugetky osoľte a obaľte postupne v múke, vajci a sezame.",
+    "Opečte na rozpálenom oleji z oboch strán, stačí krátko.",
+    "Podávajte na ľadovom šaláte so zeleninou z pary."
+  ],
+  "zdroj": {
+    "nazov": "varecha.pravda.sk",
+    "url": "https://varecha.pravda.sk/recepty/sezamove-nugetky-fotorecept/11428-recept.html"
+  },
+  "pridane": "2026-12-10"
+}

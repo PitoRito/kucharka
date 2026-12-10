@@ -1,0 +1,101 @@
+{
+  "id": "losos-so-sparglou",
+  "nazov": "Losos so špargľou a holandskou omáčkou",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "večera",
+    "ryba",
+    "špargľa"
+  ],
+  "porcie": 4,
+  "ingrediencie": [
+    {
+      "skupina": "Losos a špargľa",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "porcia",
+          "nazov": "losos"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "g",
+          "nazov": "zelená špargľa"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "biele korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Holandská omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "vínny ocot",
+          "poznamka": "alebo šťava z pol citróna"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "nové korenie"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "biele korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Očistenú špargľu krátko povarte, prepláchnite studenou vodou a udržujte v teple.",
+    "Lososa osušte, osoľte, okoreňte a opečte na masle z oboch strán.",
+    "Vodu s octom, novým korením a bobkovým listom pár minút povarte. V inej nádobe rozpustite maslo.",
+    "Octový základ prelejte do misky, vyberte korenie a dajte nad paru.",
+    "Po jednom zašľahajte žĺtky a nakoniec rozpustené maslo, aby vznikla hladká polohustá omáčka. Dochuťte.",
+    "Lososa so špargľou podávajte horúce, preliate omáčkou."
+  ],
+  "tipy": [
+    "Lososa môžete nahradiť kuracími prsiami a mäso so špargľou pripraviť v pare.",
+    "Bielu špargľu šúpte od 2 cm pod hlavičkou, zelenú len v spodnej tretine. Drevnaté konce odrežte. Biela sa varí asi 12–14 minút, zelená 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "lasagne-pre-zaciatocnikov",
+  "nazov": "Lasagne pre úplných začiatočníkov",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "cestoviny",
+    "mleté mäso"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Mäsová zmes",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "g",
+          "nazov": "mleté hovädzie mäso"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "celé paradajky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "paradajkový pretlak"
+        },
+        {
+          "nazov": "talianske bylinky",
+          "poznamka": "oregano, bazalka, tymian"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Bešamel a vrstvenie",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "polotučné mlieko"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "asi 1/4 kocky"
+        },
+        {
+          "nazov": "olivový olej",
+          "poznamka": "2 lyžice"
+        },
+        {
+          "nazov": "hladká múka",
+          "poznamka": "asi malá šálka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "eidam"
+        },
+        {
+          "nazov": "lasagne pláty",
+          "poznamka": "bez predvárania"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na veľkej panvici opražte cibuľu a cesnak dozlatista.",
+    "Pridajte mäso a rozdrobte ho, potom paradajky, pretlak, bylinky, soľ a korenie. Prevarte a odstavte.",
+    "Na miernom ohni rozpustite maslo s olejom, pridajte nastrúhaný muškátový oriešok a hneď 3 lyžice múky, rozmiešajte, osoľte a okoreňte.",
+    "Po troškách prilievajte mlieko a stále miešajte metličkou. Ak nehustne, pridajte cez sitko trochu múky. Nenechajte zovrieť.",
+    "Dno vyššej zapekacej misy potrite maslom a vrstvite: pláty, mäso, bešamel, syr. Opakujte, kým sa suroviny neminú.",
+    "Pečte v stredne vyhriatej rúre pri 180 °C asi hodinu."
+  ],
+  "tipy": [
+    "Bešamel majte pripravený so všetkým po ruke, muškátový oriešok sa ľahko pripáli a zhorkne.",
+    "Najlepšie chutia na druhý deň."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

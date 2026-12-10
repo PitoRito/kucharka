@@ -1,0 +1,55 @@
+{
+  "id": "coronarita",
+  "nazov": "Coronarita (Mexican Car Crash)",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "drink",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet drinkov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "ľad"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "na okraj pohára"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "ml",
+          "nazov": "biela tequila"
+        },
+        {
+          "mnozstvo": 22,
+          "jednotka": "ml",
+          "nazov": "triple sec"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "ml",
+          "nazov": "limetkový sour mix"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mexické pivo",
+          "poznamka": "fľaša 355 ml, napr. Corona"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ľad, tequilu, triple sec a sour mix dajte do šejkra.",
+    "Pretrepte a preceďte do pollitrového pohára so soleným okrajom.",
+    "Fľašu piva rýchlo otočte hore dnom do pohára, aby sa pri pití postupne vylievalo. Pite slamkou."
+  ],
+  "zdroj": {
+    "nazov": "webstaurantstore.com",
+    "url": "https://www.webstaurantstore.com/blog/510/mexican-car-crash-drink-recipe.html"
+  },
+  "pridane": "2026-12-10"
+}

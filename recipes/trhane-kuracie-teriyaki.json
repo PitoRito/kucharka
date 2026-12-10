@@ -1,0 +1,117 @@
+{
+  "id": "trhane-kuracie-teriyaki",
+  "nazov": "Trhané kuracie mäso s domácou teriyaki omáčkou",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "večera",
+    "kuracie",
+    "ázijské"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Mäso",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "kuracie prsia",
+          "poznamka": "4 ks"
+        }
+      ]
+    },
+    {
+      "skupina": "Omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "sójová omáčka",
+          "poznamka": "tmavá"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "ryžový ocot"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sezamový olej"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "šalotka",
+          "poznamka": "jemne nasekaná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená chilli paprička"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "čerstvý zázvor",
+          "poznamka": "nastrúhaný"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Na podávanie",
+      "polozky": [
+        {
+          "nazov": "jazmínová ryža alebo rezance"
+        },
+        {
+          "nazov": "jarná cibuľka"
+        },
+        {
+          "nazov": "sezamové semienka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetko na omáčku okrem škrobu a vody vyšľahajte v mise.",
+    "Očistené kuracie prsia dajte do hrnca a zalejte omáčkou.",
+    "Priveďte do varu na miernom ohni a varte asi 15 minút. Mäso má byť ponorené, občas premiešajte.",
+    "Mäso vyberte. Škrob rozmiešajte vo vode, vlejte do omáčky a za stáleho miešania varte asi 2 minúty do zhustnutia.",
+    "Mäso natrhajte vidličkami a vráťte do omáčky.",
+    "Podávajte s ryžou alebo rezancami, posypané jarnou cibuľkou a sezamom."
+  ],
+  "zdroj": {
+    "nazov": "korenizivota.cz",
+    "url": "https://korenizivota.cz/domaci-teriyaki-omacka-trhane-kureci-maso/"
+  },
+  "pridane": "2026-12-10"
+}

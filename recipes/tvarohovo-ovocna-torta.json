@@ -1,0 +1,110 @@
+{
+  "id": "tvarohovo-ovocna-torta",
+  "nazov": "Tvarohovo-ovocná torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "horúca voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a vrch",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "želatínový stužovač"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "bobuľové ovocie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "číre tortové želé"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "na želé"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "cukor",
+          "poznamka": "na želé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom a horúcou vodou, primiešajte múku a nakoniec tuhý sneh z bielkov.",
+    "Nalejte do vymastenej a vysypanej tortovej formy a pečte pri 180 °C asi 15 minút. Nechajte vychladnúť.",
+    "Tvaroh vymiešajte s jogurtom a cukrami, vmiešajte želatínu pripravenú podľa návodu a hneď natrite na korpus.",
+    "Navrch nahusto uložte ovocie.",
+    "Pripravte tortové želé, nechajte mierne vychladnúť a po lyžiciach nalejte na ovocie.",
+    "Nechajte aspoň hodinu stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "woman.sk",
+    "url": "https://www.woman.sk/recepty/recepty-dezerty/tvarohovo-ovocna-torta/"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "andreine-veterniky",
+  "nazov": "Andreine veterníky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka 1",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "Zlatý klas"
+        },
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "Salko"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka 2 a poleva",
+      "polozky": [
+        {
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "na karamel"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vodu, olej a soľ priveďte do varu, postupne pridávajte múku a miešajte nad plameňom ešte 5–10 minút, kým nevznikne hladká hmota.",
+    "Odstavte a postupne, ale rýchlo vmiešajte vajcia, aby sa nezrazili.",
+    "Na plech s papierom (plech pod ním pokropte vodou) urobte malé kôpky. Na dno rúry dajte hrniec s vodou, v pare krajšie nafúknu.",
+    "Pečte pri 170–180 °C a prekrojte ešte horúce, lepšie držia tvar.",
+    "Z mlieka, Zlatého klasu a žĺtkov uvarte hustý puding a dajte do chladničky, ideálne cez noc.",
+    "Maslo vyšľahajte so Salkom a po lyžiciach doň zašľahajte vychladnutý puding (maslo aj puding majú mať rovnakú teplotu).",
+    "Vyšľahajte tuhú šľahačku a veterníky naplňte.",
+    "Polejte karamelom zo smotany a cukru alebo kúpenou polevou."
+  ],
+  "tipy": [
+    "Spracovanie žĺtkov, Salka a masla v pôvodnej poznámke chýbalo. Doplnený je bežný postup, po vyskúšaní ho prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

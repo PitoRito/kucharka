@@ -1,0 +1,68 @@
+{
+  "id": "ostrokysla-rychla",
+  "nazov": "Ostrokyslá polievka – rýchla verzia",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "ázijské",
+    "rýchle",
+    "huby"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "slepačí vývar"
+        },
+        {
+          "nazov": "tofu alebo kuracie mäso"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "judášovo ucho"
+        },
+        {
+          "nazov": "bambusové výhonky"
+        },
+        {
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "solamyl"
+        },
+        {
+          "nazov": "ocot"
+        },
+        {
+          "nazov": "sójová omáčka"
+        },
+        {
+          "nazov": "chilli papričky"
+        },
+        {
+          "nazov": "pór",
+          "poznamka": "na podávanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do vývaru dajte na malé kocky nakrájanú mrkvu, tofu alebo mäso, bambusové výhonky, chilli a judášovo ucho.",
+    "Varte asi 5–10 minút a podľa chuti pridajte ocot a sójovú omáčku.",
+    "Zahustite solamylom rozmiešaným v studenej vode.",
+    "Nakoniec vlejte rozšľahané vajce a premiešajte. Podávajte s jemne nakrájaným pórom."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "coko-mascarpone-torta",
+  "nazov": "Čoko-mascarpone torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "oslava"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "lieskovoorieškový puding"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "na pokvapkanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Mascarpone krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "lieskovooriešková čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ozdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "nutella alebo oriešková čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zmiešajte múku, prášok do pečiva, kakao a puding a rozdeľte na dve časti.",
+    "Maslo vymiešajte s cukrom a vajcami.",
+    "Pridajte polovicu sypkej zmesi a polovicu mlieka, potom zvyšok a nakoniec jogurt.",
+    "Vylejte do vymastenej a vysypanej formy s priemerom 28 cm a pečte pri 180 °C asi 45 minút. Vychladnutý korpus prekrojte.",
+    "Smotanu s cukrom a stužovačom vyšľahajte natuho a po častiach krátko vmiešajte mascarpone.",
+    "Nad parou rozpustite v smotane obe čokolády, miešajte do mierneho zhustnutia a nechajte trochu vychladnúť.",
+    "Spodný plát vo forme pokvapkajte polovicou mlieka, natrite polovicou mascarpone krému, čokoládovým krémom a zvyškom mascarpone krému.",
+    "Priložte vrchný plát, pokvapkajte zvyšným mliekom a dajte do chladničky, najlepšie cez noc.",
+    "Potrite šľahačkou a ozdobte nutellou alebo roztopenou čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "nejrecept.cz",
+    "url": "https://www.nejrecept.cz/recept/lahodny-coko-mascarpone-dort-r724"
+  },
+  "pridane": "2026-12-10"
+}

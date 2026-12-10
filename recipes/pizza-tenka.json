@@ -1,0 +1,104 @@
+{
+  "id": "pizza-tenka",
+  "nazov": "Pizza – najlepšia tenká",
+  "kategoria": "Pizza",
+  "stitky": [
+    "pizza",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "pivo",
+          "poznamka": "nemusí byť"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obloženie podľa chuti",
+      "polozky": [
+        {
+          "nazov": "kečup"
+        },
+        {
+          "nazov": "šunka"
+        },
+        {
+          "nazov": "paradajky"
+        },
+        {
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "syr"
+        },
+        {
+          "nazov": "oregano"
+        },
+        {
+          "nazov": "olivy"
+        },
+        {
+          "nazov": "plesňový syr"
+        },
+        {
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "klobása"
+        },
+        {
+          "nazov": "kukurica"
+        },
+        {
+          "nazov": "šampiňóny"
+        },
+        {
+          "nazov": "slanina"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie rozpustite vo vlažnej vode a zasypte cukrom.",
+    "Nalejte do múky, pridajte olej, prípadne pivo, a vypracujte tuhé cesto. Nenechávajte kysnúť.",
+    "Vyvaľkajte na veľkosť plechu, preneste na nevymastený plech a okraje potlačte.",
+    "Natrite hrubšou vrstvou kečupu, obložte, pridajte syr a posypte oreganom.",
+    "Pečte v rúre vyhriatej na 250 °C do chrumkava."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

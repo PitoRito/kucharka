@@ -1,0 +1,87 @@
+{
+  "id": "spargla-polievka-s-medvedim-cesnakom",
+  "nazov": "Špargľová polievka s medvedím cesnakom",
+  "kategoria": "Polievky",
+  "stitky": [
+    "polievka",
+    "špargľa"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "biela špargľa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cuketa"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "jarná cibuľka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "medvedí cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "zemiak",
+          "poznamka": "väčší"
+        },
+        {
+          "mnozstvo": 650,
+          "jednotka": "ml",
+          "nazov": "zeleninový vývar"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "cukor muscovado"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "žerucha"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špargľu ošúpte, z každej odkrojte tretinu s hlavičkou a odložte. Zvyšok nakrájajte na kolieska.",
+    "Nakrájajte zemiak, cuketu aj so šupkou a bielu časť cibuľky.",
+    "Všetko okrem špargle opražte na masle, potom pridajte špargľu aj hlavičky, zalejte vývarom, ocukrite, osoľte, okoreňte a pod pokrievkou varte 15 minút.",
+    "Hlavičky vyberte. Pridajte smotanu, medvedí cesnak a zelenú vňať a rozmixujte.",
+    "Ozdobte hlavičkami a posypte žeruchou."
+  ],
+  "tipy": [
+    "Bielu špargľu šúpte od 2 cm pod hlavičkou, zelenú len v spodnej tretine. Drevnaté konce odrežte. Biela sa varí asi 12–14 minút, zelená 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

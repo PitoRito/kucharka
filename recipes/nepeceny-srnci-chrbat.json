@@ -1,0 +1,83 @@
+{
+  "id": "nepeceny-srnci-chrbat",
+  "nazov": "Nepečený srnčí chrbát s banánom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "čokoládový jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "čokoládový puding bez varenia"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilková plnka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding bez varenia"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládovú plnku urobte v uzatvárateľnej miske: zmiešajte smotanu s jogurtom, pridajte puding, zavrite a pretraste. Vanilkovú rovnako.",
+    "Formu na srnčí chrbát vystelte fóliou a na dno poukladajte piškóty.",
+    "Natrite čokoládovou plnkou, vložte banány a zakryte vanilkovou plnkou.",
+    "Navrch uložte piškóty, prikryte fóliou a dajte schladiť.",
+    "Vychladnutý koláč preklopte, odstráňte fóliu a nakrájajte."
+  ],
+  "tipy": [
+    "Piškóty môžete pokvapkať vychladnutou kávou s lyžicou rumu."
+  ],
+  "zdroj": {
+    "nazov": "dobruchut.aktuality.sk",
+    "url": "https://dobruchut.aktuality.sk/recept/36967/nepeceny-srnci-chrbat-s-bananom/"
+  },
+  "pridane": "2026-12-10"
+}
