@@ -17,9 +17,11 @@ Rules:
 - `mnozstvo` is a number (`mnozstvoDo` for ranges). Omit both for "to taste".
 - Name the same ingredient the same way everywhere, so the shopping list can add it up.
 - Reuse existing `stitky` and `kategoria` values before creating new ones.
-- Photos go in `images/`, resized to about 1200 px wide; set `"foto": "images/<id>.jpg"`.
+- The user's own photos are sent to Claude. Add each with `python tools/add_photo.py <id> <file>`, which resizes it, removes metadata such as GPS location, and appends it to `fotky`. The first one is the preview on the home page. Look at the photo first: the site is public, so ask before publishing one that shows people or documents.
+- Generated illustrations go in `obrazok` (the page labels them as AI); own photos take precedence.
+- A recipe that uses another recipe (e.g. caramel) keeps its own ingredients, and the step links it as `[karamelom](recept:karamel)`. The link shows as plain text until that recipe exists, so when adding a recipe, check whether others use it and use the id they already point to.
 
-Optional fields: `popis`, `casPripravy`, `casVarenia` (minutes), `narocnost`, `jednotkaPorcii` (label such as "Kusy:"), `tipy`, `zdroj`, `foto`, `pridane`.
+Optional fields: `popis`, `casPripravy`, `casVarenia` (minutes), `narocnost`, `jednotkaPorcii` (label such as "Kusy:"), `tipy`, `zdroj`, `fotky`, `obrazok`, `pridane`.
 
 ## Local preview
 

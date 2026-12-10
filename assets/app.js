@@ -5,6 +5,7 @@ let recepty = [];
 const filter = { text: "", stitky: new Set(), kategoria: "", oblubene: false };
 let zamokObrazovky = null;
 let rezimVarenia = false;
+const odskrtnute = {}; // odškrtnuté riadky receptov, kým je stránka otvorená
 
 /* ---------- úložisko v prehliadači ---------- */
 
@@ -62,6 +63,42 @@ function pole(popis, prvok) {
   return el("label", {}, popis + " ", prvok);
 }
 
+// "[karamelom](recept:karamel)" sa zmení na odkaz; kým recept neexistuje, ostane z neho len text.
+function sOdkazmi(text) {
+  return text.split(/(\[[^\]]+\]\(recept:[a-z0-9-]+\))/).map((cast) => {
+    const odkaz = cast.match(/^\[([^\]]+)\]\(recept:([a-z0-9-]+)\)$/);
+    if (!odkaz) return cast;
+    const [, popis, id] = odkaz;
+    return recepty.some((r) => r.id === id) ? el("a", { href: "#/recept/" + id }, popis) : popis;
+  });
+}
+
+const SYMBOLY = {
+  "Dezerty": "🍨", "Hlavné jedlá": "🍽️", "Koláče a torty": "🍰", "Nápoje": "🍹", "Omáčky a prílohy": "🥣",
+  "Pečivo a cestá": "🍞", "Pizza": "🍕", "Polievky": "🍲", "Raňajky a večere": "🥗",
+  "Sladké jedlá": "🥞", "Vianočné pečivo": "🎄"
+};
+
+// Prednosť má vlastná fotka, potom ilustrácia, inak symbol kategórie.
+function nahlad(r) {
+  const cesta = r.fotky?.[0] ?? r.obrazok;
+  return cesta
+    ? el("img", { className: "nahlad", src: cesta, alt: "", loading: "lazy" })
+    : el("span", { className: "nahlad symbol", "aria-hidden": "true" }, SYMBOLY[r.kategoria] ?? "🍴");
+}
+
+function galeria(r) {
+  const fotky = r.fotky ?? [];
+  if (!fotky.length && !r.obrazok) return "";
+  if (!fotky.length) {
+    return el("figure", {}, el("img", { className: "foto", src: r.obrazok, alt: r.nazov }),
+      el("figcaption", { className: "tlmeny" }, "Ilustračný obrázok vytvorený umelou inteligenciou."));
+  }
+  return el("div", { className: "galeria" }, fotky.map((cesta, i) =>
+    el("a", { href: cesta, target: "_blank" },
+      el("img", { className: "foto", src: cesta, alt: `${r.nazov}, fotka ${i + 1}`, loading: "lazy" }))));
+}
+
 /* ---------- zoznam receptov ---------- */
 
 function vyhovuje(r) {
@@ -79,7 +116,7 @@ function karta(r) {
   const info = [r.kategoria, r.casPripravy && r.casVarenia ? celkovyCas(r) + " min" : r.casVarenia ? `varenie/pečenie ${r.casVarenia} min` : null, r.narocnost,
     moje.hodnotenie ? "★".repeat(moje.hodnotenie) : null].filter(Boolean);
   return el("a", { className: "karta", href: "#/recept/" + r.id },
-    r.foto ? el("img", { src: r.foto, alt: "", loading: "lazy" }) : null,
+    nahlad(r),
     el("div", {},
       el("h2", {}, (moje.oblubene ? "❤ " : "") + r.nazov),
       el("p", { className: "tlmeny" }, info.join(" · ")),
@@ -255,7 +292,7 @@ function zobrazRecept(id) {
     r.popis ? el("p", {}, r.popis) : "",
     el("p", { className: "tlmeny" }, casy),
     el("div", { className: "stitky" }, r.stitky.map((s) => el("span", { className: "stitok" }, s))),
-    r.foto ? el("img", { className: "foto", src: r.foto, alt: r.nazov }) : "",
+    galeria(r),
     el("div", { className: "akcie" },
       el("button", { "aria-pressed": "false", onclick: (e) => prepniVarenie(e.target) }, "👩‍🍳 Režim varenia"),
       doNakupu,
@@ -281,15 +318,24 @@ function zobrazRecept(id) {
         el("ul", { className: "zoznam" }, r.postup.map((krok, i) =>
           el("li", {}, el("label", {},
             el("input", { type: "checkbox" }),
-            el("span", {}, el("span", { className: "krok-cislo" }, `${i + 1}.`), krok)))
+            el("span", {}, el("span", { className: "krok-cislo" }, `${i + 1}.`), sOdkazmi(krok))))
         )),
-        r.tipy?.length ? [el("h2", {}, "Tipy"), el("ul", {}, r.tipy.map((t) => el("li", {}, t)))] : null
+        r.tipy?.length ? [el("h2", {}, "Tipy"), el("ul", {}, r.tipy.map((t) => el("li", {}, sOdkazmi(t))))] : null
       )
     ),
     zdroj || "",
     mojBlok(r)
   );
   prekresliIngrediencie();
+
+  const stav = (odskrtnute[r.id] ??= new Set());
+  const policka = () => [...obsah.querySelectorAll(".stlpce input")];
+  policka().forEach((p, i) => { p.checked = stav.has(i); });
+  obsah.querySelector(".stlpce").addEventListener("change", (e) => {
+    const i = policka().indexOf(e.target);
+    if (e.target.checked) stav.add(i);
+    else stav.delete(i);
+  });
 }
 
 /* ---------- nákupný zoznam ---------- */

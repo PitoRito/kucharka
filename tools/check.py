@@ -27,8 +27,9 @@ def check():
         errors += [f"{name}.json: chýba '{k}'" for k in REQUIRED if not r.get(k)]
         if r.get("id") != name:
             errors.append(f"{name}.json: 'id' sa nezhoduje s názvom súboru")
-        if r.get("foto") and not (ROOT / r["foto"]).is_file():
-            errors.append(f"{name}.json: fotka {r['foto']} neexistuje")
+        for path in r.get("fotky", []) + ([r["obrazok"]] if r.get("obrazok") else []):
+            if not (ROOT / path).is_file():
+                errors.append(f"{name}.json: obrázok {path} neexistuje")
         for group in r.get("ingrediencie", []):
             for item in group.get("polozky", []):
                 if not item.get("nazov"):
