@@ -1,0 +1,113 @@
+{
+  "id": "mars-gulky-s-karamelom",
+  "nazov": "Nepečené Mars guľky s karamelom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "drobné",
+    "čokoláda",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "studené maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová pena",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mlieko",
+          "poznamka": "alebo voda"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "prášková želatína"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "k čokoláde"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "na vyšľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "rastlinný olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor nechajte asi 3 minúty karamelizovať, vmiešajte maslo a potom horúcu smotanu. Pozor, prská.",
+    "Zahrievajte, kým sa hrudky nerozpustia, 2–3 minúty povarte, osoľte a nechajte úplne vychladnúť.",
+    "Želatínu nechajte v mlieku 7–10 minút napučať.",
+    "Nasekanú čokoládu dajte so 100 ml smotany a želatínou na asi 40 sekúnd do mikrovlnky a premiešajte.",
+    "350 ml smotany vyšľahajte natuho a vmiešajte do nej čokoládovú zmes.",
+    "Formu na guľky naplňte penou do polovice, pridajte karamel a zakryte zvyšnou penou.",
+    "Prikryte a zmrazte na 4 hodiny.",
+    "Guľky obaľte v čokoláde rozpustenej s olejom a nechajte zaschnúť."
+  ],
+  "zdroj": {
+    "nazov": "varimedobroty.cz",
+    "url": "https://varimedobroty.cz/recept/mars-kulicky-bez-peceni-s-karamelem/"
+  },
+  "pridane": "2026-12-10",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
