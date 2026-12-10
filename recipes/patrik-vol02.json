@@ -1,0 +1,56 @@
+{
+  "id": "patrik-vol02",
+  "nazov": "Patrik vol. 02",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "drink",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet drinkov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "amaretto"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "Baileys"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "vodka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "Kahlúa"
+        },
+        {
+          "nazov": "ľad"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetko pretrepte v šejkri s ľadom.",
+    "Preceďte do pohára."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: celý postup. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

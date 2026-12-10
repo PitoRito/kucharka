@@ -1,0 +1,55 @@
+{
+  "id": "prik-namsom",
+  "nazov": "Prik namsom – chilli cesnakový ocot",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "ázijské"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "čerstvé červené chilli papričky"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "cesnak",
+          "poznamka": "olúpaný"
+        },
+        {
+          "mnozstvo": 420,
+          "jednotka": "ml",
+          "nazov": "biely ocot"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Chilli a cesnak rozmixujte s trochou octu.",
+    "Pridajte zvyšný ocot, cukor a soľ a premiešajte."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: celý postup. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "importfood.com",
+    "url": "https://importfood.com/recipes/recipe/1231-assorted-thai-table-condiments"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "thajske-nakladane-prilohy",
+  "nazov": "Thajské nakladané prílohy v pohári",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "ázijské"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Prik dong",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "thajské chilli papričky"
+        },
+        {
+          "nazov": "biely ryžový ocot"
+        }
+      ]
+    },
+    {
+      "skupina": "Prik si-iew wan",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "papričky jalapeño"
+        },
+        {
+          "nazov": "sladká tmavá sójová omáčka"
+        }
+      ]
+    },
+    {
+      "skupina": "Kratiem dong",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "cesnak",
+          "poznamka": "nakrájaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "palmový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "glutaman",
+          "poznamka": "nemusí byť"
+        },
+        {
+          "nazov": "biely ryžový ocot"
+        }
+      ]
+    },
+    {
+      "skupina": "Khing ki mao",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "čerstvý zázvor",
+          "poznamka": "na tenké pásiky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "whisky",
+          "poznamka": "najlepšie ryžová"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "biely ryžový ocot"
+        },
+        {
+          "nazov": "rybacia omáčka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Každá príloha ide do vlastného pohára s objemom asi 470 ml.",
+    "Prik dong: chilli zalejte ryžovým octom po okraj.",
+    "Prik si-iew wan: jalapeño zalejte sladkou sójovou omáčkou.",
+    "Kratiem dong: k cesnaku pridajte cukor, soľ a glutaman a doplňte octom.",
+    "Khing ki mao: k zázvoru pridajte whisky a ocot a doplňte rybacou omáčkou."
+  ],
+  "zdroj": {
+    "nazov": "importfood.com",
+    "url": "https://importfood.com/recipes/recipe/1231-assorted-thai-table-condiments"
+  },
+  "pridane": "2026-12-10"
+}

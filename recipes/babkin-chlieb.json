@@ -1,0 +1,62 @@
+{
+  "id": "babkin-chlieb",
+  "nazov": "Chlieb od babky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "chlieb",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet bochníkov:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "zemiaky",
+          "poznamka": "stredné"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "môže byť 00 špeciál"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "PL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "rasca"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zemiaky uvarte v šupke a postrúhajte.",
+    "Zo všetkých surovín vymieste hustejšie cesto a nechajte hodinu kysnúť pod utierkou.",
+    "Cesto premieste, vytvarujte bochník na plechu podsypanom múkou a nechajte ešte hodinu kysnúť.",
+    "Rúru vyhrejte na 250 °C, vložte chlieb a pečte spolu 1 hodinu.",
+    "Keď chlieb začne červenať, otočte ho, potrite vodou a znížte teplotu na 180 °C."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: teplota 180 °C a voda do cesta, ktorej množstvo treba odhadnúť podľa hustoty. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

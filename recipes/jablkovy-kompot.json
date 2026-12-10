@@ -1,0 +1,52 @@
+{
+  "id": "jablkovy-kompot",
+  "nazov": "Jablkový kompót",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "vegetariánske"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "jablká"
+        },
+        {
+          "nazov": "studená voda"
+        },
+        {
+          "nazov": "klinček"
+        },
+        {
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká ošúpte, zbavte jadrovníkov a nakrájajte.",
+    "Zalejte studenou vodou, pridajte klinček, škoricu, cukor a vanilku.",
+    "Priveďte do varu a mierne varte asi 10 minút, kým jablká nezmäknú.",
+    "Nechajte vychladnúť."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: celý postup. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

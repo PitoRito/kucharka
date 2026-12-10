@@ -1,0 +1,59 @@
+{
+  "id": "walnut-manhattan",
+  "nazov": "Walnut Manhattan",
+  "popis": "Silné ako prasa.",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "drink",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet drinkov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "bourbon"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "vermút Punt e Mes"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "orechový likér"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "kvapka",
+          "nazov": "Angostura bitters"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "maraskové čerešne",
+          "poznamka": "na ozdobu"
+        },
+        {
+          "nazov": "ľad"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetko okrem čerešní premiešajte barovou lyžicou s ľadom.",
+    "Preceďte do nízkeho pohára a ozdobte čerešňami."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: miešanie s ľadom. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "imbibemagazine.com",
+    "url": "https://imbibemagazine.com/recipe/walnut-manhattan/"
+  },
+  "pridane": "2026-12-10"
+}

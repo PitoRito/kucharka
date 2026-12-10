@@ -1,0 +1,86 @@
+{
+  "id": "saskino-kysnute-cesto",
+  "nazov": "Saškino kysnuté cesto",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "cesto",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Kvások",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "vlažné"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "droždie"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "múka",
+          "poznamka": "pol na pol hladká a polohrubá, alebo na kysnuté cesto"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "slnečnicový olej",
+          "poznamka": "približne"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mlieko, cukor a lyžice múky zamiešajte, pridajte droždie a nechajte vzísť kvások.",
+    "Pridajte múku, soľ, prášok do pečiva, olej a žĺtky a vymieste cesto.",
+    "Nechajte vykysnúť a spracujte podľa potreby.",
+    "Pečte pri 170 °C asi 20 minút."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: vymiesenie a kysnutie hotového cesta. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

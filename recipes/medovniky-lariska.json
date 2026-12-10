@@ -1,0 +1,74 @@
+{
+  "id": "medovniky-lariska",
+  "nazov": "Medovníky od Larisky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 6,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "klinček",
+          "poznamka": "čerstvo rozdrvený"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "med"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku zmiešajte s korením a sódou.",
+    "Maslo s cukrom a medom na miernom ohni rozpustite a nechajte trochu vychladnúť.",
+    "Obe zmesi spojte do cesta.",
+    "Cesto dajte aspoň na 1,5 hodiny do chladničky, môže aj cez noc.",
+    "Vyvaľkajte, vykrajujte a pečte pri 180 °C 4–6 minút. Majú len trochu zhnednúť a vyzerať akoby nedopečené.",
+    "Nechajte asi 5 minút vychladnúť. Majú zostať mäkké."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: spôsob miešania cesta, vyvaľkanie a vykrajovanie. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky; postup s fotkami po rusky na povarenok.ru",
+    "url": "https://www.povarenok.ru/recipes/show/49207/"
+  },
+  "pridane": "2026-12-10"
+}

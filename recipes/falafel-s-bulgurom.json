@@ -1,0 +1,141 @@
+{
+  "id": "falafel-s-bulgurom",
+  "nazov": "Cícerový falafel s bulgurom a jogurtovým dipom",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "večera",
+    "vegetariánske"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Falafel",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "cícer z konzervy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušená petržlenová vňať"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sezamové semienka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Bulgur",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balenie",
+          "nazov": "bulgur"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "brokolica"
+        },
+        {
+          "nazov": "cícer z konzervy"
+        },
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "chilli paprička"
+        },
+        {
+          "nazov": "olivový olej"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kozí syr, feta alebo balkánsky syr"
+        }
+      ]
+    },
+    {
+      "skupina": "Jogurtový dip",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "zväzok",
+          "nazov": "petržlenová vňať"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "harisa alebo chilli pasta"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bulgur zalejte vriacou vodou, osoľte, pokvapkajte olejom, prikryte a nechajte asi 20 minút. Zvyšnú vodu zlejte.",
+    "Suroviny na falafel rozmixujte, vytvarujte guľky a pečte pri 200 °C asi 20 minút, v polovici otočte.",
+    "Brokolicu rozoberte na ružičky a krátko povarte.",
+    "Na oleji opražte cesnak a chilli, pridajte brokolicu a cícer.",
+    "Zmiešajte s bulgurom a časťou nadrobeného syra, zvyšok syra dajte na porcie.",
+    "Suroviny na dip zmiešajte a podávajte k jedlu."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: príprava a pečenie guliek, spracovanie brokolice a dipu. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

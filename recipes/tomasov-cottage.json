@@ -1,0 +1,50 @@
+{
+  "id": "tomasov-cottage",
+  "nazov": "Tomášov cottage s tuniakom",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "raňajky",
+    "večera",
+    "rýchle",
+    "ryba"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "tuniak"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cottage cheese"
+        },
+        {
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "cherry paradajky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "horčica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cibuľu nakrájajte nadrobno a paradajky na polovice.",
+    "Tuniaka sceďte a zmiešajte s cottage a horčicou.",
+    "Primiešajte cibuľu a paradajky."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: celý postup. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

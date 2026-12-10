@@ -1,0 +1,69 @@
+{
+  "id": "jablkovy-prepichany-kolac",
+  "nazov": "Jablkový prepichaný koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "Hera",
+          "poznamka": "alebo iný tuk na pečenie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "jablká"
+        },
+        {
+          "nazov": "škorica"
+        },
+        {
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto rukou vymieste cesto a rozdeľte ho na polovice.",
+    "Jednu polovicu roztlačte na plech.",
+    "Jablká nastrúhajte, ochuťte škoricou, cukrom a vanilkou a rozložte na cesto.",
+    "Navrch preneste druhú polovicu cesta a poprepichujte ju vidličkou.",
+    "Pečte pri 180 °C asi 40 minút dozlatista."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: prepichanie vidličkou, teplota a čas pečenia. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "nam-pla-prik-s-limetkou",
+  "nazov": "Nam pla prik s limetkou a šalotkou",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "ázijské",
+    "rýchle"
+  ],
+  "porcie": 4,
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "šalotka",
+          "poznamka": "malá"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 13,
+          "jednotka": "ks",
+          "nazov": "thajské chilli papričky"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "PL",
+          "nazov": "rybacia omáčka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "limetková šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Šalotku a chilli nakrájajte na plátky, cesnak nadrobno.",
+    "Všetko zmiešajte s rybacou omáčkou a limetkovou šťavou."
+  ],
+  "tipy": [
+    "Doplnené mimo pôvodnej poznámky: postup miešania. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "importfood.com",
+    "url": "https://importfood.com/recipes/recipe/1231-assorted-thai-table-condiments"
+  },
+  "pridane": "2026-12-10"
+}

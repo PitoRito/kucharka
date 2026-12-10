@@ -1,0 +1,60 @@
+{
+  "id": "full-moon-party",
+  "nazov": "Full Moon Party",
+  "popis": "Mierne kyslý a štipľavý.",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "drink",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet drinkov:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "kokosový rum",
+          "poznamka": "Captain Morgan LocoNut"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "korenený rum"
+        },
+        {
+          "mnozstvo": 22,
+          "jednotka": "ml",
+          "nazov": "ananásový džús",
+          "poznamka": "čerstvý"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "limetková šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "thajská chilli paprička"
+        },
+        {
+          "nazov": "ľad"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Chilli v šejkri rozmliaždite.",
+    "Pridajte ostatné suroviny a ľad, pretrepte a preceďte do pohára."
+  ],
+  "tipy": [
+    "Skúšali sme s papričkou Black Pearl, kokosovým likérom Tropica a rumom Matusalem.",
+    "Doplnené mimo pôvodnej poznámky: celý postup. Po vyskúšaní prípadne upravte."
+  ],
+  "zdroj": {
+    "nazov": "naše poznámky"
+  },
+  "pridane": "2026-12-10"
+}
