@@ -1,0 +1,205 @@
+{
+  "id": "pistaciova-torta-s-mascarpone-malinami-a-jahodami",
+  "nazov": "Pistáciová torta s mascarpone, malinami a jahodami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "pistácie",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Pistáciový piškót",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "zemiakový škrob"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté pistácie",
+          "poznamka": "najemno"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "zelené potravinárske farbivo",
+          "poznamka": "voliteľne, trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na namáčanie",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "prevarená voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Mascarpone krém",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "30–36 %"
+        },
+        {
+          "mnozstvo": 5,
+          "mnozstvoDo": 6,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta",
+          "poznamka": "alebo 3 PL mletých pistácií"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "maliny",
+          "poznamka": "čerstvé alebo mrazené"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob",
+          "poznamka": "zarovno"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "PL",
+          "nazov": "sekané pistácie"
+        },
+        {
+          "nazov": "mäta",
+          "poznamka": "pár lístkov"
+        },
+        {
+          "nazov": "jedlé kvety",
+          "poznamka": "voliteľne"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na poprášenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte so soľou do tuha, postupne zašľahajte cukor do lesklého snehu. Po jednom zašľahajte žĺtky a nakoniec olej.",
+    "Preosiate múky s práškom do pečiva a pistáciami (prípadne s farbivom) jemne vmiešajte stierkou.",
+    "Pečte vo forme s papierom pri 170 °C asi 25–30 minút (skúška špajdľou). Vychladnutý piškót rozkrojte na 3 pláty.",
+    "Maliny s cukrom a citrónovou šťavou zohrejte, kým nepustia šťavu. Pridajte škrob rozmiešaný vo vode a varte 1–2 minúty do zhustnutia. Nechajte vychladnúť.",
+    "Zmiešajte vodu, citrónovú šťavu a cukor na namáčanie.",
+    "Studenú smotanu vyšľahajte s mascarpone a oboma cukrami do hustého krému a krátko vmiešajte pistáciovú pastu.",
+    "Na prvý plát dajte namáčanie, krém a tenkú vrstvu malín. Zopakujte s druhým plátom a priložte tretí.",
+    "Tortu potrite tenkou vrstvou krému (môže zostať v štýle naked cake), navrch nastriekajte ružičky a ozdobte ovocím, mätou, pistáciami a cukrom.",
+    "Chlaďte aspoň 4 hodiny, najlepšie cez noc."
+  ],
+  "zdroj": {
+    "nazov": "Ze smakiem na „Ty”",
+    "url": "https://zesmakiemnaty.pl/tort-pistacjowy-z-kremem-mascarpone-malinami-i-truskawkami/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

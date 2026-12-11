@@ -1,0 +1,140 @@
+{
+  "id": "kysnute-tasticky-s-tvarohom-a-jablkami",
+  "nazov": "Kysnuté koláčiky s tvarohom a jablkami",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "tvaroh",
+    "ovocie"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Kysnuté cesto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "droždie",
+          "poznamka": "čerstvé"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké, nie rozpustené"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "vlažné"
+        },
+        {
+          "mnozstvo": 0.33,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "dusené jablká"
+        },
+        {
+          "nazov": "posýpka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok",
+          "poznamka": "na potretie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie rozmiešajte s 2 PL vlažného mlieka, lyžičkou cukru a 2 PL múky (z celkového množstva) a nechajte asi 15 minút vzísť.",
+    "Vajcia a žĺtky vyšľahajte s cukrom do svetlej peny. Pridajte kvások, zvyšok múky a mlieka a miesťte 15 minút. V polovici pridajte soľ a mäkké maslo. Riedke cesto podsypte múkou, husté zrieďte mliekom.",
+    "Prikryté nechajte 1–1,5 hodiny kysnúť, kým nezdvojnásobí objem.",
+    "Rozdeľte na 12 častí, vytvarujte guľky, poukladajte na papier, mierne sploštite a nechajte 20 minút podkysnúť.",
+    "Suroviny na plnku vymiešajte do hladka. Do každej guľky urobte jamku, dajte tvaroh a navrch dusené jablká.",
+    "Okraje potrite žĺtkom rozšľahaným s mliekom, posypte posýpkou a pečte asi 25 minút pri 180 °C (horný a spodný ohrev)."
+  ],
+  "tipy": [
+    "Recept na dusené jablká a mandľovú posýpku z hnedého masla bol v komentároch, ktoré sa mi nepodarilo načítať, preto tu nie sú množstvá. Môžete použiť vlastný recept na posýpku."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1582072736238222"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

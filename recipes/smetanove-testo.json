@@ -1,0 +1,58 @@
+{
+  "id": "smetanove-testo",
+  "nazov": "Smetanové těsto (jedno těsto na všechno)",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "cesto",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, nebo kyslá smotana"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "špetka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku se studeným máslem zpracujte v robotu na drobenku.",
+    "Přilijte smetanu a rychle vypracujte těsto.",
+    "Zabalte do fólie a nechte několik hodin v lednici.",
+    "Rozválejte a použijte na kremrole, rohlíčky, šátečky, záviny, galetky nebo košíčky, sladké i slané."
+  ],
+  "tipy": [
+    "Poloviční dávka stačí asi na dva záviny.",
+    "Teplota pečení závisí na tom, co z těsta pečete; pro kremrole a šátečky se obvykle peče při 180–200 °C."
+  ],
+  "zdroj": {
+    "nazov": "Víkendové pečení – Facebook video",
+    "url": "https://www.facebook.com/reel/1437019245139630"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Slané"
+  ]
+}

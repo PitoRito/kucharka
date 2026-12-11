@@ -1,0 +1,97 @@
+{
+  "id": "cokoladovy-pudingovy-zavin-zo-susienok",
+  "nazov": "Čokoládový pudingový závin zo sušienok",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "čokoláda",
+    "roláda",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Puding",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "šľahačka v prášku"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "studené, podľa návodu na šľahačku"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky pomeľte na prach, rozsypte na veľký plech a pritlačte do rovnej vrstvy.",
+    "V hrnci zmiešajte mlieko, vodu, múku, cukor a kakao a za stáleho miešania varte na miernom ohni, kým nezhustne. Ešte chvíľu povarte a vmiešajte maslo.",
+    "Horúci puding rozotrite na sušienky a nechajte hodinu chladnúť pri izbovej teplote.",
+    "Šľahačku vyšľahajte s mliekom, natrite na puding a dajte na 2–4 hodiny do chladničky.",
+    "Nakrájajte na pásy, posypte pistáciami, zrolujte a podávajte."
+  ],
+  "tipy": [
+    "Autorka meria hrnčekom 200 ml; gramy sú z jej receptu. Plech má byť štandardný, nie sklenený.",
+    "Pred rolovaním nechajte dezert v chladničke 2–4 hodiny: kratšie chladený sa trhá, dlhšie chladený praská."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Ukusi doma",
+    "url": "https://www.facebook.com/reel/911323501872300"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

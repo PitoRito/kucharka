@@ -1,0 +1,92 @@
+{
+  "id": "bebe-dort-s-pudinkovo-tvarohovym-kremem",
+  "nazov": "Bebe dort s pudinkovo-tvarohovým krémem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "tvaroh",
+    "krém",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "svetlé BeBe sušienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "tmavé BeBe sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "vanička",
+          "nazov": "tvaroh"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Uvařte pudink podle návodu, jen s 400 ml mléka. Nechte vychladnout přikrytý fólií přímo na povrchu.",
+    "Vychladlý pudink vyšlehejte s tvarohem a podle chuti dosladťte.",
+    "Krémem mažte střídavě světlé a tmavé sušenky a lepte je k sobě do dlouhého pásu na velkém kusu alobalu.",
+    "Potřete zbylým krémem, zabalte a dejte vychladit.",
+    "Smetanu ohřejte a zalijte jí nalámanou čokoládu, míchejte dohladka. Dort rozbalte, polijte a znovu vychlaďte.",
+    "Krájejte šikmo, aby byl vidět pruhovaný řez."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1679922003153450"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

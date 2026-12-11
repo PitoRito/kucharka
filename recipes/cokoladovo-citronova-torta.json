@@ -1,0 +1,173 @@
+{
+  "id": "cokoladovo-citronova-torta",
+  "nazov": "Citrónová torta s polevou z bielej čokolády",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "citrón",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 27,
+  "ingrediencie": [
+    {
+      "skupina": "Citrónový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 3 citrónov"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Piškótový korpus (forma 28 × 28 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "na koláče"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "do snehu"
+        }
+      ]
+    },
+    {
+      "skupina": "Šľahačka",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "citrónový krém",
+          "poznamka": "z prvej časti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "namočená"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajce, žĺtky a cukor vymiešajte. Citrónovú šťavu s kôrou zohrejte do varu, za miešania vlejte k vajciam, preceďte a na miernom ohni varte do zhustnutia. Vmiešajte bielu čokoládu a maslo a nechajte vychladnúť.",
+    "Maslo s mliekom rozpustite nad parou. Žĺtky vymiešajte s cukrom a soľou, vmiešajte maslovú zmes a múku a krátko premiešajte nad parou.",
+    "Bielky s cukrom vyšľahajte do tuhého snehu a spojte so žĺtkovou zmesou.",
+    "Nalejte do formy 28 × 28 cm s papierom a pečte v predhriatej rúre pri 150 °C 25–27 minút. Vychladnutý korpus rozkrojte na 3 pláty.",
+    "Smotanu so cukrom vyšľahajte. Striedajte plát, šľahačku a citrónový krém, navrch dajte posledný plát a šľahačku. Chlaďte 60 minút.",
+    "Čokoládu so smotanou a 15 g citrónového krému rozpustite nad parou, vmiešajte želatínu a nechajte vychladnúť na 32 °C. Polejte tortu.",
+    "Ozdobte bielou čokoládou a citrónovou kôrou a chlaďte 4 hodiny."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2021163291823719"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
