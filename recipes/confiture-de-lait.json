@@ -1,0 +1,60 @@
+{
+  "id": "confiture-de-lait",
+  "nazov": "Mléčná pomazánka (Confiture de lait)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "karamel",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Pomazánka (asi 450 g)",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "plnotučné mlieko"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ve velkém hrnci (aspoň 5 l, mléko pění) přiveďte k varu všechny suroviny kromě sody.",
+    "Vařte, dokud se objem nezmenší asi na třetinu.",
+    "Přidejte sodu a za stálého míchání dovařte dohusta.",
+    "Nakonec rozmixujte ponorným mixérem, nalijte do skleniček a nechte vychladnout."
+  ],
+  "tipy": [
+    "Skvělá na palačinky. Soda pomáhá karamelizaci a jemné struktuře."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Maršálkovo",
+    "url": "https://www.facebook.com/marsalkovo/posts/pfbid0qAPUHk7sJ1PYSiBHjxDgGUFn5zuMqziu6FeGH3NPsieENrm7692zjNPuXTQCx3Dyl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

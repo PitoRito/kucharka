@@ -1,0 +1,115 @@
+{
+  "id": "bublanina-s-tvarohem",
+  "nazov": "Nadýchaná bublanina s tvarohem a ovocem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "ovocie",
+    "tvaroh",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 370,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovoce",
+      "polozky": [
+        {
+          "nazov": "jahody",
+          "poznamka": "autorka použila jahody a borůvky"
+        },
+        {
+          "nazov": "čučoriedky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce vyšlehejte s cukrem a vanilkovým cukrem do pěny. Za stálého šlehání přilijte olej a mléko.",
+    "Mouku smíchejte se škrobem a práškem do pečiva a krátce vmíchejte do těsta.",
+    "Těsto vylijte na plech vyložený pečicím papírem (asi 30 × 40 cm).",
+    "Suroviny na náplň vymíchejte dohladka a lžící ji rozdělte po těstě. Posypte ovocem.",
+    "Pečte v troubě předehřáté na 180 °C asi 35–40 minut, dokud špejle nevyjde suchá."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny. Postup, velikost plechu, teplota a čas jsou doplněné podle nejběžnějších receptů na bublaninu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/receptyvsehodruhu/permalink/4472028213033027/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

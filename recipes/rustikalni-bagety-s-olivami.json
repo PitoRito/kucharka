@@ -1,0 +1,71 @@
+{
+  "id": "rustikalni-bagety-s-olivami",
+  "nazov": "Rustikální bagety s olivami",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "cesto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "typ 00"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 21,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "zelené olivy"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "olivový olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždí rozmíchejte ve vlažné vodě s cukrem. Přidejte mouku a olej, promíchejte, pak přidejte sůl a hněťte asi 10 minut do hladkého, mírně lepivého těsta.",
+    "Nakonec zapracujte nakrájené olivy. Těsto zakryjte a nechte asi 1 hodinu kynout, až zdvojnásobí objem.",
+    "Rozdělte ho na 3 díly, vytvarujte bagety a položte je na plech s pečicím papírem. Nechte 30 minut dokynout.",
+    "Bagety nařízněte, pokropte vodou a pečte v troubě předehřáté na 230 °C asi 20–25 minut dozlatova. Na začátek pečení dejte na dno trouby misku s vodou."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny. Postup, teplota a čas jsou doplněné podle běžných receptů na bagety."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/BoziRecepty/permalink/26342483878773469/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

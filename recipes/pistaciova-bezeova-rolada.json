@@ -1,0 +1,84 @@
+{
+  "id": "pistaciova-bezeova-rolada",
+  "nazov": "Lehoučká pistáciová roláda z bezé",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "pistácie",
+    "roláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "aspoň 28 %"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Bezé",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mleté pistácie"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Krém připravte den předem: želatinu namočte do studené vody. Třetinu smetany ohřejte, zalijte s ní nasekanou čokoládu, rozmíchejte a přidejte vymačkanou želatinu a pistáciovou pastu. Vmíchejte zbytek studené smetany, zakryjte fólií a nechte přes noc v lednici.",
+    "Bílky vyšlehejte, postupně přisypávejte cukr a ušlehejte tuhý lesklý sníh. Jemně vmíchejte pistácie smíchané s moukou.",
+    "Rozetřete na plech s pečicím papírem asi na 1 cm a pečte při 190 °C (horkovzduch) 6–8 minut do růžova.",
+    "Ještě teplý plát i s papírem srolujte a nechte vychladnout.",
+    "Krém vyšlehejte dotuha, plát rozbalte, potřete krémem a znovu srolujte. Nechte v lednici ztuhnout."
+  ],
+  "tipy": [
+    "Video uvádí jen suroviny a pečení bezé. Postup krému a rolování je doplněný podle běžných receptů na bílý čokoládový krém se želatinou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Tak trochu jiná cukrářka",
+    "url": "https://www.facebook.com/reel/1118831484639710"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

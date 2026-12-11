@@ -1,0 +1,99 @@
+{
+  "id": "kokosove-nebe",
+  "nazov": "Kokosové nebe",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "kokos",
+    "plechový koláč",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "2 hrnky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "1 hrnek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "olej",
+          "poznamka": "1/2 hrnku"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "1 hrnek"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "1 hrnek"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "1 hrnek"
+        }
+      ]
+    },
+    {
+      "skupina": "Na zalití",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "2 kelímky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na těsto smíchejte a vylijte na plech vyložený pečicím papírem.",
+    "Kokos smíchejte s moučkovým cukrem a rovnoměrně posypte těsto.",
+    "Pečte při 180 °C asi 20 minut, dokud vrch nezezlátne.",
+    "Ještě horký koláč zalijte smetanou ke šlehání a nechte ji vsáknout."
+  ],
+  "tipy": [
+    "V příspěvku je hrnek jako míra; gramy jsou přepočtené pro hrnek 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1495109268558753/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

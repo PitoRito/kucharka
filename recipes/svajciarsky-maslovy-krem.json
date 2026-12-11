@@ -1,0 +1,63 @@
+{
+  "id": "svajciarsky-maslovy-krem",
+  "nazov": "Švýcarský máslový krém (Swiss buttercream)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "torta",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "asi 6 ks, pokojová teplota"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "82,5 %, změklé"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "nebo ocet, na odmaštění mísy"
+        },
+        {
+          "nazov": "príchuť podľa chuti",
+          "poznamka": "vanilka, likér, čokoláda nebo ovocné pyré"
+        },
+        {
+          "nazov": "farbivo",
+          "poznamka": "rozpustné v tucích, podle potřeby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mísu a metly odmastěte citronovou šťávou nebo octem.",
+    "Bílky s cukrem zahřívejte ve vodní lázni za stálého míchání, dokud se cukr úplně nerozpustí.",
+    "Sundejte z lázně a šlehejte do pevných, lesklých špiček, dokud hmota nevychladne na vlažnou (ručním mixérem 12–15 minut, robotem 7–10 minut).",
+    "Postupně po kouscích přidávejte změklé máslo a šlehejte do hladka. Když se krém zpočátku zdá sražený, šlehejte dál, rychle se spojí.",
+    "Nakonec přidejte příchuť nebo barvu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1464728152011937"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

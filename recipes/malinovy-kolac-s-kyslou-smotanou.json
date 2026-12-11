@@ -1,0 +1,105 @@
+{
+  "id": "malinovy-kolac-s-kyslou-smotanou",
+  "nazov": "Malinový koláč s náplňou z kyslej smotany",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "plechový koláč",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding",
+          "poznamka": "smotanový"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "maliny",
+          "poznamka": "podľa chuti, alebo iné ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto spracujte na hladké cesto a rozdeľte ho v pomere 2 : 1. Menšiu časť dajte do mrazničky.",
+    "Väčšiu časť natlačte na dno formy 30 × 20 cm vystlanej papierom na pečenie a dajte do chladničky.",
+    "Kyslú smotanu vymiešajte s vanilkovým cukrom, škrobom a pudingovým práškom. Bielky vyšľahajte na tuhý sneh a obe hmoty spojte.",
+    "Náplň rozotrite na cesto, poukladajte maliny a navrch nastrúhajte zmrazené cesto na hrubom strúhadle.",
+    "Pečte vo vopred vyhriatej rúre pri 180 °C 35 minút. Pred krájaním nechajte koláč poriadne vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Luci pri peci",
+    "url": "https://www.facebook.com/reel/1678979636439500"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

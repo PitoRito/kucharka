@@ -1,0 +1,153 @@
+{
+  "id": "svatebni-kolace-z-lucice",
+  "nazov": "Svatební koláče z Lučice (Posázaví)",
+  "popis": "Rodinný recept na drobné svatební koláčky. Hlavní fígl je přepuštěné máslo na mazání.",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "drobné",
+    "tvaroh",
+    "mak"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kvásek",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 330,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "asi, podle mouky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Těsto (z 1 kg mouky asi 2–3 kg koláčků)",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "případně kousek sádla"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na mazání",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "přepuštěné, z něj ghí"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "na potření, 1 : 1 s přepuštěným máslem"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "asi 3 balení na 1 kg mouky"
+        },
+        {
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "hrozienka",
+          "poznamka": "předem namočené v rumu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Den nebo dva předem přepusťte máslo (minimálně 500 g na kilo mouky): rozpusťte ho, nechte ztuhnout, slijte zespodu podmáslí a čisté máslo znovu na mírném ohni rozpusťte. Nevařte, sbírejte pěnu, dokud není máslo úplně čiré. Toto máslo slouží jen na mazání, ne do těsta.",
+    "Z droždí, trochy cukru a vlažného mléka připravte kvásek. Žloutky utřete s cukrem, rumem a vanilkovým cukrem.",
+    "Do mouky se solí a citronovou kůrou přidejte kvásek, utřené žloutky a rozpuštěné máslo a vypracujte vláčné těsto. Hlídejte konzistenci: když moc lepí, přidejte trochu mouky, ale suché těsto by se při pečení otevíralo. Nechte vykynout v teple, bez průvanu. Všechny suroviny mají mít pokojovou teplotu.",
+    "Těsto rozválejte (na malé svatební koláčky tenčeji, na větší silněji) a nakrájejte na čtverečky, nejlépe víceřadým rádýlkem. Naplňte, protilehlé růžky dobře zmáčkněte, aby se při pečení neotvíraly, a skládejte do řad na hojně vymaštěný plech.",
+    "Nechte lehce vykynout, pomažte přepuštěným máslem a pečte po jednom plechu při 170 °C (horní a dolní ohřev). Když začnou zlátnout špičky, plech otočte. Tvarohové potřebují o chvilku déle.",
+    "Lehce vychladlé koláčky bohatě potřete směsí přepuštěného másla a rumu 1 : 1 a po vychladnutí obalte v moučkovém cukru s vanilkovým cukrem."
+  ],
+  "tipy": [
+    "Kromě tvarohové náplně se hodí i povidla (když tečou, zahustěte je strouhaným perníkem) nebo mák spařený mlékem s vanilkovým cukrem, skořicí, hřebíčkem a medem.",
+    "Ze zbytku těsta upečte kulatý koláč se zbylými náplněmi.",
+    "Dají se zamrazit; cukrujte je až po rozmražení.",
+    "Bílky nevyhazujte, hodí se na pusinky nebo pavlovu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26784328964567293/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "krtkova-torta-na-plech",
+  "nazov": "Krtkova torta na plech so slaným karamelom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "čokoláda",
+    "karamel",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech asi 25 × 30 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 5,
+          "mnozstvoDo": 6,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "mnozstvoDo": 7,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "stredne veľké"
+        },
+        {
+          "nazov": "slaný karamel",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom 5–6 minút do hustej peny. Na malé otáčky postupne primiešajte olej a potom mlieko; nešľahajte rýchlo ani dlho.",
+    "Preosiatu múku zmiešajte s kakaom, práškom do pečiva a soľou a po častiach ju jemne ručne vmiešajte, aby pena neklesla.",
+    "Pečte vo forme vystlanej papierom pri 180 °C asi 25–30 minút (špajdľa musí byť suchá).",
+    "Smotanu na šľahanie, mascarpone, kyslú smotanu a cukor vyšľahajte na krém a ručne vmiešajte najemno nasekanú čokoládu.",
+    "Z vychladnutého korpusu vydlabte stred, poukladajte prerezané banány a bohato ich polejte [slaným karamelom](recept:karamel). Navrch rozotrite krém.",
+    "Vydlabané cesto rozdrobte a posypte ním vrch. Nechajte chladiť aspoň 3–4 hodiny."
+  ],
+  "tipy": [
+    "Karamel môžete vynechať."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – WeraCakes",
+    "url": "https://www.facebook.com/reel/2690699341301701"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

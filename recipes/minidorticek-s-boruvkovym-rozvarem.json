@@ -1,0 +1,108 @@
+{
+  "id": "minidorticek-s-boruvkovym-rozvarem",
+  "nazov": "Minidortíček s čoko krémem a borůvkovým rozvarem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "ovocie",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (forma 18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "nazov": "marmeláda",
+          "poznamka": "na potření"
+        }
+      ]
+    },
+    {
+      "skupina": "Čoko krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kyslá smotana",
+          "poznamka": "studená"
+        }
+      ]
+    },
+    {
+      "skupina": "Falešné mascarpone",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "tužší"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Lučina alebo krémový syr",
+          "poznamka": "co nejméně slaný"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Borůvkový rozvar",
+      "polozky": [
+        {
+          "nazov": "mrazené čučoriedky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky s cukrem vyšlehejte do tuhého sněhu, přidejte žloutky a nakonec vmíchejte prosátou mouku.",
+    "Pečte ve formě 18 cm při 170 °C 15–18 minut. Vychladlý korpus rozkrojte a lehce potřete marmeládou.",
+    "Čoko krém: čokoládu rozpusťte a postupně do ní zašlehejte studenou zakysanou smetanu.",
+    "Falešné mascarpone: tvaroh vyšlehejte s pomazánkovým máslem a cukrem.",
+    "Borůvky povařte a zahustěte lžičkou škrobu rozmíchaného ve vodě. Nechte vychladnout.",
+    "Dort skládejte střídavě z korpusu, čoko krému, světlého krému a rozvaru a ozdobte krémem."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí teplotu pečení; 170 °C je běžná teplota pro piškot. Na každé vejce počítejte 30 g cukru a 30 g mouky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/pecemedorty/permalink/26374202112231748/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

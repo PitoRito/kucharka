@@ -1,0 +1,116 @@
+{
+  "id": "tartaletky-s-poctivym-karamelom",
+  "nazov": "Tartaletky s poctivým karamelom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "karamel",
+    "čokoláda",
+    "orechy",
+    "ganache"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 15,
+          "jednotka": "ks",
+          "nazov": "hotové tartaletky",
+          "poznamka": "kakaové"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na vymazanie"
+        },
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "nasekané"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené, na kocky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "teplá"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová ganache",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tartaletky zvnútra vymažte rozpustenou čokoládou, nechajte stuhnúť a posypte nasekanými orechmi.",
+    "Karamel: cukor upáľte na karamel, pridajte studené maslo a miešaním ho rozpustite. Tenkým prúdom prilejte ohriatu smotanu (bude prskať), minútu povarte a preceďte cez sitko. Ešte horúcim plňte tartaletky.",
+    "Ganache: smotanu ohrejte tesne pod bod varu, zalejte ňou čokoládu a miešaním ju rozpustite. Hneď zalievajte tartaletky až po okraj.",
+    "Krém: smotanu, mascarpone, tvaroh a cukor vyšľahajte do peny. Čokoládu rozpustite vo vodnom kúpeli, vmiešajte do nej trochu krému a potom ju prešľahajte s celou hmotou.",
+    "Krémom ozdobte tartaletky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – NajRecept.sk",
+    "url": "https://www.facebook.com/reel/5329426423949265"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

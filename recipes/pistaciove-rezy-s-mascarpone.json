@@ -1,0 +1,93 @@
+{
+  "id": "pistaciove-rezy-s-mascarpone",
+  "nazov": "Pistáciové řezy s mascarpone",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "pistácie",
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Plát (pečou se 2 stejné)",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pistáciový puding"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "2 kelímky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypání",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pistácie",
+          "poznamka": "nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na jeden plát oddělte 6 žloutků od bílků. Bílky vyšlehejte s cukrem dotuha a postupně zašlehejte žloutky.",
+    "Vmíchejte prosátou mouku s pudinkem, rozetřete do pekáče 30 × 28 cm vyloženého papírem a pečte při 180 °C asi 15–20 minut. Stejně upečte druhý plát.",
+    "Mascarpone vyšlehejte se smetanou, cukrem a pistáciovou pastou.",
+    "Na první plát dejte polovinu krému a posypte pistáciemi, přiklopte druhým plátem, potřete zbytkem krému a znovu posypte.",
+    "Nechte aspoň 2 hodiny vychladit a nakrájejte na kostky."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí teplotu ani čas pečení plátů; 180 °C a 15–20 minut je běžný údaj pro piškotový plát. Hlídejte špejlí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/BoziRecepty/permalink/26174742122214313/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

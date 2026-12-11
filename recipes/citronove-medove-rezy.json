@@ -1,0 +1,103 @@
+{
+  "id": "citronove-medove-rezy",
+  "nazov": "Citrónové medové rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "med",
+    "citrón",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "teplý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "ocot"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónový krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do misy dajte múku, cukor, teplý med, vajcia, smotanu a sódu rozmiešanú v octe. Vypracujte cesto, dlho ho mieste a nechajte cez noc odpočívať.",
+    "Na druhý deň ho na pomúčenej doske znova premieste, rozdeľte na 4–5 častí a vyvaľkajte pláty.",
+    "Pláty pečte na vymastenom plechu pri 170 °C (horný a dolný ohrev) 5–7 minút. Krajom sa rýchlo pripekajú, strážte ich.",
+    "Krém: múku rozmiešajte s mliekom a uvarte hustú kašu. Nechajte vychladnúť.",
+    "Maslo vymiešajte s cukrom, pridajte kašu a nastrúhanú kôru z 2 citrónov. Citrónovú šťavu prilievajte postupne za stáleho miešania.",
+    "Pláty natrite krémom. Pri 4 plátoch vyjde krém aj na vrch, inak môžete vrch natrieť len tenko alebo poliať citrónovou polevou.",
+    "Nechajte najlepšie do druhého dňa odstáť, aby pláty zmäkli."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recepty od starkej",
+    "url": "https://www.facebook.com/61571973796862/posts/pfbid025qTovNQdvFwT7nGffcDN28YACP1EPKtp7PZMVR8Hozu1hJD1iZahmM96uTfR5tFgl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

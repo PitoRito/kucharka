@@ -1,0 +1,158 @@
+{
+  "id": "omacky-do-tort",
+  "nazov": "Omáčky do tort (6 druhov)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "torta",
+    "ganache",
+    "karamel",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "1. Ganache z tmavej čokolády",
+      "polozky": [
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "54–55 %"
+        }
+      ]
+    },
+    {
+      "skupina": "2. Ganache z mliečnej čokolády",
+      "polozky": [
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "3. Ganache z bielej čokolády",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 105,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "28 %"
+        }
+      ]
+    },
+    {
+      "skupina": "4. Ovocná ganache",
+      "polozky": [
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "ovocné pyré"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "28 %"
+        }
+      ]
+    },
+    {
+      "skupina": "5. Slaný karamel",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "6. Mangovo-marakujový curd",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mangové pyré",
+          "poznamka": "alebo mix manga a marakuje"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Každá dávka dá asi 160–170 g omáčky, čo stačí do 18 cm torty so 4 korpusmi a 3 vrstvami krému.",
+    "Ganache (1–4): smotanu alebo pyré zohrejte, zalejte nasekanú čokoládu, nechajte minútu postáť a premiešajte do hladka.",
+    "Slaný karamel: cukor skaramelizujte, pridajte maslo, potom pomaly zohriatu smotanu a soľ. Nechajte vychladnúť.",
+    "Curd: všetky suroviny okrem masla varte nad vodným kúpeľom, kým nezhustnú. Prepasírujte a vmiešajte maslo."
+  ],
+  "tipy": [
+    "Ako omáčku môžete použiť aj 100 % orieškovú pastu (napr. pistáciovú); je mastná, takže jej stačí menej než ganache.",
+    "Hodí sa aj kupované alebo domáce praliné či orieškové krémy s nátierkovou konzistenciou.",
+    "Omáčka je chuťový akcent, nie stavebný prvok torty."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Suzys",
+    "url": "https://www.facebook.com/reel/1313986033967960"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

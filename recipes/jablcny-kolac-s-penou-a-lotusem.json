@@ -1,0 +1,171 @@
+{
+  "id": "jablcny-kolac-s-penou-a-lotusem",
+  "nazov": "Křehký jablečný koláč s pěnou a Lotusem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "lotus",
+    "krém",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto (forma 28 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "studené maslo"
+        },
+        {
+          "mnozstvo": 340,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "studená voda",
+          "poznamka": "ledová"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá vanilka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "jablká",
+          "poznamka": "větší"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citrónu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor",
+          "poznamka": "na posypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Pěna",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citrónu"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        },
+        {
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a ozdoba",
+      "polozky": [
+        {
+          "nazov": "Lotus krém",
+          "poznamka": "rozpuštěný"
+        },
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "orechy",
+          "poznamka": "drcené, podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z másla, mouky, cukru, vanilky a soli udělejte drobenku, přidejte žloutky a ledovou vodu a vypracujte hladké, jen lehce lepivé těsto. Dejte ho aspoň na 45 minut do lednice.",
+    "Vyválejte dva disky o průměru formy, propíchejte je vidličkou a dejte znovu aspoň na 45 minut do lednice.",
+    "Jablka oloupejte, zbavte jádřinců, nakrájejte na menší kousky a promíchejte se zbylými surovinami na náplň.",
+    "Formu vyložte pečicím papírem i po stranách. Vložte první disk, na něj jablečnou náplň a přikryjte druhým diskem. Posypte cukrem.",
+    "Pečte v troubě předehřáté na 180 °C asi 60 minut, dokud okraje nezhnědnou a náplň není měkká a bublající. Ke konci můžete péct jen spodním ohřevem.",
+    "Pěna: želatinu namočte, pak ji v kastrůlku rozpusťte asi s 5 lžícemi vyšlehané hmoty. Mascarpone, smetanu, krémový sýr, citronovou šťávu, vanilku a cukr ušlehejte a vmíchejte rozpuštěnou želatinu.",
+    "Pěnu rozetřete na vychladlý koláč (okraje obložte proužky pečicího papíru) a dejte aspoň na hodinu do lednice.",
+    "Lotus krém rozpusťte v mikrovlnce, nalijte na pěnu a ozdobte podle chuti sušenými jablky, ořechy nebo sušenkami Lotus. Nechte v lednici přes noc."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/pecemedorty/permalink/26374678505517442/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

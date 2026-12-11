@@ -1,0 +1,64 @@
+{
+  "id": "mangovo-limetkovy-mousse-vklad",
+  "nazov": "Mangovo-limetkový mousse vklad do torty",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "torta",
+    "ovocie",
+    "leto",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Vklad (disk 18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mangové pyré"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "limetková šťava"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "32 %"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "1,5 plátku"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatínu namočte do studenej vody.",
+    "Mangové pyré s limetkovou šťavou ohrejte, pridajte vyžmýkanú želatínu a miešajte, kým sa nerozpustí.",
+    "Pyré nalejte na bielu čokoládu a miešajte do hladka. Nechajte mierne vychladnúť.",
+    "Smotanu vyšľahajte do polotuha a po častiach ju vmiešajte do vlažnej zmesi.",
+    "Nalejte do formy alebo obaleného ráfika s priemerom 18 cm a mrazte aspoň 6 hodín.",
+    "Do torty vkladajte zamrazený disk (asi 1 cm vysoký), ideálne do vyšších vrstiev, a po krajoch aj navrch ho uzavrite krémom."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Suzys",
+    "url": "https://www.facebook.com/reel/1597698921505813"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

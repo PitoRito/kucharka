@@ -1,0 +1,108 @@
+{
+  "id": "mechovy-dortik-s-mascarpone",
+  "nazov": "Mechový dortík s mascarpone",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "baby špenát"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "cmar"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "1 kelímek"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tučný tvaroh"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Olej rozmixujte se špenátem dohladka.",
+    "V míse smíchejte vejce, podmáslí a cukr a přilijte špenát. Nakonec prosejte mouku se sodou a solí a zamíchejte.",
+    "Těsto nalijte do vymazané formy (asi 20 cm) a pečte při 175 °C 45–50 minut.",
+    "Na krém vyšlehejte všechny suroviny dotuha.",
+    "Vychladlý korpus seřízněte navrch, rozkrojte, promažte krémem a ozdobte rozdrobenými ořezky jako mechem."
+  ],
+  "tipy": [
+    "Příspěvek uvádí u krému jen suroviny; postup krému a skládání je doplněný podle běžných receptů na mechový dort."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/26608024858828255/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

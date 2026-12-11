@@ -1,0 +1,119 @@
+{
+  "id": "mechacek-s-mascarpone-a-boruvkami",
+  "nazov": "Mecháček s mascarpone a borůvkami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (ráfek 18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "baby špenát"
+        },
+        {
+          "mnozstvo": 135,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "olej"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citrónu"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "1 balení"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, 1 kelímek"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dovnitř",
+      "polozky": [
+        {
+          "nazov": "jahody"
+        },
+        {
+          "nazov": "čučoriedky"
+        },
+        {
+          "nazov": "čučoriedkový džem",
+          "poznamka": "nebo borůvkový rozvar"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špenát rozmixujte s olejem a citronovou šťávou. Vejce vyšlehejte s cukrem a vanilkovým cukrem do pěny, vmíchejte špenát a nakonec mouku s práškem do pečiva a solí.",
+    "Pečte v ráfku 18 cm při 170 °C asi 40 minut, propečení vyzkoušejte špejlí.",
+    "Vychlazené suroviny na náplň šlehejte spolu do tuhého krému.",
+    "Korpus seřízněte, rozkrojte a promažte krémem s jahodami, borůvkami a borůvkovým rozvarem. Ořezky rozdrobte a posypte jimi vrch jako mechem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26271114769222051/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

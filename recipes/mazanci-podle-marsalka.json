@@ -1,0 +1,101 @@
+{
+  "id": "mazanci-podle-marsalka",
+  "nazov": "Mazanci podle Maršálka",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hrozienka",
+          "poznamka": "různé"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření a posypání",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mléko zahřejte s vyškrabanou vanilkou a nechte vychladnout na vlažné. Nalijte do mísy, přidejte třetinu mouky a rozdrobené droždí, zamíchejte a zakryté nechte 45 minut kynout.",
+    "Přidejte zbylé suroviny kromě másla, soli a rozinek a hněťte v robotu 5 minut. Pak přidejte sůl s rozpuštěným máslem a vypracujte hladké, nelepivé těsto. Nakonec zapracujte rozinky.",
+    "Těsto nechte asi 2 hodiny zakryté kynout v teple.",
+    "Rozdělte ho na dvě půlky, z každé upleťte nebo vytvarujte bochník a potřete vodou. Na plechu s pečicím papírem nechte vykynout na dvojnásobek.",
+    "Potřete rozšlehaným vejcem, posypte mandlemi a nožem nařízněte kříž, aby mazanec nepraskl.",
+    "Pečte v troubě předehřáté na 160 °C asi 30–35 minut (vyzkoušejte špejlí) a nechte vychladnout na mřížce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26289570557376472/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

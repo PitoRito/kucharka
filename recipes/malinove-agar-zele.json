@@ -1,0 +1,59 @@
+{
+  "id": "malinove-agar-zele",
+  "nazov": "Malinové agar želé",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "ovocie",
+    "rýchle",
+    "zdravé",
+    "do pohára"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Želé",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "javorový sirup",
+          "poznamka": "2 lžíce, nebo trochu cukru"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "agar",
+          "poznamka": "1 lžička"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maliny s vodou dejte do kastrůlku a zahřejte. Přidejte javorový sirup, přisypte agar a dobře promíchejte.",
+    "Přiveďte k varu a 1–2 minuty povařte.",
+    "Nalijte na dezert nebo do skleniček a nechte ztuhnout. Agar tuhne rychle i při pokojové teplotě."
+  ],
+  "tipy": [
+    "Pro úplně hladkou strukturu použijte místo celých malin malinové pyré.",
+    "Hodí se jako ovocná vrstva do řezů."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – LuckyDobroty",
+    "url": "https://www.facebook.com/reel/2111288330269554"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "velikonocni-cheesecake-vajicka",
+  "nazov": "Velikonoční cheesecake vajíčka s lemon curdem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "cheesecake",
+    "tvaroh",
+    "citrón",
+    "nepečené"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "plnotučný tvaroh",
+          "poznamka": "v kostce, odkapaný"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "31–33 %"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citrónu"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "na namočení želatiny"
+        }
+      ]
+    },
+    {
+      "skupina": "Křupavé sušenky (podklad)",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Lemon curd („žloutek“)",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "kurkuma"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky: z mouky, másla, cukru a žloutku vypracujte těsto, vyválejte ho a vykrájejte podklady podle tvaru formy. Pečte při 180 °C asi 8–10 minut dozlatova.",
+    "Lemon curd: vejce, cukr, citronovou šťávu, kůru a kurkumu za stálého míchání zahřívejte ve vodní lázni, dokud nezhoustne. Sundejte, vmíchejte máslo, zakryjte fólií a vychlaďte.",
+    "Želatinu namočte do vody a pak ji opatrně rozehřejte. Tvaroh vymíchejte s cukrem, citronovou šťávou a kůrou, vmíchejte želatinu a nakonec ušlehanou smetanu.",
+    "Krém naplňte do silikonových forem na půlvajíčka, uprostřed nechte důlek a dejte ztuhnout do mrazáku.",
+    "Ztuhlá vajíčka vyklopte na sušenky, do důlku dejte lemon curd jako žloutek a nechte v lednici povolit."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny. Postup, teplota a čas jsou doplněné podle běžných receptů na nepečený cheesecake a lemon curd.",
+    "Pro 12 kusů zdvojnásobte dávku (autorka uvádí 500 g tvarohu a 13 g želatiny)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/26499904486306960/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

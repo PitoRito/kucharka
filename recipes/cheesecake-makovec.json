@@ -1,0 +1,112 @@
+{
+  "id": "cheesecake-makovec",
+  "nazov": "Cheesecake makovec",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "mak",
+    "tvaroh",
+    "zdravé",
+    "plechový koláč",
+    "cheesecake"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 55,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (forma 20 × 30 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "celozrnná špaldová múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "grécky jogurt"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kokosový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh vo vaničke",
+          "poznamka": "nízkotučný"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "čakankový sirup"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding",
+          "poznamka": "autorka použila banánový"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "mrazené lesné ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Banán roztlačte vidličkou, pridajte ostatné suroviny na cesto a vymiešajte.",
+    "Cesto vylejte do formy asi 20 × 30 cm vystlanej papierom na pečenie.",
+    "Suroviny na tvarohovú vrstvu poriadne zmiešajte a rozotrite na cesto. Navrch rozložte mrazené lesné ovocie.",
+    "Pečte pri 180 °C asi 50–55 minút."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1664052977953335"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

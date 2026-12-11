@@ -1,0 +1,113 @@
+{
+  "id": "mazanec-s-maslem-a-kakaem",
+  "nazov": "Pletený mazanec",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum",
+          "poznamka": "na namočení rozinek"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citrónu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na povrch",
+      "polozky": [
+        {
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z vlažného mléka, lžičky cukru a droždí připravte kvásek a nechte ho asi 10 minut stranou.",
+    "Do mísy prosejte obě mouky, přidejte cukr, vanilkový cukr, sůl, vejce, žloutek a citronovou kůru. Přidejte kvásek a začněte hníst; postupně zapracujte změklé máslo a rozinky i s rumem.",
+    "Hněťte, dokud není těsto hezky propracované, a nechte ho asi hodinu kynout v teple.",
+    "Rozdělte ho na 4 prameny a upleťte mazanec. Na plechu nechte 20–30 minut kynout, potřete vejcem a posypte mandlemi.",
+    "Pečte 10 minut při 180 °C, pak stáhněte na 160 °C a pečte dalších 25 minut. Když povrch moc tmavne, přikryjte ho alobalem."
+  ],
+  "tipy": [
+    "Nejlepší je kousek s máslem a kakaem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – trivkuchyni",
+    "url": "https://www.facebook.com/reel/829591923518346"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

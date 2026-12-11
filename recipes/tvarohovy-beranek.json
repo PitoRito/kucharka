@@ -1,0 +1,86 @@
+{
+  "id": "tvarohovy-beranek",
+  "nazov": "Tvarohový beránek",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "tvaroh",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Hera",
+          "poznamka": "ne máslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh vo vaničke"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "hrozienka",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "nebo čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny smíchejte dohladka. Můžete přidat rozinky a citronovou kůru.",
+    "Těsto nalijte do vymazané a vysypané formy na beránka.",
+    "Pečte při 160 °C asi hodinu v keramické formě, nebo 40 minut v silikonové. Propečení zkontrolujte špejlí.",
+    "Po upečení pocukrujte nebo polijte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26335959332737594/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

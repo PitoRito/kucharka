@@ -1,0 +1,61 @@
+{
+  "id": "karamel-zo-4-surovin",
+  "nazov": "Karamel zo 4 surovín",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "karamel",
+    "základ",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ",
+          "poznamka": "na slaný karamel"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor zalejte vodou a nechajte pomaly bublať bez miešania.",
+    "Keď karamel získa zlatistú farbu, vmiešajte maslo a potom smotanu.",
+    "Krátko povarte do hladka. Na slaný karamel pridajte štipku soli."
+  ],
+  "tipy": [
+    "V chladničke vydrží až mesiac a dá sa aj zamraziť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Varíme blog",
+    "url": "https://www.facebook.com/reel/1655223655930412"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

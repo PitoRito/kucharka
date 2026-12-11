@@ -1,0 +1,76 @@
+{
+  "id": "domaci-grissini",
+  "nazov": "Domácí grissini se sádlem",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "cesto",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušené droždie",
+          "poznamka": "nebo 12 g čerstvého"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posyp",
+      "polozky": [
+        {
+          "nazov": "rasca",
+          "poznamka": "nebo mák, sezam, sůl"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte mouku s droždím, cukrem a solí, přidejte sádlo a vlažnou vodu a vypracujte hladké těsto. Nechte ho zakryté asi 45 minut kynout.",
+    "Těsto rozdělte na malé kousky a vyválejte z nich tenké tyčinky dlouhé asi 25 cm.",
+    "Položte je na plech s pečicím papírem, potřete vodou a posypte kmínem, mákem, sezamem nebo solí.",
+    "Pečte v troubě předehřáté na 200 °C asi 15–18 minut dozlatova a nechte vychladnout, aby zkřupavěly."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny. Postup, teplota a čas jsou doplněné podle běžných receptů na grissini.",
+    "Hodí se k pivu i k vínu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1493876002015413/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

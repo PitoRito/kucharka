@@ -1,0 +1,140 @@
+{
+  "id": "jarne-hniezda-visna-v-cokolade",
+  "nazov": "Jarné hniezda – višňa v čokoláde",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "ovocie",
+    "krém",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké košíčky",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na potretie košíčkov"
+        }
+      ]
+    },
+    {
+      "skupina": "Višňová náplň",
+      "polozky": [
+        {
+          "nazov": "mrazené višne"
+        },
+        {
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "voda"
+        },
+        {
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Na zaliatie",
+      "polozky": [
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "ganache podľa chuti"
+        },
+        {
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "alebo pol na pol s mliečnou"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "glukózový sirup"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "arašidy v čokoláde"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Krém pripravte deň vopred: želatínu namočte do studenej vody. Polovicu smotany zohrejte s glukózou a vylejte na polámanú čokoládu. Po minútke miešajte do rozpustenia a pridajte vyžmýkanú želatínu.",
+    "Pridajte mascarpone a ponorným mixérom rozmixujte do hladka. Prilejte zvyšok studenej smotany, zakryte fóliou priamo na povrchu a nechajte cez noc v chladničke.",
+    "Z lineckého cesta vytlačte košíčky do formičiek a pečte pri 170 °C asi 12–15 minút. Vychladnuté zvnútra potrite rozpustenou čokoládou, aby po naplnení ostali chrumkavé.",
+    "Višne povarte s cukrom, citrónovou šťavou a troškou vody, zahustite škrobom rozmiešaným vo vode a nechajte vychladnúť za občasného miešania.",
+    "Košíčky naplňte višňovou náplňou, zalejte ganache a nechajte stuhnúť v chladničke.",
+    "Krém vyšľahajte a ozdobným nástavcom na trávu nastriekajte na košíčky. Ozdobte arašidmi v čokoláde."
+  ],
+  "tipy": [
+    "Autorka neuvádza presný pomer višňovej náplne ani ganache, preto sú tam bez množstiev.",
+    "Teplota a čas pečenia košíčkov sú doplnené podľa bežných receptov na linecké košíčky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26338763465790514/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

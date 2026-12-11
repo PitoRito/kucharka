@@ -1,0 +1,115 @@
+{
+  "id": "babiccine-svatebni-metacky",
+  "nazov": "Babiččiny svatební metáčky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "drobné",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kvásek",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor",
+          "poznamka": "15 kostek cukru"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "PL",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "droždie"
+        }
+      ]
+    },
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a dokončení",
+      "polozky": [
+        {
+          "nazov": "ovocný lekvár, maková, orechová alebo tvarohová náplň",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "do rozpuštěného másla"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z cukru, vlažného mléka a droždí připravte kvásek.",
+    "Se zbylými surovinami vypracujte těsto. Nenechávejte ho kynout: hned ho vyválejte a rádýlkem nakrájejte čtverečky 2 × 2 cm.",
+    "Naplňte náplní podle chuti (ořechová, maková, tvarohová, povidlová, malinová, meruňková), spojte růžky a před pečením potřete máslem.",
+    "Pečte při 180 °C asi 12–15 minut dozlatova.",
+    "Ještě teplé hodně potřete máslem s rumem a hned obalte v moučkovém cukru smíchaném s vanilkovým."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí teplotu ani čas pečení; 180 °C a 12–15 minut je nejběžnější údaj pro drobné kynuté koláčky. První plech zkontrolujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1496355448434135/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

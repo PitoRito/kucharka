@@ -1,0 +1,63 @@
+{
+  "id": "domaci-rozmarynova-bageta",
+  "nazov": "Domácí rozmarýnová bageta",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "cesto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu (2 menší bagety):",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie",
+          "poznamka": "nebo 15 g čerstvého"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "olivový olej"
+        },
+        {
+          "nazov": "rozmarín",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse promíchejte mouku, droždí, vodu a olej.",
+    "Přidejte sůl a rozmarýn a vypracujte hladké těsto. Nechte 1 hodinu kynout.",
+    "Rozdělte na 2 kusy a vytvarujte bagety. Položte je na plech, nařízněte a nechte 30 minut kynout.",
+    "Pokropte vodou a pečte při 230 °C asi 15 minut dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Vlastimil BigChef Miláček",
+    "url": "https://www.facebook.com/reel/4486748251539222"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}
