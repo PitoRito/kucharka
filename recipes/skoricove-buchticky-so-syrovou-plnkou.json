@@ -1,0 +1,117 @@
+{
+  "id": "skoricove-buchticky-so-syrovou-plnkou",
+  "nazov": "Škoricové buchtičky so syrovou plnkou",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "škorica"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 315,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Obaľovanie",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vlažné mlieko zmiešajte s droždím a štipkou cukru a nechajte speniť.",
+    "Primiešajte cukor, rozpustené maslo, vajce a soľ a postupne pridávajte múku, kým nevznikne mäkké cesto.",
+    "Mieste do hladka, prikryte a nechajte asi hodinu kysnúť na dvojnásobok.",
+    "Krémový syr vymiešajte s cukrom a vanilkou.",
+    "Cesto rozdeľte na 12 guliek, mierne ich sploštite, do stredu dajte lyžicu plnky, uzavrite a vytvarujte guľky.",
+    "Každú obaľte v rozpustenom masle a potom v škoricovom cukre. Uložte do vymastenej formy a nechajte 20–30 minút kysnúť.",
+    "Pečte pri 175 °C 20–25 minút dozlatista. Najlepšie sú teplé."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes By Darya",
+    "url": "https://www.facebook.com/reel/965085626453652"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

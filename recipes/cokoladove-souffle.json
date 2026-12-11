@@ -1,0 +1,94 @@
+{
+  "id": "cokoladove-souffle",
+  "nazov": "Čokoládové suflé zo 70 % čokolády",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 9,
+  "ingrediencie": [
+    {
+      "skupina": "Suflé",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "plnotučné mlieko"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "35 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 0.2,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "žĺtky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "bielky"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na formičky",
+      "polozky": [
+        {
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "nazov": "hnedý cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Formičky vymažte mäkkým maslom a vysypte hnedým cukrom.",
+    "Mlieko so smotanou a vanilkou nechajte 15 minút lúhovať, preceďte a osoľte.",
+    "Škrob rozmiešajte v časti studenej zmesi. Zvyšok zohrejte na 85–90 °C, pridajte škrob a povarte do zhustnutia.",
+    "Ponorným mixérom zmiešajte s čokoládou do emulzie a vmiešajte žĺtky.",
+    "Bielky šľahajte s cukrom od začiatku do krémovej, hodvábnej peny a jemne ju vmiešajte do čokoládového základu.",
+    "Naplňte formičky a pečte pri 170 °C 8–9 minút. Podávajte hneď."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/948677534249384"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

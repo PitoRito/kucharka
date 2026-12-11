@@ -1,0 +1,126 @@
+{
+  "id": "cokoladovo-pistaciovy-tart",
+  "nazov": "Čokoládovo-pistáciový tart bez pečenia",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "pistácie",
+    "čokoláda"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 23 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "digestive alebo graham"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "na vrstvu a na vrch"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 185,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "lúpané, nesolené"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mandľový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškovaná želatína"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "studená voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte najemno a zmiešajte s rozpusteným maslom a kakaom. Pevne natlačte do tartovej formy 23 cm a dajte na 30 minút do chladničky.",
+    "Čokoládu rozpustite so smotanou do hladka. Tenkú vrstvu natrite na základ a nechajte stuhnúť; zvyšok odložte na vrch.",
+    "Pistácie rozmixujte takmer na pastu.",
+    "Krémový syr vyšľahajte do hladka a pridajte pistáciovú pastu, kondenzované mlieko a oba extrakty.",
+    "Želatínu nechajte 10 minút napučať v studenej vode, jemne ju zohrejte (nevariť), vmiešajte do nej pár lyžíc plnky a potom ju vráťte do celej plnky.",
+    "Plnku rozotrite na čokoládovú vrstvu a chlaďte 4–6 hodín.",
+    "Navrch rozotrite zvyšok rozpustenej čokolády v ozdobných vlnách, posypte pistáciami a chlaďte ešte 30 minút. Krájajte teplým nožom."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané.",
+    "Originál uvádza čokoládu iba raz (1 hrnček kúskov); na vrchnú vrstvu ju rozdeľte alebo rozpustite ešte trochu navyše."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes Hurry",
+    "url": "https://www.facebook.com/reel/2208436193028419"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "cokoladova-kysnuta-rolada",
+  "nazov": "Kysnutá kakaová roláda (pletenec)",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "1 žĺtok odložte na potretie"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Do kakaového cesta",
+      "polozky": [
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a posyp",
+      "polozky": [
+        {
+          "nazov": "čokoládový krém",
+          "poznamka": "nátierka, podľa chuti"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "kúsky"
+        },
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "sekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie aktivujte s cukrom a vlažným mliekom.",
+    "Do preosiatej múky pridajte droždie, vlažnú vodu, olej, jedno celé vajce, bielok z druhého a soľ a zamieste mäkké cesto. Po 3–5 minútach pridajte maslo a mieste aspoň 10 minút.",
+    "Cesto rozdeľte na dve časti; do jednej zapracujte kakao s mliekom. Obe prikryte a nechajte asi 50 minút kysnúť (napr. vo vypnutej rúre predhriatej na 50 °C).",
+    "Vyvaľkajte svetlé cesto, naň položte vyvaľkané kakaové. Na jeden kraj natrite čokoládový krém a posypte kúskami čokolády.",
+    "Zrolujte, tvarujte do pletenca a vložte do tortovej formy s priemerom 26 cm. Potrite žĺtkom a posypte orechmi.",
+    "Pečte pri 180 °C asi 25 minút dozlatista. Posledných 5 minút môžete vrch prikryť papierom.",
+    "Hneď po upečení potrite trochou rozpusteného masla a na 10 minút prikryte utierkou, aby kôrka ostala mäkká."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1480503000271866"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

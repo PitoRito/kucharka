@@ -1,0 +1,76 @@
+{
+  "id": "slehana-ganache-s-philadelphiou",
+  "nazov": "Šľahaná ganache s Philadelphiou",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "krém",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "36 %, na zohriatie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "36 %, studená"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "g",
+          "nazov": "prášková želatína"
+        },
+        {
+          "nazov": "horúca voda",
+          "poznamka": "trochu, na želatínu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zohrejte 125 g smotany.",
+    "Želatínu zalejte trochou horúcej vody, rozmiešajte a pridajte do horúcej smotany.",
+    "Pridajte bielu čokoládu, vanilku a soľ a ponorným mixérom rozmixujte do hladkej emulzie.",
+    "Pridajte studenú smotanu a Philadelphiu a znova rozmixujte.",
+    "Prikryte fóliou priamo na povrchu a nechajte v chladničke aspoň 6 hodín alebo cez noc.",
+    "Vyšľahajte do nadýchaného, stabilného krému."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Olivia Pâtissière",
+    "url": "https://www.facebook.com/reel/2341285226368944"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

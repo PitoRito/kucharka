@@ -1,0 +1,157 @@
+{
+  "id": "skoricove-croissanty",
+  "nazov": "Škoricové croissanty",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "škorica"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 22,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "rozdelený"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kyslá smotana",
+          "poznamka": "alebo grécky jogurt"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "veľmi mäkké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 560,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Škoricová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Syrová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie nasypte na vlažné mlieko, pridajte 1 PL cukru a nechajte 7 minút napučať.",
+    "Do misy robota dajte droždie, zvyšok cukru, kyslú smotanu, maslo, vajcia, vanilku, múku a soľ. Hákom miešajte minútu pomaly, nechajte 5 minút odpočinúť a potom 7 minút miešajte strednou rýchlosťou, kým sa cesto neodlepí od stien (môže ostať mierne lepivé).",
+    "Preložte do vymastenej misy, prikryte a nechajte 30–45 minút kysnúť. Medzitým vymiešajte plnku.",
+    "Cesto vyvaľkajte na obdĺžnik asi 50 × 30 cm a natrite plnkou, okraje nechajte voľné.",
+    "Rozkrájajte na 5 pásov širokých 10 cm a každý uhlopriečne na 2 trojuholníky. Do stredu širšej strany urobte malý zárez a tesne zrolujte do croissantu.",
+    "Uložte na dva plechy s papierom a nechajte 30 minút kysnúť. Potrite vajcom rozšľahaným s mliekom.",
+    "Pečte pri 175 °C 18–22 minút dozlatista. Pokvapkajte syrovou polevou."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/3418910351590996"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

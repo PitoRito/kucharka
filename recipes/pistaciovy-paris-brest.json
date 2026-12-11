@@ -1,0 +1,146 @@
+{
+  "id": "pistaciovy-paris-brest",
+  "nazov": "Pistáciový Paris-Brest",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "pistácie",
+    "krém",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Odpaľované cesto",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "mandľové lupienky",
+          "poznamka": "nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciové praliné",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "pistácie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciový krém mousseline",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "pražené pistácie"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cesto: vodu, mlieko, maslo, soľ a cukor priveďte k varu, vsypte múku a miešajte na ohni, kým nevznikne hladká guľa. Nechajte mierne vychladnúť a postupne zašľahajte vajcia, kým nie je cesto hladké a dá sa striekať.",
+    "Nastriekajte veniec, podľa chuti posypte mandľami a pečte pri 170 °C dozlatista a do chrumkava. Po vychladnutí ho prerežte vodorovne na polovicu.",
+    "Praliné: cukor skaramelizujte dozlatista, pridajte pistácie, vylejte na silikónovú podložku, nechajte vychladnúť a rozmixujte na hladkú pastu.",
+    "Krém: mlieko priveďte k varu. Žĺtky vymiešajte s cukrom a škrobom, zalejte časťou mlieka, vráťte do hrnca a uvarte hustý puding. Nechajte úplne vychladnúť.",
+    "Maslo vyšľahajte do peny a postupne zašľahajte puding, potom pistáciovú pastu a vanilku.",
+    "Na spodnú polovicu venca nastriekajte krém, do stredu dajte praliné, pridajte ešte krém a prikryte vrchnou časťou. Ozdobte pistáciami a práškovým cukrom."
+  ],
+  "tipy": [
+    "Príspevok neuvádza čas pečenia venca; pri 170 °C to býva 35–45 minút. Počas prvých 25 minút neotvárajte rúru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/shakir.khan.819796/posts/pfbid02PK9j7Xrj3cJKK1DeNJTmLquAP9BAcywAekaxgmxMc1jjYjFGJSERPNdkU2uWB61Ul"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

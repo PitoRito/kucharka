@@ -1,0 +1,109 @@
+{
+  "id": "norska-kvaefjordska-torta",
+  "nazov": "Nórska torta Kvæfjord",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "sneh",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Snehová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "hustý vanilkový puding",
+          "poznamka": "množstvo nie je uvedené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 160 °C.",
+    "Maslo vyšľahajte s cukrom do peny a po jednom vmiešajte žĺtky.",
+    "Múku zmiešajte s práškom do pečiva a vmiešajte spolu s mliekom.",
+    "Cesto rozotrite na papier na pečenie na dva rovnaké pláty (alebo na jeden plech, ktorý potom rozkrojíte).",
+    "Bielky vyšľahajte do tuha, postupne pridávajte cukor, kým nie je sneh lesklý. Rozotrite ho na cesto a posypte mandľami.",
+    "Pečte 22–25 minút a nechajte úplne vychladnúť.",
+    "Smotanu vyšľahajte s vanilkovým cukrom. Pláty spojte vanilkovým pudingom a šľahačkou tak, aby sneh bol navrchu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/rada.pholthaisong/posts/pfbid023KT17QKxgvF5PtLQPKBgPaskuvWChTVP1Tgbf4J7FXVLD8e49PeQChaaNUJYmQnFl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

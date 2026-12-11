@@ -1,0 +1,95 @@
+{
+  "id": "arasidove-lasagne-bez-pecenia",
+  "nazov": "Arašidové „lasagne“ bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "arašidy",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Sušienky",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "arašidové sušienky",
+          "poznamka": "napr. Nutter Butter, rodinné balenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Arašidová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 226,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 720,
+          "jednotka": "ml",
+          "nazov": "šľahačka",
+          "poznamka": "rozdelená na dve časti"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 167,
+          "jednotka": "g",
+          "nazov": "čokoládový puding bez varenia"
+        },
+        {
+          "mnozstvo": 720,
+          "jednotka": "ml",
+          "nazov": "studené mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "mnozstvo": 128,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "krémové"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na dno zapekacej misy asi 23 × 33 cm poukladajte jednu vrstvu sušienok.",
+    "Krémový syr vyšľahajte s práškovým cukrom do hladka a vmiešajte polovicu šľahačky. Rozotrite na sušienky.",
+    "Puding vyšľahajte so studeným mliekom asi 5 minút do hustej hmoty a rozotrite na arašidovú vrstvu.",
+    "Navrch rozotrite zvyšok šľahačky až po okraje a posypte rozdrvenými zvyšnými sušienkami.",
+    "Arašidové maslo zohrejte v mikrovlnke asi 30 sekúnd a pokvapkajte ním celý dezert.",
+    "Prikryte a nechajte cez noc v chladničke."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané.",
+    "Namiesto šľahačky z balenia (whipped topping) môžete použiť vyšľahanú sladenú smotanu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Simple Dessert Ideas",
+    "url": "https://www.facebook.com/reel/978200108523333"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

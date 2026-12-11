@@ -1,0 +1,112 @@
+{
+  "id": "cokoladovy-cheesecake-s-lesnym-ovocim",
+  "nazov": "Čokoládový cheesecake s lesným ovocím",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "čokoláda",
+    "ganache",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 18–20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "vrchovatá"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mascarpone",
+          "poznamka": "alebo Philadelphia"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "pre mäkšiu ganache 180 g"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "džem z lesného ovocia"
+        },
+        {
+          "nazov": "lesné ovocie",
+          "poznamka": "čerstvé, podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ganache: čokoládu nasekajte najemno. Smotanu zohrejte na miernom ohni, zalejte ňou čokoládu a miešajte do hladka. Nechajte vychladnúť.",
+    "Sušienky rozmixujte na prach a zmiešajte s rozpusteným maslom a kakaom.",
+    "Formu s odnímateľným okrajom alebo ráfik vystelte papierom a natlačte hmotu na dno aj na okraje vysoké asi 4 cm. Dajte chladiť.",
+    "Po 15 minútach rozotrite na dno džem a vráťte do chladničky.",
+    "Smotanu vyšľahajte s cukrom a vanilkou do tuha, pridajte mascarpone a vymiešajte do hladkého krému.",
+    "Krém rozotrite na základ a nechajte 30 minút chladiť.",
+    "Navrch rozotrite ganache a chlaďte aspoň 2 hodiny. Pred podávaním ozdobte lesným ovocím."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/772555035893259"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

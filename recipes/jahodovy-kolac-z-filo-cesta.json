@@ -1,0 +1,81 @@
+{
+  "id": "jahodovy-kolac-z-filo-cesta",
+  "nazov": "Jahodový koláč z filo cesta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "rýchle",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "plát",
+          "nazov": "filo cesto"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Každý plát filo cesta potrite rozpusteným maslom a vložte do formy.",
+    "Krémový syr vymiešajte so žĺtkami, cukrom a škrobom.",
+    "Na cesto rozotrite krém, poukladajte jahody, prehnite okraje cesta, potrite ich maslom a posypte mandľami.",
+    "Pečte pri 170 °C (horný a dolný ohrev) 35 minút."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/853167773859568"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

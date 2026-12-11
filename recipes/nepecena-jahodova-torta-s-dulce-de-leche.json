@@ -1,0 +1,95 @@
+{
+  "id": "nepecena-jahodova-torta-s-dulce-de-leche",
+  "nazov": "Nepečená jahodová torta so sušienkami a dulce de leche",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "ovocie",
+    "karamel",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "vanilkový, napr. Bieluch"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "36 %"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "červené tortové želé",
+          "poznamka": "jahodový želatínový dezert"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalšie vrstvy",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "dulce de leche"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jahody rozmixujte, zohrejte a rozpustite v nich želé. Nechajte vychladnúť.",
+    "Krémový syr, mascarpone, smotanu a cukor vyšľahajte do pevného krému.",
+    "Do formy poukladajte kakaové sušienky, rozotrite polovicu krému a potom vrstvu maslových sušienok natretých dulce de leche.",
+    "Pridajte ďalšiu vrstvu maslových sušienok, zvyšok krému a navrch kakaové sušienky.",
+    "Zalejte jahodovou zmesou a nechajte cez noc v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/938364778997279"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

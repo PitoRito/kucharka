@@ -1,0 +1,69 @@
+{
+  "id": "boruvkove-makronky-skorapky",
+  "nazov": "Makronky Borůvkové knedlíky (skořápky)",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Skořápky",
+      "polozky": [
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "kyselina citrónová"
+        },
+        {
+          "nazov": "gélové farbivo",
+          "poznamka": "fialové, na špičku nože"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky smíchejte s kyselinou citronovou a nechte 10 minut odležet. Kyselé prostředí stabilizuje sníh a srazí sladkost.",
+    "Šlehejte střední rychlostí, a když vznikne řídký sníh, přidejte cukr krupici nadvakrát až natřikrát. Šlehejte dalších 10 minut střední rychlostí a přidejte barvu.",
+    "Prosátou mandlovou mouku smíchejte s moučkovým cukrem. Vmíchejte polovinu sněhu, pak druhou polovinu a stěrkou míchejte do lávové konzistence.",
+    "Sáčkem s hladkou trubičkou (max. 1 cm) stříkejte skořápky na plech a nechte asi 30 minut zaschnout, až se nelepí na prst.",
+    "Pečte 12–15 minut při 150 °C a před odlepením nechte vychladnout.",
+    "Plňte tvarohovým krémem a borůvkovou náplní."
+  ],
+  "tipy": [
+    "Recept na tvarohový krém a borůvkovou náplň video neuvádí (je v knize autorky).",
+    "Popraskaly? Prodlužte zasychání. Zvedají se jen z jedné strany? Zkraťte ho. Nemají nožičku? Míchejte kratší dobu. Jsou duté? Zvyšte teplotu. Zhnědly nebo mají sukénku? Snižte teplotu. Jsou tvrdé? Zkraťte pečení. Nejdou odlepit? Prodlužte pečení."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/26183275041354650"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

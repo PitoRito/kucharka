@@ -1,0 +1,117 @@
+{
+  "id": "snickers-cheesecake-rezy",
+  "nazov": "Nepečené Snickers cheesecake rezy",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "arašidy",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 20 × 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "graham alebo digestive, prípadne Oreo"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "plnotučný, izbovej teploty"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "krémové"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        }
+      ]
+    },
+    {
+      "skupina": "Snickers vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "tyčinka Snickers",
+          "poznamka": "nasekané, asi 8–10 malých"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "slané arašidy",
+          "poznamka": "nepovinné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Formu 20 × 20 cm vystelte papierom tak, aby presahoval cez okraje.",
+    "Sušienky zmiešajte s maslom, cukrom a soľou, pevne natlačte na dno a dajte na 10 minút do mrazničky.",
+    "Krémový syr vyšľahajte s cukrom, arašidovým maslom a vanilkou do hladka. Smotanu vyšľahajte do tuha a jemne vmiešajte, neprešľahajte.",
+    "Plnku rozotrite na základ a uhlaďte.",
+    "Snickersy so smotanou zohrievajte v mikrovlnke po 30 sekundách a miešajte, kým sa čokoláda a nugát nerozpustia (arašidy ostanú celé). Nechajte 5 minút vychladnúť a nalejte na plnku. Podľa chuti posypte arašidmi.",
+    "Chlaďte aspoň 6 hodín, najlepšie cez noc. Vyberte za papier a krájajte nožom namáčaným v horúcej vode."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – The fresh dessert",
+    "url": "https://www.facebook.com/reel/1465442025327000"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

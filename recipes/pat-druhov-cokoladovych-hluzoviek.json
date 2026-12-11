@@ -1,0 +1,151 @@
+{
+  "id": "pat-druhov-cokoladovych-hluzoviek",
+  "nazov": "Päť druhov čokoládových hľuzoviek",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "drobné",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Jahodové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "jahody",
+          "poznamka": "rozmixované"
+        },
+        {
+          "nazov": "biela alebo ruby čokoláda",
+          "poznamka": "na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "alebo cukor na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté pistácie",
+          "poznamka": "plus na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Kávové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "instantná káva"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelovo-orieškové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nasekané"
+        },
+        {
+          "nazov": "karamel",
+          "poznamka": "hustý, do stredu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pri každom druhu zohrejte smotanu a rozpustite v nej čokoládu do hladka.",
+    "Vmiešajte príchuť: rozmixované jahody, citrónovú kôru a šťavu, mleté pistácie, instantnú kávu alebo nasekané orechy.",
+    "Hmotu dajte do chladničky, kým nestuhne.",
+    "Rukami tvarujte guľky. Do karamelovo-orieškových dajte do stredu trochu hustého karamelu.",
+    "Obaľte: jahodové v rozpustenej čokoláde, citrónové v kokose alebo cukre, pistáciové v pistáciách, kávové v kakau a orieškové v kakau alebo orechoch."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Delicias Caseras",
+    "url": "https://www.facebook.com/61571080778482/posts/pfbid08xkcr2AgSiiSiBwjNYEeM2Vb61XTrgKnzLQnzPkvXgkujXb58KrrZEjZ5FDi3EtYl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

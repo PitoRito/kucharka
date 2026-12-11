@@ -1,0 +1,104 @@
+{
+  "id": "skoricove-mini-cheesecaky",
+  "nazov": "Škoricové mini cheesecaky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "cheesecake",
+    "škorica",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 22,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "graham alebo digestive"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Škoricová špirála",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 160 °C.",
+    "Sušienky zmiešajte s maslom a cukrom a pevne natlačte na dno vystlaných alebo vymastených muffinových formičiek.",
+    "Krémový syr vyšľahajte s cukrom do hladka. Po jednom vmiešajte vajcia, potom kyslú smotanu a vanilku.",
+    "Hmotu nalejte na základ asi do 3/4 výšky.",
+    "Hnedý cukor zmiešajte so škoricou, posypte navrch a špáradlom vytvorte špirálu.",
+    "Pečte 18–22 minút, kým stred nie je takmer stuhnutý, ale ešte mäkký.",
+    "Nechajte vychladnúť pri izbovej teplote a potom aspoň 4 hodiny v chladničke."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes Hurry",
+    "url": "https://www.facebook.com/reel/1915333319262337"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

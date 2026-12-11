@@ -1,0 +1,94 @@
+{
+  "id": "jahodove-jogurtove-rezy-s-mrvenickou",
+  "nazov": "Jahodovo-jogurtové rezy s mrveničkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "plechový koláč"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto a mrvenička (forma 23 × 23 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "studené maslo",
+          "poznamka": "na kocky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "jahodový džem"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa sladkosti džemu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "stredné"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 180 °C (horný a dolný ohrev) a formu vystelte papierom.",
+    "Múku, cukor a soľ zmiešajte, rukami zapracujte studené maslo na mrveničku a vmiešajte vanilku.",
+    "Asi 2/3 mrveničky pevne natlačte na dno formy a predpečte 12–15 minút.",
+    "Jogurt vymiešajte s vajcom, škrobom a cukrom do hladka. Džem krátko rozmiešajte a vmiešajte do jogurtu (alebo len zľahka pre mramorový efekt).",
+    "Plnku nalejte na predpečený základ a posypte zvyšnou mrveničkou.",
+    "Pečte 30–35 minút dozlatista; stred sa môže ešte mierne triasť. Pred krájaním nechajte úplne vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Food with Style",
+    "url": "https://www.facebook.com/reel/891652873649646"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

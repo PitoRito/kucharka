@@ -1,0 +1,122 @@
+{
+  "id": "skoricova-babovka-honey-bun",
+  "nazov": "Škoricová bábovka „Honey Bun“",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 75,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté, nesolené"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké, izbovej teploty"
+        },
+        {
+          "mnozstvo": 375,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "plnotučné mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Škoricová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 165 °C. Formu na bábovku vymastite a vysypte múkou.",
+    "Maslo vyšľahajte s cukrom 3–4 minúty do peny. Po jednom vmiešajte vajcia.",
+    "Múku zmiešajte s práškom do pečiva a soľou. Pridávajte ju k maslovej zmesi striedavo s kyslou smotanou a mliekom; začnite aj skončite múkou. Miešajte len kým sa spojí, nakoniec pridajte vanilku.",
+    "Hnedý cukor zmiešajte so škoricou.",
+    "Polovicu cesta nalejte do formy, posypte škoricovým cukrom, navrch dajte zvyšok cesta a nožom jemne premiešajte do mramoru.",
+    "Pečte 65–75 minút, kým špajdľa nevyjde čistá. Nechajte 15 minút vo forme, potom vyklopte na mriežku.",
+    "Cukor vymiešajte s mliekom a vanilkou a polejte ešte teplú bábovku."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Soulful Recipes & Flavors",
+    "url": "https://www.facebook.com/reel/1149871750515341"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "citronovy-kolac-flora",
+  "nazov": "Citrónový koláč Flora (brazílsky)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "citrón",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (forma 25 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "rastlinné maslo",
+          "poznamka": "margarín"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 275,
+          "mnozstvoDo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva",
+          "poznamka": "nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 550,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 3 citrónov"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citróna"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cesto: margarín vymiešajte s cukrom a vajcom do krému. Pridajte škrob, múku a podľa chuti prášok do pečiva a spracujte hladké cesto, ktoré sa nelepí. Múky pridajte toľko, koľko cesto potrebuje.",
+    "Vystelte ním dno a boky formy 25 cm; netreba ho predpekať. Okraje upravte podľa chuti.",
+    "Všetky suroviny na náplň rozmixujte asi 1 minútu v mixéri a nalejte na surové cesto. Navrch môžete dať pásiky cesta.",
+    "Pečte pri 180 °C 60–70 minút (v rúre s ventilátorom pri 150 °C 40–50 minút). Náplň má byť pevná ako pečený puding.",
+    "Polevu: kondenzované mlieko zmiešajte s citrónovou šťavou, kým nezhustne, a vmiešajte kôru.",
+    "Na úplne vychladnutý koláč natrite polevu a dajte do chladničky. Podávajte dobre vychladený."
+  ],
+  "tipy": [
+    "Namiesto citrónovej šťavy v náplni originál ponúka aj 1 vrecúško nápoja Tang s príchuťou citróna."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/918991234103238"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

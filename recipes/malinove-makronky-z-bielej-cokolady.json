@@ -1,0 +1,82 @@
+{
+  "id": "malinove-makronky-z-bielej-cokolady",
+  "nazov": "Malinové makrónky s bielou čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Škrupinky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "gélové farbivo",
+          "poznamka": "ružové"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "malinové pyré"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Práškový cukor s mandľovou múkou spolu preosejte na jemný prášok.",
+    "Bielky šľahajte a keď začnú peniť, pridajte cukor na trikrát, kým nie je sneh pevný a lesklý. Nakoniec pridajte farbivo.",
+    "Stierkou jemne vmiešajte mandľovú zmes, odspodu nahor, kým hmota nestieka v stužke.",
+    "Vreckom nastriekajte krúžky na plech s papierom a nechajte 45 minút zaschnúť na vzduchu.",
+    "Pečte pri 145 °C 12–14 minút a pred odlepením nechajte úplne vychladnúť.",
+    "Ganache: bielu čokoládu rozpustite so smotanou a malinovým pyré, premiešajte a nechajte stuhnúť v chladničke.",
+    "Polovicu škrupiniek naplňte ganache a prikryte druhou. Pred podávaním nechajte 24 hodín v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – cuisine maison",
+    "url": "https://www.facebook.com/61565430572989/posts/pfbid02SDLNde9ejVJoddEjQfXyBexmkmFqS7kdLgK59MzLa2SJwLVGTh1nv51k2amehfySl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

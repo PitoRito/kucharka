@@ -1,0 +1,128 @@
+{
+  "id": "citronove-tartaletky-s-cucoriedkami",
+  "nazov": "Citrónové tartaletky s čučoriedkami a mrveničkou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "citrón",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (6 formičiek 12 cm alebo forma 24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "studené maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Citrónový curd",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "mrazené čučoriedky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku so škrobom, cukrom a studeným maslom rozdrobte na piesok, do stredu pridajte vajce a vanilku a len spojte do cesta (nemiesiť). Zabaľte do fólie a dajte na 30 minút do chladničky.",
+    "Vystelte cestom formičky (vyjde asi 6 kusov po 12 cm).",
+    "Curd: všetky suroviny vrátane masla zohrievajte na najmiernejšom ohni za stáleho miešania, kým nezhustne tak, že keď prejdete prstom po vareške, ostane stopa. Stiahnite a nechajte vychladnúť, ešte zhustne.",
+    "Mrvenička: maslo, cukor a múku rukami spojte na piesok, nemiesiť.",
+    "Do košíčkov nalejte curd, navrch dajte zmrazené čučoriedky (ich šťava sa spojí s mrveničkou) a posypte mrveničkou.",
+    "Pečte pri 180 °C asi 20–25 minút, kým mrvenička nezozlatne."
+  ],
+  "tipy": [
+    "Video neuvádza teplotu ani čas pečenia; 180 °C a 20–25 minút je bežný údaj pre plnené tartaletky z krehkého cesta."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Agusvivesbakes",
+    "url": "https://www.facebook.com/reel/1351046010281436"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

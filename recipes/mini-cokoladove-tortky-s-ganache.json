@@ -1,0 +1,107 @@
+{
+  "id": "mini-cokoladove-tortky-s-ganache",
+  "nazov": "Mini čokoládové tortičky s ganache",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "ganache",
+    "drobné"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "nasekaná"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládové hobliny"
+        },
+        {
+          "nazov": "čokoládové ozdoby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 175 °C a vymastite plech.",
+    "Vajcia vyšľahajte s cukrom a vanilkou do svetlej peny. Pridajte mlieko a olej a premiešajte.",
+    "Preosejte múku, kakao a prášok do pečiva a zľahka vmiešajte, len kým sa suroviny spoja.",
+    "Pečte 20–25 minút, kým špajdľa nevyjde čistá. Po vychladnutí vykrájajte okrúhle tortičky.",
+    "Smotanu zohrejte tesne pod bod varu, zalejte čokoládu, nechajte minútu postáť a miešajte do lesklej hmoty.",
+    "Tortičky na mriežke polejte ganache, boky obaľte hoblinami a navrch nastriekajte ganache a ozdobte. Pred podávaním mierne vychlaďte."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes Hurry",
+    "url": "https://www.facebook.com/reel/1718201092500972"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

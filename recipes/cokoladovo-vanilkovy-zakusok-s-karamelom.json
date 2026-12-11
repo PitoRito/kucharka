@@ -1,0 +1,124 @@
+{
+  "id": "cokoladovo-vanilkovy-zakusok-s-karamelom",
+  "nazov": "Čokoládovo-vanilkový zákusok s karamelovým stredom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "karamel",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoládový piškót",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krémeux",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "napučaná"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový vklad",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškót: vajcia vyšľahajte s cukrom do hustej peny, jemne vmiešajte múku preosiatu s kakaom a nakoniec rozpustené maslo. Rozotrite na plech a pečte pri 180 °C asi 10–12 minút.",
+    "Krémeux: mlieko zohrejte. Žĺtky vymiešajte s cukrom, zalejte horúcim mliekom a za stáleho miešania varte na 82–84 °C, kým nezhustne. Vmiešajte želatínu, zalejte bielu čokoládu, pridajte vanilku a rozmixujte do hladka.",
+    "Karamel: cukor skaramelizujte, vmiešajte maslo, potom teplú smotanu a soľ. Nalejte do menšej formy a zamrazte ako vklad.",
+    "Skladanie: piškót, vrstva krémeux, zamrazený karamelový vklad a navrch zvyšok krémeux. Nechajte stuhnúť v chladničke a ozdobte podľa chuti."
+  ],
+  "tipy": [
+    "Príspevok uvádza len suroviny a poradie vrstiev. Postup, teploty a časy sú doplnené podľa bežných receptov na piškót, krémeux a karamel."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/shakir.khan.819796/posts/pfbid0mn8xpnVxrR6RAzLgbcDY8HPHkCrWaCP2AGGoUcoVrg3zYagmx5okizbhkws"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "chocotorta-s-arasidmi",
+  "nazov": "Chocotorta s arašidmi",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "karamel",
+    "arašidy",
+    "čokoláda",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém (forma 25 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "aspoň 36 %"
+        },
+        {
+          "mnozstvo": 750,
+          "jednotka": "g",
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "hustý dulce de leche"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "pražené arašidy",
+          "poznamka": "solené, nasekané"
+        },
+        {
+          "mnozstvo": 375,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "1,5 balenia po 250 g"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "na namáčanie, alebo káva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu s dulce de leche vyšľahajte asi 2 minúty mixérom (alebo ručne) do pevných špičiek.",
+    "Sušienky krátko namáčajte v mlieku (alebo káve) a striedajte vo forme vrstvy sušienok, krému a nasekaných arašidov.",
+    "Želatína netreba: dajte tortu aspoň na 12 hodín do mrazničky, potom ide ľahko vybrať z formy."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Agusvivesbakes",
+    "url": "https://www.facebook.com/reel/866017159862517"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "skoricove-slimaky-so-syrovou-polevou",
+  "nazov": "Škoricové slimáky so syrovou polevou",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "typ 00 / Manitoba"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 11,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mlieko",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 105,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor",
+          "poznamka": "v origináli citrónový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Navyše",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "teplá, podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie aktivujte s trochou mlieka a cukru (odoberte z celkového množstva).",
+    "Zmiešajte cesto zo všetkých surovín okrem masla. Maslo pridávajte postupne a mieste mixérom, kým sa cesto neodlepuje od misy (čím dlhšie, tým lepšie). Cesto má ostať mäkké a mierne lepivé.",
+    "Zabaľte ho do fólie a dajte aspoň na 1 hodinu do chladničky.",
+    "Maslo izbovej teploty (mäkké ako krém, nie rozpustené) vymiešajte s hnedým cukrom a škoricou.",
+    "Cesto vyvaľkajte na hrúbku asi 6 mm, natrite plnkou, zrolujte a nakrájajte na kúsky asi 4 cm. Najlepšie ide niťou, slimáky sa nesploštia.",
+    "Poukladajte ich do formy s rozostupmi a nechajte ešte hodinu kysnúť. Podľa chuti polejte teplou smotanou.",
+    "Pečte pri 180 °C asi 25 minút. Ak vrch tmavne, po 15 minútach ho prikryte papierom na pečenie.",
+    "Ešte horúce natrite syrom vymiešaným s cukrom."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1623056145855340"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

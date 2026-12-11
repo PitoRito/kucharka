@@ -1,0 +1,64 @@
+{
+  "id": "ovocna-slehana-ganache",
+  "nazov": "Ovocná šlehaná ganache",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "ovocné pyré"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "glukózový sirup",
+          "poznamka": "nebo kukuřičný sirup, v nouzi med"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatinu namočte do studené vody.",
+    "Ovocné pyré s glukózou a asi třetinou smetany zahřejte těsně pod bod varu a vmíchejte vymačkanou želatinu.",
+    "Zalijte nasekanou bílou čokoládu a rozmixujte ponorným mixérem do hladké emulze.",
+    "Přilijte zbytek studené smetany, krátce promixujte, zakryjte fólií přímo na povrchu a nechte přes noc v lednici.",
+    "Druhý den vyšlehejte do pevného krému."
+  ],
+  "tipy": [
+    "Video uvádí jen suroviny. Postup je doplněný podle běžného postupu na šlehanou ganache se želatinou.",
+    "Hodí se do dortů, dezertů i na zdobení."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1669993240944021"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

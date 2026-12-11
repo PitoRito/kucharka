@@ -1,0 +1,112 @@
+{
+  "id": "granatovo-cokoladova-jogurtova-torta",
+  "nazov": "Nepečená jogurtová torta s čokoládou a granátovým jablkom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "čokoláda",
+    "ovocie",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (ráfik 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "typu digestive"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "grécky jogurt",
+          "poznamka": "hustý"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "g",
+          "nazov": "plátková želatína"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "teplá"
+        }
+      ]
+    },
+    {
+      "skupina": "Zrkadlo",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "maliny"
+        },
+        {
+          "nazov": "granátové jablko",
+          "poznamka": "zrniečka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s rozpusteným maslom, natlačte do ráfika 20 cm a dajte na 20 minút do chladničky.",
+    "Rozpustenú čokoládu (80 g) natrite v tenkej vrstve na základ a nechajte 10 minút stuhnúť.",
+    "Želatínu namočte, vyžmýkajte a rozpustite v teplej smotane. Jogurt zmiešajte s medom a vanilkou, vmiešajte želatínu, nalejte na základ a zarovnajte. Chlaďte 4 hodiny.",
+    "Čokoládu so smotanou spolu rozpustite, nalejte na stuhnutý krém a náklonom rozlejte do roviny. Chlaďte 20 minút.",
+    "Zložte ráfik a navrch poukladajte venček z malín so zrniečkami granátového jablka."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – 2Spoons",
+    "url": "https://www.facebook.com/reel/1086540954356254"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

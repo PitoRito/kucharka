@@ -1,0 +1,117 @@
+{
+  "id": "snickers-cheesecake",
+  "nazov": "Nepečený Snickers cheesecake",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "arašidy",
+    "čokoláda",
+    "karamel"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "rozdrvené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "tyčinka Snickers",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidové maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch podľa chuti",
+      "polozky": [
+        {
+          "nazov": "sekané arašidy"
+        },
+        {
+          "nazov": "karamelová omáčka"
+        },
+        {
+          "nazov": "strúhaná čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tortovú formu s odnímateľným okrajom vystelte papierom na pečenie.",
+    "Rozdrvené sušienky zmiešajte s rozpusteným maslom (ako mokrý piesok), pevne natlačte na dno a dajte chladiť.",
+    "Krémový syr vyšľahajte s práškovým cukrom, vanilkou a arašidovým maslom do hladka.",
+    "Smotanu vyšľahajte a jemne ju vmiešajte. Nakoniec vmiešajte nasekané Snickersy.",
+    "Plnku rozotrite na základ a uhlaďte.",
+    "Rozpustenú čokoládu zmiešajte so smotanou do lesklej hmoty a rozotrite navrch.",
+    "Ozdobte arašidmi, karamelom, kúskami Snickersu a strúhanou čokoládou. Chlaďte aspoň 5 hodín."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Daily Desserts",
+    "url": "https://www.facebook.com/reel/1294662766186914"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
