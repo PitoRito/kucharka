@@ -1,0 +1,66 @@
+{
+  "id": "lotus-ve-sklenicce",
+  "nazov": "Lotus ve skleničce",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "Lotus krém",
+          "poznamka": "do krému, podle chuti"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "rozdrobené"
+        },
+        {
+          "nazov": "Lotus krém",
+          "poznamka": "rozehřátý, na vrstvy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smetanu vyšlehejte s mascarpone do hladkého krému, přidejte Lotus krém a cukr podle chuti a ještě prošlehejte.",
+    "Rozdrobené sušenky dejte na dno skleniček.",
+    "Navrstvěte krém, rozehřátý Lotus krém, znovu krém a sušenky a zakončete krémem.",
+    "Nakonec přelijte rozehřátým Lotus krémem a nechte vychladit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/Zravypapir.cz/permalink/1713884582749610/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "misa-ve-sklenicce",
+  "nazov": "Míša ve skleničce",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "tvaroh",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "tvaroh vo vaničke"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dno (volitelně)",
+      "polozky": [
+        {
+          "nazov": "sušienky",
+          "poznamka": "rozdrobené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smetanu vyšlehejte dotuha. Zvlášť vyšlehejte tvaroh s cukrem a spojte se smetanou.",
+    "Na dno skleniček můžete dát rozdrobené sušenky. Naplňte krémem a nechte ztuhnout.",
+    "Smetanu zahřejte těsně pod bod varu a nalijte na nalámanou čokoládu. Nechte 2 minuty stát a pak vymíchejte dohladka.",
+    "Nalijte na tvarohový krém a vychlaďte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/Zravypapir.cz/permalink/1713884582749610/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

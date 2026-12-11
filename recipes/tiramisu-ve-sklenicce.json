@@ -1,0 +1,76 @@
+{
+  "id": "tiramisu-ve-sklenicce",
+  "nazov": "Tiramisu ve skleničce",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "káva",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "espresso"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "nebo amaretto, nemusí být"
+        },
+        {
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Připravte 150 ml silné kávy, nechte vychladnout a přidejte rum nebo amaretto.",
+    "Oddělte žloutky od bílků. Bílky se špetkou soli a lžičkou vody vyšlehejte do tuhého sněhu.",
+    "Žloutky s cukrem šlehejte nad párou do hustého krému, odstavte a šlehejte, dokud nevychladne.",
+    "Postupně přidejte mascarpone a nakonec vmíchejte sníh.",
+    "Na dno skleniček dejte piškot namočený v kávě, trochu krému a vrstvěte až po poslední vrstvu krému.",
+    "Posypte kakaem a nechte vychladit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/Zravypapir.cz/permalink/1713884582749610/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

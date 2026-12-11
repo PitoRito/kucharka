@@ -1,0 +1,89 @@
+{
+  "id": "panna-cotta-s-jahodovo-malinovym-prelivem",
+  "nazov": "Panna cotta s jahodovo-malinovým přelivem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 % nebo více"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Přeliv",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "med",
+          "poznamka": "nebo cukr, podle chuti a kyselosti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Plátky želatiny namočte do studené vody, aby nabobtnaly.",
+    "Smetanu, cukr a dřeň z vanilkového lusku dejte do rendlíku a zahřejte těsně pod bod varu.",
+    "Odstavte, přidejte vymačkanou želatinu a pečlivě rozmíchejte. Nalijte do misek nebo skleniček a nechte aspoň 2 hodiny ztuhnout.",
+    "Ovoce dejte do rendlíku s vodou a medem a provařte. Přidejte škrob rozmíchaný v trošce vody a vařte do zhoustnutí, dokud nemění barvu.",
+    "Přeliv nalijte na panna cottu, až částečně vychladne."
+  ],
+  "tipy": [
+    "Stejně můžete udělat i mangový přeliv."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/Zravypapir.cz/permalink/1713884582749610/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
