@@ -1,0 +1,81 @@
+{
+  "id": "japonsky-cheesecake",
+  "nazov": "Japonský nadýchaný cheesecake",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "rozdelený na polovicu"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 0.33,
+          "jednotka": "ČL",
+          "nazov": "vínny kameň"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 175 °C a formu vystelte papierom na pečenie.",
+    "Krémový syr s mliekom zohrievajte na strednom ohni a občas premiešajte, kým sa syr nerozpustí. Odstavte.",
+    "Žĺtky vyšľahajte s polovicou cukru do svetlej peny a vmiešajte syrovú zmes. Preosejte múku so škrobom a vmiešajte do hladka.",
+    "Bielky s vínnym kameňom vyšľahajte do snehu, postupne pridajte zvyšok cukru a šľahajte do tuha. Jemne vmiešajte do syrovej hmoty.",
+    "Nalejte do formy, postavte ju do hlbšieho pekáča a nalejte doň vodu do polovice výšky formy.",
+    "Pečte 20 minút, potom znížte na 150 °C a pečte ešte 15 minút.",
+    "Nechajte vychladnúť, prejdite nožom po okraji a vyklopte."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Mundo de Recetas",
+    "url": "https://www.facebook.com/MundoDeRecetasFaciles/posts/pfbid027RdqaBmKcxwVDf7MToxWxXZiMK7rL1UkfVz8D38ppkdtyjiMPBb1Nxi5eGokjksdl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

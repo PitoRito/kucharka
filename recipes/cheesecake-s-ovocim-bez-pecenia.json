@@ -1,0 +1,77 @@
+{
+  "id": "cheesecake-s-ovocim-bez-pecenia",
+  "nazov": "Cheesecake s ovocím bez pečenia",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky",
+          "poznamka": "Mária"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "trochu, aj na vymastenie formy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "jahody"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "kivi"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte a zmiešajte s trochou masla na hmotu. Natlačte ju na dno vymastenej formy a dajte do chladničky.",
+    "Smotanu šľahajte, a keď začne hustnúť, pridajte krémový syr a cukor a opatrne premiešajte.",
+    "Krém rozotrite na základ a nechajte niekoľko hodín v chladničke.",
+    "Pred podávaním vyberte z formy a ozdobte jahodami a plátkami kivi."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Mundo de Recetas",
+    "url": "https://www.facebook.com/MundoDeRecetasFaciles/posts/pfbid027RdqaBmKcxwVDf7MToxWxXZiMK7rL1UkfVz8D38ppkdtyjiMPBb1Nxi5eGokjksdl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

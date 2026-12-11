@@ -1,0 +1,118 @@
+{
+  "id": "medove-korpusky-s-mascarpone",
+  "nazov": "Medové korpusky s jahodovým vkladem a mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "med",
+    "ovocie",
+    "krém",
+    "drobné"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Medové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocný vklad",
+      "polozky": [
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "jahodové pyré",
+          "poznamka": "hladké, propasírované"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Mascarpone krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo, cukr a med zahřejte do krémové konzistence a nechte vychladnout. Vmíchejte vejce, pak mouku se sodou a vypracujte hladké těsto.",
+    "Hned ho vyválejte, vykrajujte tvary (třeba srdíčka) a pečte při 170 °C asi 8 minut dozlatova. Nechte vychladnout.",
+    "Vklad: všechny studené suroviny smíchejte, přiveďte k varu a provařte, aby se vyvařila chuť škrobu.",
+    "Krém: vše vyšlehejte do hladkého krému.",
+    "Korpusky promažte krémem a jahodovým vkladem a nechte v lednici změknout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/860923166650637"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

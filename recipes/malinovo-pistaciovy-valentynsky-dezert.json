@@ -1,0 +1,136 @@
+{
+  "id": "malinovo-pistaciovy-valentynsky-dezert",
+  "nazov": "Malinovo-pistáciový valentýnský dezert",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "pistácie",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Malinová mousse",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "malinové pyré"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "polovyšlehaná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciové crémeux",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "polovyšlehaná"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "žĺtky"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "pistáciové maslo"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Sušenka",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "lieskovoorieškové praliné",
+          "poznamka": "oříšková pasta"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "vajcia"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Malinová mousse: želatinu namočte do ledové vody. Pyré s cukrem zahřejte, přidejte vymačkanou želatinu a rozpusťte. Nechte zchladnout na 35–40 °C, vmíchejte polovyšlehanou smetanu a plňte do forem.",
+    "Pistáciové crémeux: želatinu namočte. 60 g smetany přiveďte k varu a za stálého míchání nalijte na žloutky smíchané s cukrem. Vraťte do rendlíku a zahřejte na 83 °C. Přidejte želatinu (a pistáciové máslo), zchlaďte na 35–40 °C a vmíchejte polovyšlehanou smetanu. Plňte do forem.",
+    "Sušenka: všechny suroviny spojte v kompaktní těsto, vyválejte a zamrazte. Ze zmrzlého těsta vykrojte tvary a pečte na perforované podložce asi 15 minut při 160 °C.",
+    "Zmražené mousse polijte zrcadlovou glazurou a crémeux pokryjte velvet sprejem, pak je posaďte na sušenky."
+  ],
+  "tipy": [
+    "Recept na glazuru autorka neuvádí (dělá ji podle Dinary Kasko). Velvet efekt se dělá sprejem z kakaového másla a čokolády.",
+    "Příspěvek nepíše, kdy přidat pistáciové máslo; nejlépe spolu se želatinou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Gabriela peče s láskou",
+    "url": "https://www.facebook.com/gabrielapeceslaskou/posts/pfbid02EpWBr4cHL42ZgEZFSWKXNUFXCjeX6fp7HGtFujKUggdjt3yxkFhJB26roCwc8G17l"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

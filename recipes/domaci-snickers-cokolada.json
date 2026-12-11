@@ -1,0 +1,74 @@
+{
+  "id": "domaci-snickers-cokolada",
+  "nazov": "Domácí čokoláda plněná arašídy a karamelem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "arašidy",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "mléčná nebo hořká"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel s oříšky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "horká"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "pražené arašidy",
+          "poznamka": "nesolené nebo jemně solené"
+        },
+        {
+          "nazov": "arašidové maslo",
+          "poznamka": "nepovinné, se sirupem jako nugát"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ve vodní lázni rozpusťte polovinu čokolády, nalijte do formy (třeba silikonové) a nechte 20–30 minut ztuhnout v lednici.",
+    "Karamel: cukr nechte na mírném ohni pomalu rozpustit na jantarový karamel; nemíchejte, jen kružte rendlíkem. Opatrně vmíchejte máslo, pak přilijte horkou smetanu (prská) a míchejte do hladka. Vsypte arašídy.",
+    "Na ztuhlou čokoládu můžete nejdřív rozetřít arašídové máslo smíchané se sirupem, pak naneste karamel s arašídy. Nechte aspoň hodinu ztuhnout v chladu.",
+    "Rozpusťte zbytek čokolády, nalijte na karamel a uhlaďte. Nechte v lednici několik hodin nebo přes noc ztuhnout a vyklopte."
+  ],
+  "tipy": [
+    "Karamel můžete použít hotový ze skleničky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25657453247254876/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

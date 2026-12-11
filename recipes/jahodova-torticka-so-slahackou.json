@@ -1,0 +1,102 @@
+{
+  "id": "jahodova-torticka-so-slahackou",
+  "nazov": "Jahodová tortička so šľahačkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Piškót (forma 16 × 7 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "35 %"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "glukózový sirup"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "35 %"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "jahody"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo, smotanu a mlieko rozpustite nad vodným kúpeľom.",
+    "Vajcia so žĺtkom a cukrom šľahajte nad vodným kúpeľom, kým nedosiahnu 40 °C. Stiahnite a pridajte glukózu, šľahajte do hustej peny.",
+    "Vmiešajte preosiatu múku a nakoniec rozpustenú maslovú zmes.",
+    "Pečte vo forme pri 170 °C asi 30 minút. Po vychladnutí vyberte a rozrežte na 3 pláty.",
+    "Smotanu s cukrom šľahajte asi 8 minút do tuha.",
+    "Skladajte: piškót, krém, jahody, krém, piškót, krém, jahody, krém, piškót. Dajte na 5 hodín do chladničky a ozdobte krémom a jahodami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2251458168675694"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "skoricovi-sneci-s-kardamomem",
+  "nazov": "Skořicoví šneci s kardamomem a sýrovou polevou",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "škorica"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto (pekáč 35 × 25 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie",
+          "poznamka": "nebo 21 g čerstvého"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 430,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletý kardamóm"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo",
+          "poznamka": "velmi změklé"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mléko lehce ohřejte, přisypte droždí a lžíci cukru a mouky, zamíchejte a nechte 10 minut vzejít kvásek.",
+    "Vmíchejte máslo, zbylý cukr, mouku, kardamom a sůl a hněťte 10 minut v robotu (ručně déle) do pružného, lesklého, lehce lepivého těsta. Nechte hodinu kynout v teple.",
+    "Náplň: velmi změklé máslo minutu šlehejte, přidejte cukr a skořici.",
+    "Těsto rozválejte na obdélník asi 45 × 35 cm, potřete náplní a zatočte od delší strany.",
+    "Nití nebo ostrým nožem nakrájejte 12 šneků a vyskládejte je do vymazaného pekáče 35 × 25 cm. Nechte 30 minut kynout.",
+    "Pečte v troubě předehřáté na 190 °C 20 minut dozlatova.",
+    "Sýr prošlehejte s mlékem a cukrem a potřete vychladlé šneky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Lžička Cukru",
+    "url": "https://www.facebook.com/reel/3326543984193886"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

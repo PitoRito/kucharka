@@ -1,0 +1,103 @@
+{
+  "id": "neviditelny-jablkovy-kolac",
+  "nazov": "Neviditeľný jablkový koláč",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie",
+    "vegánske"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Koláč (forma na chlieb)",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "mnozstvoDo": 900,
+          "jednotka": "g",
+          "nazov": "jablká",
+          "poznamka": "suchšie, napr. Golden Delicious alebo Granny Smith"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "ml",
+          "nazov": "mandľové mlieko"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "PL",
+          "nazov": "olej",
+          "poznamka": "repkový alebo dezodorizovaný kokosový"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "rastlinné maslo",
+          "poznamka": "kúsok"
+        },
+        {
+          "nazov": "mandľové lupienky"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "nepovinné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká ošúpte a na mandolíne nakrájajte na veľmi tenké plátky.",
+    "Formu na chlieb vystelte papierom a rúru predhrejte na 200 °C.",
+    "V hrnci na strednom ohni metličkou zmiešajte mlieko, škrob, múku, cukor, soľ, škoricu, olej a vanilku. Miešajte, kým omáčka nezačne hustnúť, ale ostane tekutá. Odstavte.",
+    "Vrstvite plátky jabĺk do formy a medzi vrstvy rozotrite vždy 1–2 PL omáčky. Vrstvy jemne pritlačte.",
+    "Navrch dajte kúsok rastlinného masla a posypte mandľami.",
+    "Pečte 40–45 minút. Pred vyberaním z formy a krájaním nechajte úplne vychladnúť. Môžete posypať práškovým cukrom."
+  ],
+  "tipy": [
+    "Pri šťavnatejších jablkách pridajte viac škrobu, aby koláč stuhol."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Surová dcérka",
+    "url": "https://www.facebook.com/reel/1299610955194203"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

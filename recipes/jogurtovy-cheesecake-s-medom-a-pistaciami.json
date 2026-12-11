@@ -1,0 +1,111 @@
+{
+  "id": "jogurtovy-cheesecake-s-medom-a-pistaciami",
+  "nazov": "Jogurtový cheesecake s medom a pistáciami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "med",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 75,
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 23 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslové sušienky",
+          "poznamka": "Mária, mleté"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sekané pistácie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 625,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "grécky jogurt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "med"
+        },
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 170 °C. Boky formy s odnímateľným okrajom 23 cm vystelte papierom na pečenie.",
+    "Sušienky, pistácie, med a maslo zmiešajte, natlačte na dno a dajte chladiť.",
+    "Cukor zmiešajte so škrobom a mixérom spojte s medom a krémovým syrom.",
+    "Po jednom zašľahajte vajcia, potom vanilku a jogurt do hladkej hmoty.",
+    "Nalejte do formy a pečte 1 hodinu 15 minút.",
+    "Vypnite rúru, pootvorte dvierka a nechajte cheesecake pomaly vychladnúť. Potom aspoň 4 hodiny (alebo cez noc) v chladničke.",
+    "Pred podávaním pokvapkajte medom a posypte pistáciami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Mundo de Recetas",
+    "url": "https://www.facebook.com/MundoDeRecetasFaciles/posts/pfbid027RdqaBmKcxwVDf7MToxWxXZiMK7rL1UkfVz8D38ppkdtyjiMPBb1Nxi5eGokjksdl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

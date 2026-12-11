@@ -1,0 +1,113 @@
+{
+  "id": "new-york-cheesecake-s-malinovou-omackou",
+  "nazov": "New York cheesecake s malinovou omáčkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky",
+          "poznamka": "Mária"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 900,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "grécky jogurt"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citróna"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citróna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 200 °C (horný a dolný ohrev).",
+    "Sušienky rozdrvte, zmiešajte s rozpusteným maslom, natlačte na dno formy a dajte do chladničky.",
+    "Syr, cukor, jogurt, vanilku, šťavu z polovice citróna a múku vymiešajte metličkou. Po jednom jemne vmiešajte vajcia a nalejte na základ.",
+    "Pečte 10 minút pri 200 °C, potom znížte na 90 °C a pečte ešte pol hodiny. Nechajte vychladnúť a dajte do chladničky.",
+    "Omáčka: želatínu namočte do studenej vody. Maliny s cukrom a citrónovou šťavou zohrievajte a roztláčajte, potom vmiešajte želatínu a stiahnite z ohňa.",
+    "Omáčku nalejte na cheesecake a ozdobte lesným ovocím."
+  ],
+  "tipy": [
+    "Časy pečenia sú podľa originálu; ak stred po pol hodine ešte tečie, nechajte ho v rúre pri 90 °C dlhšie."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Mundo de Recetas",
+    "url": "https://www.facebook.com/MundoDeRecetasFaciles/posts/pfbid027RdqaBmKcxwVDf7MToxWxXZiMK7rL1UkfVz8D38ppkdtyjiMPBb1Nxi5eGokjksdl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "pistaciova-torta-s-malinami-bez-pecenia",
+  "nazov": "Pistáciová torta s malinami bez pečenia",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "pistácie",
+    "ovocie",
+    "torta",
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 24–26 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté sušienky"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "biely čokoládový krém",
+          "poznamka": "plná lyžica nátierky"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "izbovej teploty"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "pistáciový krém"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mleté sušienky zmiešajte s nátierkou, rozpusteným vychladnutým maslom a mliekom, natlačte na dno formy a dajte chladiť.",
+    "Maliny s vodou a cukrami povarte 5–10 minút, odstavte, vmiešajte škrob a nechajte vychladnúť. Rozotrite na základ a dajte do chladničky.",
+    "Mascarpone zľahka vyšľahajte s pistáciovým krémom, prilejte smotanu a šľahajte, kým hmota nestuhne; nakoniec pridajte stužovač. Rozotrite navrch a chlaďte asi hodinu.",
+    "Smotanu zohrejte tesne pod bod varu, zalejte nalámanú čokoládu, po minúte premiešajte do hladka a vlažnú ganache nalejte na tortu ešte vo forme.",
+    "Nechajte cez noc v chladničke. Ráno ozdobte ovocím a boky obložte sekanými pistáciami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1326300958436610"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

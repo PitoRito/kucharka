@@ -1,0 +1,120 @@
+{
+  "id": "interkontinental-torta",
+  "nazov": "Interkontinental torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "orechy",
+    "kokos",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Pláty (plech 30 × 30 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "vanilkový pudingový prášok",
+          "poznamka": "6 PL, alebo kukuričný škrob"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "alebo margarín"
+        }
+      ]
+    },
+    {
+      "skupina": "Do troch častí krému",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sekané orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "šľahačka v prášku",
+          "poznamka": "vyšľahaná podľa návodu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte s cukrom do tuhého snehu a vmiešajte orechy. Rozotrite na plech 30 × 30 cm s papierom a pečte pri 170 °C asi 20–25 minút. Po vychladnutí rozrežte na tri pláty.",
+    "Žĺtky rozšľahajte s pudingovým práškom, cukrom a trochou mlieka. Zvyšok mlieka priveďte k varu, vlejte žĺtkovú zmes a uvarte hustý krém. Keď vychladne, vyšľahajte s maslom.",
+    "Krém rozdeľte na tri časti: do jednej vmiešajte čokoládu, do druhej orechy a do tretej kokos.",
+    "Skladajte: plát, čokoládový krém, plát, orechový krém, plát, kokosový krém.",
+    "Navrch rozotrite vyšľahanú šľahačku a ozdobte podľa chuti."
+  ],
+  "tipy": [
+    "Video neuvádza teplotu ani čas pečenia plátov; 170 °C a 20–25 minút je bežné pre orechové snehové pláty.",
+    "Pôvodný starý recept: 3 pláty po 5 bielkoch, 5 PL cukru, 5 PL orechov a 1 PL múky; krém z 1 l mlieka, 15 žĺtkov, 15 PL cukru a 10 PL múky, vyšľahaný s 1,5 margarínu a 200 g práškového cukru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1522806912325453"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

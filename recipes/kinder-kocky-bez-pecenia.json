@@ -1,0 +1,114 @@
+{
+  "id": "kinder-kocky-bez-pecenia",
+  "nazov": "Kinder kocky bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "čokoláda",
+    "orechy",
+    "cheesecake"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 28 × 16 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "napr. Plazma"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy",
+          "poznamka": "pražené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "nutella"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda Kinder",
+          "poznamka": "rozpustená"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na vzor",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na základ spojte s rozpusteným maslom a mliekom a natlačte na dno formy 28 × 16 cm (hodí sa aj okrúhla 20–26 cm).",
+    "Krémový syr vyšľahajte so smotanou a vmiešajte rozpustenú čokoládu Kinder. Rozotrite na základ.",
+    "Mliečnu čokoládu zalejte horúcou smotanou, po minúte premiešajte a nalejte navrch.",
+    "Bielu čokoládu rozpustite so smotanou, nakreslite vzor do ešte mäkkej polevy a nechajte pár hodín stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1544516186901049"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "malinovo-pistaciove-makronky",
+  "nazov": "Malinovo-pistáciové makrónky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "ovocie",
+    "pistácie"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet makróniek:",
+  "ingrediencie": [
+    {
+      "skupina": "Škrupinky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok",
+          "poznamka": "veľké, izbovej teploty"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "vínny kameň"
+        },
+        {
+          "nazov": "gélové farbivo",
+          "poznamka": "ružové, nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 95,
+          "jednotka": "g",
+          "nazov": "maliny",
+          "poznamka": "čerstvé alebo mrazené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob",
+          "poznamka": "rozmiešaný v 1 PL vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistácie",
+          "poznamka": "pražené, nesolené, nadrvené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandľovú múku a práškový cukor preosejte do misy.",
+    "Bielky s vínnym kameňom vyšľahajte do peny, postupne pridávajte cukor a šľahajte do tuhého, lesklého snehu.",
+    "Vmiešajte suchú zmes a farbivo, kým hmota pomaly nestieka v stužke.",
+    "Nastriekajte malé krúžky na papier, poklepte plechom a nechajte 30–45 minút zaschnúť.",
+    "Pečte pri 150 °C 15–18 minút a nechajte úplne vychladnúť.",
+    "Maliny s cukrom a citrónom povarte, pridajte škrob a varte, kým nezhustnú ako džem. Nechajte vychladnúť.",
+    "Džem nastriekajte na polovicu škrupiniek, spojte a posypte pistáciami."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Timeless Recipes",
+    "url": "https://www.facebook.com/timelesssrecipess/posts/pfbid0Bi6CMiKrw7MwXxfF8vXNXPmN18BsoysL1sJeDvP9Ldt46fPaf65pRWZTWJAiFau7l"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

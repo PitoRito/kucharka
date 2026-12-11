@@ -1,0 +1,162 @@
+{
+  "id": "sest-mini-cheesecakov-bez-pecenia",
+  "nazov": "Šesť mini cheesecakov bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "drobné"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (na každý druh)",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "Mária, pri Oreo bez plnky"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka (na každý druh)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "cukor",
+          "poznamka": "pri Oreo 100 g"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "vyšľahaná"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "napučaná v 3 PL vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Oreo",
+      "polozky": [
+        {
+          "mnozstvo": 12,
+          "jednotka": "ks",
+          "nazov": "kakaové sušienky",
+          "poznamka": "Oreo: 6 nasekaných do krému, 6 navrch"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciový",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta",
+          "poznamka": "alebo mleté pistácie"
+        },
+        {
+          "nazov": "sekané pistácie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    },
+    {
+      "skupina": "Čučoriedkový",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "čučoriedkový džem"
+        },
+        {
+          "nazov": "čučoriedky",
+          "poznamka": "čerstvé"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodový",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "jahodový džem"
+        },
+        {
+          "nazov": "jahody",
+          "poznamka": "čerstvé"
+        }
+      ]
+    },
+    {
+      "skupina": "Mangový",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mangové pyré"
+        },
+        {
+          "nazov": "mango",
+          "poznamka": "kocky na ozdobu"
+        }
+      ]
+    },
+    {
+      "skupina": "Z lesného ovocia",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "džem z lesného ovocia"
+        },
+        {
+          "nazov": "lesné ovocie",
+          "poznamka": "čerstvé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s maslom, natlačte do silikónových formičiek alebo krúžkov a dajte na 20 minút do chladničky.",
+    "Krémový syr vyšľahajte s cukrom do krému. Pri pistáciovom pridajte pistáciovú pastu, pri mangovom mangové pyré.",
+    "Želatínu rozpustite (vodný kúpeľ alebo 10 sekúnd v mikrovlnke) a vmiešajte.",
+    "Jemne vmiešajte vyšľahanú smotanu; pri Oreo aj nasekané sušienky.",
+    "Naplňte formičky a chlaďte aspoň 4 hodiny.",
+    "Ozdobte: Oreo celou sušienkou, pistáciový pistáciami, ovocné džemom a čerstvým ovocím, mangový kockami manga."
+  ],
+  "tipy": [
+    "Jedna dávka základu a plnky vyjde na 6 kúskov jedného druhu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Escuela De Postres",
+    "url": "https://www.facebook.com/100093160753691/posts/pfbid02CQiRreYm1rCmLVgxEEfjiwzAGZ5FchTudoedvnvttfoFVuGoq8o9fomKnwNmbvjol"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

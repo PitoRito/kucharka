@@ -1,0 +1,138 @@
+{
+  "id": "pat-druhov-hluzoviek-oreo-matcha",
+  "nazov": "Päť druhov hľuzoviek (Oreo, kokos, matcha, čokoláda, oriešok)",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Oreo",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "Oreo, rozdrvené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "rozpustená, na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosové s bielou čokoládou",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "plus na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Matcha",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "matcha",
+          "poznamka": "plus kakao alebo matcha na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Klasické čokoládové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na obalenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Orieškové",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nasekané, plus celé do stredu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Oreo: rozdrvené sušienky zmiešajte s krémovým syrom, vytvarujte guľky, obaľte v rozpustenej čokoláde a chlaďte hodinu.",
+    "Ostatné druhy: čokoládu rozpustite so smotanou (pri klasických aj s maslom, na miernom ohni).",
+    "Vmiešajte príchuť: kokos, matchu alebo nasekané orechy. Pri klasických nechajte zmes najprv vychladnúť.",
+    "Tvarujte guľky. Do orieškových dajte do stredu celý lieskový orech.",
+    "Kokosové obaľte v kokose, matcha v kakau alebo matche, klasické v kakau.",
+    "Chlaďte 1–2 hodiny pred podávaním."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/100095206206050/posts/pfbid0ngfhxGXZQBjNhjZp74cYNUkZSRYcm5NFZfPnhiuMrrsRExXk1t3c7vxoPzy153CDl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "kremovy-cheesecake-s-mangovym-prelivem",
+  "nazov": "Krémový cheesecake s mangovým přelivem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "lotus",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 65,
+  "ingrediencie": [
+    {
+      "skupina": "Lotus korpus (forma 24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 110,
+          "mnozstvoDo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        }
+      ]
+    },
+    {
+      "skupina": "Krémová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Mangové pyré",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "mango",
+          "poznamka": "čerstvé, oloupané"
+        },
+        {
+          "mnozstvo": 40,
+          "mnozstvoDo": 60,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 9,
+          "jednotka": "g",
+          "nazov": "sypká želatína"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "studená voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky rozmixujte najemno a smíchejte s teplým (ne horkým) máslem na vlhký písek. Natlačte na dno formy 24 cm, pečte 8 minut při 170 °C a nechte vychladnout.",
+    "Všechny suroviny na náplň nechte ohřát na pokojovou teplotu. Ručně promíchejte Philadelphii s cukrem (nešlehat), přidejte zakysanou smetanu, vanilku, citron a sůl.",
+    "Vejce vmíchejte jedno po druhém a nalijte na korpus.",
+    "Pečte při 150 °C (horní a dolní ohřev) 55–65 minut (autorce to trvalo 68). Okraje mají být pevné a střed se lehce třást jako panna cotta.",
+    "Nechte 10–15 minut v pootevřené troubě, vychlaďte na lince a dejte aspoň na 4 hodiny (ideálně přes noc) do lednice.",
+    "Mangové pyré: želatinu nechte 10–15 minut nabobtnat ve vodě. Mango s cukrem a citronem povařte pod pokličkou 5–7 minut, rozmixujte a nechte zchladnout na 60 °C. Vmíchejte želatinu a nechte trochu vychladnout.",
+    "Cheesecake nechte 5–10 minut stát na lince, pak lžící pomalu lijte pyré do středu, samo se rozlije. Dejte aspoň na 4 hodiny do lednice."
+  ],
+  "tipy": [
+    "V lednici vydrží 2–3 dny."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Avmakronky Dezerty",
+    "url": "https://www.facebook.com/61580670024156/posts/pfbid0eSSJenYU4vDeGJ2hb3NAyxFoEnpqLKvjDehELR5SM7VWKki41qZgDCoeq2WopVbVl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

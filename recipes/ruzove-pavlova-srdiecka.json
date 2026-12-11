@@ -1,0 +1,144 @@
+{
+  "id": "ruzove-pavlova-srdiecka",
+  "nazov": "Ružové pavlova srdiečka s ovocím",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "sneh",
+    "ovocie",
+    "drobné"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 80,
+  "ingrediencie": [
+    {
+      "skupina": "Pavlova srdiečka",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok",
+          "poznamka": "veľké, izbovej teploty"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "biely ocot",
+          "poznamka": "alebo citrónová šťava"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "potravinárske farbivo",
+          "poznamka": "ružové, nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Ružový krém",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "ružová voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mascarpone",
+          "poznamka": "nepovinné, pre stabilitu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "jahody",
+          "poznamka": "nakrájané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "med",
+          "poznamka": "alebo cukor, nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sušené lupienky ruží"
+        },
+        {
+          "nazov": "biela čokoláda",
+          "poznamka": "hobliny, nepovinné"
+        },
+        {
+          "nazov": "mäta",
+          "poznamka": "nepovinné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 120 °C. Na papier na pečenie nakreslite 6–8 malých sŕdc a papier otočte.",
+    "Bielky so soľou vyšľahajte do mäkkých špičiek. Po lyžiciach pridávajte cukor a šľahajte do tuhého, lesklého snehu.",
+    "Jemne vmiešajte škrob, ocot, vanilku a podľa chuti farbivo.",
+    "Nastriekajte alebo natvarujte srdiečka s vyššími okrajmi a plytkým stredom.",
+    "Pečte 70–80 minút, kým nie sú zvonku suché. Vypnite rúru a nechajte ich vychladnúť v pootvorenej rúre.",
+    "Smotanu s cukrom vyšľahajte do mäkkých špičiek, pridajte ružovú vodu a mascarpone a krátko vyšľahajte. Dajte chladiť.",
+    "Ovocie premiešajte s medom a nechajte 10 minút pustiť šťavu.",
+    "Do stredu srdiečok dajte krém, ovocie a trochu šťavy. Posypte lupienkami a čokoládou a hneď podávajte."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – The Daily Dessert",
+    "url": "https://www.facebook.com/61564900807751/posts/pfbid0fKmNa3GYQQJA9TeMHDW1epuQ3aSP2u6nG4PnakNeqspkJi6yR42z7483v6FXMqFTl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
