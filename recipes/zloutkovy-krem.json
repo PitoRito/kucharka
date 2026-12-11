@@ -1,0 +1,89 @@
+{
+  "id": "zloutkovy-krem",
+  "nazov": "Žloutkový krém (se šlehačkou nebo s máslem)",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "základ",
+    "plnka"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "vynechte u máslové varianty"
+        },
+        {
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Varianta se šlehačkou",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "mnozstvoDo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "35–40 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Varianta s máslem",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "mnozstvoDo": 250,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žloutky prošlehejte s cukrem a vanilkou. Přilijte trochu studeného mléka, rozmíchejte v něm škrob a přidejte citronovou kůru.",
+    "Zbytek mléka zahřejte s máslem a postupně nalijte na žloutkovou směs. Promíchejte, vraťte do rendlíku a za stálého míchání přiveďte do zhoustnutí. Pak 1–2 minuty povařte, musí bublat.",
+    "Přelijte do misky, zakryjte fólií na kontakt a nechte vychladnout.",
+    "Se šlehačkou: krém dobře vychlaďte (klidně přes noc), vyšlehejte a stěrkou opatrně vmíchejte ušlehanou smetanu. Ihned použijte; skvělý do odpalovaného těsta, k ovoci nebo na tartaletky.",
+    "S máslem: v základu máslo vynechte a krém nechte vychladnout při pokojové teplotě (asi na 25 °C). Prošlehejte, přidejte lehce změklé máslo a vyšlehejte dohladka. Ideální do dortu, rolády, věnečků nebo lineckého těsta."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Víkendové pečení",
+    "url": "https://www.facebook.com/reel/836163879454720"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kavove-makronky-s-mocha-ganache",
+  "nazov": "Kávové makrónky s mocha ganache",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "káva",
+    "ganache"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet makróniek:",
+  "ingrediencie": [
+    {
+      "skupina": "Škrupinky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "asi 2 veľké, ideálne 24–48 h v chladničke"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "nazov": "gélové farbivo",
+          "poznamka": "hnedé alebo kakao, nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Mocha ganache",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandľovú múku, práškový cukor a kávu spolu preosejte.",
+    "Bielky šľahajte a keď začnú peniť, pridajte krupicový cukor na trikrát; šľahajte do pevného, lesklého snehu.",
+    "Preosiatu zmes vmiešajte na trikrát stierkou (makronáž), kým hmota nie je hladká, lesklá a pomaly nestieka v stužke (asi 40–50 ťahov).",
+    "Vreckom s okrúhlou špičkou 8–10 mm nastriekajte krúžky 3–4 cm, plechom poklepte o linku a nechajte 30–60 minút zaschnúť, kým sa nelepia na prst.",
+    "Pečte pri 150–155 °C (najlepšie s ventilátorom) 12–15 minút a nechajte úplne vychladnúť.",
+    "Ganache: smotanu s kávou zohrejte (nevariť), zalejte nasekanú čokoládu, po minúte premiešajte do hladka a vmiešajte maslo. Nechajte 1–2 hodiny v chladničke.",
+    "Naplňte, spojte a nechajte aspoň 24 hodín v chladničke."
+  ],
+  "tipy": [
+    "V chladničke vydržia 5 dní, v mrazničke mesiac."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – patisserie simples",
+    "url": "https://www.facebook.com/100090800277348/posts/pfbid02FKE6xbk7LAY8AAAVKiw9dqPdooBpP2Cjmjxnmus1fJY2YRDxjXjJW9xNR5gk3hThl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

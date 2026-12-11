@@ -1,0 +1,144 @@
+{
+  "id": "bananove-brownie-rezy",
+  "nazov": "Banánové brownie rezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "čokoláda",
+    "banán",
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Brownie",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone",
+          "poznamka": "alebo jemný tvaroh"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "aspoň"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "alebo horká"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na boky",
+      "polozky": [
+        {
+          "nazov": "orechy",
+          "poznamka": "drvené, nepovinné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu s maslom rozpustite vo vodnom kúpeli.",
+    "Vajcia vyšľahajte s cukrom do peny a vmiešajte rozpustenú čokoládu.",
+    "Vmiešajte múku, kakao, prášok do pečiva a soľ a vylejte na plech vystlaný papierom.",
+    "Pečte pri 170 °C asi 20–25 minút (vnútri má ostať vláčne). Nechajte úplne vychladnúť a nakrájajte na obdĺžniky.",
+    "Smotanu vyšľahajte do tuha. Mascarpone zmiešajte s cukrom a vanilkou a jemne spojte so šľahačkou.",
+    "Na rezy nastriekajte krém a poukladajte banány.",
+    "Smotanu zohrejte (nevariť), rozpustite v nej čokoládu a polejte rezy. Boky môžete obaliť v orechoch. Dajte aspoň na hodinu do chladničky."
+  ],
+  "tipy": [
+    "Na druhý deň sú ešte lepšie."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Monitamami",
+    "url": "https://www.facebook.com/itsMonitamami/posts/pfbid02JYCEKZrGhbHwHV3A6BUYiT5S63YxGN5ENxzmdJ3Ur4YwsrCjZuAp54TmUUj3C5Fvl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

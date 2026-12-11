@@ -1,0 +1,101 @@
+{
+  "id": "jogurtovo-arasidove-brownie-rezy",
+  "nazov": "Jogurtovo-arašidové brownie rezy bez bielej múky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "arašidy",
+    "zdravé"
+  ],
+  "porcie": 9,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 18,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (forma 20 × 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "grécky jogurt",
+          "poznamka": "biely"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "prírodné"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "alebo javorový sirup"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "nesladené"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "ovsená múka"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "kúsky"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch (nepovinné)",
+      "polozky": [
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "rozpustená"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 175 °C a formu 20 × 20 cm vystelte papierom.",
+    "Jogurt, arašidové maslo, med, vajce a vanilku vymiešajte do hladka.",
+    "Vmiešajte kakao, ovsenú múku a sódu, len kým sa spoja; cesto má byť husté. Primiešajte kúsky čokolády.",
+    "Rozotrite do formy a pečte 14–18 minút. Okraje majú byť pevné a stred ešte mäkký; neprepečte.",
+    "Nechajte 10 minút chladnúť, potom natrite rozpustenou čokoládou.",
+    "Nechajte úplne vychladnúť a pred krájaním dajte na 30–60 minút do chladničky."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Full Recipes with Liza",
+    "url": "https://www.facebook.com/61551789562112/posts/pfbid0zkvV4YFNGGryjBsf1U599wz55dLkANZQptjoLqmdAjQmHV1uYxrzYPdtvNZoUPYrl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

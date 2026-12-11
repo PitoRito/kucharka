@@ -1,0 +1,102 @@
+{
+  "id": "cesnakove-mekke-zemlicky",
+  "nazov": "Mäkké žemličky s cesnakovým maslom",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "cesto"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 22,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 440,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesnakové maslo",
+      "polozky": [
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "strúčik",
+          "nazov": "cesnak",
+          "poznamka": "nasekaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "petržlenová vňať",
+          "poznamka": "nasekaná"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vlažné mlieko zmiešajte s droždím a cukrom a nechajte 5–10 minút speniť.",
+    "Pridajte vajce, maslo, múku a soľ a vymieste mäkké, hladké cesto.",
+    "Prikryte a nechajte hodinu kysnúť na dvojnásobok.",
+    "Vytvarujte 12 žemličiek, uložte do vymastenej formy, prikryte a nechajte 30 minút kysnúť.",
+    "Zmiešajte suroviny na cesnakové maslo a polovicou potrite žemličky.",
+    "Pečte pri 175 °C 18–22 minút dozlatista a potrite zvyškom cesnakového masla. Podávajte teplé."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/agnes.bagaipo/posts/pfbid0jfPLYzBHN7RjE6hhvCwryXCZHCmeSeyG4dE7tmcnMK6Z75XWRJGWDgkGCyMfTTwGl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

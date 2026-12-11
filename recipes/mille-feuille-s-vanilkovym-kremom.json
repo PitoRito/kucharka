@@ -1,0 +1,91 @@
+{
+  "id": "mille-feuille-s-vanilkovym-kremom",
+  "nazov": "Mille-feuille s vanilkovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "krém",
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "lístkové cesto",
+          "poznamka": "obdĺžnikový plát"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na karamelizovanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "plnotučné mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "veľmi studená"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 200 °C. Lístkové cesto rozložte na plech, prepichajte vidličkou a prikryte druhým plechom, aby príliš nenakyslo. Pečte 15 minút.",
+    "Vrchný plech odložte, cesto posypte práškovým cukrom a pečte ešte pár minút pri 220 °C, kým nie je zlaté a karamelizované. Po vychladnutí nakrájajte na tri rovnaké obdĺžniky.",
+    "Krém: mlieko zohrejte so semienkami vanilky. Žĺtky vyšľahajte s cukrom a pridajte škrob.",
+    "Za stáleho šľahania zalejte horúcim mliekom, vráťte do hrnca a varte na strednom ohni do zhustnutia. Odstavte, vmiešajte maslo a nechajte úplne vychladnúť v chladničke.",
+    "Na prvý obdĺžnik natrite krém, položte druhý, znova krém a navrch posledný obdĺžnik.",
+    "Smotanu vyšľahajte do tuha a nastriekajte navrch."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – The Real French Pastry",
+    "url": "https://www.facebook.com/Therealfrenchpastryofficial/posts/pfbid02SCTg8nUMU5MFWjouoDSdfXjrx7CcG174zN5umRN8vJNKSn8X61PN93M9AwrEDpzFl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "cokoladove-dortiky-s-mascarpone",
+  "nazov": "Čokoládové dortíky s ganache krémem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 135,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "autorka použila 78 %"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky vyšlehejte s cukrem, přidejte žloutky smíchané s vodou a olejem a nakonec vmíchejte mouku s kakaem a práškem do pečiva.",
+    "Pečte při 170 °C asi 25–30 minut (vyzkoušejte špejlí).",
+    "Krém: smetanu zahřejte, odstavte a rozpusťte v ní čokoládu. Vymíchejte dohladka a nechte v lednici vychladnout, nejlépe do druhého dne.",
+    "Druhý den vyšlehejte s mascarpone a cukrem podle chuti.",
+    "Korpus rozkrojte, vykrojte malé dortíky a promažte krémem."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí teplotu ani čas pečení korpusu; 170 °C a 25–30 minut je běžné u piškotu z 5 vajec."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25819679021032297/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

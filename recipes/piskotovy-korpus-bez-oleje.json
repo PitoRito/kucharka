@@ -1,0 +1,54 @@
+{
+  "id": "piskotovy-korpus-bez-oleje",
+  "nazov": "Piškotový korpus na dort (pro různé průměry)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus 24–26 cm",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Celá vejce šlehejte s cukrem nejlépe v robotu klidně 10 minut do nadýchané pěny.",
+    "Ručně vmíchejte mouku.",
+    "Těsto nalijte do ráfku a pečte při 160 °C 40 minut. Po celou dobu pečení neotvírejte troubu.",
+    "Po upečení nechte zchladnout, okrojte okolo ráfku, vyndejte a otočte dnem vzhůru; sám se vyrovná. Nejlépe péct den předem."
+  ],
+  "tipy": [
+    "Na 27–28 cm: 7 vajec, 280 g cukru, 280 g mouky. Na 20–22 cm: 5 vajec, 186 g cukru, 186 g mouky. Na 16–18 cm: 2 vejce, 98 g cukru, 98 g mouky.",
+    "Kakaový: odeberte tolik mouky, kolik dáte kakaa.",
+    "Je lehký a nadýchaný; pro dorty zatížené marcipánovými figurkami raději použijte pevnější olejový korpus."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25870012385998960/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

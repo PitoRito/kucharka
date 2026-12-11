@@ -1,0 +1,95 @@
+{
+  "id": "kavove-mousse-kosicky-s-oreo",
+  "nazov": "Kávové mousse košíčky s Oreo základom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "káva",
+    "cheesecake",
+    "nepečené",
+    "drobné"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "Oreo, rozdrvené"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Kávová pena",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "silná horúca káva"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "namočená"
+        }
+      ]
+    },
+    {
+      "skupina": "Šľahačka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozdrvené sušienky zmiešajte s maslom, rozdeľte do 6 papierových košíčkov v muffinovej forme a dajte na 10 minút do chladničky.",
+    "Krémový syr vymiešajte s cukrom. Smotanu vyšľahajte do zhustnutia a vmiešajte.",
+    "V horúcej káve rozpustite namočenú želatínu a vmiešajte do krému.",
+    "Penu naplňte do košíčkov a zamrazte na 60 minút.",
+    "Smotanu vyšľahajte s cukrom, ozdobte košíčky a dajte na 3 hodiny do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1903389610539123"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

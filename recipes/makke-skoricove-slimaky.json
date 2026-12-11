@@ -1,0 +1,134 @@
+{
+  "id": "makke-skoricove-slimaky",
+  "nazov": "Mäkké škoricové slimáky so syrovou polevou",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "škorica"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 440,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Syrová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vlažné mlieko zmiešajte s droždím a cukrom a nechajte 5–10 minút speniť.",
+    "Pridajte vajce, žĺtok, maslo, múku a soľ a vymieste mäkké, hladké cesto.",
+    "Prikryte a nechajte hodinu kysnúť na dvojnásobok.",
+    "Vyvaľkajte na obdĺžnik, natrite maslom a posypte hnedým cukrom so škoricou.",
+    "Pevne zrolujte, nakrájajte na 9–12 slimákov a uložte do vymastenej formy. Prikryte a nechajte 30–45 minút kysnúť.",
+    "Pečte pri 175 °C 22–25 minút.",
+    "Suroviny na polevu vymiešajte a natrite na teplé slimáky."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané.",
+    "Čokoládové: do cesta dajte 375 g múky a 25 g kakaa, do plnky 2 PL kakaa a hrsť čokolády; poleva zo 60 g práškového cukru, 2 PL kakaa, 2–3 PL mlieka a vanilky.",
+    "Jablkové: 2 hrnčeky nakrájaných jabĺk povarte so 50 g hnedého cukru, 1,5 ČL škorice, štipkou muškátového orieška, 1 PL citrónovej šťavy, 1 PL masla a 1 PL škrobu; po vychladnutí rozotrite na škoricovú plnku a pečte 25–30 minút.",
+    "Jahodové: 1,5 hrnčeka nasekaných jahôd povarte s 50 g cukru, 1 ČL škrobu, 1 ČL citrónovej šťavy a vanilkou 5–7 minút; cesto natrite krémovým syrom (115 g s 30 g práškového cukru) a jahodami, pečte 25–30 minút a polejte vanilkovou polevou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/agnes.bagaipo/posts/pfbid0jfPLYzBHN7RjE6hhvCwryXCZHCmeSeyG4dE7tmcnMK6Z75XWRJGWDgkGCyMfTTwGl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "snickers-torta-madarska",
+  "nazov": "Snickers torta s mascarpone a karamelom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "arašidy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaový piškót (forma 22 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Mascarpone krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "kúpený mliečny karamel"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "arašidy",
+          "poznamka": "nesolené, podľa chuti; môžu byť aj trochu solené"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "arašidy",
+          "poznamka": "nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte s cukrom do tuhého snehu (nešetrite časom). Na najnižších otáčkach po jednom vmiešajte žĺtky a potom preosiatu múku s kakaom.",
+    "Pečte pri 175 °C 45–50 minút. Nechajte vychladnúť hore dnom a potom vyrežte z formy. Prekrojte na pláty.",
+    "Mascarpone, cukor, smotanu a vanilku vymiešajte za pár minút na krém.",
+    "Karamel rozpustite so smotanou, nechajte vychladnúť a vmiešajte arašidy.",
+    "Tortu poskladajte z plátov, krému a karamelu a nechajte pár hodín v chladničke.",
+    "Čokoládu rozpustite s olejom, vmiešajte nasekané arašidy a polejte vychladenú tortu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1586650125823578"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

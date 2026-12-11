@@ -1,0 +1,91 @@
+{
+  "id": "vetrnicky-carachoux",
+  "nazov": "Francouzské větrníčky Carachoux",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "cesto"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Odpalované těsto",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "menší"
+        }
+      ]
+    },
+    {
+      "skupina": "Křehké těsto (craquelin)",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Křehké těsto: změklé máslo vyšlehejte s cukrem a zapracujte prosátou mouku. Těsto vyválejte mezi dvěma fóliemi na plát 3–4 mm a dejte na hodinu do mrazáku.",
+    "Odpalované těsto: mléko, vodu, sůl a máslo přiveďte k varu, vsypte mouku a míchejte na ohni, dokud se těsto neodlepuje od stěn. Nechte mírně zchladnout a po jednom zašlehejte vejce do hladkého, lesklého těsta.",
+    "Těsto nastříkejte na plech s papírem.",
+    "Ze zmrzlého křehkého těsta vykrojte kolečka o něco menší než nastříkané větrníčky a na každý jedno lehce položte.",
+    "Pečte v troubě vyhřáté na 200 °C asi 20 minut, zpočátku troubu neotvírejte. Velké větrníky pak pečte ještě 10 minut při 160 °C.",
+    "Po vychladnutí naplňte krémem podle chuti."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí náplň; hodí se třeba [karamelový krém](recept:karamelovy-krem-do-veternikov)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/pecemedorty/permalink/26059603260358303/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

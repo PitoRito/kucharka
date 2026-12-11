@@ -1,0 +1,142 @@
+{
+  "id": "brownie-cheesecake-s-malinami",
+  "nazov": "Brownie cheesecake s malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "čokoláda",
+    "ovocie",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Brownie vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "aspoň 50–60 %"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrsť",
+          "nazov": "maliny",
+          "poznamka": "mrazené alebo čerstvé"
+        }
+      ]
+    },
+    {
+      "skupina": "Cheesecake vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Lučina alebo krémový syr",
+          "poznamka": "plnotučný"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "ideálne 45 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čerstvé maliny"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 175 °C (horný a dolný ohrev).",
+    "Čokoládu s maslom rozpustite vo vodnom kúpeli. Vajcia vyšľahajte s cukrom do peny a jemne vmiešajte vlažnú čokoládu. Múku zmiešajte s kakaom a soľou a vmiešajte.",
+    "Cesto nalejte do formy vystlanej papierom a poukladajte naň maliny.",
+    "Mascarpone, Lučinu a cukor vymiešajte (nešľahať), pridajte vajcia, vanilku a nakoniec kyslú smotanu. Vylejte na brownie.",
+    "Pečte 55–60 minút; stred má ostať jemne trasľavý. Nechajte pol hodiny vychladnúť v pootvorenej rúre a potom aspoň 4 hodiny (ideálne cez noc) v chladničke.",
+    "Smotanu s nalámanou čokoládou pomaly zohrievajte, kým sa čokoláda nerozpustí, chvíľu počkajte a nalejte na cheesecake. Po hodine ozdobte ovocím a čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – WeraCakes",
+    "url": "https://www.facebook.com/reel/3220630351441216"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pistaciovy-a-cokoladovy-dort",
+  "nazov": "Pistáciový a čokoládový dort s mascarpone",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "pistácie",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Piškot (na jeden dort)",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "u kakaového 170 g mouky a 30 g kakaa"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "jen do čoko krému, rozpuštěná a vychladlá"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta",
+          "poznamka": "jen do pistáciového krému"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache na čoko dort",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky vyšlehejte s cukrem, zašlehejte žloutky a olej a lehce vmíchejte mouku (u kakaového s kakaem).",
+    "Pečte v předehřáté troubě při 170–180 °C asi 30–40 minut.",
+    "Krém: mascarpone vyšlehejte se šlehačkou a cukrem. Do čokoládového přidejte rozpuštěnou čokoládu, do pistáciového pistáciovou pastu.",
+    "Korpus rozkrojte a promažte krémem.",
+    "Čokoládový dort polijte ganache z čokolády a smetany v poměru 1 : 1. Do zbytku ganache lehce vmíchejte zbylý mascarpone (nešlehat) a dort ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25833308256336040/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

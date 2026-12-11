@@ -1,0 +1,98 @@
+{
+  "id": "ferrero-rocher-torta-nepecena",
+  "nazov": "Nepečená Ferrero Rocher torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "torta",
+    "orechy",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "lieskovoorieškové"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "nutella"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "nutella"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "pralinky Ferrero Rocher"
+        },
+        {
+          "nazov": "lieskové orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s Nutellou a natlačte do formy.",
+    "Krémový syr vymiešajte s Nutellou a cukrom. Smotanu vyšľahajte a primiešajte. Rozotrite na základ.",
+    "Čokoládu so smotanou rozpustite a nalejte navrch.",
+    "Ozdobte pralinkami a orechmi a nechajte vychladiť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Monitamami",
+    "url": "https://www.facebook.com/itsMonitamami/posts/pfbid02UjMA1NbE8EJypVygrfFa9CkZ2gRpDqvC79gHbE9XN8xUDv1rqvFWQnmrWzYAvud1l"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

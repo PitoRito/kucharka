@@ -1,0 +1,69 @@
+{
+  "id": "makronky-italskou-metodou",
+  "nazov": "Makronky italskou metodou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Skořápky",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "do mandlové směsi"
+        },
+        {
+          "nazov": "gélové farbivo"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "na sníh"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandlovou mouku a moučkový cukr prosejte do mísy, přidejte 45 g bílků (pokojové teploty) a barvu a stěrkou zamíchejte do hrubé drobenky, ne do kompaktního těsta.",
+    "Cukr s vodou vařte na sirup 118 °C. Na začátku vaření začněte šlehat 55 g bílků.",
+    "Horký sirup pomalu lijte ke šlehaným bílkům a šlehejte, dokud sníh nevychladne na 38 °C. Špičky se mají na konci ohýbat.",
+    "Třetinu sněhu vmíchejte do mandlové směsi, pak přidejte zbytek a pokračujte v makronáži, dokud směs nestéká ze stěrky tak, že jde nakreslit osmička bez přetržení.",
+    "Nastříkejte, poklepejte plechem, nechte zaschnout a pečte asi 16 minut při 145 °C horkovzduchem (podle trouby)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25777291315271068/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
