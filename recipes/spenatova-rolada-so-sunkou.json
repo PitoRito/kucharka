@@ -1,0 +1,97 @@
+{
+  "id": "spenatova-rolada-so-sunkou",
+  "nazov": "Špenátová roláda so syrovou plnkou a šunkou",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "špenát",
+    "roláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 35 × 27 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "špenát",
+          "poznamka": "alebo mangold"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "šunka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špenát spařte, nechajte vychladnúť a rozmixujte so žĺtkami a soľou.",
+    "Vmiešajte múku s práškom do pečiva a potom bielky vyšľahané do tuhého snehu.",
+    "Rozotrite na plech 35 × 27 cm s papierom a pečte pri 170 °C 13–15 minút.",
+    "Horúce cesto vyklopte na utierku alebo papier a zrolujte.",
+    "Maslo vyšľahajte s krémovým syrom, pridajte smotanu, citrónovú šťavu a soľ.",
+    "Roládu rozviňte, natrite plnkou, poukladajte šunku a znova zrolujte. Zabaľte a dajte aspoň na 2 hodiny do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/rychla-spenatova-rolada-s-bohatou-kremovou-plnkou-a-sunkou-r9908"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ovocna-hrnckova-bublanina",
+  "nazov": "Ovocná hrnčeková bublanina",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "ovocie",
+    "rýchle",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "hrnček",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "ovocie",
+          "poznamka": "čučoriedky, jahody, slivky, hrozno"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny na cesto len metličkou vymiešajte dohromady, nič sa nedelí ani nešľahá.",
+    "Vylejte na plech a posypte ovocím.",
+    "Pečte pri 180 °C asi 20 minút dozlatista a posypte práškovým cukrom."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/ovocna-hrncekova-bublanina-r8954"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

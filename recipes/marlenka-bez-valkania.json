@@ -1,0 +1,93 @@
+{
+  "id": "marlenka-bez-valkania",
+  "nazov": "Marlenka bez vaľkania s krémom z kyslej smotany",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "med",
+    "krém",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 42 × 32 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 700,
+          "jednotka": "g",
+          "nazov": "kyslá smotana",
+          "poznamka": "20 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V dostatočne veľkom hrnci zohrejte maslo s medom. Keď začne vrieť, pridajte sódu a asi 2 minúty miešajte, kým hmota nezhnedne (silno vypení). Nechajte vychladnúť.",
+    "Vajcia vymiešajte s cukrom a soľou do peny, zašľahajte medovú hmotu a vmiešajte preosiatu múku.",
+    "Vylejte na plech 42 × 32 cm s papierom a pečte pri 180 °C 15 minút. Nechajte vychladnúť.",
+    "Okraje odrežte a rozmixujte na posyp. Plát prekrojte na polovicu a každú polovicu ešte vodorovne, vzniknú 4 pláty.",
+    "Smotanu vyšľahajte s cukrami a striedavo ňou spájajte pláty.",
+    "Vrch aj boky posypte omrvinkami a dajte do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/fantasticka-marlenka-bez-valkania-s-kremom-z-kyslej-smotany-r7997"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

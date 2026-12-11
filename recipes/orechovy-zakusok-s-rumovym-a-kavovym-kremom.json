@@ -1,0 +1,137 @@
+{
+  "id": "orechovy-zakusok-s-rumovym-a-kavovym-kremom",
+  "nazov": "Orechový zákusok s rumovým, kávovým a vanilkovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "orechy",
+    "káva",
+    "alkohol",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob",
+          "poznamka": "alebo 2 balíčky vanilkového pudingu"
+        },
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Do jednotlivých tretín krému",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "alebo rumová aróma, podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrami a soľou do nadýchanej peny. Po lyžiciach pridávajte kyslú smotanu.",
+    "Po častiach zapracujte múku s práškom do pečiva a nakoniec zľahka orechy.",
+    "Vylejte na veľký plech s papierom a pečte pri 180 °C 25–30 minút. Vychladnutý korpus dvakrát pozdĺžne prerežte na tri pláty.",
+    "Vajcia rozmiešajte so škrobom a trochou mlieka. Zvyšok mlieka priveďte k varu, pomaly ho vlievajte k vajciam, vráťte do hrnca a na miernom ohni uvarte hustý krém. Pridajte cukor.",
+    "Krém rozdeľte na tretiny: do jednej vanilkový cukor, do druhej kávu a do tretej rum. Po vychladnutí do každej zašľahajte tretinu masla.",
+    "Prvý plát natrite rumovým krémom, druhý kávovým, na tretí natrite alebo nastriekajte vanilkový.",
+    "Nechajte ideálne cez noc odležať v chlade."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/orechy-rum-a-kava-nie-som-fanusik-kremovych-kolacov-ale-tento-ma-dostal-na-prve-zahry-r10801"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

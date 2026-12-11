@@ -1,0 +1,163 @@
+{
+  "id": "kosicky-izidor-s-ribezlovou-marmeladou",
+  "nazov": "Košíčky Izidor s ríbezľovou marmeládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "ríbezľová marmeláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto vypracujte do gule. Nechajte chvíľu v mrazničke, potom ním vystielajte nevymastené formičky tak, aby v strede ostala jamka.",
+    "Pečte pri 170–175 °C 7–15 minút podľa rúry a vyklopte.",
+    "Suroviny na orechovú plnku zmiešajte.",
+    "Do košíčkov dajte marmeládu a navrch lyžičku orechovej plnky.",
+    "Krém: vajcia s cukrami šľahajte nad horúcim vodným kúpeľom dohusta. Po vychladnutí zašľahajte maslo a kakao do hladka.",
+    "Krém nastriekajte na plnku a nechajte košíčky v chlade stuhnúť.",
+    "Vrch namočte do čokolády rozpustenej s tukom."
+  ],
+  "tipy": [
+    "Takmer rovnaký recept má aj NajRecept „Božské košíčky Izidor podľa Marianky“ (r7499): pečie pri 170 °C 7 minút a košíčky po krém chladí."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vianocne-kosicky-izidor-r7458"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

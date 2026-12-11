@@ -1,0 +1,153 @@
+{
+  "id": "makovo-ovocna-torta",
+  "nazov": "Makovo-ovocná torta s lesným ovocím",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "mak",
+    "ovocie",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Makové pláty (na 1 plát, pripravte 2×)",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocná vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "lesné ovocie"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok",
+          "poznamka": "rozmiešaný v 100 ml vody"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte s cukrom do tuhého snehu a vmiešajte múku, prášok do pečiva a mak. Rozotrite do okrúhlej formy s papierom a pečte pri 180 °C 15 minút. Rovnako upečte druhý plát.",
+    "Ovocie s vodou priveďte k varu, pridajte cukor a rozmixujte. Vlejte puding rozmiešaný vo vode a uvarte hustú hmotu. Horúcu natrite na oba pláty.",
+    "Žĺtky vymiešajte s cukrom, pridajte 200 ml mlieka, škrob a puding. Vlejte do 300 ml vriaceho mlieka a uvarte hustý krém. Do horúceho vmixujte čokoládu a maslo a nechajte vychladnúť. Nakoniec vmiešajte vyšľahanú smotanu.",
+    "Do formy dajte plát s ovocím, polovicu krému, druhý plát s ovocím a zvyšok krému.",
+    "Čokoládu zalejte horúcou smotanou, rozmiešajte a nalejte navrch. Nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/neodolatelna-makovo-ovocna-torta-r7994"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

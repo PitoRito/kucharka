@@ -1,0 +1,109 @@
+{
+  "id": "parizske-rozky-z-orechoveho-cesta",
+  "nazov": "Parížske rožky z orechového cesta s kávovým maslovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "tabuľka",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá zrnková káva"
+        },
+        {
+          "mnozstvo": 375,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "1,5 kocky"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy, cukor, vajcia a múku spracujte na cesto, odoberajte kúsky a tvarujte rožky.",
+    "Pečte na plechu s papierom pri 170 °C asi 15 minút.",
+    "Nad parou vyšľahajte vajcia s cukrami, čokoládou, kakaom a kávou. Nechajte vychladnúť a vmiešajte maslo.",
+    "Krém nastriekajte na vychladnuté rožky.",
+    "Polejte čokoládou rozpustenou s tukom. Pečte ich 4–5 dní pred sviatkami, aby zmäkli."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/jednoduche-parizske-rozky-s-vybornym-maslovym-kremom-ktore-zvladne-aj-zaciatocnik-r9565"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

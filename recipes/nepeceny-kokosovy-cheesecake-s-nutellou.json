@@ -1,0 +1,100 @@
+{
+  "id": "nepeceny-kokosovy-cheesecake-s-nutellou",
+  "nazov": "Nepečený kokosový cheesecake s Nutellou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 22 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia",
+          "poznamka": "alebo mascarpone"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "kokosový jogurt"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "nazov": "nutella",
+          "poznamka": "alebo čokoládová poleva"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte, zmiešajte s maslom a natlačte na dno formy 22 cm vystlané papierom. Dajte chladiť.",
+    "Smotanu vyšľahajte do tuha.",
+    "Syr vyšľahajte s cukrom a pridajte kokosový jogurt (alebo biely s 4 PL kokosu).",
+    "Želatínu namočte v mlieku, zohrejte do rozpustenia a vmiešajte do krému. Nakoniec zľahka vmiešajte šľahačku.",
+    "Rozotrite na základ a nechajte 3 hodiny v chladničke.",
+    "Nutellu zohrejte, nalejte navrch a ozdobte kokosom a ovocím."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vyborny-nepeceny-kokosovy-cheesecake-s-nutelou-alebo-cokoladou-r3600"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

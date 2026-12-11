@@ -1,0 +1,95 @@
+{
+  "id": "snehova-vlocka-kokosovy-kolac",
+  "nazov": "Snehová vločka – hrnčekový kokosový koláč so šľahačkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "kokos",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "alebo 2 pre šťavnatejší koláč"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom do peny, pridajte rozpustené maslo a mlieko a zľahka vmiešajte múku s práškom do pečiva.",
+    "Cesto rozotrite na vyšší, dobre vymastený plech a posypte kokosom zmiešaným s krupicovým cukrom.",
+    "Pečte v predhriatej rúre pri 180 °C asi 20 minút; kokos nesmie príliš zhnednúť.",
+    "Horúci koláč hneď polejte tekutou smotanou."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml.",
+    "Recept píše „polejeme šľahačkou“; ide o tekutú smotanu na šľahanie, ktorú koláč nasaje."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/snehova-vlocka-fantasticky-hrncekovy-kokosovy-kolacik-so-slahackou-r6969"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

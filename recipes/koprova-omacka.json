@@ -1,0 +1,81 @@
+{
+  "id": "koprova-omacka",
+  "nazov": "Kôprová omáčka",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "obed"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "hovädzí vývar"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na varenie",
+          "poznamka": "12 %"
+        },
+        {
+          "nazov": "čerstvý kôpor"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "ocot"
+        }
+      ]
+    },
+    {
+      "skupina": "Na zjemnenie",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na panvici rozpustite maslo, pridajte múku a opražte zápražku.",
+    "Postupne prilievajte vývar, potom mlieko a povarte.",
+    "Prilejte smotanu, pridajte kôpor a dochuťte soľou, cukrom a octom.",
+    "Hustú omáčku zrieďte trochou mlieka; na zjemnenie vmiešajte maslo. Podávajte s vareným mäsom, vajcom alebo knedľou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/domaci-koprova-omacka-podle-tradicniho-receptu-r10800"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

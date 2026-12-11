@@ -1,0 +1,96 @@
+{
+  "id": "dukatove-buchticky-s-vanilkovym-pudingom",
+  "nazov": "Dukátové buchtičky rovnakej veľkosti s vanilkovým pudingom",
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "kysnuté",
+    "obed"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej",
+          "poznamka": "aj na potretie"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilková omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto vypracujte na hladké cesto a nechajte asi hodinu kysnúť pri izbovej teplote.",
+    "Z cesta odoberajte kúsky, vyvaľkajte z nich hadíky a ukladajte ich tesne vedľa seba na plech s papierom.",
+    "Radielkom ich nakrájajte na kocky; tak budú všetky buchtičky rovnako veľké.",
+    "Potrite olejom a pečte v predhriatej rúre pri 180 °C asi 20 minút.",
+    "Nechajte chvíľu vychladnúť a buchtičky od seba oddeľte.",
+    "V mlieku rozmiešajte puding s cukrami a uvarte riedky puding. Polejte buchtičky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/dokonale-dukatove-buchticky-takto-si-zaistite-ze-budu-rovnako-velke-r9864"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

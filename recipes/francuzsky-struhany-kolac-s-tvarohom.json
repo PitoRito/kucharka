@@ -1,0 +1,124 @@
+{
+  "id": "francuzsky-struhany-kolac-s-tvarohom",
+  "nazov": "Francúzsky strúhaný koláč s tvarohom a džemom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaové cesto",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 0.67,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor",
+          "poznamka": "2/3 hrnčeka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 3.33,
+          "jednotka": "hrnček",
+          "nazov": "hladká múka",
+          "poznamka": "3 a 1/3 hrnčeka"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 0.67,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor",
+          "poznamka": "2/3 hrnčeka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "džem",
+          "poznamka": "napríklad ríbezľový"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vyšľahajte s cukrami do peny, postupne pridajte vajcia a potom kakao, prášok do pečiva a múku. Vznikne drobivejšie cesto.",
+    "Rozdeľte ho na tri časti, zabaľte do fólie a dajte aspoň na 30 minút do mrazničky.",
+    "Tvaroh zmiešajte s cukrom a vanilkou, po jednom vmiešajte vajcia, potom maslo a škrob.",
+    "Na plech s papierom nastrúhajte prvú časť cesta a jemne pritlačte. Rozotrite polovicu plnky a lyžičkou na ňu rozložte džem.",
+    "Nastrúhajte druhú časť cesta, pridajte zvyšok plnky a džemu a navrch nastrúhajte poslednú časť.",
+    "Pečte v predhriatej rúre pri 180 °C 55–60 minút. Pred krájaním nechajte úplne vychladnúť."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/zabudnuty-recept-zo-70-rokov-tento-francuzsky-struhany-kolac-je-hitom-internetu-r10798"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

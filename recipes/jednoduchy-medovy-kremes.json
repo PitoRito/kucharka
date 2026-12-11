@@ -1,0 +1,143 @@
+{
+  "id": "jednoduchy-medovy-kremes",
+  "nazov": "Jednoduchý medový krémeš",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "med",
+    "krém",
+    "plechový koláč",
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (2 pláty 42 × 22 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hera"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "tekutý"
+        }
+      ]
+    },
+    {
+      "skupina": "Pudingový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        }
+      ]
+    },
+    {
+      "skupina": "Šľahačka",
+      "polozky": [
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypanie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Krém: z mlieka, cukrov, žĺtkov a pudingového prášku uvarte hustý puding a nechajte úplne vychladnúť. Po častiach doň zašľahajte maslo.",
+    "Zo surovín na cesto vypracujte hladké cesto, rozdeľte na dve časti a každú vyvaľkajte na veľkosť plechu 42 × 22 cm.",
+    "Prvý plát pečte na papieri pri 160 °C 8–10 minút, zosuňte na dosku a po vychladnutí stiahnite papier.",
+    "Plech vymastite maslom, vysypte hrubou múkou, preneste naň druhý plát a upečte rovnako; nechajte ho vychladnúť na plechu.",
+    "Na plát v plechu natrite pudingový krém a navrch šľahačku vyšľahanú s cukrami a stužovačom. Zakryte prvým plátom.",
+    "Zľahka a rovnomerne zaťažte a nechajte do druhého dňa v chlade. Posypte práškovým cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/jednoduchy-medovy-kremes-r7014"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

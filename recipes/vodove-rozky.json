@@ -1,0 +1,77 @@
+{
+  "id": "vodove-rozky",
+  "nazov": "Vodové rožky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "raňajky"
+  ],
+  "porcie": 9,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 270,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny zmiešajte a vymieste cesto. Prikryte utierkou a nechajte aspoň hodinu na teple kysnúť.",
+    "Na pomúčenej doske rozdeľte cesto na 9 dielov.",
+    "Každý vyvaľkajte na ovál a zatočte do rožka.",
+    "Uložte na plech s papierom, prikryte a nechajte ešte aspoň 30 minút kysnúť.",
+    "Potrite rozšľahaným vajcom a pečte pri 190 °C asi 15 minút."
+  ],
+  "tipy": [
+    "V chlebníku alebo uzavretej nádobe ostanú mäkké aj na druhý či tretí deň."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/jednoduche-vodove-rozky-ktore-su-nadychane-aj-na-dalsi-den-r9885"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

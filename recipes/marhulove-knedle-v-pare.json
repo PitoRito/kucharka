@@ -1,0 +1,99 @@
+{
+  "id": "marhulove-knedle-v-pare",
+  "nazov": "Marhuľové kysnuté knedle v pare",
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "kysnuté",
+    "ovocie",
+    "obed",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "teplé mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "marhule"
+        }
+      ]
+    },
+    {
+      "skupina": "Na podávanie",
+      "polozky": [
+        {
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "nazov": "mleté mandle"
+        },
+        {
+          "nazov": "strúhaný perník"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mlieka, cukru a droždia nechajte vzísť kvások, pridajte ho k ostatným surovinám a vypracujte nelepivé cesto.",
+    "Nechajte 40 minút kysnúť.",
+    "Odkrajujte kúsky, naplňte marhuľou a uzavrite. Nechajte 20 minút kysnúť.",
+    "Varte v pare 7 minút.",
+    "Posypte mandľami, perníkom a práškovým cukrom a bohato polejte maslom."
+  ],
+  "tipy": [
+    "Autorka pridala aj trochu ovocného rozvaru s bazovou šťavou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/marhulove-kysnute-knedle-varene-v-pare-podla-tradicneho-receptu-r8961"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

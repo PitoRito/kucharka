@@ -1,0 +1,76 @@
+{
+  "id": "zemiaky-s-cesnakom-smotanou-a-syrom",
+  "nazov": "Zapekané zemiaky s cesnakom, smotanou a syrom",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "obed",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Zemiaky",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "zemiaky"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesnakové maslo",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "strúhaný parmezán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "petržlenová vňať",
+          "poznamka": "nasekaná"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zemiaky umyte, nakrájajte na plátky, zalejte vodou a uvarte domäkka.",
+    "Cesnak vymiešajte s maslom, soľou a korením, pridajte parmezán a petržlen a zjemnite kyslou smotanou.",
+    "Zemiaky poukladajte na plech s papierom a potrite cesnakovým maslom.",
+    "Zapekajte v predhriatej rúre pri 220 °C 10–15 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/zemiaky-s-cesnakom-smotanou-a-syrom-r937"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "medove-kornutky-s-karamelovym-kremom",
+  "nazov": "Krehké medové kornútky s karamelovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 5,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "tekutý"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "nazov": "karamelizované kondenzované mlieko"
+        },
+        {
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "nazov": "mleté orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny zmiešajte na cesto, zabaľte do fólie a nechajte v chladničke aspoň 2 hodiny, najlepšie cez noc.",
+    "Tenko vyvaľkajte a vykrajujte kolieska s priemerom asi 5 cm.",
+    "Pečte na papieri v predhriatej rúre pri 180 °C 5 minút.",
+    "Ešte horúce ich hneď navíjajte na kornútkovú formičku, aby stuhli v tvare. Pečte po menších dávkach.",
+    "Okraje namočte do čokolády a obaľte v orechoch.",
+    "Naplňte krémom zo salka vyšľahaného s maslom."
+  ],
+  "tipy": [
+    "Recept neuvádza množstvá na krém; bežne sa robí 1 plechovka salka a 250 g masla."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vanocni-kouzlo-v-predstihu-recept-na-krehke-karamelove-kornouty-r8592"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

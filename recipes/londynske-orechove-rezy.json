@@ -1,0 +1,91 @@
+{
+  "id": "londynske-orechove-rezy",
+  "nazov": "Londýnske orechové rezy s lekvárom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "orechy",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 20 × 24 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "pohár",
+          "nazov": "lekvár"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechový sneh",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto spracujte a rozvaľkajte na plech asi 20 × 24 cm s papierom.",
+    "Pečte v predhriatej rúre pri 180 °C 15 minút.",
+    "Upečené cesto natrite lekvárom.",
+    "Bielky vyšľahajte s cukrom do snehu, vareškou vmiešajte orechy a rozotrite na lekvár.",
+    "Pečte ďalších 15 minút. Po vychladnutí nakrájajte; sneh pri krájaní praská, to je v poriadku."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/legendarne-londynske-orechove-rezy-s-domacim-lekvarom-podla-rodinneho-receptu-od-moje-r8818"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

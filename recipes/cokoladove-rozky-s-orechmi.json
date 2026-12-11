@@ -1,0 +1,88 @@
+{
+  "id": "cokoladove-rozky-s-orechmi",
+  "nazov": "Čokoládové rožky s orechmi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 16,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "špeciál"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "alebo hera, zmäknuté"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku zmiešajte s orechmi a cukrami.",
+    "Pridajte žĺtky, rozpustenú čokoládu a maslo a vypracujte pevné cesto. Dajte na hodinu do chladničky.",
+    "Odoberajte menšie kúsky a tvarujte rožky; niektoré môžete prejsť valčekom, aby boli ploché.",
+    "Pečte pri 180 °C asi 16 minút.",
+    "Ozdobte tmavou a bielou čokoládou alebo kokosom. Skladujte v chlade a tme."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vyborne-cokoladove-rozky-s-orechmi-vdaka-maslu-su-vlacne-a-rozplyvaju-sa-na-jazyku-r9564"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

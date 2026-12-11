@@ -1,0 +1,107 @@
+{
+  "id": "ischelske-torticky-s-orechovou-plnkou",
+  "nazov": "Ischelské tortičky s orechovou plnkou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "marhuľový džem",
+          "poznamka": "podľa hustoty"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a ozdoba",
+      "polozky": [
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "na 100 g 1 PL masla"
+        },
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "polovice orechov"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vyšľahajte s cukrami do peny, pridajte žĺtky, rum a zmiešané sypké suroviny. Vypracujte guľu a dajte ju na hodinu do chladničky.",
+    "Tenko vyvaľkajte, vykrajujte kolieska a pečte na papieri pri 180 °C asi 7 minút.",
+    "Orechy zmiešajte s džemom na plnku, ktorá nie je ani príliš hustá, ani riedka.",
+    "Spájajte kolieska po dvoch a vrch namočte do čokolády rozpustenej s maslom (na 100 g čokolády 1 PL masla).",
+    "Na vrch položte polovicu orecha a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/ischelske-torticky-s-orechovou-plnkou-r6105"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

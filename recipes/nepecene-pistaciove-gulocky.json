@@ -1,0 +1,84 @@
+{
+  "id": "nepecene-pistaciove-gulocky",
+  "nazov": "Nepečené pistáciové guľôčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "pistácie",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté sušienky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "pražené, nesolené, nasekané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "alebo likér, podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vyšľahajte s cukrom.",
+    "Pridajte ostatné suroviny a vypracujte hladkú hmotu. Zabaľte a nechajte chvíľu v chladničke.",
+    "Tvarujte guľôčky a obaľte ich v nasekaných pistáciách."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/moj-recept-na-nepecene-pistaciove-gulocky-s-chutou-vianoc-r10409"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

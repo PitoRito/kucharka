@@ -1,0 +1,134 @@
+{
+  "id": "linecke-orechove-kocky",
+  "nazov": "Linecké orechové kocky so žĺtkovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "plechový koláč",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Linecké cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechová hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Žĺtková poleva",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múky preosejte, pridajte maslo na kocky, cukor a vajce a vypracujte linecké cesto. Zabaľte a dajte na 2 hodiny do chladničky.",
+    "Maslo vyšľahajte s cukrom, pridajte orechy, múku, rum a kôru a nakoniec vmiešajte sneh z bielkov.",
+    "Linecké cesto vyvaľkajte na veľkosť plechu, natrite orechovú hmotu a uhlaďte.",
+    "Pečte v predhriatej rúre pri 150 °C asi 40 minút.",
+    "Žĺtky vyšľahajte s cukrom a rumom do peny a hneď natrite na horúci koláč, poleva zaschne.",
+    "Ozdobte čokoládou a orechmi a nakrájajte na kocky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vianocne-cukrovinky-ktore-nemaju-konkurenciu-linecke-orechove-kocky-r7410"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

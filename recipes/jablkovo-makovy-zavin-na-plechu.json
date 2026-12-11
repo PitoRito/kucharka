@@ -1,0 +1,130 @@
+{
+  "id": "jablkovo-makovy-zavin-na-plechu",
+  "nazov": "Jablkovo-makový závin na plechu",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "mak",
+    "ovocie",
+    "kysnuté",
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková plnka",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "teplé mlieko",
+          "poznamka": "podľa savosti maku"
+        }
+      ]
+    },
+    {
+      "skupina": "Jablková plnka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "škoricový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "strúhanka"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto vymieste hákom, zabaľte do fólie a dajte na hodinu do chladničky.",
+    "Mak zmiešajte s cukrom a po častiach prilievajte teplé mlieko, kým nie je vlhký, ale mlieko z neho netečie.",
+    "Jablká nastrúhajte nahrubo a premiešajte s cukrom, škoricovým a vanilkovým cukrom.",
+    "Cesto rozdeľte na tri rovnaké pláty. Jeden predpečte na vymastenom plechu 10 minút pri 180 °C.",
+    "Na druhý vymastený plech položte surový plát, rozložte jablká, posypte strúhankou, priložte predpečený plát, natrite mak a zakryte posledným plátom.",
+    "Potrite vajcom a pečte pri 180 °C asi 25 minút. Môžete poprášiť práškovým cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/famozny-recept-na-jablkovo-makovy-zavin-na-plechu-recept-zo-starej-kucharky-ale-skusi-r8579"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "kinder-mliecny-rez-medovy",
+  "nazov": "Domáci Kinder mliečny rez z medových plátov",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "med",
+    "krém",
+    "plechový koláč"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "smotanový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "margarín"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia, med, kakao a masť vyšľahajte nad parou do peny. Pridajte múku so sódou a podľa potreby trochu mlieka, aby sa cesto dalo vaľkať.",
+    "Rozdeľte na dve časti, vyvaľkajte tenké pláty a každý upečte na vymastenom a vysypanom plechu pri 180 °C dozlatista.",
+    "Pudingový prášok, múku a med uvarte v mlieku na hustý krém. Do horúceho vmiešajte kyslú smotanu a nechajte úplne vychladnúť.",
+    "Margarín vyšľahajte do peny a postupne zašľahajte pudingovú hmotu.",
+    "Krém natrite medzi pláty a zľahka pritlačte. Polejte čokoládovou polevou.",
+    "Nechajte niekoľko hodín, najlepšie do druhého dňa, odležať, aby pláty zmäkli."
+  ],
+  "tipy": [
+    "Recept neuvádza čas pečenia plátov; tenké medové pláty sa pečú zvyčajne 8–10 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/zabudnite-na-kupovany-kinder-mliecny-rez-tato-domaca-verzia-chuti-na-nerozoznanie-od--r10796"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

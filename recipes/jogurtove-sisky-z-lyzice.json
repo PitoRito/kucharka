@@ -1,0 +1,81 @@
+{
+  "id": "jogurtove-sisky-z-lyzice",
+  "nazov": "Bleskové jogurtové šišky z lyžice",
+  "kategoria": "Sladké jedlá",
+  "stitky": [
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 10,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        },
+        {
+          "nazov": "vanilkový cukor",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajce metličkou vymiešajte s cukrom, pridajte jogurt, mlieko a vanilku.",
+    "Vmiešajte múku s práškom do pečiva na hladké cesto bez hrudiek.",
+    "Dvomi lyžicami kladte kôpky do horúceho oleja a smažte z oboch strán dozlatista.",
+    "Obaľte vo vanilkovom cukre."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/extra-bleskove-sisky-z-jogurtoveho-cesta-pripravite-ich-za-10-minut-a-bez-toho-aby-st-r8842"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

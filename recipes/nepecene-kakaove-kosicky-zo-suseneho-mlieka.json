@@ -1,0 +1,68 @@
+{
+  "id": "nepecene-kakaove-kosicky-zo-suseneho-mlieka",
+  "nazov": "Nepečené kakaové košíčky zo sušeného mlieka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "mleté orechy",
+          "poznamka": "alebo kakao, kokos či čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vo vode priveďte cukor k varu.",
+    "Pridajte maslo na kúsky a na miernom ohni varte, kým nevznikne hustý sirup (aj pol hodiny).",
+    "Sušené mlieko zmiešajte s kakaom a postupne prilievajte sirup, kým hmota nie je ako vlhký piesok, ktorý sa dá tvarovať. Množstvo sirupu závisí od mlieka.",
+    "Tvarujte guľky a vkladajte ich do papierových košíčkov. Obaľte v orechoch, kakau či kokose, alebo namočte či ozdobte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/nepecene-vianocne-kosicky-potrebujete-iba-5-zakladnych-surovin-r8639"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

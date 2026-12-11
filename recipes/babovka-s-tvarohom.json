@@ -1,0 +1,102 @@
+{
+  "id": "babovka-s-tvarohom",
+  "nazov": "Bábovka s tvarohom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "tvaroh",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "mäkký"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na plnku zmiešajte.",
+    "Vajcia vyšľahajte s cukrom do peny, postupne prilejte olej a mlieko a opatrne vmiešajte múku s kakaom a práškom do pečiva.",
+    "Do vymastenej a hrubou múkou vysypanej formy na bábovku vrstvite cesto, polovicu plnky, cesto, zvyšok plnky a zvyšok cesta.",
+    "Pečte 10 minút pri 200 °C, potom znížte na 160 °C a dopečte (spolu asi 45–50 minút, skúste špajdľou)."
+  ],
+  "tipy": [
+    "Recept neuvádza celkový čas pečenia; 45–50 minút je bežné pre bábovku tejto veľkosti."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/babovka-s-tvarohom-r3331"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
