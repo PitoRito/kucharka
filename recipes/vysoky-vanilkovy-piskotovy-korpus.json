@@ -1,0 +1,74 @@
+{
+  "id": "vysoky-vanilkovy-piskotovy-korpus",
+  "nazov": "Vysoký vanilkový piškotový korpus",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (forma 18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 155,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "slnečnicový olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky se špetkou soli začněte šlehat, a jakmile začnou pěnit, postupně přidávejte cukr. Vyšlehejte pevný, stabilní sníh.",
+    "Žloutky smíchejte s olejem a vanilkovou pastou a lehce zapracujte do sněhu.",
+    "Nakonec stěrkou nebo metličkou jemně vmíchejte mouku smíchanou s kypřicím práškem, aby těsto neztratilo objem.",
+    "Nalijte do připravené formy 18 cm a pečte při 170 °C asi 45 minut. Zkontrolujte špejlí.",
+    "Vychladlý korpus zabalte do fólie a dejte do lednice. Druhý den se krásně krájí na 4 pláty."
+  ],
+  "tipy": [
+    "Korpus je vysoký asi 8 cm. Klíčem je pevný, stabilní sníh; ostatní suroviny už jen jemně zapracujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/1352172595377267/permalink/1964694924125028/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

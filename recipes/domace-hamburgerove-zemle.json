@@ -1,0 +1,87 @@
+{
+  "id": "domace-hamburgerove-zemle",
+  "nazov": "Domáce hamburgerové žemle",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "cesto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 315,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie",
+          "poznamka": "instantné, 2 ČL"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "sezamové semienka"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "alebo rozšľahané vajce na potretie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V miske zmiešajte múku, cukor, soľ a droždie.",
+    "Pridajte vlažné mlieko, vajce a maslo a mieste 8–10 minút do hladkého, pružného cesta.",
+    "Prikryte a nechajte 1–2 hodiny kysnúť na dvojnásobok.",
+    "Rozdeľte na rovnaké diely, vytvarujte guľky a uložte na plech.",
+    "Nechajte ešte 30–40 minút kysnúť, potrite mliekom alebo vajcom a posypte sezamom.",
+    "Pečte pri 180 °C 18–20 minút dozlatista a nechajte vychladnúť na mriežke."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/100057607166846/posts/pfbid0PxcPT2zV4xm7PYjPLKyRDW34ofH9Y6UJ14LRY1yigDRXfyGQjjw6TYFS9z1DJeF9l"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

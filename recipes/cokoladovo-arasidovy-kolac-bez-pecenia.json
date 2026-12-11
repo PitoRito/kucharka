@@ -1,0 +1,123 @@
+{
+  "id": "cokoladovo-arasidovy-kolac-bez-pecenia",
+  "nazov": "Čokoládovo-arašidový koláč bez pečenia",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "arašidy",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 24,
+          "jednotka": "ks",
+          "nazov": "kakaové sušienky",
+          "poznamka": "Oreo, najemno rozdrvené"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené, nesolené"
+        }
+      ]
+    },
+    {
+      "skupina": "Arašidová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "krémové"
+        },
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "polotmavá, kúsky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Šľahačka",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "kakaové sušienky",
+          "poznamka": "mini Oreo"
+        },
+        {
+          "nazov": "arašidové maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozdrvené sušienky zmiešajte s maslom, natlačte do koláčovej formy a chlaďte 30 minút.",
+    "Arašidové maslo, krémový syr a cukor vyšľahajte do hladka a pomaly prilievajte mlieko. Polovicu rozotrite na základ a dajte na 10 minút do chladničky.",
+    "Smotanu s čokoládou jemne zohrievajte za miešania do lesklej hmoty. Nalejte na arašidovú vrstvu a nechajte stuhnúť.",
+    "Navrch rozotrite zvyšok arašidovej zmesi.",
+    "Smotanu vyšľahajte s cukrom do tuha a rozotrite navrch.",
+    "Ozdobte mini Oreo sušienkami a pokvapkajte arašidovým maslom. Pred krájaním vychlaďte (asi 2 hodiny)."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Chef Paula's Kitchen",
+    "url": "https://www.facebook.com/reel/1843434423713447"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

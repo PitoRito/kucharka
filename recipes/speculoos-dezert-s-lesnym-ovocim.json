@@ -1,0 +1,133 @@
+{
+  "id": "speculoos-dezert-s-lesnym-ovocim",
+  "nazov": "Speculoos dezert s lesným ovocím a mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "lotus",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (rám asi 19,5 × 27 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocná zmes",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mrazené jahody"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citróna"
+        }
+      ]
+    },
+    {
+      "skupina": "Dovnútra",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "cukrárske piškóty",
+          "poznamka": "malé"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "na namáčanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "nazov": "čerstvé maliny"
+        },
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "nadrvené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jahody, maliny, cukor a citrónovú šťavu varte, kým nevznikne hustá zmes. Nechajte vychladnúť.",
+    "Sušienky rozmixujte, zmiešajte s maslom, natlačte do rámu a dajte do chladničky.",
+    "Smotanu, mascarpone, syr, cukor a vanilku vyšľahajte do nadýchaného krému.",
+    "Skladanie: vrstva krému, piškóty namočené v mlieku, ovocná zmes a nakoniec zvyšok krému. Nechajte cez noc v chladničke.",
+    "Lotus krém mierne zohrejte, nalejte navrch a nechajte stuhnúť. Vyberte z rámu, boky obsypte nadrvenými sušienkami a každý kúsok ozdobte malinou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1979083876016999"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

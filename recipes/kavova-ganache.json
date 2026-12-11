@@ -1,0 +1,71 @@
+{
+  "id": "kavova-ganache",
+  "nazov": "Výrazná kávová ganache",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "káva",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mletá káva",
+          "poznamka": "čerstvo mletá"
+        },
+        {
+          "mnozstvo": 215,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "36 %"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "glukózový sirup"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína",
+          "poznamka": "nepovinné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kávu zmiešajte so smotanou a glukózou a pomaly zohrievajte, aby vznikol silný kávový nálev (tuk zo smotany dobre vytiahne arómy).",
+    "Preceďte cez sitko. Hrubšie sitko nechá v ganache drobné kúsky kávy, jemné dá úplne hladký krém.",
+    "Horúcu smotanu nalejte na bielu čokoládu, pridajte mäkké maslo a namočenú želatínu a rozmixujte na hladkú, lesklú emulziu.",
+    "Nechajte v chladničke úplne stuhnúť (kryštalizovať)."
+  ],
+  "tipy": [
+    "Želatína nie je nutná; stabilizuje krém, keď ho budete mraziť (makrónky, vklady). Ak ho použijete hneď, vynechajte ju.",
+    "Hodí sa do veterníkov, makróniek, tartaletiek, eclairov a tort."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Olivia Pâtissière",
+    "url": "https://www.facebook.com/reel/2384611765389934"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

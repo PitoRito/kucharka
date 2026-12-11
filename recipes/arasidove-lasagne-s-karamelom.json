@@ -1,0 +1,123 @@
+{
+  "id": "arasidove-lasagne-s-karamelom",
+  "nazov": "Arašidové „lasagne“ s karamelom bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "arašidy",
+    "karamel",
+    "cheesecake"
+  ],
+  "porcie": 9,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (misa 23 × 23 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "graham alebo digestive"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené, nesolené"
+        }
+      ]
+    },
+    {
+      "skupina": "Arašidová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "krémové"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "šľahačka"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "mnozstvoDo": 450,
+          "jednotka": "g",
+          "nazov": "karamelová omáčka",
+          "poznamka": "hustá"
+        }
+      ]
+    },
+    {
+      "skupina": "Chrumkavá vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "toffee kúsky",
+          "poznamka": "alebo nasekané arašidové košíčky"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "sekané arašidy"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "sekané arašidy"
+        },
+        {
+          "nazov": "karamelová omáčka",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky zmiešajte s maslom, pevne natlačte do sklenenej misy 23 × 23 cm a chlaďte 15–20 minút.",
+    "Krémový syr vyšľahajte do hladka, pridajte arašidové maslo, cukor a vanilku a nakoniec jemne vmiešajte šľahačku. Rozotrite na základ.",
+    "Polejte karamelovou omáčkou a jemne uhlaďte.",
+    "Posypte toffee kúskami a arašidmi a ozdobte zvyšnými arašidmi a karamelom.",
+    "Prikryte a chlaďte aspoň 4 hodiny, najlepšie cez noc."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Mama's Recipes",
+    "url": "https://www.facebook.com/reel/2163428587799292"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "kokosovy-cheesecake-s-mangem",
+  "nazov": "Kokosový cheesecake s mangem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "cheesecake",
+    "kokos",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 75,
+  "ingrediencie": [
+    {
+      "skupina": "Sušenkový základ (forma 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Sýrová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kokosový krém",
+          "poznamka": "nebo kokosové mléko"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        }
+      ]
+    },
+    {
+      "skupina": "Mangový přeliv",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "mango",
+          "poznamka": "čerstvé nebo mražené"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mangové pyré"
+        },
+        {
+          "mnozstvo": 30,
+          "mnozstvoDo": 40,
+          "jednotka": "g",
+          "nazov": "citrónová šťava",
+          "poznamka": "nebo maracujová"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "mäta"
+        },
+        {
+          "nazov": "kokosové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky a kokos rozmixujte, přidejte rozpuštěné vychladlé máslo, sůl a žloutek a promíchejte. Vmáčkněte do dna formy 20 cm vyložené papírem.",
+    "Pečte při 180 °C (horkovzduch) asi 15 minut a nechte vychladnout.",
+    "Sýr s cukrem míchejte při nízkých otáčkách dohladka (v robotu plochou metlou). Postupně přidejte vejce, jedno po druhém, kokosový krém, smetanu a vanilku.",
+    "Nalijte na krustu a pečte při 150 °C (horní a dolní ohřev) asi 50–60 minut, až náplň zpevní, ale střed se ještě lehce třese. Když tmavne nebo se nafukuje, snižte ke konci na 120–130 °C.",
+    "Nechte chvíli chladnout v pootevřené vypnuté troubě, pak odřízněte okraj od formy, aby nepopraskal. Vychlaďte ve formě a dejte do lednice.",
+    "Přeliv: pyré, šťávu a cukr přiveďte k varu, přidejte mango na kostičky a škrob rozmíchaný v trošce vody. Povařte 1–2 minuty a vychlaďte.",
+    "Cheesecake přeneste na talíř, nalijte navrch přeliv a ozdobte mátou a kokosem. Krájejte nožem nahřátým v horké vodě."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Víkendové pečení",
+    "url": "https://www.facebook.com/reel/922458910582329"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

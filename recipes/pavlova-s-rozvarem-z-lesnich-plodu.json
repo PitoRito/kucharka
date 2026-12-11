@@ -1,0 +1,111 @@
+{
+  "id": "pavlova-s-rozvarem-z-lesnich-plodu",
+  "nazov": "Pavlova s rozvarem z lesních plodů a krémem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "sneh",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Pavlova",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "nazov": "vanilka",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "biela čokoláda",
+          "poznamka": "na potření"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocný rozvar",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "lesné ovocie"
+        },
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "PL",
+          "nazov": "cukor",
+          "poznamka": "podle druhu ovoce"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky ušlehejte do mírné pěny a po částech (ve 3–4 dávkách) přidávejte cukr. Šlehejte do měkkých špiček, nepřešlehejte.",
+    "Ručně vmíchejte ocet, pak škrob a vanilku. Vytvarujte pavlovu na plech s papírem.",
+    "Sušte při 90 °C 90–120 minut.",
+    "Rozvar: ovoce promíchejte s cukrem, škrobem a vodou a povařte asi minutu. Vychlaďte v lednici.",
+    "Krém: smetanu vyšlehejte s mascarpone a doslaďte.",
+    "Pavlovu potřete bílou čokoládou, aby se nerozmočila, naneste krém a rozvar."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Sladká tvorba",
+    "url": "https://www.facebook.com/reel/1829938367547096"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

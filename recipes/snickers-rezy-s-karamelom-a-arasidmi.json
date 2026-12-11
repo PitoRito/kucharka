@@ -1,0 +1,106 @@
+{
+  "id": "snickers-rezy-s-karamelom-a-arasidmi",
+  "nazov": "Snickers cheesecake rezy s karamelom a arašidmi",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "arašidy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ (forma 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "typu digestive"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33–36 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "pražené arašidy"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "karamelová omáčka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "rastlinný olej",
+          "poznamka": "bez chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte najemno, zmiešajte s maslom, pevne natlačte do formy 20 cm vystlanej papierom a chlaďte 20 minút.",
+    "Krémový syr vymiešajte s cukrom a vanilkou do hladka. Smotanu vyšľahajte do mäkkých špičiek a jemne vmiešajte.",
+    "Krém rozotrite na základ a uhlaďte. Posypte arašidmi.",
+    "Karamel mierne zohrejte, nalejte na arašidy a jemne rozotrite. Chlaďte 2–3 hodiny.",
+    "Čokoládu rozpustite s olejom do lesklej polevy, nalejte navrch a chlaďte ešte 10–15 minút. Krájajte ostrým nožom."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes Hurry",
+    "url": "https://www.facebook.com/reel/1434787381365017"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

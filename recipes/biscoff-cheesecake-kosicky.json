@@ -1,0 +1,102 @@
+{
+  "id": "biscoff-cheesecake-kosicky",
+  "nazov": "Biscoff cheesecake v čokoládových košíčkoch",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "lotus",
+    "drobné"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoládové košíčky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "ks",
+          "nazov": "papierové košíčky"
+        }
+      ]
+    },
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "Lotus krém"
+        },
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "mleté, podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielu a mliečnu čokoládu rozpustite (nad parou alebo v mikrovlnke po 20–30 sekundách) a zmiešajte.",
+    "Štetcom alebo lyžičkou natrite čokoládou vnútro papierových košíčkov a dajte na 10–15 minút do chladničky. Podľa potreby pridajte druhú vrstvu.",
+    "Sušienky pomeľte, zmiešajte s maslom, dajte trochu do každého košíčka a pritlačte. Chlaďte 10 minút.",
+    "Krémový syr vyšľahajte do hladka a krátko vmiešajte Lotus krém. Smotanu vyšľahajte do mäkka a zľahka vmiešajte.",
+    "Krém naplňte do košíčkov, ozdobte Lotus krémom a mletými sušienkami a chlaďte aspoň 2 hodiny."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1407523443934218"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

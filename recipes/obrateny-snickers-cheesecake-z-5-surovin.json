@@ -1,0 +1,82 @@
+{
+  "id": "obrateny-snickers-cheesecake-z-5-surovin",
+  "nazov": "Obrátený Snickers cheesecake z 5 surovín",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "arašidy",
+    "zdravé"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "kokosový olej",
+          "poznamka": "alebo maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "grécky jogurt"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "arašidové maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Stred (nepovinné)",
+      "polozky": [
+        {
+          "nazov": "arašidové maslo"
+        },
+        {
+          "nazov": "tmavá čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte a zmiešajte s kokosovým olejom. Natlačte do formy na dno aj boky (pomôže pohár) a dajte do chladničky.",
+    "Ostatné suroviny vymiešajte na hladký krém.",
+    "Polovicu krému dajte na základ, do stredu podľa chuti arašidové maslo a rozpustenú čokoládu a navrch zvyšok krému.",
+    "Nechajte aspoň 2 hodiny v chladničke. Podávajte obrátené hore dnom."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1207064134878210"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

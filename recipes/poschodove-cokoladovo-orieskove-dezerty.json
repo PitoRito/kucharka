@@ -1,0 +1,100 @@
+{
+  "id": "poschodove-cokoladovo-orieskove-dezerty",
+  "nazov": "Poschodové čokoládovo-orieškové dezerty",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "čokoláda",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "trochu, rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "tmavá čokoláda",
+          "poznamka": "trochu, rozpustená"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "čokoládové perly"
+        }
+      ]
+    },
+    {
+      "skupina": "Chrumkavá poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "zvyšok"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s trochou rozpusteného masla a natlačte na dno malých oválnych foriem.",
+    "Smotanu vyšľahajte s cukrom do tuha a vmiešajte vyšľahaný syr.",
+    "Krém rozdeľte na polovicu. Do jednej vmiešajte trochu rozpustenej čokolády (hnedá pena), druhú nechajte bielu.",
+    "Na základ rozotrite čokoládovú penu, posypte čokoládovými perlami a navrch dajte biely krém.",
+    "Formy dajte na hodinu do mrazničky.",
+    "Zvyšok čokolády rozpustite s maslom a vmiešajte orechy. Dezerty vyberte z foriem, polejte vlažnou polevou a nechajte stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "V pôvodnom postupe sa syr nespomína; tu je vyšľahaný spolu so šľahačkou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/61565078975062/posts/pfbid0yHrBHtx2uQMVubGqpFYmbeeECjSe8EKW12atZEysA5Yq7uyhwVHsYPV8dCTRtGnTl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "slany-karamel-so-smotanou",
+  "nazov": "Slaný karamel so smotanou",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "karamel",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Karamel",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "horúca"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V hrnci na miernom ohni varte cukor s vodou, kým nezkaramelizuje.",
+    "Za stáleho miešania pridajte maslo, potom horúcu smotanu a soľ.",
+    "Stiahnite z ohňa, prelejte do čistej misky, prikryte a nechajte vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/25524115480595082"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

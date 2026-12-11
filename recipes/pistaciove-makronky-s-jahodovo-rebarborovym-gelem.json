@@ -1,0 +1,144 @@
+{
+  "id": "pistaciove-makronky-s-jahodovo-rebarborovym-gelem",
+  "nazov": "Pistáciové makronky s jahodovo-rebarborovým gelem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "pistácie",
+    "ovocie"
+  ],
+  "porcie": 80,
+  "jednotkaPorcii": "Počet škrupiniek:",
+  "ingrediencie": [
+    {
+      "skupina": "Pistáciové skořápky",
+      "polozky": [
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "pistáciová múka"
+        },
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "kyselina citrónová"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "glukóza"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodovo-rebarborový gel",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "rebarbora"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "jahody",
+          "poznamka": "čerstvé"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "pektín NH"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "kyselina citrónová"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Skořápky: bílky smíchejte s kyselinou citronovou a nechte 10 minut odležet. Šlehejte střední rychlostí, po vytvoření řídkého sněhu přidejte cukr krupici natřikrát a šlehejte dalších 10 minut.",
+    "Prosátou pistáciovou a mandlovou mouku smíchejte s moučkovým cukrem, přidejte do sněhu a stěrkou míchejte do lávové konzistence.",
+    "Sáčkem s hladkou trubičkou stříkejte skořápky, nechte asi 30 minut zaschnout (nesmí se lepit na prst) a pečte asi 12 minut při 150 °C horkovzduchem. Před odlepením nechte vychladnout.",
+    "Náplň: smetanu, glukózu a sůl přiveďte těsně pod bod varu a nalijte na bílou čokoládu s pistáciovou pastou. Promixujte tyčovým mixérem, nechte vychladnout asi na 35 °C, přidejte máslo a znovu promixujte. Přikryjte fólií na kontakt a nechte přes noc v lednici; před použitím vyšlehejte.",
+    "Gel: rebarboru očistěte a nakrájejte. S jahodami, vodou a vanilkou (vyškrábnutou i s luskem) vařte doměkka. Lusk vyndejte, rozmixujte a nechte klesnout pod 50 °C. Cukr smíchaný s pektinem za stálého míchání vsypte do pyré, povařte, přidejte kyselinu citronovou a vařte ještě asi minutu. Vychlaďte.",
+    "Na skořápky nastříkejte pistáciový krém a doprostřed užší špičkou gel. Slepte a nechte ideálně den až dva v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2131080564333997"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

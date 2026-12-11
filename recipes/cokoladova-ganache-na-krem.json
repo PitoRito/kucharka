@@ -1,0 +1,53 @@
+{
+  "id": "cokoladova-ganache-na-krem",
+  "nazov": "Čokoládová ganache na krém alebo náplň",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "čokoláda",
+    "krém",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, na zahřátí"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, studená"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu nasekejte nadrobno nebo nalámejte na malé kousky.",
+    "150 g smetany zahřejte téměř k bodu varu (nesmí vařit), nalijte na čokoládu a nechte minutu stát.",
+    "Promixujte ponorným mixérem do hladké emulze. Když se čokoláda úplně nerozpustí, ohřejte ji v mikrovlnce po 10 sekundách a pokaždé promíchejte.",
+    "Přidejte studenou smetanu a znovu krátce promixujte.",
+    "Přikryjte fólií na kontakt a dejte asi na 2 hodiny do lednice.",
+    "Použijte rovnou, nebo vyšlehejte asi 30 sekund na vysoké otáčky na lehčí krém."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1291979186125475"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

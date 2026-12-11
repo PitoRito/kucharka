@@ -1,0 +1,101 @@
+{
+  "id": "mini-cheesecaky-v-kosickoch",
+  "nazov": "Mini cheesecaky v košíčkoch",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "cheesecake",
+    "drobné",
+    "citrón"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "typu digestive"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citróna"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch podľa chuti",
+      "polozky": [
+        {
+          "nazov": "nutella"
+        },
+        {
+          "nazov": "višňový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte a zmiešajte s maslom a soľou.",
+    "Do 12 muffinových formičiek dajte papierové košíčky a natlačte do nich základ.",
+    "Syr vymiešajte so šľahačkou a cukrom, pridajte vajcia, škrob a citrónovú šťavu.",
+    "Krém rozdeľte do košíčkov a pečte v rúre predhriatej na 160 °C 40 minút. Keď sa pri potrasení netrasú, sú hotové.",
+    "Nechajte vychladnúť a ozdobte Nutellou alebo višňovým džemom."
+  ],
+  "tipy": [
+    "Plnku môžete obmeniť: ricotta, mascarpone alebo Philadelphia so smotanou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – We Love Cooking",
+    "url": "https://www.facebook.com/reel/1501234948233559"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

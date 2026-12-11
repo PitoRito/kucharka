@@ -1,0 +1,117 @@
+{
+  "id": "cokoladove-muffiny-s-nutellou",
+  "nazov": "Veľké čokoládové muffiny s Nutellou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "čokoláda",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 56,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "izbovej teploty, alebo 120 g gréckeho jogurtu"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "cmar",
+          "poznamka": "alebo 240 ml mlieka s 1 PL octu"
+        },
+        {
+          "mnozstvo": 13,
+          "jednotka": "g",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "nesladené"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "kúsky, plus trochu navrch"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "nutella"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 220 °C a do muffinového plechu (veľkého alebo bežného) dajte košíčky.",
+    "V miske zmiešajte múku, kakao, prášok do pečiva, sódu a soľ.",
+    "V druhej miske vyšľahajte oba cukry s olejom, maslom a vajcami do hladka a lesku. Vmiešajte cmar a vanilku.",
+    "Suché suroviny jemne vmiešajte do mokrých, len kým sa spoja; cesto má byť husté. Vmiešajte kúsky čokolády.",
+    "Košíčky naplňte asi do 3/4, posypte čokoládou a pečte 5 minút pri 220 °C. Bez otvárania rúry znížte na 175 °C a pečte ešte 15–20 minút.",
+    "Nechajte 10 minút vychladnúť v plechu. Do stredu každého muffinu urobte dierku (napr. koncom zdobiacej špičky) a naplňte Nutellou."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – sugarspiceddreams",
+    "url": "https://www.facebook.com/reel/1455321986173810"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

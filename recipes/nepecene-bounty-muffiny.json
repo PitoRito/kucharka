@@ -1,0 +1,95 @@
+{
+  "id": "nepecene-bounty-muffiny",
+  "nazov": "Nepečené Bounty muffiny",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "kokos",
+    "zdravé",
+    "rýchle",
+    "drobné"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Kokosová zmes",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "grécky jogurt",
+          "poznamka": "biely, 5 %"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kokosový olej",
+          "poznamka": "tekutý"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda",
+          "poznamka": "85 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kokosový olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Ostatné",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "kokosové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V miske zmiešajte suroviny na kokosovú zmes a naplňte ňou silikónové formy na muffiny.",
+    "Na panvici pomaly roztopte čokoládu s kokosovým olejom.",
+    "Lyžičkou pridajte čokoládu do foriem a posypte kokosovými lupienkami.",
+    "Dajte na 30 minút zamraziť. Uchovávajte v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Rýchlo, zdravo a chutne",
+    "url": "https://www.facebook.com/rychlozdravoachutne.sk/posts/pfbid027w1kywRoCD4ytv9KsHUvJf5987wvzz8GQNadTfBnoua5dNS6eBDpexPiYEjpidLil"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

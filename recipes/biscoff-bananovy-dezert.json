@@ -1,0 +1,79 @@
+{
+  "id": "biscoff-bananovy-dezert",
+  "nazov": "Biscoff-banánový dezert",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "lotus",
+    "banán",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "Lotus krém",
+          "poznamka": "podľa chuti aj viac"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "zrelé"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslové sušienky",
+          "poznamka": "typu petit beurre"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "na namáčanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Lotus krém",
+          "poznamka": "na vrch"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mascarpone, smotanu a Lotus krém vyšľahajte spolu mixérom.",
+    "Banány nakrájajte na kolieska a jemne ich vmiešajte do krému (alebo ich poukladajte ako samostatnú vrstvu). Krém nechajte 20–30 minút stuhnúť v chladničke.",
+    "Sušienky krátko namáčajte v mlieku a vrstvite: sušienky, krém, sušienky, krém a navrch sušienky.",
+    "Navrch rovnomerne rozotrite Lotus krém.",
+    "Nechajte v chladničke aspoň 4 hodiny, najlepšie cez noc."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/925927570293062"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

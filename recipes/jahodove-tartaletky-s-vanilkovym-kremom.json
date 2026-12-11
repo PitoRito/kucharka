@@ -1,0 +1,150 @@
+{
+  "id": "jahodove-tartaletky-s-vanilkovym-kremom",
+  "nazov": "Jahodové tartaletky s vanilkovým krémom a arašidmi",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "ovocie",
+    "krém",
+    "arašidy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Krehké cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené, alebo margarín"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vajce",
+          "poznamka": "asi 2 ks"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "vanilková esencia",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok",
+          "poznamka": "preosiate"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ml",
+          "nazov": "vanilková esencia"
+        }
+      ]
+    },
+    {
+      "skupina": "Lesklá poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "bezfarebná, napučaná"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kvapiek, nepovinné"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "jahody",
+          "poznamka": "čerstvé"
+        },
+        {
+          "nazov": "mleté arašidy",
+          "poznamka": "na boky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cesto: múku, cukor a soľ zmiešajte, pridajte studené maslo a rozdrobte na vlhkú mrveničku. Pridajte vajcia, vanilku a kôru a len spojte (nemiesiť). Dajte na 30 minút do chladničky.",
+    "Vyvaľkajte, vytlačte do formičiek a dno prepichnite. Pečte pri 180 °C asi 15–20 minút dozlatista a nechajte úplne vychladnúť.",
+    "Krém: mlieko, cukor, žĺtky a škrob zmiešajte ešte za studena a varte na strednom ohni za stáleho miešania, kým poriadne nezhustne. Odstavte, vmiešajte maslo a vanilku, prikryte fóliou na kontakt a vychlaďte.",
+    "Poleva: vodu, cukor a škrob varte, kým nie sú mierne priehľadné. Odstavte, vmiešajte želatínu a nechajte vlažnú.",
+    "Do vychladnutých košíčkov dajte krém, boky obaľte v mletých arašidoch, navrch položte jahody a štetcom ich potrite polevou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok",
+    "url": "https://www.facebook.com/doriariane/posts/pfbid0EhjZ1xMX3UoaJX5EDXAC7Cdi21hY9psWfxAVf283nFW8dhA2d88yCphfXbp3t88zl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

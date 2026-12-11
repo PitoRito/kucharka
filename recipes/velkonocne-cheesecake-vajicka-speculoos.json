@@ -1,0 +1,113 @@
+{
+  "id": "velkonocne-cheesecake-vajicka-speculoos",
+  "nazov": "Veľkonočné čokoládové vajíčka s cheesecakom a speculoos",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "lotus",
+    "čokoláda",
+    "veľká noc"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet polovičiek:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoládové škrupinky",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "alebo tmavá"
+        }
+      ]
+    },
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus",
+          "poznamka": "alebo digestive"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Cheesecake krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "rozpustená, na pokvapkanie"
+        },
+        {
+          "nazov": "čokoládové ozdoby",
+          "poznamka": "mini vajíčka"
+        },
+        {
+          "nazov": "jedlé kvety"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu rozpustite a natrite ňou silikónové formy na polovičky vajec. Dajte na 15 minút do chladničky, pridajte druhú vrstvu a nechajte úplne stuhnúť.",
+    "Sušienky rozmixujte, zmiešajte s maslom a natlačte na dno škrupiniek. Dajte chladiť.",
+    "Syr vyšľahajte s cukrom a vanilkou a pridajte vlažnú rozpustenú bielu čokoládu. Smotanu vyšľahajte a jemne vmiešajte.",
+    "Naplňte škrupinky, uhlaďte a chlaďte aspoň 4 hodiny.",
+    "Ozdobte pokvapkanou čokoládou, omrvinkami a mini vajíčkami. Dve polovičky môžete spojiť do celého vajca."
+  ],
+  "tipy": [
+    "Pred vyberaním z formy dajte na 30 minút do mrazničky.",
+    "Citrónová verzia: bielu čokoládu nahraďte citrónovou šťavou a kôrou.",
+    "V chladničke vydržia 2 dni."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – cuisine maison",
+    "url": "https://www.facebook.com/61565430572989/posts/pfbid0bpk7wHDWZck8nc5GbTTyYoC8C6QLd8nihCCDXt1VsRfE6gNymseBx4BnhbnQfm1cl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

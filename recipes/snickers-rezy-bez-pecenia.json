@@ -1,0 +1,64 @@
+{
+  "id": "snickers-rezy-bez-pecenia",
+  "nazov": "Snickers rezy bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "čokoláda",
+    "arašidy",
+    "karamel",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Rezy (forma 28 × 18 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslové sušienky",
+          "poznamka": "typu Marie, rozdrvené"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "tyčinka Snickers",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo a 5 nasekaných Snickersov rozpustite v mikrovlnke a premiešajte.",
+    "Rozdrvené sušienky a kondenzované mlieko dajte do misy, zalejte rozpustenou zmesou a dobre premiešajte (bude lepkavé).",
+    "Preložte do formy 28 × 18 cm vystlanej papierom a lyžicou natlačte a uhlaďte.",
+    "Čokoládu rozpustite v mikrovlnke po 30 sekundách a nalejte navrch.",
+    "Posledný Snickers nakrájajte a posypte navrch. Nechajte aspoň 6 hodín stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Create Bake Make",
+    "url": "https://www.facebook.com/createbakemake/posts/pfbid02eGw9ShLp2iB6BBpzD8d8fYKy3mKRnrrX5aYtzGbVAHwK8cJnRdhSd3NGVv6vn6eRl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

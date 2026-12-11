@@ -1,0 +1,60 @@
+{
+  "id": "slehana-ganache-z-tmave-cokolady",
+  "nazov": "Šľahaná ganache z tmavej čokolády",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "ganache",
+    "čokoláda",
+    "krém",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "na zohriatie"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "med"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tmavú čokoládu rozpustite.",
+    "Smotanu (200 ml) zohrejte s medom, kým nezačne jemne vrieť.",
+    "Horúcu smotanu nalejte na čokoládu na tri razy a vždy dobre premiešajte.",
+    "Pridajte studenú smotanu a rozmixujte do hladka.",
+    "Dajte do chladničky aspoň na 3 hodiny alebo cez noc a potom vyšľahajte do ľahkého krému."
+  ],
+  "tipy": [
+    "Chutí ako čokoládová pena. Hodí sa do tort, veterníkov, tartaletiek, cupcakov aj dezertov v pohári."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Sab Pastries",
+    "url": "https://www.facebook.com/reel/885371291212104"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

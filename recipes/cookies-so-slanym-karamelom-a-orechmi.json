@@ -1,0 +1,102 @@
+{
+  "id": "cookies-so-slanym-karamelom-a-orechmi",
+  "nazov": "Cookies so slaným karamelom, čokoládou a orechmi",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "orechy",
+    "karamel",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (kúsky po 100 g)",
+      "polozky": [
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené, zhnednuté a vychladnuté na izbovú teplotu"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hnedý cukor",
+          "poznamka": "svetlý"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "nahrubo nasekané"
+        },
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "kúsky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "toffee kúsky",
+          "poznamka": "slaný karamel"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 190 °C.",
+    "Maslo vyšľahajte s oboma cukrami, soľou a vanilkou do nadýchanej hmoty (asi 5 minút). Po jednom vmiešajte vajcia.",
+    "Múku zmiešajte so sódou a postupne vmiešajte. Pridajte orechy, karamel a čokoládu a len spojte.",
+    "Odvážte guľky po 100 g a s rozostupmi ich poukladajte na plech s papierom.",
+    "Pečte 12–15 minút, kým okraje nezozlatnú. Nechajte 20 minút vychladnúť na mriežke."
+  ],
+  "tipy": [
+    "Menšie cookies (z polievkovej lyžice cesta) pečte pri 175 °C 10–12 minút.",
+    "Cesto môžete nechať 3 dni v chladničke, potom vytvarovať, zamraziť a piecť priamo z mrazničky pri 190 °C 15–17 minút."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Ate Patty Bakes",
+    "url": "https://www.facebook.com/atepattybakes/posts/pfbid0AatgpikQhXvg19KaiyTHs8fsaY9Kb7BxS2do6MvnfPytAo2JH9m1izrZ7pn9urWkl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

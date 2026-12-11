@@ -1,0 +1,99 @@
+{
+  "id": "cookies-s-bielou-cokoladou-a-makadamiami",
+  "nazov": "Cookies s bielou čokoládou a makadamiovými orieškami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "orechy",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 14,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (kúsky po 100 g)",
+      "polozky": [
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené, zhnednuté a vychladnuté na izbovú teplotu"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hnedý cukor",
+          "poznamka": "svetlý"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "morská soľ"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "mandľový extrakt"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "makadamiové orechy",
+          "poznamka": "nahrubo nasekané"
+        },
+        {
+          "mnozstvo": 227,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "kúsky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 190 °C.",
+    "Maslo vyšľahajte s oboma cukrami, soľou a extraktmi do nadýchanej hmoty (asi 5 minút). Po jednom vmiešajte vajcia.",
+    "Múku zmiešajte so sódou a postupne vmiešajte. Kým sú v ceste ešte pásiky múky, pridajte čokoládu a orechy a len spojte.",
+    "Odvážte guľky po 100 g a s rozostupmi ich poukladajte na plech s papierom.",
+    "Pečte 12–14 minút, kým okraje nezozlatnú. Nechajte 20 minút vychladnúť na mriežke."
+  ],
+  "tipy": [
+    "Pre hlbšiu chuť nechajte vytvarované guľky 3 dni v uzavretej nádobe v chladničke, potom cez noc zamrazte a pečte priamo z mrazničky pri 190 °C 15–17 minút. Menej sa aj roztečú.",
+    "Zhnednuté maslo: maslo varte na miernom ohni, kým nie je orieškovo hnedé a voňavé, a nechajte stuhnúť na izbovú teplotu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Ate Patty Bakes",
+    "url": "https://www.facebook.com/atepattybakes/posts/pfbid0qzSYA9qocj7XSjLdHCu7LGSU4rQpRymsPmWuGWfMQyL98fQ6Wv7yYPNi325rGXjJl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

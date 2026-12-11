@@ -1,0 +1,110 @@
+{
+  "id": "pistaciove-misticky-z-krehkeho-cesta",
+  "nazov": "Pistáciové mištičky z krehkého cesta",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "pistácie",
+    "krém",
+    "drobné"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Krehké cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľkosť M"
+        },
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo",
+          "poznamka": "alebo margarín"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "pistáciový krém",
+          "poznamka": "sladený"
+        },
+        {
+          "nazov": "zelené potravinárske farbivo",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sekané pistácie"
+        },
+        {
+          "nazov": "jedlé kvety"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku, cukor, vanilkový cukor, soľ, vajce a maslo spracujte na hladké cesto a dajte asi na hodinu do chladničky.",
+    "Vyvaľkajte na hrúbku asi 5 mm a vykrojte 12 kruhov. Muffinový plech otočte hore dnom, nasaďte naň papierové košíčky a na ne položte kruhy cesta.",
+    "Pečte pri 180 °C (horný a dolný ohrev, 160 °C s ventilátorom) asi 15 minút dozlatista a nechajte úplne vychladnúť.",
+    "Smotanu, mascarpone, stužovač a pistáciový krém vyšľahajte spolu, podľa chuti zafarbite a nastriekajte do mištičiek.",
+    "Ozdobte sekanými pistáciami a kvietkami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Dr. Oetker",
+    "url": "https://www.facebook.com/reel/990748570576882"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

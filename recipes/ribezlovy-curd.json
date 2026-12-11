@@ -1,0 +1,94 @@
+{
+  "id": "ribezlovy-curd",
+  "nazov": "Ríbezľový curd",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "ovocie",
+    "plnka",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ríbezľové pyré",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "ríbezle",
+          "poznamka": "zmes červených a čiernych"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Curd",
+      "polozky": [
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "ríbezľové pyré",
+          "poznamka": "pripravené"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "žĺtky",
+          "poznamka": "asi z 3 vajec M"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené, na kocky"
+        }
+      ]
+    },
+    {
+      "skupina": "Do torty navyše",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "g",
+          "nazov": "prášková želatína"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "studená voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pyré: ríbezle s cukrom priveďte k varu a varte asi 2 minúty. Rozmixujte ponorným mixérom a dôkladne preceďte.",
+    "Ak curd pôjde do torty, najprv nechajte želatínu napučať v studenej vode aspoň 10 minút v chladničke.",
+    "V hrnci s hrubým dnom (alebo vo vodnom kúpeli) zmiešajte všetky suroviny okrem masla.",
+    "Zohrievajte na miernom ohni za stáleho miešania lopatkou. Nesmie vrieť; ideálne ho varte do 72–75 °C, kým nezhustne na konzistenciu riedkej kaše. Bez teplomera miešajte po zhustnutí ešte asi minútu na slabom ohni.",
+    "Hneď preceďte, pridajte studené maslo a miešajte, kým sa nerozpustí (prípadne ponorným mixérom).",
+    "Do torty: želatínu zohrejte asi 10 sekúnd, aby sa rozpustila, a dobre vmiešajte do hotového curdu. Nechajte stuhnúť v chladničke a pred použitím premiešajte do hladka."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Moja škola pečenia",
+    "url": "https://www.facebook.com/reel/1576129833672152"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

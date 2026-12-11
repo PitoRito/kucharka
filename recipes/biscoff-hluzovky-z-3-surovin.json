@@ -1,0 +1,55 @@
+{
+  "id": "biscoff-hluzovky-z-3-surovin",
+  "nazov": "Biscoff hľuzovky z 3 surovín",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "lotus",
+    "drobné",
+    "rýchle"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Hľuzovky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus",
+          "poznamka": "rozdrvené"
+        },
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "Lotus krém",
+          "poznamka": "rozpustený, plus trochu sušienok na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozdrvené sušienky zmiešajte s krémovým syrom, kým nevznikne husté cesto.",
+    "Vytvarujte malé hladké guľky.",
+    "Každú obaľte v rozpustenom Lotus kréme.",
+    "Uložte na papier na pečenie, posypte trochou rozdrvených sušienok a nechajte polevu stuhnúť."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – FlashKitchen",
+    "url": "https://www.facebook.com/reel/826640940449834"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

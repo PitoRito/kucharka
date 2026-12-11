@@ -1,0 +1,62 @@
+{
+  "id": "namelaka-karamelove-latte",
+  "nazov": "Namelaka karamelové latte",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "káva",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Namelaka",
+      "polozky": [
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "espresso"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "g",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "studená voda",
+          "poznamka": "na želatinu"
+        },
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "karamelová čokoláda",
+          "poznamka": "mléčná"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatinu zalijte studenou vodou a nechte 10–15 minut nabobtnat.",
+    "Karamelovou čokoládu zalijte horkým espressem a rozmixujte ponorným mixérem do hladké emulze.",
+    "Želatinu jemně zahřejte, aby se rozpustila, a vmíchejte do čokoládové směsi.",
+    "Přilijte studenou smetanu a znovu krátce promixujte do hedvábné konzistence.",
+    "Zakryjte fólií na kontakt a nechte v lednici aspoň 6–8 hodin. Před použitím můžete krém lehce prošlehat."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2156475285184459"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

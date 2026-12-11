@@ -1,0 +1,131 @@
+{
+  "id": "jahodove-cheesecake-kupolky",
+  "nazov": "Jahodové cheesecake kupolky s bielou čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "cheesecake",
+    "ovocie",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "graham alebo digestive"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "zmäknutý"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "jahody",
+          "poznamka": "čerstvé, nasekané"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob",
+          "poznamka": "rozmiešaný v 1 PL vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "biela čokoláda",
+          "poznamka": "hobliny"
+        },
+        {
+          "nazov": "jahody",
+          "poznamka": "čerstvé, na podávanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky zmiešajte s maslom a cukrom.",
+    "Krémový syr vyšľahajte s práškovým cukrom a vanilkou a vmiešajte vlažnú bielu čokoládu. Smotanu vyšľahajte do tuha a jemne vmiešajte.",
+    "Krém naplňte do silikónových foriem na pologule, navrch natlačte sušienkový základ a zamrazte aspoň na 4 hodiny.",
+    "Jahody s cukrom a citrónovou šťavou povarte, kým nepustia šťavu, zahustite škrobom, krátko povarte a nechajte vychladnúť (podľa chuti prepasírujte).",
+    "Kupolky vyklopte na tanier základom nadol, polejte jahodovou polevou, ozdobte čokoládovými hoblinami a nechajte v chladničke povoliť. Podávajte s jahodami."
+  ],
+  "tipy": [
+    "Príspevok uvádza len suroviny. Postup je doplnený podľa bežných receptov na nepečené cheesecake kupolky.",
+    "Pôvodný recept je v amerických mierach (cups, oz, °F); gramy a °C sú prepočítané."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Recipes Aleena",
+    "url": "https://www.facebook.com/recipesaleenaa/posts/pfbid02YZbFT37hCGdCNWy3nCdF2V7AoSVLiowVK4UgxNq4j21Ds7mzvLU7z2ULLexjex79l"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
