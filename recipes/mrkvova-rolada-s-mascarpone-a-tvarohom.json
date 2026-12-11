@@ -1,0 +1,103 @@
+{
+  "id": "mrkvova-rolada-s-mascarpone-a-tvarohom",
+  "nazov": "Mrkvová roláda s mascarpone a tvarohom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "orechy",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaná mrkva",
+          "poznamka": "najemno"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "väčšie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sekané orechy",
+          "poznamka": "alebo griliáš"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom do nadýchanej peny a zľahka vmiešajte mrkvu, múku, orechy a škoricu.",
+    "Rozotrite na plech s papierom a pečte pri 200 °C 8–12 minút. Nechajte vychladnúť.",
+    "Mascarpone vyšľahajte s cukrom, postupne pridajte tvaroh a vanilku.",
+    "Na korpus rozotrite dve tretiny krému a pomocou papiera zrolujte.",
+    "Zvyšok krému natrite navrch, ozdobte orechmi a nechajte dobre vychladiť."
+  ],
+  "zdroj": {
+    "nazov": "Receptár.online",
+    "url": "https://receptar.online/recept/mrkvova-rolada-s-mascarpone-a-tvarohom-nadychany-dezert-ku-kave/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

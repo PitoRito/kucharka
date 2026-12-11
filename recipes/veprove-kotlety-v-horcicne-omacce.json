@@ -1,0 +1,103 @@
+{
+  "id": "veprove-kotlety-v-horcicne-omacce",
+  "nazov": "Vepřové kotlety v krémové hořčičné omáčce",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "obed",
+    "večera",
+    "rýchle"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Maso",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "plátok",
+          "nazov": "bravčové kotlety",
+          "poznamka": "po 150–180 g"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "čerstvě mletý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej",
+          "poznamka": "nebo 1 PL oleje a kousek másla"
+        }
+      ]
+    },
+    {
+      "skupina": "Omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "vývar"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "horčica",
+          "poznamka": "plnotučná nebo dijonská"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "hladká múka",
+          "poznamka": "volitelně"
+        }
+      ]
+    },
+    {
+      "skupina": "Na podávání",
+      "polozky": [
+        {
+          "nazov": "petržlenová vňať",
+          "poznamka": "nasekaná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kotlety osušte, lehce naklepejte, osolte a opepřete.",
+    "Na rozpáleném oleji je opečte z každé strany 4–5 minut dozlatova a vyjměte.",
+    "Ve výpeku krátce osmahněte najemno nakrájenou cibuli, pak přidejte česnek.",
+    "Podlijte vývarem a krátce povařte, aby se uvolnil výpek ze dna.",
+    "Vmíchejte hořčici a smetanu. Pro hustší omáčku přidejte mouku rozmíchanou v troše studené vody a krátce povařte.",
+    "Vraťte kotlety do omáčky a prohřejte, až jsou propečené. Posypte petrželkou."
+  ],
+  "tipy": [
+    "Poslední krok (dokončení masa v omáčce) je doplněný podle běžného postupu; text receptu byl na konci zkrácený."
+  ],
+  "zdroj": {
+    "nazov": "iRecept.cz",
+    "url": "https://irecept.cz/recept/veprove-kotlety-v-kremove-horcicne-omacce/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

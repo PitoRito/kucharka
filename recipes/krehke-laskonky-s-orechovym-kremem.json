@@ -1,0 +1,88 @@
+{
+  "id": "krehke-laskonky-s-orechovym-kremem",
+  "nazov": "Křehké laskonky s ořechovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 65,
+  "ingrediencie": [
+    {
+      "skupina": "Sněhové korpusy",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechový krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky se špetkou soli vyšlehejte do pěny. Po lžících přidávejte cukr a šlehejte 5–7 minut do tuhého sněhu.",
+    "Vmíchejte ořechy a vanilkový cukr a hmotu dejte do sáčku s hladkou nebo zubatou špičkou.",
+    "Na plech s papírem stříkejte stejně velké oválky nebo proužky.",
+    "Sušte 20 minut při 120 °C, pak snižte na 90–100 °C a dosušte 35–45 minut. Nechte vychladnout.",
+    "Máslo vyšlehejte do pěny, po částech zašlehejte cukr a ořechy a podle potřeby zjemněte smetanou.",
+    "Korpusy spojujte krémem a nechte aspoň 2–3 hodiny odležet v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Vychytávkov.cz",
+    "url": "https://vychytavkov.cz/krehke-laskonky-s-orechovym-kremem-jemna-chut/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "mocca-ovalky-s-orechy",
+  "nazov": "Mocca oválky s ořechovým těstem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva",
+          "poznamka": "rozpuštěná v troše vody"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "instantná káva",
+          "poznamka": "rozpuštěná"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        },
+        {
+          "nazov": "horúca voda",
+          "poznamka": "pár lžiček"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo, cukr, rozpuštěnou kávu, žloutek a sůl smíchejte, přidejte mouku a ořechy a vypracujte hladké těsto. Zabalte a nechte aspoň hodinu, nejlépe přes noc, v lednici.",
+    "Vyválejte plát 0,5 cm a vykrajujte malé oválky.",
+    "Pečte při 170 °C 8–10 minut, až lehce zezlátnou. Nechte vychladnout.",
+    "Máslo utřete s cukrem do pěny a přidejte rozpuštěnou kávu. Oválky slepujte po dvou.",
+    "Cukr s kávou rozmíchejte s tolika horké vody, aby vznikla hustá hladká poleva. Potřete oválky a nechte zaschnout.",
+    "Ozdobte tenkými proužky nebo tečkami čokolády a uložte v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Vychytávkov.cz",
+    "url": "https://vychytavkov.cz/mocca-ovalky-s-jednoduchou-pripravou-krehke-a-vlacne/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

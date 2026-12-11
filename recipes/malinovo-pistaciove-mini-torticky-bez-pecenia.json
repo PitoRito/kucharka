@@ -1,0 +1,155 @@
+{
+  "id": "malinovo-pistaciove-mini-torticky-bez-pecenia",
+  "nazov": "Malinovo-pistáciové mini tortičky bez pečenia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "pistácie",
+    "ovocie",
+    "drobné"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maliny",
+          "poznamka": "čerstvé alebo mrazené"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "30–36 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "želatína",
+          "poznamka": "+ 2 PL vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "30–36 %"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "želatína",
+          "poznamka": "+ 3 PL vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém na zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "malinové pyré"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "maliny",
+          "poznamka": "čerstvé"
+        },
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte na piesok, zmiešajte s maslom a medom a natlačte do 6 krúžkov. Chlaďte 20 minút.",
+    "Maliny zohrejte s cukrom a rozmixujte na pyré. Vmiešajte krémový syr a rozpustenú želatínu a nakoniec zľahka vyšľahanú smotanu. Nalejte na základ a chlaďte 30 minút.",
+    "Krémový syr vymiešajte s pistáciovou pastou, cukrom a vanilkou, pridajte rozpustenú želatínu a jemne vmiešajte vyšľahanú smotanu. Nalejte na malinovú vrstvu a chlaďte aspoň 60 minút.",
+    "Smotanu vyšľahajte s cukrom a malinovým pyré do nadýchaného krému.",
+    "Nastriekajte ružičky, posypte pistáciami a ozdobte malinami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Cooking with Love",
+    "url": "https://www.facebook.com/61575021939295/posts/pfbid02dFdi1tAHmNNzoRLjXJBYh1pW3umBqUEPp6mzfT7BCL6a9xKziWrTtbV1ZiSYYpGTl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

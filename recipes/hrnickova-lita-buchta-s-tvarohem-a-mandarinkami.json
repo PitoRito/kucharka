@@ -1,0 +1,107 @@
+{
+  "id": "hrnickova-lita-buchta-s-tvarohem-a-mandarinkami",
+  "nazov": "Hrníčková litá buchta s tvarohem a mandarinkami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "tvaroh",
+    "ovocie",
+    "rýchle"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 15,
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "mandarínky v konzerve",
+          "poznamka": "okapané"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce vyšlehejte s cukrem do světlé pěny. Postupně přidejte olej, mléko a mouku s práškem do pečiva a promíchejte dohladka.",
+    "Těsto nalijte na vymazaný a moukou vysypaný plech a rozetřete.",
+    "Tvaroh smíchejte s vejcem a vanilkovým cukrem a lžící ho rozložte na těsto v menších hromádkách.",
+    "Rozložte okapané mandarinky.",
+    "Pečte v předehřáté troubě při 180 °C asi 25 minut dozlatova. Vychladlou pocukrujte."
+  ],
+  "tipy": [
+    "Hrnek = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "iRecept.cz",
+    "url": "https://irecept.cz/recept/hrnickova-lita-buchta-s-tvarohem-a-mandarinkami-rychly-a-vlacny-moucnik-na-plech/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

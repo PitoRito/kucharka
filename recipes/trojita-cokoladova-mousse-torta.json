@@ -1,0 +1,172 @@
+{
+  "id": "trojita-cokoladova-mousse-torta",
+  "nazov": "Trojitá čokoládová mousse torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "ganache",
+    "krém"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "ingrediencie": [
+    {
+      "skupina": "Kakaový korpus",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "nesladené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "horúca káva",
+          "poznamka": "alebo horúca voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Mliečna mousse",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Polohorká mousse",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "polohorká čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 360,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tmavá čokoláda"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládové hobliny"
+        },
+        {
+          "nazov": "šľahačka"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na poprášenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 175 °C a formu vystelte papierom.",
+    "V mise zmiešajte múku, cukor, kakao, prášok do pečiva, sódu a soľ. Pridajte vajce, mlieko, olej a vanilku a vymiešajte do hladka.",
+    "Za stáleho miešania vlejte horúcu kávu. Riedke cesto nalejte do formy a pečte 20–25 minút (skúste špajdľou). Nechajte úplne vychladnúť.",
+    "Mliečnu čokoládu nechajte trochu vychladnúť. Smotanu s vanilkou vyšľahajte do mäkkých špičiek a jemne vmiešajte čokoládu. Rozotrite na korpus a dajte na 30 minút do chladničky.",
+    "Rovnako pripravte polohorkú mousse, rozotrite navrch a chlaďte aspoň hodinu.",
+    "Smotanu zohrejte, zalejte nasekanú tmavú čokoládu a premiešajte do lesklého hladka. Vlažnú nalejte na tortu.",
+    "Vychladenú tortu ozdobte šľahačkou, hoblinami a kakaom."
+  ],
+  "tipy": [
+    "Pôvodný recept je v amerických mierach (cups, °F); gramy, mililitre a °C sú prepočítané.",
+    "Recept neuvádza veľkosť formy; pre takéto množstvo sa hodí forma s odnímateľným okrajom asi 20–23 cm."
+  ],
+  "zdroj": {
+    "nazov": "Ruth Recipes",
+    "url": "https://ruthrecipes.com/triple-chocolate-mousse-cake-2/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

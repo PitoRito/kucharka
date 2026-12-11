@@ -1,0 +1,89 @@
+{
+  "id": "kokosove-laskonky-s-karamelovym-kremom",
+  "nazov": "Kokosové laskonky s karamelovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "sneh",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kokosový sneh",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "karamelový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom a soľou krátko prešľahajte, aby sa cukor spojil, potom šľahajte nad parou 10–15 minút do tuhého lesklého snehu, z ktorého sa dá urobiť pevná špička.",
+    "Vareškou vmiešajte kokos a pomocou formy na laskonky rozdeľte na plech s papierom.",
+    "Sušte v rúre pri 140 °C, kým sa laskonky ľahko neodlepia od papiera.",
+    "Z mlieka, pudingu a vanilkového cukru uvarte hustý puding a nechajte vychladnúť.",
+    "Maslo s práškovým cukrom vyšľahajte do peny a postupne zapracujte puding. Nechajte pol hodiny chladiť a laskonky spájajte."
+  ],
+  "tipy": [
+    "Recept neuvádza čas sušenia; pri 140 °C to býva asi 20–30 minút."
+  ],
+  "zdroj": {
+    "nazov": "Receptár.online",
+    "url": "https://receptar.online/recept/kokosove-laskonky-s-karamelovym-kremom/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

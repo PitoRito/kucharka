@@ -1,0 +1,173 @@
+{
+  "id": "opily-izidor-s-liskovymi-orechy",
+  "nazov": "Opilý Izidor z plechu s lískovými ořechy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "orechy",
+    "čokoláda",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 37,
+          "jednotka": "g",
+          "nazov": "kakaový pudingový prášok",
+          "poznamka": "nebo kukuřičný škrob"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sekané lieskové orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "nebo rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ml",
+          "nazov": "rumová aróma"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "rybízový, meruňkový apod."
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "celé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo utřete s cukrem do pěny, postupně zapracujte vejce a vmíchejte ořechy, mouku, kakao a sodu. Rozetřete do vymazaného plechu a pečte při 160 °C asi 20 minut. Nechte vychladnout.",
+    "V 200 ml mléka rozmíchejte pudink, kakao, cukr a žloutky. Zbytek mléka přiveďte k varu, vlijte směs a uvařte hustý krém. Zakryjte fólií a nechte vychladnout. Máslo vyšlehejte a po částech do něj zašlehejte krém.",
+    "Ořechy, cukry, mléko nebo rum a arómu zahřívejte na mírném ohni, až se spojí, a nechte vychladnout.",
+    "Korpus potřete džemem, rozetřete ořechovou náplň a navrch kakaový krém. Nechte v lednici ztuhnout.",
+    "Čokoládu s máslem rozpusťte ve vodní lázni, polijte zákusek a ozdobte celými ořechy."
+  ],
+  "zdroj": {
+    "nazov": "iRecept.cz",
+    "url": "https://irecept.cz/recept/opily-izidor-dezert-ktery-si-zamilujete-na-kazdou-prilezitost/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

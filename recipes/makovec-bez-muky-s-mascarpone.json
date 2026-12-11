@@ -1,0 +1,107 @@
+{
+  "id": "makovec-bez-muky-s-mascarpone",
+  "nazov": "Makovec bez múky s mascarpone krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "mak",
+    "plechový koláč",
+    "bezlepkové",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 20 × 30 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené, vlažné"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "zmäknuté maslo"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Oddeľte žĺtky. Bielky vyšľahajte do tuhého snehu (môžete pridať 1 PL cukru).",
+    "Žĺtky vyšľahajte s cukrom do svetlej peny a vmiešajte maslo a jogurt.",
+    "Mak zmiešajte s práškom do pečiva, zapracujte do žĺtkovej zmesi a nakoniec jemne vmiešajte sneh.",
+    "Vylejte na plech 20 × 30 cm s papierom a pečte pri 180 °C asi 25 minút. Nechajte vychladnúť.",
+    "Maslo vyšľahajte s práškovým cukrom. Čokoládu so smotanou zohrejte (asi 20 sekúnd v mikrovlnke), premiešajte a vlažnú vlejte k maslu.",
+    "Krátko zašľahajte mascarpone a mak, natrite na korpus a nechajte stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "Do cesta môžete pridať trochu citrónovej kôry. Najlepší je po pár hodinách v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "Receptár.online",
+    "url": "https://receptar.online/recept/makovec-bez-muky-s-mascarpone-kremom-vlacny-a-jemny-dezert-plny-maku/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

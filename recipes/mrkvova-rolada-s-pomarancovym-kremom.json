@@ -1,0 +1,116 @@
+{
+  "id": "mrkvova-rolada-s-pomarancovym-kremom",
+  "nazov": "Mrkvová roláda s pomarančovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "zdravé",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "špaldová múka",
+          "poznamka": "hladká"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "strúhaná mrkva",
+          "poznamka": "najemno"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kokosový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný, odtučnený"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "light"
+        },
+        {
+          "nazov": "vanilková aróma",
+          "poznamka": "pár kvapiek"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "trochu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s kokosovým cukrom do peny a prišľahajte vodu. Pridajte mrkvu, múku, orechy, škoricu a prášok do pečiva.",
+    "Bielky so soľou vyšľahajte do tuha a zľahka vmiešajte.",
+    "Nalejte na plech s papierom a pečte pri 180 °C asi 20 minút. Horúce zrolujte do čistej utierky a nechajte vychladnúť.",
+    "Suroviny na krém dobre premiešajte.",
+    "Roládu rozviňte, natrite krémom, znova zrolujte a nechajte chvíľu v chladničke."
+  ],
+  "tipy": [
+    "Pre výraznejšiu chuť pridajte do krému trochu citrónovej šťavy."
+  ],
+  "zdroj": {
+    "nazov": "Receptár.online",
+    "url": "https://receptar.online/recept/mrkvova-rolada-s-pomarancovym-kremom-zdravy-a-nadychany-dezert/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
