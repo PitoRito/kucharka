@@ -1,0 +1,126 @@
+{
+  "id": "mrkvovy-kolac-zdrave-ocko",
+  "nazov": "Mrkvový koláč „zdravé očko“ so smotanovou polevou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "orechy",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "hrnček",
+          "nazov": "strúhaná mrkva"
+        },
+        {
+          "mnozstvo": 1.25,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "vlašské orechy",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "sušený zázvor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "pohár",
+          "nazov": "marhuľový džem"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "rozpustená"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mrkvu nastrúhajte najemno.",
+    "Vajcia vyšľahajte s cukrom do peny a prilejte olej. Primiešajte škoricu, zázvor, mrkvu, orechy a nakoniec múku s práškom do pečiva.",
+    "Nalejte na vymastený a múkou vysypaný hlboký plech a pečte pri 180 °C asi 25 minút.",
+    "Vychladnutý koláč natrite marhuľovým džemom.",
+    "Smotanu zmiešajte s rozpustenou bielou čokoládou a cukrami, natrite na džem a posypte kokosom.",
+    "Nechajte stuhnúť v chladničke a krájajte na rezy."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/kolacik-zdrave-ocko-s-polevou-z-kyslej-smotany-a-bielej-cokolady-r7733"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

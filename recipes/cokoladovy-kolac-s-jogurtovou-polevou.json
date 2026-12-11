@@ -1,0 +1,114 @@
+{
+  "id": "cokoladovy-kolac-s-jogurtovou-polevou",
+  "nazov": "Extra čokoládový koláč z plechu",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 30 × 25 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "margarín"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "margarín"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V hrnci priveďte k varu vodu s margarínom a kakaom a odstavte.",
+    "Do teplej zmesi vmiešajte múku, sódu a cukor, potom jogurt, vajcia a vanilkový cukor.",
+    "Rozotrite na vymastený plech asi 30 × 25 cm a pečte asi 20 minút (teplovzdušná rúra 180 °C, klasická 200 °C).",
+    "Suroviny na polevu zohrejte, kým sa cukor nerozpustí.",
+    "Teplý koláč polejte polevou a krájajte až po úplnom vychladnutí."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/hriesne-dobry-a-extra-cokoladovy-tento-kolac-zmizne-z-plechu-este-teply-r10809"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

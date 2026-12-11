@@ -1,0 +1,151 @@
+{
+  "id": "puncova-rolada-velkonocna",
+  "nazov": "Veľkonočná punčová roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "veľká noc",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Biely piškót",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Ružový piškót",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "potravinárske farbivo",
+          "poznamka": "červené"
+        }
+      ]
+    },
+    {
+      "skupina": "Punč",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "jahodový sirup"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "pomaranč",
+          "poznamka": "šťava"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "punčová aróma",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "džem"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "punčová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Punč: vo vode rozmiešajte cukor, pridajte sirup, šťavy, rum a arómu, nechajte prevrieť a vychladnúť.",
+    "Biely piškót: vajcia vyšľahajte s cukrom do tuhej peny, pomaly prilejte olej a vareškou vmiešajte múky. Rovnako pripravte ružový, len farbivo pridajte k vajciam pred šľahaním.",
+    "Každý plát pečte na veľkom plechu s papierom pri 180 °C asi 15 minút.",
+    "Oba pláty položte na seba aj s papierom, zrolujte, zabaľte do utierky a nechajte vychladnúť.",
+    "Rozviňte, biely plát natrite džemom, položte naň ružový a bohato ho pokvapkajte punčom. Pevne zrolujte a nechajte odležať v chlade.",
+    "Na druhý deň polejte punčovou polevou podľa návodu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/lyzicovy-recept-na-najlepsiu-velkonocnu-puncovu-roladu-vyskusajte-moj-overeny-recept-r9021"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

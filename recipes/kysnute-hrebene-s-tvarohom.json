@@ -1,0 +1,129 @@
+{
+  "id": "kysnute-hrebene-s-tvarohom",
+  "nazov": "Kysnuté hrebene s tvarohom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "kysnuté",
+    "tvaroh",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 21,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "vlažné mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "vanilkový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "hrozienka",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "alebo maslo, po upečení"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vo vlažnom mlieku rozpustite cukor, rozdrobte droždie a nechajte vzísť kvások. S ostatnými surovinami vypracujte pevné cesto. Nenechávajte kysnúť.",
+    "Rozdeľte ho na 60 g kúsky a každý vyvaľkajte.",
+    "Tvaroh vymiešajte so žĺtkom, cukrami, maslom, citrónovou kôrou a hrozienkami.",
+    "Jednu polovicu každého plátku narežte radielkom, na druhú dajte plnku a zviňte tak, aby narezaná časť vytvorila hrebeň.",
+    "Potrite žĺtkom s mliekom a pečte pri 200 °C 15–20 minút.",
+    "Horúce potrite olejom alebo maslom, nechajte vychladnúť a posypte práškovým cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vyborne-kysnute-hrebene-plnene-tvarohom-recept-podla-milady-ktory-stoji-za-vyskusanie-r9902"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

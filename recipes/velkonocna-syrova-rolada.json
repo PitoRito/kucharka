@@ -1,0 +1,87 @@
+{
+  "id": "velkonocna-syrova-rolada",
+  "nazov": "Veľkonočná syrová roláda",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "veľká noc",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Roláda",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "syr eidam",
+          "poznamka": "v celku, vo vrecku"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "šunková saláma",
+          "poznamka": "plátky"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "uvarené natvrdo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tavený syr"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená paprika"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "kyslá uhorka"
+        },
+        {
+          "nazov": "pažítka"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Syr vo vrecku dajte do vriacej vody a varte asi 15 minút, kým nezmäkne.",
+    "Medzitým zmiešajte maslo, tavený syr a nakrájané vajcia, pridajte nadrobno nakrájanú papriku, uhorku a pažítku a ochuťte.",
+    "Mäkký syr vyvaľkajte medzi fóliami na plát, poukladajte naň šunku a natrite plnkou.",
+    "Zrolujte a nechajte stuhnúť v chladničke. Krájajte na kolieska."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/velkonocna-syrova-rolada-r8093"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

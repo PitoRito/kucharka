@@ -1,0 +1,88 @@
+{
+  "id": "rolada-s-kokosovym-kremom",
+  "nazov": "Roláda s kokosovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "kokos",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Piškót",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "kokosový pudingový prášok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "jahodový džem"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte s cukrom do pevného snehu, po jednom zašľahajte žĺtky a zľahka vmiešajte múku.",
+    "Rozotrite na plech s papierom a pečte v stredne vyhriatej rúre (asi 180 °C, 10–12 minút). Cesto po upečení nerolujte, len nechajte vychladnúť; je vláčne a nepraskne.",
+    "Krém: 200 ml mlieka priveďte k varu, vo zvyšku rozmiešajte puding, vlejte a uvarte hustý puding. Nechajte vychladnúť a postupne doň zašľahajte maslo rovnakej teploty. Podľa chuti oslaďte.",
+    "Piškót natrite džemom a dvomi tretinami krému a opatrne zrolujte.",
+    "Zvyškom krému potrite boky, obaľte v kokose a navrch urobte vlnovku. Nechajte stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "Recept uvádza len „stredne vyhriatu rúru“; 180 °C a 10–12 minút je bežné pre tenký piškót na roládu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/rolada-s-kokosovym-kremom-r3348"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

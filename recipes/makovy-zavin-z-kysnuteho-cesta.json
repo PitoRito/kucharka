@@ -1,0 +1,146 @@
+{
+  "id": "makovy-zavin-z-kysnuteho-cesta",
+  "nazov": "Makový závin z kysnutého cesta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "kysnuté",
+    "mak",
+    "alkohol"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "sušené droždie",
+          "poznamka": "alebo 30 g čerstvého"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "teplé mlieko"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 550,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková plnka",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "mnozstvoDo": 280,
+          "jednotka": "ml",
+          "nazov": "horúce mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "mletý mak",
+          "poznamka": "jemne"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie, teplé mlieko, oba cukry a žĺtky premiešajte. Postupne pridajte múku, soľ, citrónovú kôru a olej a vypracujte cesto. Nechajte 15 minút kysnúť.",
+    "Premieste (podľa potreby pridajte múku), dajte do vymastenej misy, potrite olejom, prikryte a nechajte 60 minút kysnúť.",
+    "Plnka: v horúcom mlieku rozpustite cukor a maslo, zalejte mak, pridajte vanilkový cukor a rum. Bielky so soľou vyšľahajte do snehu a vmiešajte do maku.",
+    "Cesto rozdeľte na dve časti, každú vyvaľkajte na 3 mm, natrite polovicou plnky a zatočte.",
+    "Preložte na plech s papierom a nechajte 30 minút kysnúť.",
+    "Potrite žĺtkom s mliekom, vložte do studenej rúry a pečte 25 minút pri 170–180 °C. Prikryte alobalom a pečte ďalších 20–25 minút.",
+    "Po upečení prikryte utierkou a nechajte vychladnúť, kôrka ostane mäkká."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/zlatisty-chrumkavy-a-plny-maku-upecte-si-zavin-z-ktoreho-neostane-ani-omrvinka-r10817"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

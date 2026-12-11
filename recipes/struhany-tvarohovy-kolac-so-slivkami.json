@@ -1,0 +1,154 @@
+{
+  "id": "struhany-tvarohovy-kolac-so-slivkami",
+  "nazov": "Strúhaný tvarohový koláč so slivkami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "tvaroh",
+    "ovocie",
+    "sneh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "hrnček",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "do polovice cesta"
+        }
+      ]
+    },
+    {
+      "skupina": "Slivky",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "slivky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "jahodové želé v prášku"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "vanilkový tvaroh"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Sneh",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypanie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku zmiešajte s práškom do pečiva a cukrami, pridajte žĺtky a studené maslo na kúsky a rýchlo vypracujte cesto.",
+    "Rozdeľte ho na dve časti; do jednej zapracujte kakao a dajte ju do mrazničky. Svetlú časť natlačte na dno formy s papierom.",
+    "Slivky odkôstkujte, nakrájajte a premiešajte s krupicou a želé.",
+    "Tvarohy, vajcia, cukor a škrob vymiešajte do hladka.",
+    "Bielky vyšľahajte s cukrom do pevného snehu a jemne vmiešajte do tvarohu.",
+    "Na cesto navrstvite slivky, tvarohový krém a navrch nahrubo nastrúhajte tmavé cesto.",
+    "Pečte pri 180 °C 50–60 minút. Vychladnutý posypte práškovým cukrom."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml.",
+    "Recept spomína sneh v tvarohu aj ako vrstvu; tu je vmiešaný do tvarohu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/struhany-tvarohovy-kolac-so-slivkami-je-tak-dobry-ze-pri-jednom-kusku-urcite-nezostan-r10820"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

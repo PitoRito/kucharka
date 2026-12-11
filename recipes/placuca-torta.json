@@ -1,0 +1,134 @@
+{
+  "id": "placuca-torta",
+  "nazov": "Plačúca torta",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "rýchle",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Piškót (forma 26 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na poliatie",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "horúce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom do peny, pridajte mlieko a olej a vmiešajte múku s kakaom, práškom do pečiva a vanilkovým cukrom.",
+    "Vylejte do formy 26 cm s papierom a pečte pri 180 °C asi 15 minút.",
+    "V horúcom mlieku rozmiešajte kakao, polejte ním piškót a nechajte vychladnúť.",
+    "Smotanu vyšľahajte s mascarpone a cukrami a natrite na korpus. Dajte do chladničky.",
+    "Do horúcej smotany nalámte čokoládu, nechajte rozpustiť a premiešajte.",
+    "Polejte tortu a nechajte aspoň 4 hodiny stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vynikajuci-recept-na-placucu-tortu-stavnata-kakaova-piskota-s-vybornym-kremom-za-30-m-r8114"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

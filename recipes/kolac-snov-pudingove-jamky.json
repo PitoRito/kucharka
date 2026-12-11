@@ -1,0 +1,109 @@
+{
+  "id": "kolac-snov-pudingove-jamky",
+  "nazov": "Koláč snov s pudingovými jamkami a kyslou smotanou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Puding",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "nazov": "Granko",
+          "poznamka": "trochu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrami a vlažnou vodou do peny. Pridajte olej, prášok do pečiva a múku a nakoniec vmiešajte sneh z bielkov.",
+    "Polovicu cesta vylejte na vymastený a múkou vysypaný plech. Do zvyšku primiešajte kakao, natrite na svetlé cesto a špajdľou urobte kruhy.",
+    "Uvarte hustý puding a horúci ho lyžicou rozložte na cesto v kôpkach.",
+    "Pečte pri 180 °C asi pol hodiny; špajdľu skúšajte mimo pudingu.",
+    "Na horúci koláč rozotrite kyslú smotanu (môžete ju osladiť vanilkovým cukrom) a posypte Grankom. Nechajte vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/kolac-snov-pudingove-jamky-zaliate-kyslou-smotanou-r8323"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

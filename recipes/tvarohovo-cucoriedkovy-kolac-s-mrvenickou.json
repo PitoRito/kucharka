@@ -1,0 +1,139 @@
+{
+  "id": "tvarohovo-cucoriedkovy-kolac-s-mrvenickou",
+  "nazov": "Tvarohovo-čučoriedkový koláč s mrveničkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "tvaroh",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 30 × 40 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "biely jogurt",
+          "poznamka": "malý"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "vanička",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kocka",
+          "nazov": "tvaroh",
+          "poznamka": "tvrdý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "čučoriedky"
+        }
+      ]
+    },
+    {
+      "skupina": "Mrvenička",
+      "polozky": [
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "polohrubá múka"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto vypracujte na hladké nelepivé cesto, zabaľte a nechajte asi hodinu v chladničke.",
+    "Vyvaľkajte ho a preneste na plech s vyšším okrajom (asi 30 × 40 cm), okraje vytiahnite asi 1 cm. Ak sa láme, nastrúhajte ho na plech a utlačte. Popichajte vidličkou.",
+    "Tvaroh vyšľahajte s vajcami, cukrami, citrónovou kôrou a škrobom do hladka a rozotrite na cesto.",
+    "Posypte čučoriedkami.",
+    "Z masla, múky a cukru (približne v pomere 1 : 1 : 1) rozmrvte mrveničku a posypte koláč.",
+    "Pečte pri 180 °C asi 45 minút dozlatista."
+  ],
+  "tipy": [
+    "Množstvo surovín na mrveničku recept neuvádza; pomer 1 : 1 : 1 je doplnený podľa bežnej posýpky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/sladke-pokusenie-s-mrvenickou-tvarohovo-cucoriedkovy-kolac-podla-janky-r10816"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

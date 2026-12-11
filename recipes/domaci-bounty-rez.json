@@ -1,0 +1,144 @@
+{
+  "id": "domaci-bounty-rez",
+  "nazov": "Domáci Bounty rez",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (plech 40 × 25 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "šľahačka v prášku"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Na pokvapkanie",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrami do peny, pridajte mlieko a olej.",
+    "Vmiešajte preosiatu múku, kakao, prášok do pečiva a škrob. Vylejte na plech 40 × 25 cm s papierom a pečte pri 180 °C asi 30 minút.",
+    "Smotanu vyšľahajte s cukrom, mliekom, vanilkovým cukrom a šľahačkou v prášku, potom vmiešajte kokos.",
+    "Vychladnutý korpus pokvapkajte mliekom a natrite krémom.",
+    "Čokoládu rozpustite so smotanou a nalejte na krém. Nechajte aspoň hodinu stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "Korpus môžete pred krémom potrieť kyslastým džemom, napríklad ríbezľovým."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/lepsi-ako-z-obchodu-domaci-quot-bounty-quot-rez-s-poctivou-smotanovo-kokosovou-plnkou-r10828"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

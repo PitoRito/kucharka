@@ -1,0 +1,101 @@
+{
+  "id": "orechove-laskonky-s-kavovym-kremom",
+  "nazov": "Orechové laskonky s kávovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "sneh",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Orechový sneh",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "4 PL z neho na karamel"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "silná káva",
+          "poznamka": "uvarená, precedená"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "izbovej teploty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s krupicovým cukrom šľahajte nad parou do hustej peny. Odstavte a po miernom vychladnutí vmiešajte práškový cukor, orechy a múku.",
+    "Pomocou formy na laskonky (alebo vreckom) rozdeľte sneh na plech s papierom a uhlaďte. Sušte v rúre pri 100 °C asi 30 minút a nechajte vychladnúť.",
+    "Krém: 4 PL cukru skaramelizujte, zalejte kávou, pridajte múku rozmiešanú v mlieku a uvarte hustú kašu. Nechajte vychladnúť a občas premiešajte.",
+    "Maslo vyšľahajte so zvyšným cukrom a vanilkovým cukrom a po lyžiciach pridávajte kašu do hladkého krému.",
+    "Krémom spájajte laskonky po dvoch."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/milionove-orechove-domace-laskonky-ktore-chutia-tak-fantasticky-ze-ich-budete-robit-n-r372"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "domace-makovky",
+  "nazov": "Domáce makovky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "mak",
+    "raňajky"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Kvások",
+      "polozky": [
+        {
+          "mnozstvo": 22,
+          "jednotka": "g",
+          "nazov": "čerstvé droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 22,
+          "jednotka": "g",
+          "nazov": "čerstvé droždie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Na vrch",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "mak",
+          "poznamka": "celý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždie rozmiešajte s cukrom, mliekom a múkou, prikryte a nechajte asi 10 minút kysnúť.",
+    "Mlieko zohrejte, rozpustite v ňom cukor a rozšľahajte vajce.",
+    "Ku kvásku pridajte múku, soľ, mliečnu zmes a rum, premiešajte, pridajte maslo a asi 10 minút miesťte hladké pružné cesto. Nechajte asi hodinu kysnúť.",
+    "Rozdeľte na 12 dielov, vytvarujte guľky a nechajte 10 minút odpočívať.",
+    "Každú vyvaľkajte na ovál a zrolujte do rožka. Uložte na plech a nechajte ešte 30 minút kysnúť.",
+    "Potrite vajcom, posypte makom a pečte pri 190 °C 25–30 minút dozlatista."
+  ],
+  "tipy": [
+    "Recept uvádza droždie dvakrát (22 g do kvásku aj 22 g do cesta); pravdepodobne ide o to isté droždie, takže stačí 22 g spolu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/lepsie-nez-z-obchodu-tieto-domace-makovky-su-makucke-aj-na-druhy-den-r10811"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

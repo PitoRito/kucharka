@@ -1,0 +1,96 @@
+{
+  "id": "vajickova-tlacenka",
+  "nazov": "Vajíčková tlačenka",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "veľká noc"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Tlačenka",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "uvarené natvrdo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "kyslá uhorka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "hrášok s mrkvou"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "sterilizovaná kapia"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "dusená šunka"
+        }
+      ]
+    },
+    {
+      "skupina": "Aspik",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "kocka",
+          "nazov": "zeleninový bujón"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "tatárska omáčka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia uvarte natvrdo, ošúpte a nakrájajte.",
+    "Uhorky nastrúhajte nahrubo, šunku nakrájajte na rezance, kapiu a mrkvu nadrobno. Zmiešajte s hráškom a vajcami.",
+    "Vodu zohrejte so želatínou a bujónom na 40–50 °C, kým sa želatína nerozpustí. Pridajte trochu uhorkového nálevu, korenie a ocot.",
+    "Mierne vychladnutý vývar metličkou rozmiešajte s tatárskou omáčkou a zalejte ním zeleninu.",
+    "Vylejte do formy vypláchnutej studenou vodou (alebo vystlanej vreckom), zakryte a nechajte stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "S trochou želatíny navyše bude tlačenka pevnejšia."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vajickova-tlacenka-krok-za-krokom-r2333"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "arabsky-pita-chlieb",
+  "nazov": "Arabský pita chlieb",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "chlieb"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "sušené droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vo vlažnej vode rozpustite cukor, rozdrobte droždie a nechajte vzísť kvások.",
+    "Pridajte múku, soľ a olej a vymieste cesto. Dajte ho do vymastenej misy a nechajte na teple vykysnúť.",
+    "Odoberajte menšie kúsky, vytvarujte guľky, prikryte utierkou a nechajte 10 minút podkysnúť.",
+    "Guľky vyvaľkajte na placky hrubé asi 0,5 cm a krátko ich opečte na veľmi horúcej panvici.",
+    "Alebo ich pečte na plechu úplne hore v rúre vyhriatej na 220 °C s horným ohrevom asi 2 minúty.",
+    "Nechajte chvíľu vychladnúť; placky trochu splasnú. Hodia sa ku grilovanému mäsu, zelenine či hummusu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/pravy-arabsky-pita-chlieb-r10035"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

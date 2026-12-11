@@ -1,0 +1,100 @@
+{
+  "id": "jednoducha-bananova-rolada",
+  "nazov": "Jednoduchá banánová roláda so šľahačkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "banán",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Piškót",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "1/2 šálky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "1/2 šálky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "1/4 šálky, vyšľahaná"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "banán"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom a vanilkou do tuhej peny a vareškou zľahka vmiešajte preosiatu múku.",
+    "Nakoniec vmiešajte zmäknuté maslo a med a cesto tenko rozotrite na plech s papierom.",
+    "Pečte v predhriatej rúre pri 180 °C 10–15 minút; nepreschnite ho.",
+    "Vychladnutý plát natrite šľahačkou, poukladajte banány a zrolujte.",
+    "Posypte orechmi alebo strúhanou čokoládou."
+  ],
+  "tipy": [
+    "Recept uvádza len 1/4 šálky smotany; na plnku bohato natretú môže byť treba viac."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/najjednoduchsia-a-najlepsia-rolada-s-bananom-aku-ste-kedy-jedli-ak-raz-vyskusate-nebu-r4576"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

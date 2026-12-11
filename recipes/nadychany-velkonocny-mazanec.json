@@ -1,0 +1,94 @@
+{
+  "id": "nadychany-velkonocny-mazanec",
+  "nazov": "Nadýchaný veľkonočný mazanec",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "veľká noc"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "menšie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na vrch",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V troche teplého mlieka rozpustite cukor, pridajte droždie a lyžicu múky a nechajte vzísť kvások.",
+    "S ostatnými surovinami vypracujte hladké cesto, ktoré sa pustí od misy. Poprášte múkou a nechajte asi hodinu kysnúť.",
+    "Na plechu s papierom vytvarujte bochník, prikryte utierkou a nechajte ešte pol hodiny kysnúť.",
+    "Potrite rozšľahaným žĺtkom a posypte mandľami.",
+    "Pečte v predhriatej rúre pri 170 °C asi 35 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/luxusne-nadychany-velkonocny-mazanec-vratane-fotopostupu-r3556"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

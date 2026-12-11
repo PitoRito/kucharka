@@ -1,0 +1,150 @@
+{
+  "id": "tvarohovo-makove-kysnute-kolace",
+  "nazov": "Tvarohovo-makové kysnuté koláče",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "kysnuté",
+    "tvaroh",
+    "mak",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "mnozstvoDo": 300,
+          "jednotka": "ml",
+          "nazov": "teplé mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "tvaroh"
+        },
+        {
+          "nazov": "cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "hrozienka",
+          "poznamka": "namočené v rume, nepovinné"
+        },
+        {
+          "nazov": "mletý mak",
+          "poznamka": "na zahustenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie a posypanie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "polohrubá múka"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Po upečení",
+      "polozky": [
+        {
+          "nazov": "med",
+          "poznamka": "trochu, rozmiešaný v teplej vode"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z lyžičky cukru, trochy mlieka a droždia nechajte vzísť kvások. Pridajte k ostatným surovinám a vypracujte hladké cesto. Nechajte vykysnúť.",
+    "Z cesta urobte valček a nakrájajte na diely podľa veľkosti koláčikov.",
+    "Tvaroh zmiešajte s cukrom, žĺtkom, citrónom a trochou mlieka, prípadne s hrozienkami, a zahustite makom.",
+    "Každý diel roztlačte, naplňte a zatvorte ako šatôčku, nie celkom. Mierne sploštite.",
+    "Potrite vajcom s mliekom a na plechu posypte posýpkou z múky, cukru a masla v pomere 1 : 1 : 1. Nechajte 15 minút kysnúť.",
+    "Pečte pri 180 °C asi 25 minút dozlatista. Okraje potrite teplou vodou s medom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/tvarohovo-makove-kolace-cesto-podla-mojej-mamicky-r8962"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "struhany-kolac-s-malinami-a-kyslou-smotanou",
+  "nazov": "Strúhaný koláč s malinami a krémom z kyslej smotany",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (forma 30 × 20 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "smotanový pudingový prášok"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "zemiakový škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "maliny",
+          "poznamka": "alebo ríbezle"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypanie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte cesto a rozdeľte ho v pomere 2 : 1. Menšiu časť dajte do mrazničky.",
+    "Väčšiu časť natlačte na dno formy 30 × 20 cm vystlanej papierom a dajte do chladničky.",
+    "Smotanu vymiešajte s vanilkovým cukrom, škrobom a pudingovým práškom. Bielky vyšľahajte do tuhého snehu a spojte s krémom.",
+    "Krém rozotrite na cesto, poukladajte maliny a navrch nahrubo nastrúhajte zmrazené cesto.",
+    "Pečte v predhriatej rúre pri 180 °C 35 minút.",
+    "Nechajte dobre vychladnúť, nakrájajte a posypte práškovým cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/legendarny-struhany-kolac-s-malinami-a-kremom-z-kyslej-smotany-r9901"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

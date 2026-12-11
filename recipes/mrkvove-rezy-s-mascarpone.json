@@ -1,0 +1,98 @@
+{
+  "id": "mrkvove-rezy-s-mascarpone",
+  "nazov": "Mrkvové rezy s mascarpone krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "hrnček",
+          "nazov": "strúhaná mrkva",
+          "poznamka": "najemno"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom do peny, prilejte olej a vmiešajte múku so škoricou a práškom do pečiva. Nakoniec vareškou primiešajte mrkvu.",
+    "Husté cesto uhlaďte na plech s papierom a pečte pri 180 °C asi 35 minút. Nechajte vychladnúť.",
+    "Maslo vyšľahajte s cukrom a vanilkou a po lyžiciach pridávajte mascarpone.",
+    "Plát prekrojte na polovice, spojte krémom a zvyšok krému natrite navrch. Ozdobte a krájajte na rezy."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/vynikajuci-recept-na-svieze-mrkvove-rezy-s-luxusnym-kremom-r9028"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

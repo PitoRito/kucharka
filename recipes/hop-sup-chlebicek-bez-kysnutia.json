@@ -1,0 +1,64 @@
+{
+  "id": "hop-sup-chlebicek-bez-kysnutia",
+  "nazov": "Hop-šup chlebíček bez kysnutia",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "chlieb",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rasca"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "vlažná voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "droždie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rúru predhrejte na 220 °C a zapekaciu misu vystelte papierom.",
+    "Vo vode rozmiešajte cukor a droždie a hneď pridajte ostatné suroviny; len ich spojte.",
+    "Riedke cesto nalejte do misy a hneď pečte.",
+    "Počas pečenia chlieb dvakrát potrite slanou vodou a raz po upečení. Je hotový, keď má zlatú kôrku (asi 35 minút).",
+    "Nechajte vychladnúť na mriežke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/hop-sup-chlebicek-bez-prace-bez-kysnutia-a-s-chrumkavou-korkou-r7353"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "zemiakove-knedlicky-bez-muky",
+  "nazov": "Zemiakové knedličky bez múky a vajec",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "rýchle",
+    "obed"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Knedličky",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "varené zemiaky"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "zemiakový škrob",
+          "poznamka": "približne"
+        }
+      ]
+    },
+    {
+      "skupina": "Na varenie",
+      "polozky": [
+        {
+          "nazov": "soľ",
+          "poznamka": "do vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "slanina"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vo veľkom hrnci priveďte k varu osolenú vodu.",
+    "Uvarené zemiaky pretlačte alebo nastrúhajte najemno.",
+    "Pridajte toľko škrobu, aby vzniklo mäkké cesto, ktoré sa dá tvarovať a netrhá sa. Na kilo zemiakov je to asi 250 g; viac škrobu robí knedličky tvrdé. Cesto nesoľte, riedlo by.",
+    "Tvarujte knedličky a varte ich vo vriacej vode 2 minúty od vyplávania (väčšie dlhšie).",
+    "Posypte cibuľkou a slaninou opraženou na masle."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/10-minutove-zemiakove-knedle-bez-muky-a-vajec-r6401"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

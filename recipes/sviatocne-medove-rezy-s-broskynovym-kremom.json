@@ -1,0 +1,170 @@
+{
+  "id": "sviatocne-medove-rezy-s-broskynovym-kremom",
+  "nazov": "Sviatočné medové rezy s broskyňovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "med",
+    "Vianoce",
+    "krém",
+    "plechový koláč"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Medové cesto (5 plátov)",
+      "polozky": [
+        {
+          "mnozstvo": 550,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "smotana"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohový krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kôra a šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková aróma"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Broskyňová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 370,
+          "jednotka": "ml",
+          "nazov": "broskyňový džem",
+          "poznamka": "časť na potieranie plátov"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok",
+          "poznamka": "alebo Zlatý klas"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "smotana"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku preosejte na dosku. V hrnci rozpustite med, masť a cukor, potom primiešajte kakao, škoricu, vajcia a sódu.",
+    "Teplú medovú zmes postupne zapracujte do múky spolu so smotanou na nelepivé cesto. Rozdeľte ho na 5 častí a nechajte pol hodiny odpočívať.",
+    "Štyri časti vyvaľkajte na papieri na pláty, popichajte vidličkou a pečte každý asi 5 minút pri 180 °C. Z piatej časti vykrojte kvietky na ozdobu.",
+    "Krém: tvaroh, mascarpone a cukor zmiešajte. Želatínu pripravte podľa návodu, najprv do nej vmiešajte pár lyžíc krému, potom zvyšok, vanilku, citrónovú kôru a šťavu. Rozdeľte na dve časti a dajte chladiť.",
+    "Broskyňová vrstva: 4 PL džemu odložte na potieranie. Zvyšný džem zohrejte, vlejte puding rozmiešaný vo vode a varte do zhustnutia.",
+    "Skladanie: plát potrite horúcim džemom a polovicou krému; druhý plát natrite broskyňovou hmotou; tretí plát potrite džemom a druhou polovicou krému; navrch posledný plát.",
+    "Koláč zaťažte a nechajte cez noc v chladničke.",
+    "Na druhý deň rozpustite čokoládu s olejom, maslom a smotanou, polejte koláč a nechajte stuhnúť. Ozdobte kvietkami."
+  ],
+  "tipy": [
+    "Autorka ešte zdobila ružičkami zo šľahačky (250 g smotany s cukrom a perníkovým korením)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/sviatocne-medove-rezy-fotopostup-r6067"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

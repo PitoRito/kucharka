@@ -1,0 +1,68 @@
+{
+  "id": "langose-z-jogurtu-bez-drozdia",
+  "nazov": "Langoše z bieleho jogurtu bez droždia",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "rýchle",
+    "cesto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny zmiešajte na hladké cesto a rozdeľte ho na rovnaké bochníčky.",
+    "Prikryte fóliou a nechajte asi pol hodiny odpočívať.",
+    "Bochníčky rozvaľkajte na placky a vyprážajte v rozpálenom oleji z oboch strán dozlatista.",
+    "Nechajte odkvapkať na papierovej utierke a podávajte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/langose-z-bieleho-jogurtu-bez-drozdia-r7895"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

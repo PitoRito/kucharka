@@ -1,0 +1,62 @@
+{
+  "id": "jogurtove-placky-na-panvici",
+  "nazov": "Jogurtové placky na panvici",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "chlieb"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "teplá voda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "hrnček",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "droždie",
+          "poznamka": "sušené alebo čerstvé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku preosejte do misy, pridajte droždie, soľ a jogurt a postupne prilievajte teplú vodu. Vypracujte hladké cesto; ak lepí, pridajte trochu múky.",
+    "Nechajte na teple vykysnúť na dvojnásobok.",
+    "Oddeľujte menšie kúsky, vytvarujte guľky a vyvaľkajte placky.",
+    "Opečte ich na suchej panvici z oboch strán dozlatista."
+  ],
+  "tipy": [
+    "Hrnček = 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/najlepsia-nahrada-chleba-z-hrnceka-placky-z-bieleho-jogurtu-ktore-zvladne-pripravit-a-r7534"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

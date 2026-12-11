@@ -1,0 +1,107 @@
+{
+  "id": "zemiakovy-chlieb-s-cesnakom",
+  "nazov": "Zemiakový chlieb s cesnakom",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "kysnuté",
+    "chlieb"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 75,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "vlažná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kocka",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "varené zemiaky",
+          "poznamka": "pretlačené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "cesnak",
+          "poznamka": "strúhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rasca"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V troche vlažnej vody rozpustite cukor, rozdrobte droždie a nechajte vzísť kvások.",
+    "Pridajte ho k ostatným surovinám na cesto, vymieste a nechajte asi 45 minút kysnúť. Premieste a nechajte vykysnúť druhýkrát.",
+    "Vytvarujte bochník, narežte ho ostrým nožom, potrite cesnakovou vodou (strúčik cesnaku, soľ a voda) a nechajte ešte 40 minút kysnúť.",
+    "Na dno rúry postavte nádobu s litrom vody. Pečte 15 minút pri 240 °C, potom 60 minút pri 180 °C; v polovici pečenia vodu vyberte.",
+    "Upečený chlieb potrite zvyškom cesnakovej vody, prikryte utierkou a nechajte vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/ten-najlepsi-recept-na-sup-sup-zemiakovy-chlieb-s-cesnakom-extra-nadychany-a-vykysnut-r8986"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

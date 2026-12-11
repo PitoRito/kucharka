@@ -1,0 +1,129 @@
+{
+  "id": "orechovo-cokoladovy-srnci-chrbat-velkonocny",
+  "nazov": "Orechovo-čokoládový srnčí chrbát (veľkonočný zajac)",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "orechy",
+    "čokoláda",
+    "veľká noc",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto (forma na srnčí chrbát)",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "nasekaná"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sekané orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 22,
+          "jednotka": "ks",
+          "nazov": "mandľové lupienky"
+        },
+        {
+          "nazov": "potravinárske farbivo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrami, pridajte olej a rum. Primiešajte orechy, čokoládu a hrozienka a ručne vmiešajte múku s práškom do pečiva.",
+    "Bielky so soľou vyšľahajte do snehu a opatrne ho vmiešajte; hustá hmota sa tým zriedi.",
+    "Vylejte do formy vystlanej papierom (alebo vymastenej a vysypanej) a pečte pri 160 °C 45 minút. Skúste špajdľou a nechajte vychladnúť.",
+    "Z marcipánu vytvarujte zajačie ozdoby a nechajte ich trochu preschnúť; uši sú z mandľových lupienkov, tvár nakreslite farbou alebo čokoládou.",
+    "Čokoládu rozpustite s olejom, mierne vychladnutú nalejte na koláč a poukladajte ozdoby."
+  ],
+  "tipy": [
+    "Soľ sa v recepte uvádza bez kroku; pridajte ju k bielkom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/orechovo-cokoladovy-srnci-chrbat-vo-velkonocnom-prevedeni-r3489"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

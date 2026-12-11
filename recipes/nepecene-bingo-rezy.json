@@ -1,0 +1,85 @@
+{
+  "id": "nepecene-bingo-rezy",
+  "nazov": "Nepečené Bingo rezy z BeBe sušienok",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "plechový koláč",
+    "banán",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Pudingy (každý zvlášť)",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "banánový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "karamelový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 2.1,
+          "jednotka": "l",
+          "nazov": "mlieko",
+          "poznamka": "700 ml na každý puding"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "40 g na každý puding"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "100 g na každý puding"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "balíček",
+          "nazov": "sušienky BeBe"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Uvarte tri pudingy zvlášť: na každý použite 2 balíčky prášku, 700 ml mlieka a 40 g cukru. Do každého ešte horúceho vmiešajte 100 g masla.",
+    "Pekáč 38 × 25 cm vyložte vrstvou sušienok a natrite banánový puding.",
+    "Pokračujte sušienkami, karamelovým pudingom, ďalšou vrstvou sušienok a vanilkovým pudingom.",
+    "Zakryte poslednou vrstvou sušienok a nechajte vychladnúť.",
+    "Navrch rozotrite vyšľahanú smotanu a ozdobte podľa chuti."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/recept/jednoduchy-recept-na-nepecene-bingo-rezy-z-bebe-susienok-r9138"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
