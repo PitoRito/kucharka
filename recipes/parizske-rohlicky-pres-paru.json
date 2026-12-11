@@ -1,0 +1,91 @@
+{
+  "id": "parizske-rohlicky-pres-paru",
+  "nazov": "Pařížské rohlíčky z ořechové pěny",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žloutky s moučkovým cukrem šlehejte nad párou, dokud se cukr nerozpustí. Nesmí se vařit.",
+    "Přendejte do robotu a šlehejte hladký krém až do vychladnutí.",
+    "Metlou vmíchejte mleté ořechy.",
+    "Cukrářským sáčkem stříkejte rohlíčky 3–4 cm dlouhé a pečte při 160 °C asi 20 minut.",
+    "Krém: vejce s cukrem šlehejte nad párou asi 5 minut, přidejte kakao podle chuti a nechte vychladnout.",
+    "Máslo vyšlehejte s moučkovým cukrem a spojte s vychladlou hmotou.",
+    "Rohlíčky slepte krémem a namáčejte v čokoládové polevě."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/716080465155388/permalink/29071804979156224/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

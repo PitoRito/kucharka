@@ -1,0 +1,89 @@
+{
+  "id": "pomerancove-cukrovi",
+  "nazov": "Pomerančové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1 pomeranče"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "pomarančová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "nazov": "kandizovaná pomarančová kôra",
+          "poznamka": "rozmixovaná na pastu"
+        },
+        {
+          "nazov": "maslový krém"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "želé ovocie",
+          "poznamka": "tenké plátky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto rychle vypracujte těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Rozválejte na 2–3 mm, vykrajujte tvary a pečte při 170 °C asi 8–10 minut dosvětla.",
+    "Kandovanou pomerančovou kůru mixujte na pastu (trvá to déle) a vmíchejte ji do máslového krému.",
+    "Vychladlé kousky slepte krémem, polijte čokoládovou polevou a ozdobte plátkem želé."
+  ],
+  "tipy": [
+    "Recept je z ručně psaného sešitu se seznamem surovin; postup, teplotu a čas jsme doplnili podle obvyklého postupu. Množství na krém zápis neuvádí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/716080465155388/permalink/29071804979156224/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

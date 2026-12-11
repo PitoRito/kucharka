@@ -1,0 +1,98 @@
+{
+  "id": "pistaciove-venecky",
+  "nazov": "Pistáciové věnečky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "blanšírované, mleté"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "1 kostka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "pistáciový krém",
+          "poznamka": "100% pistáciová pasta"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "pistáciová poleva"
+        },
+        {
+          "nazov": "sekané pistácie",
+          "poznamka": "na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Rozválejte, vykrajujte věnečky (kolečka s vykrojeným středem) a pečte při 170 °C asi 8–10 minut.",
+    "Máslo vyšlehejte se Salkem a pistáciovou pastou do hladkého krému.",
+    "Věnečky slepte krémem, vršky potřete pistáciovou polevou a posypte pistáciemi."
+  ],
+  "tipy": [
+    "Recept je z ručně psaného sešitu se seznamem surovin; postup, teplotu a čas jsme doplnili podle obvyklého postupu. Konec zápisu (dokončení) je na fotce useknutý."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/716080465155388/permalink/29071804979156224/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

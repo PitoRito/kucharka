@@ -1,0 +1,103 @@
+{
+  "id": "pernicky-s-povidly",
+  "nazov": "Perníčky s povidly",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Perníkové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ČL",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "lekvár",
+          "poznamka": "povidla na slepení"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Rozválejte na 3 mm, vykrajujte srdíčka a pečte při 170 °C asi 8–10 minut.",
+    "Vychladlé slepte povidly, namočte do čokoládové polevy a posypte cukrovým zdobením."
+  ],
+  "tipy": [
+    "Recept je z ručně psaného sešitu se seznamem surovin; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/716080465155388/permalink/29071804979156224/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

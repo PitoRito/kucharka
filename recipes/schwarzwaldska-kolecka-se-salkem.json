@@ -1,0 +1,107 @@
+{
+  "id": "schwarzwaldska-kolecka-se-salkem",
+  "nazov": "Schwarzwaldská kolečka se Salkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "1 kostka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "kvalitní"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čerešňový džem",
+          "poznamka": "nebo višňový"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "čokoládové hobliny",
+          "poznamka": "mléčné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto rychle vypracujte těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Rozválejte, vykrajujte kolečka a polovině vykrojte střed. Pečte při 170 °C asi 8–10 minut.",
+    "Máslo, Salko a rozpuštěnou vychladlou bílou čokoládu vyšlehejte do hladkého krému.",
+    "Spodní kolečka potřete krémem a přiklopte vrškem se středem. Doprostřed dejte třešňový nebo višňový džem.",
+    "Okraje potřete polevou a posypte čokoládovými hoblinkami."
+  ],
+  "tipy": [
+    "Recept je z ručně psaného sešitu se seznamem surovin; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/716080465155388/permalink/29071804979156224/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
