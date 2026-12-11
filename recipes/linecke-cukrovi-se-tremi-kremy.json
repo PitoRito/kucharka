@@ -1,0 +1,113 @@
+{
+  "id": "linecke-cukrovi-se-tremi-kremy",
+  "nazov": "Linecké cukroví se třemi krémy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "krém",
+    "orechy",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "1 kostka"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "mleté orechy",
+          "poznamka": "na ochucení"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na ochucení"
+        },
+        {
+          "nazov": "instantná káva",
+          "poznamka": "na ochucení"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto, nechte ho aspoň hodinu v lednici, rozválejte, vykrajujte kolečka a pečte při 170 °C asi 8–10 minut.",
+    "Vejce s krupicovým cukrem šlehejte v horké vodní lázni asi 20 minut. Hustou směs nechte vychladnout.",
+    "V robotu vyšlehejte máslo s cukrem podle chuti a po lžících zašlehejte vaječnou směs.",
+    "Krém rozdělte na tři díly a ochuťte ořechy, kakaem a instantní kávou.",
+    "Kolečka slepte krémy, polijte čokoládovou polevou a ozdobte."
+  ],
+  "tipy": [
+    "Teplotu a čas pečení karta neuvádí; doplnili jsme obvyklé hodnoty pro linecké těsto."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

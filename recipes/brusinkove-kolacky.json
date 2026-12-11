@@ -1,0 +1,88 @@
+{
+  "id": "brusinkove-kolacky",
+  "nazov": "Brusinkové koláčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "sušené brusnice"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "měkké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "čerešňovica"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku, cukr a vanilkový cukr smíchejte, přidejte kousky másla a rychle zpracujte hladké těsto. Zabalte a nechte aspoň 30 minut v chladu.",
+    "Vyválejte na 2–3 mm a vykrajujte kolečka o průměru asi 4 cm. Klaďte na plech s papírem.",
+    "Pečte v troubě předehřáté na 180 °C asi 10–12 minut a nechte vychladnout na mřížce.",
+    "Máslo smíchejte s cukrem a pálenkou a přidejte 40 g najemno nasekaných brusinek.",
+    "Kolečka slepte krémem a nechte hodinu v chladu.",
+    "Namáčejte v čokoládové polevě a ozdobte zbylými brusinkami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "iselske-dorticky-s-merunkovou-marmeladou",
+  "nazov": "Išelské dortíčky s meruňkovou marmeládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "marhuľový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "lúpané mandle",
+          "poznamka": "nebo vlašské ořechy na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto a nechte ho aspoň hodinu v lednici.",
+    "Rozválejte na 3 mm, vykrajujte kolečka a pečte při 170 °C asi 8–10 minut.",
+    "Máslo utřete s cukrem, přidejte ořechy, marmeládu a rum.",
+    "Vychladlá kolečka slepte náplní, polijte čokoládovou polevou a ozdobte mandlí nebo ořechem."
+  ],
+  "tipy": [
+    "Karta uvádí jen suroviny; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

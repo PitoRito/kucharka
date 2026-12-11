@@ -1,0 +1,79 @@
+{
+  "id": "cokoladove-cookies-s-orechy",
+  "nazov": "Čokoládové cookies s ořechy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "čokoláda",
+    "orechy",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Hera",
+          "poznamka": "tuk na pečení"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk utřete s cukrem a vejci do pěny. Přidejte mouku s práškem do pečiva a solí.",
+    "Čokoládu a ořechy nasekejte na menší kousky a vmíchejte do těsta.",
+    "Tvarujte kuličky a klaďte je s odstupem na plech s papírem; při pečení se roztečou.",
+    "Pečte v troubě předehřáté na 200 °C asi 20 minut."
+  ],
+  "tipy": [
+    "Pokud se okraje pečou příliš rychle, zkraťte čas nebo snižte teplotu na 180 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "laskonky-gabi",
+  "nazov": "Laskonky s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "sneh",
+    "orechy",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Pěna",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 165,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "jemně, nebo kokos"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "karamelový krém"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky s krupicovým cukrem šlehejte v kotlíku nad horkou vodní lázní do tuhé pěny, asi 15 minut.",
+    "Nechte trochu vychladnout a vmíchejte ořechy s moučkovým cukrem.",
+    "Hmotu natírejte přes šablonu na laskonky na plech s papírem, povrch uhlaďte a šablonu opatrně sundejte.",
+    "Pečte při 120 °C asi 15 minut, pak troubu ztlumte na 80 °C a laskonky dosušte při pootevřených dvířkách.",
+    "Vychladlé slepte [karamelovým krémem](recept:odporucane-karamelovy-krem) a ozdobte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "mandlove-cukrovi-henrieta",
+  "nazov": "Mandlové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "maslový krém",
+          "poznamka": "na slepení"
+        },
+        {
+          "nazov": "biela čokoláda",
+          "poznamka": "na polevu"
+        },
+        {
+          "nazov": "griláž",
+          "poznamka": "nebo filigránky na zdobení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto a nechte ho aspoň hodinu v lednici.",
+    "Rozválejte na 2–3 mm, vykrajujte tvary a pečte při 170 °C asi 8–10 minut dosvětla.",
+    "Vychladlé slepte máslovým krémem, polijte rozpuštěnou bílou čokoládou a ozdobte grilážkou nebo filigránky."
+  ],
+  "tipy": [
+    "Karta uvádí jen suroviny; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

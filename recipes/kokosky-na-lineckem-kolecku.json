@@ -1,0 +1,79 @@
+{
+  "id": "kokosky-na-lineckem-kolecku",
+  "nazov": "Kokosky na lineckém kolečku",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "sneh",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kokosky",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "asi 7"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "vyšlehané"
+        },
+        {
+          "nazov": "Nutella"
+        },
+        {
+          "nazov": "džem",
+          "poznamka": "kousek na každou"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos, cukr a bílky míchejte ve vodní lázni a nešlehejte. Zahřejte asi na 45 °C, aby se cukr rozpustil.",
+    "Přidejte mouku, chvíli míchejte a nechte vychladnout.",
+    "Lžičkou dělejte kopečky na plech s papírem a pečte ve středně vyhřáté troubě (asi 150 °C) dosvětla.",
+    "[Linecká kolečka](recept:odporucane-linecke-kolaciky) potřete krémem z másla vyšlehaného s Nutellou, doprostřed dejte kousek marmelády a navrch kokosku.",
+    "Spodek namočte do čokoládové polevy."
+  ],
+  "tipy": [
+    "Karta neuvádí množství na krém ani recept na linecká kolečka; teplotu jsme doplnili obvyklou pro kokosky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

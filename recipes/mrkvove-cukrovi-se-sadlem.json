@@ -1,0 +1,64 @@
+{
+  "id": "mrkvove-cukrovi-se-sadlem",
+  "nazov": "Mrkvové cukroví se sádlem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 750,
+          "jednotka": "ml",
+          "nazov": "hladká múka",
+          "poznamka": "3 hrnky"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "strúhaná mrkva",
+          "poznamka": "1 hrnek, najemno"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "bravčová masť",
+          "poznamka": "nebo tuk či máslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto, zabalte a nechte aspoň 2 hodiny v lednici.",
+    "Vyválejte asi na 3 mm a vykrajujte různé tvary.",
+    "Pečte při 180 °C dorůžova.",
+    "Horké obalte v moučkovém cukru s vanilkou."
+  ],
+  "tipy": [
+    "Recept je v hrncích; počítáme s hrnkem 250 ml."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

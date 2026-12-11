@@ -1,0 +1,65 @@
+{
+  "id": "rafaelo-ze-salka",
+  "nazov": "Rafaelo ze Salka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kuličky",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "lúpané mandle"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "papierové košíčky",
+          "poznamka": "malé, nemusí být"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Salko nalijte do misky, přisypte kokos a promíchejte.",
+    "Přikryjte a nechte aspoň hodinu chladit v lednici.",
+    "Kokos na obalení dejte do misky. Z hmoty berte malé kousky, doprostřed vmáčkněte mandli a vytvarujte kuličku.",
+    "Obalte v kokosu, vložte do košíčku a nechte vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

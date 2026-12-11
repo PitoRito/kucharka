@@ -1,0 +1,71 @@
+{
+  "id": "margotky-nepecene",
+  "nazov": "Margotky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "čokoládová tyčinka Margot"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok",
+          "poznamka": "z čerstvého vejce"
+        }
+      ]
+    },
+    {
+      "skupina": "Na polití",
+      "polozky": [
+        {
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "nazov": "biela čokoládová poleva",
+          "poznamka": "na kresbu"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "pěkná jádra"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tyčinky nalámejte a rozmixujte v robotu, přidejte žloutek a změklé máslo.",
+    "Hmotu natlačte do nízké krabičky a nechte ztuhnout v lednici.",
+    "Krájejte na kostičky nebo obdélníky a polévejte rozpuštěnou čokoládou.",
+    "Ozdobte světlejší polevou nebo ořechem."
+  ],
+  "tipy": [
+    "Když spěcháte, vytvarujte hmotu do papírových košíčků a jen polijte polevou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

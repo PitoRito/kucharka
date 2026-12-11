@@ -1,0 +1,73 @@
+{
+  "id": "jezci-z-orechoveho-testa",
+  "nazov": "Ježci z ořechového těsta",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto a nechte ho asi 30 minut v lednici.",
+    "Tvarujte malé kapky (ježky) se špičatým čumáčkem a pečte při 170 °C asi 10–12 minut dosvětla.",
+    "Vychladlé namočte zadní část do polevy a obalte v kokosu; čumáček a oči udělejte z polevy."
+  ],
+  "tipy": [
+    "Karta uvádí jen suroviny; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

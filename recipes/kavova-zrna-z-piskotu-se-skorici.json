@@ -1,0 +1,84 @@
+{
+  "id": "kavova-zrna-z-piskotu-se-skorici",
+  "nazov": "Kávová zrna z piškotů se skořicí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "káva",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "hodně změklé"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "káva",
+          "poznamka": "silná černá"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "holandské"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty rozmixujte nebo rozdrťte válečkem najemno (můžete přidat i polámané jiné cukroví).",
+    "Pokapejte rumem a kávou a se změklým máslem, cukrem, skořicí a kakaem zpracujte hladkou hmotu. Nechte chvíli ztuhnout v chladu.",
+    "Tvarujte malé oválky a nožem do nich naznačte rýhu jako u kávového zrna. Nechte ztuhnout na papíře.",
+    "Zrna můžete namočit do polevy rozpuštěné s trochou tuku a rýhu znovu naznačit párátkem.",
+    "Skladujte v chladu a spotřebujte do 2–3 týdnů."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

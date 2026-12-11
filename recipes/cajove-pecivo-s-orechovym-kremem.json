@@ -1,0 +1,101 @@
+{
+  "id": "cajove-pecivo-s-orechovym-kremem",
+  "nazov": "Čajové pečivo s ořechovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 275,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, cukru, másla, žloutků a citronové kůry vypracujte křehké těsto a nechte ho 1 hodinu v chladu.",
+    "Rozválejte, vykrajujte různé tvary a pečte na suchém plechu při 170–180 °C asi 8–10 minut dozlatova.",
+    "Máslo utřete do pěny se žloutky a cukrem, vmíchejte ořechy a rum.",
+    "Vychladlé kousky slepte krémem a ozdobte čokoládovou polevou."
+  ],
+  "tipy": [
+    "Karta neuvádí teplotu ani čas; doplnili jsme obvyklých 170–180 °C asi 8–10 minut pro křehké linecké těsto.",
+    "Krém obsahuje syrové žloutky; používejte čerstvá vejce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

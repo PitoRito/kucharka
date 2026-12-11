@@ -1,0 +1,80 @@
+{
+  "id": "linecke-cukrovi-kavove",
+  "nazov": "Linecké cukroví kávové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "instantná káva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém a poleva",
+      "polozky": [
+        {
+          "nazov": "instantná káva",
+          "poznamka": "do krému i polevy"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "lúpané mandle",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto a nechte ho aspoň hodinu v lednici.",
+    "Rozválejte na 2–3 mm, vykrajujte tvary a pečte při 170 °C asi 8–10 minut.",
+    "Máslo vyšlehejte s cukrem a instantní kávou a vychladlé kousky slepte.",
+    "Moučkový cukr utřete s vychladlou silnou instantní kávou na polevu, potřete vršky a ozdobte mandlí."
+  ],
+  "tipy": [
+    "Karta neuvádí množství na krém a polevu; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

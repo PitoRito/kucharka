@@ -1,0 +1,84 @@
+{
+  "id": "cookies-se-susenym-ovocem",
+  "nazov": "Cookies se sušeným ovocem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Navrch",
+      "polozky": [
+        {
+          "nazov": "horká čokoláda"
+        },
+        {
+          "nazov": "hrozienka"
+        },
+        {
+          "nazov": "sušené ovocie"
+        },
+        {
+          "nazov": "mandle"
+        },
+        {
+          "nazov": "kandizované ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte vláčné nelepivé těsto a nechte ho zabalené 2 hodiny v chladu.",
+    "Tvarujte kuličky asi 3 cm velké a klaďte je na plech s papírem.",
+    "Kuličky mírně zmáčkněte a navrch dejte kandované a sušené ovoce, oříšky a kousky čokolády.",
+    "Pečte při 150 °C asi 10–12 minut. Vychladlé pocukrujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

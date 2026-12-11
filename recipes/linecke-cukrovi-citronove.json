@@ -1,0 +1,79 @@
+{
+  "id": "linecke-cukrovi-citronove",
+  "nazov": "Linecké cukroví citronové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a poleva",
+      "polozky": [
+        {
+          "nazov": "rebarborový džem"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na polevu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "na polevu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte těsto a nechte ho aspoň hodinu v lednici.",
+    "Rozválejte na 2–3 mm, vykrajujte tvary a pečte při 170 °C asi 8–10 minut dosvětla.",
+    "Vychladlé slepte rebarborovou marmeládou.",
+    "Moučkový cukr utřete s citronovou šťávou na hustou polevu a potřete jí vršky."
+  ],
+  "tipy": [
+    "Karta uvádí jen suroviny; postup, teplotu a čas jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

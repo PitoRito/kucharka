@@ -1,0 +1,92 @@
+{
+  "id": "marokanky-s-medem-a-arasidy",
+  "nazov": "Marokánky s medem a arašídy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "arašidy",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nesolené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizovaná pomarančová kôra"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie",
+          "poznamka": "nebo sušené"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "sekané mandle",
+          "poznamka": "trochu, nemusí být"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smetanu s cukrem rozehřejte v hrnci, přidejte med a máslo a provařte do husté konzistence.",
+    "Přidejte mouku, provařte na hustou kaši a vmíchejte ostatní suroviny.",
+    "Lžící dávejte hromádky na papír na pečení a rozetřete je na slabé placky.",
+    "Pečte v troubě předehřáté na 180 °C (horkovzduch) 10–15 minut.",
+    "Vychladlé namáčejte nebo potírejte čokoládovou polevou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "cokoladovy-salam-s-piskoty",
+  "nazov": "Čokoládový salám s piškoty",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "kokos",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "nebo med"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "nebo kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo utřete s cukrem, vejci a kakaem.",
+    "Část piškotů rozmixujte nahladko, zbytek nalámejte na větší kousky. Přidejte je do směsi s rumem, kokosem a oříšky.",
+    "Nechte asi půl hodiny odležet v lednici.",
+    "Rozdělte na dvě části, vytvarujte válečky a zabalte je do alobalu nebo fólie a konce zatočte jako bonbon.",
+    "Nechte v lednici nejlépe přes noc, pak obalte v moučkovém cukru nebo kokosu a krájejte."
+  ],
+  "tipy": [
+    "Recept obsahuje syrová vejce; používejte jen čerstvá."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

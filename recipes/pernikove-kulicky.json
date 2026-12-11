@@ -1,0 +1,69 @@
+{
+  "id": "pernikove-kulicky",
+  "nazov": "Perníkové kuličky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "nazov": "perníčky",
+          "poznamka": "nastrouhané nebo rozdrobené"
+        },
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "hodně"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Doprostřed a na obalení",
+      "polozky": [
+        {
+          "nazov": "lekvár",
+          "poznamka": "tuhý, povidla"
+        },
+        {
+          "nazov": "lúpané mandle",
+          "poznamka": "nebo oříšky"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Perníčky nastrouhejte nebo rozdrobte, přidejte máslo, zalijte rumem a přidejte trochu kakaa.",
+    "Prohněťte hmotu a lžičkou odebírejte stejné dávky.",
+    "Do každé zabalte kousek tuhých povidel a mandli a vytvarujte kuličku.",
+    "Obalte v kokosu."
+  ],
+  "tipy": [
+    "Autorka množství neuvádí, dělá je od oka: hmota má být vláčná a dobře tvarovatelná."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

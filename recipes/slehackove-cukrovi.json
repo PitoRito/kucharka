@@ -1,0 +1,61 @@
+{
+  "id": "slehackove-cukrovi",
+  "nazov": "Šlehačkové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozehřáté"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "přímo z lednice"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, rozehřátého másla a šlehačky rychle vypracujte těsto. Šlehačku vyndejte z lednice až těsně před zpracováním.",
+    "Vyválejte plát asi 0,5 cm silný a vykrajujte tvary.",
+    "Pečte v troubě předehřáté na 200 °C asi 8 minut, dokud lehce nezrůžoví. Troubu během pečení neotvírejte.",
+    "Ještě teplé obalte ve směsi moučkového a vanilkového cukru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

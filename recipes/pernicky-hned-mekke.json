@@ -1,0 +1,89 @@
+{
+  "id": "pernicky-hned-mekke",
+  "nazov": "Perníčky hned měkké",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "med",
+          "poznamka": "teplý"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "nebo voda, trochu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozehřejte Heru a přidejte vejce a teplý med.",
+    "Smíchejte cukr, mouku, perníkové koření, sodu a skořici a s tukovou směsí vypracujte hladké těsto. Zabalte a nechte v lednici do druhého dne.",
+    "Vyválejte přes mikroten, vykrajujte tvary a klaďte na plech s papírem.",
+    "Pečte v troubě předehřáté na 160 °C. Těsně před dopečením potřete žloutkem rozšlehaným s mlékem nebo vodou a dopečte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

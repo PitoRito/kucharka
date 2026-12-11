@@ -1,0 +1,65 @@
+{
+  "id": "masarykovo-vanocni-cukrovi",
+  "nazov": "Masarykovo vánoční cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Lískové ořechy opražte na plechu při 210 °C asi 10 minut, promněte v utěrce a na půl hodiny namočte do horké vody.",
+    "Všechny suroviny smíchejte a vypracujte těsto.",
+    "Vytvarujte 4 válečky o průměru asi 4 cm, zabalte do fólie a nechte do rána ztuhnout v lednici.",
+    "Válečky krájejte na plátky asi 0,5 cm a pečte při 180 °C asi 10 minut."
+  ],
+  "tipy": [
+    "Ořechy před přidáním do těsta slijte a osušte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

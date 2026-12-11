@@ -1,0 +1,85 @@
+{
+  "id": "jogurtove-rohlicky",
+  "nazov": "Jogurtové rohlíčky",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "čokoláda",
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "biely jogurt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "pohár",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "sekané orechy",
+          "poznamka": "nebo kokos, perličky, bílá poleva na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce utřete s cukrem, přidejte jogurt a postupně olej.",
+    "Vmíchejte mouku smíchanou s práškem do pečiva a pudinkem.",
+    "Vylijte na vymazaný a vysypaný plech.",
+    "Pečte ve středně vyhřáté troubě asi na 180 °C.",
+    "Teplé polijte čokoládovou polevou a ještě zatepla vykrajujte rohlíčky. Můžete ozdobit oříšky, kokosem, perličkami nebo bílou polevou."
+  ],
+  "tipy": [
+    "Karta neuvádí velikost sklenky oleje ani čas pečení; plech pečte, dokud špejle nevyjde suchá (obvykle 20–25 minut)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

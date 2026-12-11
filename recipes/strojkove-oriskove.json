@@ -1,0 +1,66 @@
+{
+  "id": "strojkove-oriskove",
+  "nazov": "Strojkové oříškové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte hladké těsto a nechte ho asi 30 minut odpočinout v chladu.",
+    "Těsto protlačte strojkem (mlýnkem s nástavcem na cukroví) a nakrájejte na kousky asi 5–6 cm dlouhé.",
+    "Klaďte na plech s papírem a pečte při 170 °C asi 10–12 minut dozlatova.",
+    "Ještě teplé obalte ve vanilkovém cukru, nebo po vychladnutí pocákejte čokoládou."
+  ],
+  "tipy": [
+    "Karta uvádí jen suroviny; postup, teplotu a dokončení jsme doplnili podle obvyklého postupu pro strojkové cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

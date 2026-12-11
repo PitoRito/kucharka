@@ -1,0 +1,116 @@
+{
+  "id": "iselske-dorticky-s-pudinkovym-kremem",
+  "nazov": "Išelské dortíčky s pudinkovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pudingový prášok",
+          "poznamka": "vanilkový nebo čokoládový"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "lúpané mandle",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na těsto zpracujte a nechte v lednici aspoň 2 hodiny nebo do druhého dne.",
+    "Rozehřejte troubu na 160 °C. Těsto na pomoučeném vále rozválejte na 3–4 mm a vykrajujte kolečka nebo jiné tvary.",
+    "Pečte do světle zlatova.",
+    "Pudink uvařte jen z 250 ml mléka, aby byl velmi hustý. Do úplně vystydlého vmíchejte 50 g másla.",
+    "Zbylé máslo vyšlehejte s cukrem do světlé krémové hmoty a postupně za stálého šlehání přidávejte pudink, kakao a rum.",
+    "Kolečka slepte krémem, vrch namočte do čokoládové polevy a ozdobte mandlí."
+  ],
+  "tipy": [
+    "Konec postupu (slepení a poleva) na kartě chybí; doplnili jsme ho podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1868662294410128/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
