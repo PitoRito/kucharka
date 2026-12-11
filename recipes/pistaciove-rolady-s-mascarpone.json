@@ -1,0 +1,76 @@
+{
+  "id": "pistaciove-rolady-s-mascarpone",
+  "nazov": "Pistáciové roládky s mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "roláda"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto (na jednu roládu)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone",
+          "poznamka": "1 balení"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "1 balení"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "pistácie",
+          "poznamka": "na obalení, nadrcené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Celá vejce šlehejte s cukrem 5–7 minut do husté světlé pěny. Přidejte prosátou mouku a promíchejte.",
+    "Vylijte na pekáč 40 × 30 cm s papírem a rovnoměrně rozprostřete. Pečte při 190 °C asi 8 minut.",
+    "Hned stáhněte papír, plát srolujte a nechte vychladnout.",
+    "Šlehačku, mascarpone a cukr vyšlehejte do tuhého krému.",
+    "Vychladlý plát potřete částí krému, rádýlkem nakrájejte pásky a každý srolujte do malé roládky.",
+    "Roládky obmažte krémem a obalte v pistáciích. Ozdobte krémem a třeba ovocem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/26976783515285719/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "namelaka-z-bielej-cokolady",
+  "nazov": "Namelaka z bílé čokolády",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Namelaka",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "polotučné mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "invertný cukor alebo glukózový sirup"
+        },
+        {
+          "mnozstvo": 77,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená, 31–33 %"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatinu nechte nabobtnat ve studené vodě. Čokoládu dejte do vyšší nádoby.",
+    "Mléko s invertním cukrem zahřejte těsně pod bod varu, přidejte vymačkanou želatinu a míchejte, dokud se nerozpustí.",
+    "Teplou směs nalijte na čokoládu a tyčovým mixérem rozmixujte do hladké lesklé emulze. Přilijte studenou smetanu a krátce promixujte.",
+    "Zakryjte fólií na kontakt a dejte aspoň na 12 hodin do lednice.",
+    "Před použitím vyšlehejte na nízké otáčky do hladkého pevného krému."
+  ],
+  "tipy": [
+    "Hodí se na zdobení dortů, plnění dezertů i jako krém do moderních zákusků."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1809934003321196"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

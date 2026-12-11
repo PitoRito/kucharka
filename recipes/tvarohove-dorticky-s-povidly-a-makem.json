@@ -1,0 +1,157 @@
+{
+  "id": "tvarohove-dorticky-s-povidly-a-makem",
+  "nazov": "Tvarohové nepečené dortíčky s povidly, mákem a bílou čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "tvaroh",
+    "mak"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "linecké sušienky",
+          "poznamka": "průměr 7–8 cm, 3 mm"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "slivkový lekvár",
+          "poznamka": "povidla, nejlépe domácí"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková pasta",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "plnotučný tvaroh"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "čerstvý syr typu Philadelphia"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, na vaření"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "želatína"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, na našlehání"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "vanilka",
+          "poznamka": "špetka nebo extrakt"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "mak",
+          "poznamka": "celý"
+        },
+        {
+          "nazov": "sušené slivky",
+          "poznamka": "kousky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Den předem zamrazte povidla do formy na vklad (nebo do formy na led).",
+    "Upečte [linecké sušenky](recept:odporucane-linecke-kolaciky) o průměru 7–8 cm.",
+    "Mléko s cukrem přiveďte k varu, přisypte mák a za stálého míchání vařte do husté pasty. Nechte vychladnout.",
+    "Želatinu namočte. Smetanu na vaření s cukrem přiveďte k varu, přidejte vymačkanou želatinu a rozmíchejte. Zalijte tím tvaroh se sýrem a promixujte tyčovým mixérem.",
+    "Stěrkou vmíchejte makovou pastu a nakonec zlehka ušlehanou (napůl tekutou) smetanu.",
+    "Formičky naplňte do 2/3, doprostřed vložte zmrazená povidla, doplňte a zamrazte aspoň na 8 hodin.",
+    "Krém: smetanu nahřejte (nevařte), nalijte na čokoládu s vanilkou, promixujte a dejte aspoň na 5 hodin do lednice. Pak opatrně na nízké otáčky vyšlehejte, nepřešlehejte.",
+    "Polevu: čokoládu rozpusťte s olejem a přidejte mák.",
+    "Dortíčky vyloupněte z formy, namočte do polevy, posaďte na sušenku a ozdobte krémem a kouskem sušené švestky."
+  ],
+  "tipy": [
+    "Autorka používá silikonové formy Silikomart SF043 (vklad) a SF028 (korpus).",
+    "Dortíčky lze mít v zásobě v mrazáku a před podáváním jen namočit a ozdobit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2202523197263417"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

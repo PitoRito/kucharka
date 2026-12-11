@@ -1,0 +1,68 @@
+{
+  "id": "pistaciovy-piskotovy-korpus",
+  "nazov": "Pistáciový piškotový korpus",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "pistácie",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (forma 16 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté pistácie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Oddělte bílky od žloutků. Bílky šlehejte nejdřív pomalu do bílé pěny, pak postupně přisypávejte asi 2/3 cukru a vyšlehejte na nejvyšší rychlost tuhý sníh.",
+    "Žloutky vyšlehejte se zbytkem cukru a olejem do světlé pěny.",
+    "Obě hmoty lehce spojte, přidejte prosátou mouku a pistácie a jemně promíchejte.",
+    "Těsto nalijte do ráfku o průměru 16 cm. Pečte 20 minut při 170 °C, pak snižte na 150 °C a pečte dalších 15–20 minut. Propečení ověřte špejlí."
+  ],
+  "tipy": [
+    "Funguje i s vlašskými nebo lískovými ořechy ve stejném množství.",
+    "Ořechy nemixujte v blenderu, uvolní tuk. Raději je jemně namelte nebo nastrouhejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – verisweet.cz",
+    "url": "https://www.facebook.com/61577614594284/posts/pfbid0QVWzDdDodpcSzQ6YAQb7mWpq9b16iDd9e1E28zH45Qyf5GJ1SDuvAk4uyK8AH17el"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "cokoladove-vetrniky-s-malinami",
+  "nazov": "Čokoládové větrníky s malinami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "čokoláda",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Odpalované těsto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "vajce",
+          "poznamka": "asi 4 ks"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "plnotučné mlieko"
+        },
+        {
+          "mnozstvo": 340,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "31–33 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 28,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk",
+          "poznamka": "zrníčka"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový šlehaný krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "hořká, mléčná nebo mix"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová omáčka",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "trocha"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 18,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "kokosový olej",
+          "poznamka": "nebo jiný olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Těsto: vodu s mlékem zahřejte, přidejte máslo, sůl a cukr a nechte probublat. Vsypte mouku a za stálého míchání ji na ohni 3 minuty odpalujte.",
+    "Těsto nechte v robotu za pomalého míchání trochu zchladnout a postupně zapracujte vejce, až vznikne hladké těsto bez hrudek.",
+    "Špičkou 1C nastříkejte větrníky na plech. Troubu předehřejte na 200 °C horkovzduch, po vložení plechu stáhněte na 170 °C a pečte 30–35 minut. Během pečení troubu neotvírejte.",
+    "Vanilkový krém: želatinu namočte do ledové vody. Mléko, smetanu a vanilku zahřejte. Žloutky promíchejte s cukrem a škrobem, přilijte trochu vlažné mléčné směsi, vraťte do hrnce a za stálého míchání svařte hustý pudink. Mimo plotnu vmíchejte vymačkanou želatinu a mascarpone, promixujte a nechte aspoň 6 hodin chladit. Pak rozmíchejte dohladka a dejte do sáčku.",
+    "Čokoládový krém: horkou smetanu nalijte na čokoládu a rozmíchejte. Přidejte mascarpone, promixujte a nechte 8–10 hodin chladit. Pak vyšlehejte pevný nadýchaný krém a hned použijte.",
+    "Malinová omáčka: maliny krátce povařte s trochou vody. Cukr smíchejte se škrobem, vmíchejte k malinám a povařte do zhoustnutí. Nechte několik hodin chladit a dejte do sáčku.",
+    "Vychladlé větrníky rozkrojte. Spodní díly naplňte vanilkovým krémem, malinovou omáčkou a čokoládovým krémem.",
+    "Čokoládu rozpusťte s olejem, namočte do ní vršky a přiklopte."
+  ],
+  "tipy": [
+    "Popis na Facebooku je na konci zkrácený, poslední krok je doplněný podle surovin na polevu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Sweet Point",
+    "url": "https://www.facebook.com/reel/1741897897026499"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "pistaciove-tartaletky-s-malinovym-vkladem",
+  "nazov": "Pistáciové tartaletky s malinovým vkladem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "ovocie",
+    "drobné"
+  ],
+  "porcie": 9,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Malinový vklad",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciový krém",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 % a víc"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "pistáciový krém",
+          "poznamka": "slazený"
+        }
+      ]
+    },
+    {
+      "skupina": "Navíc",
+      "polozky": [
+        {
+          "mnozstvo": 9,
+          "jednotka": "ks",
+          "nazov": "košíčky na tartaletky"
+        },
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatinu namočte do studené vody. Maliny rozvařte s trochou vody (kdo nechce semínka, přecedí).",
+    "Do horkých malin vmíchejte vymačkanou želatinu (už nevařte), rozdělte do silikonových formiček na polokoule a zamrazte.",
+    "Suroviny na krém vyšlehejte dohladka a hned použijte.",
+    "Do každého košíčku dejte vrstvu krému, položte malinovou polokouli a zakryjte ji krémem. Posypte pistáciemi."
+  ],
+  "tipy": [
+    "Pokud použijete čisté pistáciové máslo místo slazeného krému, přidejte do krému trochu moučkového cukru.",
+    "Uchovávejte v lednici a snězte do druhého dne, krém pak začne osychat."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Zápisky z kuchyně",
+    "url": "https://www.facebook.com/reel/970297555794972"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

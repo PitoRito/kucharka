@@ -1,0 +1,123 @@
+{
+  "id": "svatebni-metacky",
+  "nazov": "Svatební metáčky (Pardubicko)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "drobné",
+    "kysnuté",
+    "mak",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 1000,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "plnotučné mlieko",
+          "poznamka": "nebo tučná smetana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor",
+          "poznamka": "do kvásku"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá vanilka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplně",
+      "polozky": [
+        {
+          "nazov": "maková náplň"
+        },
+        {
+          "nazov": "slivkový lekvár",
+          "poznamka": "povidla"
+        },
+        {
+          "nazov": "tvarohová náplň"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "cukor s rumovou príchuťou"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z droždí, mléka a 2 lžic krupicového cukru udělejte kvásek a nechte 10 minut vzejít.",
+    "Do mísy prosejte mouku, přidejte ostatní suroviny a kvásek a vypracujte hladké nelepivé těsto. Hned s ním pracujte.",
+    "Kousek těsta rozválejte, rádýlkem nakrájejte čtverečky a plňte makovou, povidlovou a tvarohovou náplní.",
+    "Skládejte těsně vedle sebe na plech vymazaný máslem.",
+    "Pečte v troubě rozehřáté na 190 °C do zlatova.",
+    "Ihned po upečení bohatě potřete rozpuštěným máslem s rumem, nechte trochu vychladnout a obalte v moučkovém cukru smíchaném s vanilkovým a rumovým cukrem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26850746607925528/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

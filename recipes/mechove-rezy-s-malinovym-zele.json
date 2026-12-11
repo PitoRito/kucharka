@@ -1,0 +1,129 @@
+{
+  "id": "mechove-rezy-s-malinovym-zele",
+  "nazov": "Mechové řezy s malinovým želé",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "plechový koláč",
+    "špenát",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "špenát"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kůra a šťáva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone",
+          "poznamka": "2 balení"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinové želé",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "malinové pyré"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "želatína",
+          "poznamka": "podle návodu na množství tekutiny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želé: pyré s vodou a cukrem zahřejte, přidejte želatinu a rozmíchejte. Nalijte do formy, nechte ztuhnout v lednici a pak dejte do mrazáku, lépe se s ním manipuluje.",
+    "Špenát, olej a vodu rozmixujte a přidejte citron.",
+    "Bílky vyšlehejte a postupně přidávejte cukr. Stěrkou zapracujte žloutky, špenát a nakonec zlehka mouku s práškem do pečiva.",
+    "Těsto dejte na plech a pečte při 175 °C asi 15 minut.",
+    "Ušlehejte krém. Jeden plát potřete krémem, položte želé, opět trochu krému, přiklopte druhým plátem a navrch dejte zbytek krému. Ozdobte podle fantazie."
+  ],
+  "tipy": [
+    "Na dva plechy 40 × 30 cm autorka používá 1,5 dávky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/28137927625837963/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

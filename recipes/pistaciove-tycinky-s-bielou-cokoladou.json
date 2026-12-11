@@ -1,0 +1,131 @@
+{
+  "id": "pistaciove-tycinky-s-bielou-cokoladou",
+  "nazov": "Pistáciové tyčinky s bielou čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "drobné",
+    "pistácie",
+    "krém",
+    "ovocie"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy",
+          "poznamka": "alebo pistácie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "izbovej teploty"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sekané pistácie"
+        },
+        {
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z surovín vypracujte hladké cesto a dajte ho na hodinu do chladničky.",
+    "Vyvaľkajte ho na tenko (asi 3 mm) a nakrájajte na štvorce asi 6 × 6 cm podľa veľkosti trubičiek.",
+    "Trubičky (napr. na šamrole) postriekajte olejom, namotajte na ne štvorce a pečte pri 170 °C asi 10 minút, kým konce nezačnú tmavnúť. Nechajte úplne vychladnúť.",
+    "Plnka: smotanu vyšľahajte natuho, zvlášť vyšľahajte mascarpone a postupne pridajte šľahačku, cukor, pastu a maliny. Plňte trubičky a dajte aspoň na 2 hodiny stuhnúť do chladničky.",
+    "Poleva: smotanu priveďte do varu, zalejte ňou čokoládu a vymiešajte dohladka.",
+    "Tyčinky obaľujte v poleve, nechajte odkvapkať na mriežke, ozdobte pistáciami a dajte do chladničky. Skladujte vo vzduchotesnej nádobe."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1049774920999702"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "minipavlovy-s-ovocnym-prachem",
+  "nazov": "MiniPavlovy s ovocným prachem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "sneh",
+    "ovocie",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 90,
+  "ingrediencie": [
+    {
+      "skupina": "Pusinky",
+      "polozky": [
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 145,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "g",
+          "nazov": "kyselina citrónová"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "ovocný prach",
+          "poznamka": "lyofilizované ovoce"
+        },
+        {
+          "nazov": "gélové farbivo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na podávání",
+      "polozky": [
+        {
+          "nazov": "smotana na šľahanie",
+          "poznamka": "vyšlehaná"
+        },
+        {
+          "nazov": "ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do bílků vmíchejte kyselinu citronovou, přidejte cukr a na vodní lázni zahřejte na 55 °C (bez teploměru, dokud mezi prsty necítíte krystalky).",
+    "Vyšlehejte v robotu na střední rychlost do pevna a vmíchejte ovocný prach.",
+    "Pro barevné pusinky naneste gelovou barvu na vnitřní stranu sáčku.",
+    "Hladkou špičkou stříkejte na vnější stranu silikonových polokoulí o průměru 4 cm, nebo na papír polokoule o průměru 7 cm.",
+    "Vložte do trouby rozpálené na 120 °C, hned snižte na 95 °C a na horkovzduch sušte asi hodinu a půl.",
+    "Vychladlé polokoule struhadlem lehce zarovnejte. Podávejte s vyšlehanou smetanou a ovocem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2065923167662699"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

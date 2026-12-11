@@ -1,0 +1,112 @@
+{
+  "id": "rolovany-dort-s-makem",
+  "nazov": "Rolovaný dort s mákem a ovocem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "torta",
+    "mak",
+    "ovocie",
+    "leto"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mak"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "ve vaničce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocná vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čučoriedkový džem"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "malinový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky vyšlehejte s cukrem a solí do pevného sněhu a vmíchejte žloutky. Přidejte mák a prosátou mouku a lehce zapracujte.",
+    "Těsto rozetřete na plech s papírem a pečte v troubě předehřáté na 180 °C asi 10 minut. Nechte zchladnout.",
+    "Suroviny na krém vymíchejte v robotu, pozor na přešlehání.",
+    "Oba džemy promíchejte, mají mít hustší konzistenci.",
+    "Korpus nakrájejte na 4–5 stejně širokých pásů, potřete je džemem a pak krémem.",
+    "Srolujte první pás, napojte na něj další a pokračujte, až vznikne celý dort.",
+    "Postavte ho na podnos, případné nerovnosti nahoře seřízněte, ozdobte a nechte pár hodin v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/958435753719635"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

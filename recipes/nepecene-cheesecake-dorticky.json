@@ -1,0 +1,81 @@
+{
+  "id": "nepecene-cheesecake-dorticky",
+  "nazov": "Nepečené cheesecake dortíky na linecké sušence",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "nepečené",
+    "cheesecake"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cheesecake",
+      "polozky": [
+        {
+          "mnozstvo": 550,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 70,
+          "mnozstvoDo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilková pasta"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "g",
+          "nazov": "plátková želatína",
+          "poznamka": "nebo 8 g práškové se 40 ml vody"
+        }
+      ]
+    },
+    {
+      "skupina": "Navíc",
+      "polozky": [
+        {
+          "nazov": "linecké sušienky",
+          "poznamka": "průměr 7–8 cm"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Želatinu namočte do studené vody na 5–10 minut.",
+    "Sýr s cukrem dobře promíchejte (v robotu metlou na nízkou rychlost) a přidejte vanilkovou pastu.",
+    "Smetanu zahřejte a rozpusťte v ní vymačkanou želatinu. Přidejte k ní trochu sýrové směsi, aby se ochladila a nevznikly hrudky, a pak ji spojte se zbytkem.",
+    "Rozlijte (nejlépe sáčkem) do silikonové formy položené na pevné podložce a poklepáním odstraňte bubliny.",
+    "Nechte ztuhnout v lednici a pak aspoň přes noc zamrazit.",
+    "Pár hodin před podáváním dortíky vyloupněte, postavte na [linecké sušenky](recept:odporucane-linecke-kolaciky) a ozdobte ovocem."
+  ],
+  "tipy": [
+    "Jsou určené k rychlé spotřebě.",
+    "Autorka použila formu BigShot."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Víkendové pečení",
+    "url": "https://www.facebook.com/reel/4386732714906696"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

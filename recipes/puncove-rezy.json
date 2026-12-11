@@ -1,0 +1,115 @@
+{
+  "id": "puncove-rezy",
+  "nazov": "Punčové řezy",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "plechový koláč",
+    "alkohol",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Piškot (na jeden plát)",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "nazov": "potravinárske farbivo",
+          "poznamka": "na 1–2 pláty"
+        }
+      ]
+    },
+    {
+      "skupina": "Punčový rozvar",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "malinový sirup"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a poleva",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "horúca voda",
+          "poznamka": "podle potřeby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Upečte tři piškotové pláty, jeden nebo dva obarvěte.",
+    "Sirup, vodu, kůru a cukr svařte, nechte vychladnout a přidejte citronovou šťávu a rum.",
+    "Jeden plát nakrájejte na 6 dílů, lépe se s nimi pracuje.",
+    "Na plech dejte první plát, lehce ho pokapejte rozvarem a potřete rybízovou marmeládou. Díly nakrájeného plátu namáčejte v rozvaru a skládejte vedle sebe.",
+    "Vrch potřete marmeládou, přiklopte posledním plátem, zatižte plechem a dejte aspoň na dvě hodiny do lednice.",
+    "Polevu z moučkového cukru, citronové šťávy a horké vody pořádně rozmíchejte, případně obarvěte, natřete na řezy a ozdobte."
+  ],
+  "tipy": [
+    "Příspěvek neuvádzí teplotu pro piškot. Běžně se tenký piškotový plát peče při 180 °C asi 10–15 minut.",
+    "Z příspěvku není jasné, zda je dávka těsta na jeden plát, nebo na všechny tři. Zde je uvedena na jeden plát."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/28137927625837963/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

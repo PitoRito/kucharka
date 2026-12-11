@@ -1,0 +1,53 @@
+{
+  "id": "kokosovy-krem-raffaello",
+  "nazov": "Kokosový krém à la Raffaello",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos nasypte do smetany a zahřejte na mírném plameni těsně k bodu varu (smetana se začne kouřit, ale nebublá).",
+    "Horkou směs nalijte na čokoládu, vymíchejte dohladka a promixujte tyčovým mixérem.",
+    "Zakryjte fólií a nechte přes noc v lednici.",
+    "Vychlazený krém vyšlehejte s mascarpone do pevného hladkého krému."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – verisweet.cz",
+    "url": "https://www.facebook.com/61577614594284/posts/pfbid034aqWtNcM7yg3wRw3LQCm3wVFK2RX8YuSEm72jsLg2zRtKJQfGZ3jir89naHDrNTsl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

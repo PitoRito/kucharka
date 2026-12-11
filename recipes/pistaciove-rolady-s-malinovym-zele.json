@@ -1,0 +1,125 @@
+{
+  "id": "pistaciove-rolady-s-malinovym-zele",
+  "nazov": "Pistáciové roládky s malinovým želé",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "pistácie",
+    "ovocie",
+    "roláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto na roládu",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "55 g + 20 g"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "pistáciová múka"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "rastlinný olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Pistáciová šlehaná ganache",
+      "polozky": [
+        {
+          "mnozstvo": 135,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, horká"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %, studená"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinové želé",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "malinové pyré"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "pektín NH"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "sekané pistácie"
+        },
+        {
+          "nazov": "maliny",
+          "poznamka": "čerstvé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ganache připravte den předem: čokoládu s pistáciovou pastou zalijte smetanou zahřátou těsně pod bod varu a promixujte tyčovým mixérem. Přilijte studenou smetanu, znovu promixujte, zakryjte fólií na kontakt a nechte aspoň 8 hodin v lednici.",
+    "Želé: pyré zahřejte asi na 40 °C, přisypte cukr smíchaný s pektinem, přiveďte k varu a 2 minuty povařte. Nalijte do čisté nádoby, zakryjte fólií a vychlaďte. Ztuhlé rozmixujte dohladka a dejte do sáčku.",
+    "Bílky šlehejte nejdřív pomalu do pěny, pak postupně přisypte 55 g cukru a vyšlehejte pevný sníh.",
+    "Žloutky krátce prošlehejte se zbylým cukrem a olejem. Vmíchejte část sněhu, pak vše vlijte ke zbytku sněhu a stěrkou spojte. Přidejte prosátou mouku a pistáciovou mouku a lehce promíchejte.",
+    "Rozetřete na plech asi 25 × 35 cm a pečte v troubě předehřáté na 190 °C asi 10 minut do zlatova. Nechte krátce zchladnout, překlopte na papír poprášený moučkovým cukrem, nechte vychladnout a sloupněte papír.",
+    "Ganache vyšlehejte na střední rychlost do pevna. Asi polovinu rozetřete na plát, pevně zarolujte a dejte aspoň na hodinu do lednice.",
+    "Roládu nakrájejte na řezy asi 4,5 cm, boky potřete tenkou vrstvou krému a obalte v pistáciích.",
+    "Zbytek ganache nastříkejte navrch (špička Wilton M1), doprostřed dejte želé a ozdobte malinami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – verisweet.cz",
+    "url": "https://www.facebook.com/61577614594284/posts/pfbid02LsqGL3bFtpjsUzzL8D8Uc8uRjvhTXS1BWJ32VgDQH1fn1QKU21D9MuA4QJ3Nzs2fl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

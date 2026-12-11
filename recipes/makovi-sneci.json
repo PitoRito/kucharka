@@ -1,0 +1,139 @@
+{
+  "id": "makovi-sneci",
+  "nazov": "Makoví šneci s krémem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "kysnuté",
+    "mak",
+    "dezert"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "vlažné"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kocka",
+          "nazov": "droždie",
+          "poznamka": "nebo 1 sáček sušeného"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "mnozstvoDo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z droždí, trochy vlažného mléka a cukru udělejte kvásek. Se zbytkem surovin vypracujte hladké těsto a nechte ho přikryté vykynout.",
+    "Náplň: mléko s cukrem a máslem zahřejte, přisypte mák a za stálého míchání vařte 5–10 minut do zhoustnutí. Přidejte vanilkový cukor a sůl a nechte vychladnout.",
+    "Vykynuté těsto rozválejte na obdélník, potřete náplní, zarolujte a nakrájejte na šneky. Skládejte je do vymazané formy a nechte ještě chvíli kynout.",
+    "Pečte při 180 °C (horní a dolní ohřev) asi 20–25 minut.",
+    "Suroviny na krém promíchejte a potřete jím ještě teplé šneky."
+  ],
+  "tipy": [
+    "Příspěvek uvádí suroviny, náplň a pečení. Zpracování kynutého těsta a tvarování šneků je doplněné běžným postupem.",
+    "Klidně udělejte dvojitou dávku náplně, ať nejsou šneci suší."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1330662658923513"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

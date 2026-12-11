@@ -1,0 +1,69 @@
+{
+  "id": "pavlova-z-4-bilku",
+  "nazov": "Pavlova ze 4 bílků",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "sneh",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do bílků postupně zašlehávejte cukr, dokud není sníh pevný a lesklý. Stěrkou opatrně vmíchejte citronovou šťávu a škrob.",
+    "Na plech s papírem nastříkejte cukrářskou špičkou kruh.",
+    "Vložte do trouby vyhřáté na 150 °C, hned snižte na 100 °C a sušte 2 hodiny. Pak troubu vypněte a nechte pavlovu v ní vychladnout.",
+    "Ozdobte krémem z vyšlehaného mascarpone se smetanou a ovocem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1510130043723342/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

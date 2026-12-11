@@ -1,0 +1,171 @@
+{
+  "id": "makovo-tvarohovy-kolac-s-posypkou",
+  "nazov": "Makovo-tvarohový koláčik s posýpkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "dezert",
+    "mak",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 73,
+  "ingrediencie": [
+    {
+      "skupina": "Posýpka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krehký spodok",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 50,
+          "mnozstvoDo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.33,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Maková vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "jemný tvaroh"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "vanilka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Posýpka: zmiešajte suroviny, kým nemajú konzistenciu mokrého piesku, a dajte chladiť.",
+    "Spodok: studené maslo rýchlo spracujte s múkou a cukrom na mrveničku, pridajte vajce, soľ a vanilku a krátko vypracujte cesto. Natlačte ho na dno formy (priemer asi 24 cm) vystlanej papierom, popichajte vidličkou a dajte na 30 minút do chladničky. Potom predpečte 8 minút pri 175 °C.",
+    "Maková vrstva: mlieko, smotanu, cukor, soľ a maslo zohrejte, kým sa maslo nerozpustí. Prisypte mak a na miernom ohni varte 5–6 minút. Vlejte škrob rozmiešaný s trochou mlieka a povarte 1–2 minúty. Odstavte.",
+    "Vajce so žĺtkom rozšľahajte a postupne doň vmiešajte trochu teplej (nie horúcej) makovej zmesi. Takto zohriate vajcia potom pomaly vmiešajte späť do maku, aby sa nezrazili.",
+    "Tvarohovú vrstvu len krátko zmiešajte, nešľahajte.",
+    "Na predpečený spodok vylejte mak, naň lyžicou rovnomerne rozložte tvaroh a posypte posýpkou.",
+    "Pečte asi 65 minút pri 170 °C, stred má byť ešte trasľavý. Nechajte vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – WeraCakes",
+    "url": "https://www.facebook.com/reel/2097082217584766"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

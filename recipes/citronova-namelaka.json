@@ -1,0 +1,63 @@
+{
+  "id": "citronova-namelaka",
+  "nazov": "Citronová namelaka",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Namelaka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "g",
+          "nazov": "želatína",
+          "poznamka": "nabobtnaná"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kapek"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mléko zahřejte s citronovou kůrou, přidejte nabobtnalou želatinu a nalijte na bílou čokoládu.",
+    "Promixujte tyčovým mixérem do hladké emulze.",
+    "Přidejte citronovou šťávu a studenou smetanu.",
+    "Zakryjte fólií na kontakt a nechte v lednici aspoň 6–8 hodin, ideálně přes noc.",
+    "Před použitím nešlehejte, jen promíchejte stěrkou dohladka a zdobte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Verčiny mňamky",
+    "url": "https://www.facebook.com/reel/1000788699599067"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

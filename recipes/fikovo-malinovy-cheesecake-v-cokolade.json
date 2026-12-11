@@ -1,0 +1,153 @@
+{
+  "id": "fikovo-malinovy-cheesecake-v-cokolade",
+  "nazov": "Nepečený fíkovo-malinový cheesecake v čokoládě",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "cheesecake",
+    "ovocie",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Fíkovo-malinové kompotové",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "malinové pyré"
+        },
+        {
+          "mnozstvo": 27,
+          "jednotka": "g",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 267,
+          "jednotka": "g",
+          "nazov": "čerstvé figy"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 37,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2.3,
+          "jednotka": "g",
+          "nazov": "pektín NH"
+        }
+      ]
+    },
+    {
+      "skupina": "Máslová sušenka",
+      "polozky": [
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Cheesecake mousse",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "krémový syr"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "teplá"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "g",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "plátok",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "olej"
+        },
+        {
+          "nazov": "farba na čokoládu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kompotové: pyré s vodou a medem zahřejte, přisypte cukr smíchaný s pektinem a povařte. Přidejte nakrájené fíky, krátce provařte, nastříkejte do malých formiček a nechte ztuhnout.",
+    "Sušenka: vypracujte těsto, vyválejte na 4 mm, vykrajujte obdélníčky a pečte při 170 °C asi 10 minut.",
+    "Mousse: želatinu namočte. V teplé smetaně s cukrem rozpusťte želatinu a citronovou šťávu, vmíchejte do krémového sýra a nakonec vmíchejte studenou smetanu vyšlehanou do měkkých špiček.",
+    "Formu naplňte krémem do 3/4, vložte kompotové a sušenku, doplňte zbytkem krému a zamrazte.",
+    "Čokoládu rozpusťte s olejem, obarvěte a zmrazené dezerty polijte."
+  ],
+  "tipy": [
+    "Autorka použila silikonovou formu na cihličky (SilikoMart SF026)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/28292301880436653/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

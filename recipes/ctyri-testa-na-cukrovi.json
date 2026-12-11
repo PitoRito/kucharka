@@ -1,0 +1,170 @@
+{
+  "id": "ctyri-testa-na-cukrovi",
+  "nazov": "Čtyři těsta na cukroví: pistáciové rohlíčky a linecké (makové, kakaové, malinové)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "pistácie",
+    "mak",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Pistáciové rohlíčky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté pistácie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na obalení, s vanilkovým cukrem"
+        },
+        {
+          "nazov": "vanilkový cukor",
+          "poznamka": "na obalení"
+        }
+      ]
+    },
+    {
+      "skupina": "Makové linecké",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "nemusí být"
+        }
+      ]
+    },
+    {
+      "skupina": "Kakaové linecké",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinové linecké",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny",
+          "poznamka": "namleté"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Každé těsto zpracujte zvlášť: suroviny rychle spojte v hladké těsto, zabalte do fólie a nechte v lednici odpočinout.",
+    "Pistáciové rohlíčky: z těsta tvarujte malé rohlíčky a pečte při 170 °C asi 10–12 minut, jen dokud lehce nezezlátnou. Ještě teplé obalte v moučkovém cukru smíchaném s vanilkovým.",
+    "Linecká těsta vyválejte na asi 3 mm, vykrajujte tvary a pečte při 170 °C asi 8–10 minut. Slepte podle chuti."
+  ],
+  "tipy": [
+    "Původní příspěvek uvádí jen suroviny. Postup a teploty jsou doplněné podle nejběžnějších receptů na rohlíčky a linecké (170 °C), první plech zkontrolujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1681072183295793/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
