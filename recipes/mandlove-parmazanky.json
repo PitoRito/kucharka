@@ -1,0 +1,98 @@
+{
+  "id": "mandlove-parmazanky",
+  "nazov": "Mandlové parmazánky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "mletý"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "morská soľ",
+          "poznamka": "nemusí být"
+        },
+        {
+          "nazov": "tymian",
+          "poznamka": "pár snítek, nebo rozmarýn"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, parmazán, sůl a pepř, přidejte studené máslo na kousky a vejce.",
+    "Rychle vypracujte těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vyválejte na 3–4 mm a vykrajujte kolečka nebo jiné tvary.",
+    "Přeneste na plech s papírem a posypte mandlemi, parmazánem a podle chuti tymiánem.",
+    "Pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova."
+  ],
+  "tipy": [
+    "Mandle můžete nahradit lískovými ořechy nebo pistáciemi. Těsto lze připravit den předem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

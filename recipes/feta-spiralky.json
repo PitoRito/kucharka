@@ -1,0 +1,101 @@
+{
+  "id": "feta-spiralky",
+  "nazov": "Feta spirálky se sušenými rajčaty",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 18,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "feta"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené paradajky",
+          "poznamka": "v oleji, okapané"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krémový syr",
+          "poznamka": "Lučina, Philadelphia"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušená bazalka",
+          "poznamka": "nebo čerstvá"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "čerstvě mletý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozdrobenou fetu smíchejte s krémovým sýrem, nadrobno nakrájenými rajčaty, česnekem, oreganem, bazalkou a pepřem.",
+    "Z mouky, studeného másla, vejce a soli rychle zpracujte těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vyválejte obdélník asi 30 × 40 cm a rozetřete na něj náplň.",
+    "Pevně srolujte a krájejte plátky 1–1,5 cm.",
+    "Klaďte na plech s papírem a pečte v troubě předehřáté na 180 °C 15–18 minut dozlatova."
+  ],
+  "tipy": [
+    "Místo fety můžete použít balkánský nebo kozí sýr. Těsto lze připravit den předem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

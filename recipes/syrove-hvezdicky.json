@@ -1,0 +1,71 @@
+{
+  "id": "syrove-hvezdicky",
+  "nazov": "Sýrové hvězdičky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 55,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "gouda, čedar nebo parmazán"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření a posyp",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "sezamové semienka",
+          "poznamka": "nebo mák, kmín, nasekané mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, najemno nastrouhaný sýr, studené máslo na kostičky a žloutky.",
+    "Rychle zpracujte hladké těsto, zabalte a nechte aspoň hodinu, nejlépe přes noc, v lednici.",
+    "Nechte 10 minut povolit, vyválejte na 3 mm a vykrajujte hvězdičky.",
+    "Přeneste na plech s papírem, potřete rozšlehaným vejcem a posypte semínky.",
+    "Pečte v troubě předehřáté na 175 °C asi 10 minut dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

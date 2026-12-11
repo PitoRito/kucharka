@@ -1,0 +1,125 @@
+{
+  "id": "houbove-kosicky",
+  "nazov": "Houbové košíčky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "huby"
+  ],
+  "porcie": 24,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Košíčky",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, čedar, eidam nebo gouda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "šampiňóny",
+          "poznamka": "čerstvé, nebo směs hub"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "menší"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "nebo olej"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "Lučina, Philadelphia"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, parmazán nebo eidam"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "tymian",
+          "poznamka": "nebo majoránka"
+        },
+        {
+          "nazov": "petržlenová vňať",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, sýra, soli, pepře, másla a vejce rychle zpracujte těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vyválejte na 3–4 mm, vykrajujte kolečka a vložte je do formiček.",
+    "Na másle orestujte nadrobno nakrájenou cibuli, přidejte houby a česnek, osolte, opepřete, okořeňte a duste, dokud se nevypaří tekutina.",
+    "Do vychladlé směsi vmíchejte krémový sýr a polovinu strouhaného sýra.",
+    "Košíčky naplňte, posypte zbylým sýrem a pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova."
+  ],
+  "tipy": [
+    "Košíčky lze upéct den předem a naplnit až v den podávání."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

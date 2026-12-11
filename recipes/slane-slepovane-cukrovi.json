@@ -1,0 +1,119 @@
+{
+  "id": "slane-slepovane-cukrovi",
+  "nazov": "Slané slepované cukroví se sýrovou náplní",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "čedar, eidam nebo gouda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá sladká paprika",
+          "poznamka": "sladká nebo uzená"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "Philadelphia, Lučina"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kyslá smotana",
+          "poznamka": "nebo crème fraîche"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "najemno nastrouhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "čerstvé bylinky",
+          "poznamka": "pažitka, petržel nebo kopr"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "nazov": "sezamové semienka",
+          "poznamka": "nebo mák, kmín, sušené bylinky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse smíchejte mouku, sůl, papriku a nastrouhaný sýr, přidejte studené máslo na kostičky a vejce.",
+    "Rychle vypracujte hladké těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Vyválejte na 3–4 mm a vykrajujte kolečka nebo jiné tvary, posypte semínky.",
+    "Pečte v troubě předehřáté na 170 °C 12–15 minut dozlatova a nechte vychladnout.",
+    "Smíchejte sýr, zakysanou smetanu, česnek, nastrouhaný sýr, sůl, pepř a bylinky. Kolečka slepujte a nechte krátce v lednici."
+  ],
+  "tipy": [
+    "Náplň můžete obměnit, třeba na šunkovou nebo nivovou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

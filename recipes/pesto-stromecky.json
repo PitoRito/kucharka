@@ -1,0 +1,98 @@
+{
+  "id": "pesto-stromecky",
+  "nazov": "Pesto stromečky z listového těsta",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "rýchle"
+  ],
+  "porcie": 22,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balenie",
+          "nazov": "lístkové cesto",
+          "poznamka": "cca 550 g"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "parmezán",
+          "poznamka": "strouhaný, na posypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Pesto",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "bazalka",
+          "poznamka": "čerstvá"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "píniové oriešky",
+          "poznamka": "nebo vlašské ořechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bazalku, parmazán, oříšky, česnek, olej, sůl a pepř rozmixujte na hladké pesto.",
+    "Listové těsto rozválejte, potřete pestem, přiklopte druhým plátem a lehce přitlačte.",
+    "Vykrajujte stromečky a klaďte je na plech s papírem.",
+    "Potřete rozšlehaným vejcem a posypte parmazánem.",
+    "Pečte v troubě předehřáté na 200 °C (horkovzduch 180 °C) 12–15 minut dozlatova."
+  ],
+  "tipy": [
+    "Pesto může být i kupované nebo z medvědího česneku."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

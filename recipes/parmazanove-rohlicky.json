@@ -1,0 +1,82 @@
+{
+  "id": "parmazanove-rohlicky",
+  "nazov": "Parmazánové rohlíčky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "mletý"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, parmazán, sůl a pepř, přidejte studené máslo na kostičky a vejce.",
+    "Rychle vypracujte hladké těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vyválejte na 4–5 mm a vykrajujte rohlíčky.",
+    "Klaďte na plech s papírem a posypte parmazánem.",
+    "Pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova."
+  ],
+  "tipy": [
+    "Do těsta můžete přidat sušené bylinky nebo špetku česneku."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

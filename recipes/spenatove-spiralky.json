@@ -1,0 +1,108 @@
+{
+  "id": "spenatove-spiralky",
+  "nazov": "Špenátové spirálky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "špenát"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 18,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "špenát",
+          "poznamka": "nebo 200 g mraženého"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "feta",
+          "poznamka": "nebo balkánský sýr"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "Lučina, Philadelphia"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "muškátový oriešok"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "parmezán",
+          "poznamka": "strouhaný, volitelně na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špenát krátce poduste na olivovém oleji s česnekem, nechte vychladnout a vymačkejte tekutinu.",
+    "Smíchejte ho s fetou, krémovým sýrem, solí, pepřem a muškátem.",
+    "Těsto (z mouky, másla, vejce a soli) rozválejte na obdélník asi 30 × 40 cm a rozetřete na něj náplň.",
+    "Pevně srolujte, nechte asi 10 minut v lednici a krájejte plátky 1–1,5 cm.",
+    "Klaďte na plech s papírem, můžete posypat parmazánem, a pečte v troubě předehřáté na 180 °C 15–18 minut dozlatova."
+  ],
+  "tipy": [
+    "Můžete použít i listové těsto. Spirálky chutnají teplé i studené."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

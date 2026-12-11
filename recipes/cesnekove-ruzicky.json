@@ -1,0 +1,105 @@
+{
+  "id": "cesnekove-ruzicky",
+  "nazov": "Česnekové růžičky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, čedar, eidam, gouda nebo parmazán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dochucení",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "strúčik",
+          "nazov": "cesnak",
+          "poznamka": "prolisovaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "tymian"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "nazov": "petržlenová vňať",
+          "poznamka": "nasekaná, nebo pažitka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy prosejte mouku, přidejte sýr, sůl, česnek, oregano, tymián, pepř, vejce a studené máslo na kousky.",
+    "Rychle vypracujte těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Těsto dejte do sáčku s hvězdicovou špičkou a na plech s papírem stříkejte malé růžičky.",
+    "Posypte parmazánem a bylinkami.",
+    "Pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova."
+  ],
+  "tipy": [
+    "Na stříkání musí být těsto měkčí; když je po vychlazení moc tuhé, nechte ho chvíli povolit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

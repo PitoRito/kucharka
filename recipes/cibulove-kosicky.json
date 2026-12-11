@@ -1,0 +1,106 @@
+{
+  "id": "cibulove-kosicky",
+  "nazov": "Cibulové košíčky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 24,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "casVarenia": 18,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "3–4 větší, cca 500 g"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "trstinový cukor",
+          "poznamka": "nebo krupicový"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "balzamikový ocot",
+          "poznamka": "nebo bílý vinný"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "čerstvě mletý"
+        },
+        {
+          "nazov": "tymian",
+          "poznamka": "nebo rozmarýn"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, ementál, gouda nebo parmazán"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cibuli nakrájejte na tenké půlměsíčky a na másle s olejem ji pomalu restujte 15–20 minut dozlatova. Přidejte cukr, balzamiko a tymián, osolte, opepřete a nechte vychladnout.",
+    "Z mouky, másla, vejce a soli vypracujte těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vyválejte na 3–4 mm, vykrajujte kolečka a vložte je do formiček.",
+    "Naplňte vychladlou cibulovou směsí a posypte sýrem.",
+    "Pečte v troubě předehřáté na 180 °C 15–18 minut dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

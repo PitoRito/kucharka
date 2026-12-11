@@ -1,0 +1,108 @@
+{
+  "id": "nivove-cukrovi-s-orechy",
+  "nazov": "Nivové cukroví s ořechy",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 38,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "niva",
+          "poznamka": "nastrouhaná"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "rozmarín",
+          "poznamka": "a tymián"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "sušená cibuľa"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "rasca"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "čerstvě mletý"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření a ozdobu",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "půlky nebo nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte všechny suroviny na těsto a vypracujte ho.",
+    "Vytvarujte váleček, zabalte a nechte aspoň hodinu v lednici.",
+    "Vyválejte na 5 mm a vykrajujte hvězdičky nebo jiné tvary.",
+    "Přeneste na plech s papírem, potřete vejcem a ozdobte ořechy.",
+    "Pečte v troubě předehřáté na 180 °C asi 10 minut dozlatova."
+  ],
+  "tipy": [
+    "Niva je slaná, solte opatrně. Ořechy můžete předem lehce opražit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

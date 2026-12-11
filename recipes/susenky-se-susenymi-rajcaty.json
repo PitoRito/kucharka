@@ -1,0 +1,80 @@
+{
+  "id": "susenky-se-susenymi-rajcaty",
+  "nazov": "Sušenky se sušenými rajčaty",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 38,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, parmazán, gouda nebo čedar"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "sušené paradajky",
+          "poznamka": "v oleji, okapané, nadrobno"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "sušené bylinky",
+          "poznamka": "tymián, oregano, bazalka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "čierne korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse smíchejte mouku, sůl, bylinky, pepř, sýr a rajčata, přidejte studené máslo a vejce.",
+    "Rychle vypracujte hladké těsto, zabalte a nechte aspoň 30 minut v lednici.",
+    "Vytvořte váleček o průměru 4–5 cm a krájejte plátky silné asi 5 mm.",
+    "Rozložte na plech s papírem s malými rozestupy.",
+    "Pečte v troubě předehřáté na 170 °C 12–15 minut dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

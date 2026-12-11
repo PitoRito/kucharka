@@ -1,0 +1,84 @@
+{
+  "id": "kminove-pracny",
+  "nazov": "Kmínové pracny",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný, čedar, eidam nebo gouda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "rasca",
+          "poznamka": "drcený nebo celý"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp (volitelně)",
+      "polozky": [
+        {
+          "nazov": "rasca"
+        },
+        {
+          "nazov": "hrubá soľ"
+        },
+        {
+          "nazov": "tvrdý syr",
+          "poznamka": "strouhaný"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, sýr, sůl a kmín, přidejte studené máslo na kousky a vejce a rychle zpracujte těsto.",
+    "Zabalte a nechte aspoň 30 minut v lednici.",
+    "Malé kousky těsta vtlačte do vymazaných a moukou vysypaných formiček na pracny.",
+    "Můžete posypat kmínem, hrubou solí nebo sýrem.",
+    "Pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova. Vychladlé uložte do uzavřené dózy."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

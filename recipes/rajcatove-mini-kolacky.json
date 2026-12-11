@@ -1,0 +1,103 @@
+{
+  "id": "rajcatove-mini-kolacky",
+  "nazov": "Rajčatové mini koláčky",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 24,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "casVarenia": 18,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný, nebo Grana Padano"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušené paradajky",
+          "poznamka": "v oleji, okapané"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "Žervé, Lučina"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "parmezán",
+          "poznamka": "strouhaný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano"
+        },
+        {
+          "nazov": "bazalka",
+          "poznamka": "čerstvá nebo sušená"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, parmazán, sůl, máslo a vejce a rychle zpracujte hladké těsto. Zabalte a nechte aspoň 30 minut v lednici.",
+    "Rajčata nakrájejte nadrobno a smíchejte se sýrem, parmazánem, prolisovaným česnekem, oreganem, bazalkou a pepřem.",
+    "Těsto vyválejte na 3–4 mm, vykrajujte kolečka, vložte je do formiček na mini koláčky a přitlačte.",
+    "Naplňte náplní a posypte parmazánem.",
+    "Pečte v troubě předehřáté na 180 °C 15–18 minut dozlatova. Ozdobte čerstvou bazalkou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1835660997710258/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}
