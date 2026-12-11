@@ -1,0 +1,103 @@
+{
+  "id": "limetkovo-citronovy-mini-cheesecake",
+  "nazov": "Limetkovo-citronový mini cheesecake",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "cheesecake",
+    "citrón",
+    "nepečené"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Kelímky (100 ml):",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "tvaroh vo vaničke"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "náplň limetka-citrón",
+          "poznamka": "Dr. Oetker"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "nazov": "limetková šťava"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "limetková kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "ovocný rozvar",
+          "poznamka": "z lesního ovoce, nemusí být"
+        },
+        {
+          "nazov": "limetka",
+          "poznamka": "na ozdobu"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky rozdrťte, smíchejte s rozpuštěným máslem a dejte na dno kelímků.",
+    "Smetanu, tvaroh, mascarpone a náplň vyšlehejte do pevného krému a dochuťte cukrem, limetkovou šťávou a kůrou.",
+    "Na sušenky můžete dát rozvar z lesního ovoce, pak krém.",
+    "Ozdobte sušenkami, kousky limetky a citronu a čokoládou."
+  ],
+  "tipy": [
+    "Vyjde asi 10 kelímků po 100 ml."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

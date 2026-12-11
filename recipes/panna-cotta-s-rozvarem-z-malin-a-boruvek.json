@@ -1,0 +1,81 @@
+{
+  "id": "panna-cotta-s-rozvarem-z-malin-a-boruvek",
+  "nazov": "Panna cotta s rozvarem z malin a borůvek",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "ovocie"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Kelímky (100 ml):",
+  "ingrediencie": [
+    {
+      "skupina": "Panna cotta",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "31 % a více"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Rozvar",
+      "polozky": [
+        {
+          "nazov": "mrazené maliny"
+        },
+        {
+          "nazov": "mrazené čučoriedky"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "kukuričný škrob",
+          "poznamka": "rozmíchaný v trošce vody"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smetanu dejte do kastrůlku s cukrem a semínky z rozříznutého vanilkového lusku a pomalu zahřívejte.",
+    "Mezitím namočte želatinu do studené vody.",
+    "Smetanu zahřejte těsně pod bod varu (nesmí bublat), odstavte, přidejte vymačkanou želatinu a krátce promíchejte, aby se rozpustila.",
+    "Nalijte do kelímků a nechte několik hodin, nejlépe přes noc, ztuhnout v lednici.",
+    "Ovoce s trochou vody a vanilkovým cukrem provařte, přilijte škrob rozmíchaný ve vodě a ještě provařte.",
+    "Vystydlý rozvar nalijte na panna cottu."
+  ],
+  "tipy": [
+    "Z této dávky vyjde asi 15 kelímků po 100 ml."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

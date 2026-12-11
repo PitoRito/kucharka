@@ -1,0 +1,87 @@
+{
+  "id": "misa-dezert-v-kelimku",
+  "nazov": "Míša dezert v kelímku",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "tvaroh",
+    "čokoláda"
+  ],
+  "porcie": 11,
+  "jednotkaPorcii": "Kelímky (100 ml):",
+  "ingrediencie": [
+    {
+      "skupina": "Vrstvy",
+      "polozky": [
+        {
+          "nazov": "sušienky",
+          "poznamka": "kakaové nebo kokosové"
+        },
+        {
+          "nazov": "parížska šľahačka",
+          "poznamka": "domácí nebo kupovaná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "tvaroh vo vaničke",
+          "poznamka": "tučný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "ovocie"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na dno kelímků dejte sušenky a na ně pařížskou šlehačku.",
+    "Smetanu vyšlehejte s tvarohem a vanilkovým cukrem a navrstvěte jako další vrstvu.",
+    "Smetanu zahřejte, rozmíchejte v ní čokoládu a ganache nalijte na světlou vrstvu.",
+    "Ozdobte ovocem a čokoládou."
+  ],
+  "tipy": [
+    "Vyjde asi 10–12 kelímků po 100 ml."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

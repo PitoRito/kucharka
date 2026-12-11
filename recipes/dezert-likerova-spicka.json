@@ -1,0 +1,118 @@
+{
+  "id": "dezert-likerova-spicka",
+  "nazov": "Dezert „likérová špička“",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "alkohol",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Kelímky:",
+  "ingrediencie": [
+    {
+      "skupina": "Buflery",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Pařížský krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "31 % a více"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "holandské"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "mascarpone",
+          "poznamka": "nemusí být"
+        }
+      ]
+    },
+    {
+      "skupina": "Vaječný krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "plátková želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache navrch",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Den předem svařte smetanu na pařížský krém s kakaem a čokoládou a nechte přes noc v lednici.",
+    "Buflery: bílky vyšlehejte s cukrem, krátce zašlehejte žloutky a vmíchejte prosátou mouku. Hladkou špičkou stříkejte na plech s papírem kolečka o průměru kelímku a pečte při 165 °C 15–20 minut dozlatova.",
+    "Vaječný likér se smetanou zahřejte těsně pod bod varu, odstavte a rozmíchejte v něm namočenou vymačkanou želatinu. Trochu zchladlý nalijte na dno kelímků a nechte asi 2 hodiny ztuhnout.",
+    "Na ztuhlý krém dejte bufler a navrch vyšlehaný pařížský krém (můžete do něj přidat mascarpone).",
+    "Nakonec připravte ganache: smetanu zahřejte pod bod varu, nalijte na nalámanou čokoládu a míchejte dohladka. Nalijte na dezerty a ozdobte."
+  ],
+  "tipy": [
+    "Vyjde asi 20 kelímků podle velikosti."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

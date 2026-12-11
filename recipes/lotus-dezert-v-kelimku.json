@@ -1,0 +1,72 @@
+{
+  "id": "lotus-dezert-v-kelimku",
+  "nazov": "Lotus dezert v kelímku",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Vrstvy",
+      "polozky": [
+        {
+          "nazov": "sušienky Lotus",
+          "poznamka": "nebo jiné karamelové"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "Lotus krém"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "Lotus krém",
+          "poznamka": "rozpuštěný"
+        },
+        {
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "nazov": "ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na dno kelímků rozdrťte sušenky.",
+    "Smetanu, mascarpone, tvaroh a Lotus krém vyšlehejte do pevného krému a navrstvěte na sušenky.",
+    "Ozdobte rozpuštěným Lotus krémem, sušenkami a ovocem."
+  ],
+  "tipy": [
+    "Autorka uvádí jen poměr kus na kus (smetana, mascarpone, tvaroh); obvykle 1 kelímek smetany, 250 g mascarpone a 250 g tvarohu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

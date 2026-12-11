@@ -1,0 +1,119 @@
+{
+  "id": "mechove-mini-dezerty",
+  "nazov": "Mechové mini dezerty",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "do pohára",
+    "špenát",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "baby špenát"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "ml",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 330,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "tvaroh vo vaničke",
+          "poznamka": "tučný"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá vanilka"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "ovocný rozvar",
+          "poznamka": "nebo čerstvé ovoce"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce s vanilkovým a krupicovým cukrem šlehejte do světlé pěny 5–8 minut.",
+    "Špenát rozmixujte s polovinou oleje na hladkou kaši.",
+    "Ke šlehaným vejcím pomalu přilijte zbytek oleje, přidejte kůru, špenátovou kaši a sůl a vmíchejte mouku s práškem do pečiva.",
+    "Pečte na plechu 30 × 40 cm s papírem při 170 °C asi 20 minut (zkouška špejlí) a nechte vychladnout.",
+    "Smetanu vyšlehejte dopolotuha, přidejte tvaroh, mascarpone, cukr a vanilku a krátce vyšlehejte do pevného krému.",
+    "Do kelímků navrstvěte rozdrobený korpus, rozvar nebo ovoce, krém a znovu korpus. Navrch ozdobte krémem a ovocem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25628896360110565/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
