@@ -1,0 +1,90 @@
+{
+  "id": "lieskovoorieskove-pralinky",
+  "nazov": "Lieskovoorieškové pralinky s kávou",
+  "popis": "Bez formičiek, stačí trochu trpezlivosti pri chladení.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "čokoláda",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "jemne nasekané alebo mleté"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté sušienky"
+        },
+        {
+          "mnozstvo": 25,
+          "mnozstvoDo": 30,
+          "jednotka": "ml",
+          "nazov": "espresso"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor povarte vo vode, kým sa nerozpustí.",
+    "Odstavte a primiešajte maslo, čokoládu, sušienky, oriešky a kávu.",
+    "Hmotu prikryte fóliou priamo na povrchu a dajte aspoň na 6 hodín do chladničky.",
+    "Tvarujte guľky a nechajte ich ešte 30 minút v mrazničke.",
+    "Namáčajte ich do čokolády rozpustenej s olejom a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Napiekla",
+    "url": "https://www.facebook.com/reel/1140481041528739"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

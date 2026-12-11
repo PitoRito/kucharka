@@ -1,0 +1,123 @@
+{
+  "id": "makovo-visnove-linecke-srdiecka",
+  "nazov": "Makovo-višňové linecké srdiečka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "mak",
+    "ovocie",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet koliesok:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 270,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "višňový džem"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "40 %"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rastlinný olej",
+          "poznamka": "alebo maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletý mak"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V miske zmiešajte múku, mleté mandle, práškový cukor, mak a soľ. Pridajte studené maslo nakrájané na kocky a žĺtky a vypracujte hladké cesto.",
+    "Cesto zabaľte do fólie a nechajte 1–2 hodiny v chladničke.",
+    "Medzitým pripravte ganache: smotanu zohrejte tesne pod bod varu a zalejte ňou nasekanú bielu čokoládu (200 g). Chvíľu nechajte postáť, premiešajte dohladka (krátko aj ponorným mixérom) a vmiešajte maslo. Prikryte fóliou a nechajte vychladnúť.",
+    "Cesto vyvaľkajte na pomúčenej doske na 4–5 mm a vykrajujte srdiečka.",
+    "Pečte na plechu s papierom pri 170 °C asi 7, najviac 8 minút. Koláčiky majú zostať svetlé a ešte mierne mäkké. Nechajte ich vychladnúť na plechu.",
+    "Polotuhú ganache nastriekajte po obvode spodného koláčika, stred naplňte džemom a priklopte druhým koláčikom.",
+    "Bielu čokoládu na ozdobu rozpustite s olejom, srdiečka do nej namáčajte a posypte makom."
+  ],
+  "tipy": [
+    "Text pôvodného receptu je na Facebooku na konci skrátený. Posledný krok je doplnený podľa surovín na ozdobu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – WeraCakes",
+    "url": "https://www.facebook.com/reel/1160170186391019"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

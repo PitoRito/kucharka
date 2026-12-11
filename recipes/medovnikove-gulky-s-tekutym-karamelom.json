@@ -1,0 +1,109 @@
+{
+  "id": "medovnikove-gulky-s-tekutym-karamelom",
+  "nazov": "Medovníkové guľky s tekutým karamelom",
+  "popis": "Bez prekladania plátov: drobenka z medového cesta, karamelový krém a v strede tekutý karameľ.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "med",
+    "karamel",
+    "orechy",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "konzerva",
+          "nazov": "karamelové Salko",
+          "poznamka": "izbovej teploty"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "vlašské, lieskové alebo mandle"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Polovicu karamelového Salka dajte do misky a vložte do mrazničky, poslúži ako tekutá náplň. Maslo na krém vyberte z chladničky, nech zmäkne.",
+    "Rúru predhrejte na 200 °C (horný aj spodný ohrev).",
+    "Do misky preosejte múku, pridajte práškový cukor, sódu, vajce, mierne zmäknuté maslo, med a soľ. Začnite miešať varechou a dopracujte rukami na doske. Cesto nie je veľmi lepivé.",
+    "Cesto preložte na papier na pečenie, zľahka poprášte múkou a vyvaľkajte plát (tvar nie je dôležitý). Pečte asi 6–7 minút.",
+    "Upečený plát nechajte vychladnúť a rozmixujte na drobné. Asi tretinu odložte na obaľovanie.",
+    "Na krém vyšľahajte mäkké maslo a postupne doň zašľahajte druhú polovicu Salka.",
+    "Zvyšok rozmixovaného cesta zmiešajte s mletými orechmi a krémom a dajte na 30–60 minút do chladničky.",
+    "Z hmoty tvarujte guľky: do každej urobte jamku, vložte kúsok zmrazeného Salka a guľku uzavrite.",
+    "Guľky obaľte v odloženej strúhanke z cesta."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Dcérečka u plotny",
+    "url": "https://www.facebook.com/reel/29185766464379484"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

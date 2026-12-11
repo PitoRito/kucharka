@@ -1,0 +1,134 @@
+{
+  "id": "vianocna-chalupka-s-baileys",
+  "nazov": "Vianočná chalúpka s Baileys",
+  "popis": "Kakaová roládová chalúpka s mascarpone krémom a Baileys, verzia pre dospelých.",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "Vianoce",
+    "dezert",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaový plát",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "veľkosť M"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 95,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "studená voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Smotanový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "Baileys"
+        }
+      ]
+    },
+    {
+      "skupina": "Na pokvapkanie",
+      "polozky": [
+        {
+          "nazov": "Baileys"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "55 %"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "nazov": "perníčky",
+          "poznamka": "dvere a okná"
+        },
+        {
+          "nazov": "snehové pusinky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia s cukrom zohrejte vo vodnom kúpeli na 45 °C a vyšľahajte do hustej peny. Na konci prišľahajte vodu.",
+    "Stierkou vmiešajte preosiatu múku s kakaom. Cesto rozotrite na plech s papierom do obdĺžnika 36 × 30 cm.",
+    "Pečte v rúre vyhriatej na 220 °C (horný aj spodný ohrev) 7–8 minút. Plát hneď stiahnite aj s papierom z plechu, preklopte na čistý papier zľahka poprášený múkou a nechajte vychladnúť.",
+    "Všetky suroviny na krém spolu pomaly vyšľahajte. Časť nechajte na potretie, zvyšok dajte do vrecka.",
+    "Z plátu stiahnite papier. Pozdĺž dlhšej strany odrežte dva pruhy široké 10 cm a rozpoľte ich, vzniknú štyri obdĺžniky 18 × 10 cm na spodok chalúpky. Pokvapkajte ich Baileys a spojte krémom.",
+    "Zo zvyšku plátu odrežte tri užšie pruhy dlhé 18 cm a ukladajte ich ako strechu, vždy spojené krémom.",
+    "Celú chalúpku potrite zvyškom krému a nechajte do druhého dňa v chladničke.",
+    "Ganache: čokoládu zalejte horúcou smotanou, nechajte minútu postáť, vymiešajte a prešľahajte ponorným mixérom. Keď mierne zhustne, potrite ňou chalúpku.",
+    "Kým ganache stuhne, obložte strechu piškótami. Ozdobte perníčkami a pusinkami ako snehom."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Víkendové pečení",
+    "url": "https://www.facebook.com/reel/25363516266631807"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

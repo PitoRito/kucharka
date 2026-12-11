@@ -1,0 +1,84 @@
+{
+  "id": "lieskovoorieskove-hniezda",
+  "nazov": "Lieskovoorieškové hniezdočká",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy",
+          "poznamka": "pražené"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "mleté sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Navyše",
+      "polozky": [
+        {
+          "nazov": "lieskovoorieškový krém",
+          "poznamka": "na plnenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nadrobno nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do hrnca dajte vodu, cukor a maslo. Keď sa maslo začne topiť, pridajte čokoládu, premiešajte a nechajte chvíľu na miernom ohni povariť.",
+    "Odstavte a vmiešajte mleté sušienky a mleté pražené oriešky. Nechajte vychladnúť a potom pol až jednu hodinu v chladničke.",
+    "Hmotu delte na rovnaké kúsky (asi 15 g), vytvarujte guľky a obaľte ich v nasekaných orieškoch.",
+    "Do každej guľky urobte v strede jamku a cez vrecko ju naplňte orieškovým krémom."
+  ],
+  "tipy": [
+    "Pôstna verzia: maslo nahraďte margarínom a použite horkú čokoládu a pôstne sušienky, množstvá ostávajú rovnaké."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/1565169561311106"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

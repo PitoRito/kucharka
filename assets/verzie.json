@@ -76,7 +76,11 @@
    "osie-hniezda-orechove",
    "osie-hniezda-so-zltkovym-kremom",
    "vosie-hniezda-piskotove",
-   "malinove-vcelie-uliky"
+   "malinove-vcelie-uliky",
+   "snickers-uliky",
+   "malinove-uly-s-pistaciovym-kremom",
+   "vcelie-uliky-styri-prichute",
+   "pistaciove-uly"
   ]
  },
  {
@@ -200,7 +204,8 @@
    "parizske-rozky",
    "parizske-rozky-orechove",
    "parizske-rozky-s-maslovym-kremom",
-   "parizske-rozky-z-formicky"
+   "parizske-rozky-z-formicky",
+   "makove-a-kokosove-ovocne-rozky"
   ]
  },
  {
@@ -255,7 +260,12 @@
    "linecke-s-orechovou-plnkou",
    "pudingove-cukrovi",
    "linecke-s-makom-a-lemon-curd",
-   "citronove-kolieska"
+   "citronove-kolieska",
+   "linecke-s-cokoladovo-malinovym-kremom",
+   "makovo-visnove-linecke-srdiecka",
+   "lotus-linecke",
+   "ischelske-torticky",
+   "nevestky"
   ]
  },
  {
@@ -287,7 +297,8 @@
   "odporucany": "odporucane-medove-gulky",
   "verzie": [
    "medove-gulky",
-   "medovnikove-gulky"
+   "medovnikove-gulky",
+   "medovnikove-gulky-s-tekutym-karamelom"
   ]
  }
 ]

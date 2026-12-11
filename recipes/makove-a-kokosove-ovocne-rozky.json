@@ -1,0 +1,140 @@
+{
+  "id": "makove-a-kokosove-ovocne-rozky",
+  "nazov": "Makové a kokosové ovocné rožky",
+  "popis": "Variant parížskych rožkov s ovocným krémom, vydrží aj na candy bare.",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "drobné",
+    "kokos",
+    "mak",
+    "ovocie",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Rožky",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "alebo 200 g mletého maku"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "Zlatý krém"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "lyofilizované jahody alebo maliny"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "biela alebo ruby čokoláda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rastlinný olej"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakaové maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mak",
+          "poznamka": "celý, k makovým rožkom"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "lyofilizované ovocie"
+        },
+        {
+          "nazov": "lupienky ruží"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom zohrievajte nad parou, kým sa cukor nerozpustí. Potom ich vyšľahajte na pevný sneh.",
+    "Stierkou krátko vmiešajte kokos alebo mak, nemiešajte dlho.",
+    "Hmotu dajte do vrecka s hladkou špičkou a nastriekajte rožky.",
+    "Pečte pri 200 °C 5 minút, potom ich nechajte 10 minút dosušiť pri pootvorených dvierkach.",
+    "Z mlieka, cukru, vanilkového cukru a Zlatého krému uvarte hustý puding, prikryte ho fóliou a nechajte vychladnúť.",
+    "Asi pol hodiny pred šľahaním vyberte maslo aj puding z chladničky, aby mali rovnakú teplotu.",
+    "Maslo vyšľahajte s práškovým cukrom do biela a postupne zašľahajte puding. Lyofilizované ovocie rozdrvte na čo najjemnejší prášok a zašľahajte do krému.",
+    "Krém nastriekajte ozdobnou špičkou na rožky a nechajte stuhnúť v chladničke.",
+    "Čokoládu s olejom a kakaovým maslom rozpustite (napr. v mikrovlnke), k makovým rožkom pridajte celý mak.",
+    "Rožky namáčajte tak, aby bol krém celý ponorený, nechajte odkvapkať a ozdobte."
+  ],
+  "tipy": [
+    "Rožky sú prirodzene bezlepkové.",
+    "Čím jemnejší je prášok z lyofilizovaného ovocia, tým lepšie sa krém strieka."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Brusnica bakery",
+    "url": "https://www.facebook.com/reel/1474817331145276"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

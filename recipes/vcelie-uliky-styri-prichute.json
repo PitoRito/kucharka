@@ -1,0 +1,283 @@
+{
+  "id": "vcelie-uliky-styri-prichute",
+  "nazov": "Včelie úliky v štyroch príchutiach",
+  "popis": "Malinové, matcha s jahodovou náplňou, kakaové a s vaječným likérom.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "ovocie",
+    "alkohol"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Malinové – cesto",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinové – krém",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "veľmi mäkké"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "malinový džem"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "pomarančová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Matcha – cesto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "nazov": "pomarančová kôra"
+        },
+        {
+          "mnozstvo": 0.33,
+          "jednotka": "ČL",
+          "nazov": "mletá vanilka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "matcha"
+        }
+      ]
+    },
+    {
+      "skupina": "Matcha – jahodová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "veľmi mäkké"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "jahodový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Kakaové – cesto",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Kakaové – náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "veľmi mäkké"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "S vaječným likérom – cesto",
+      "polozky": [
+        {
+          "mnozstvo": 165,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "vlašské, lieskové alebo mandle"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "S vaječným likérom – náplň",
+      "polozky": [
+        {
+          "mnozstvo": 65,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "veľmi mäkké"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        }
+      ]
+    },
+    {
+      "skupina": "Navyše",
+      "polozky": [
+        {
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na vysypanie formičky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pre každú príchuť zvlášť zmiešajte suroviny na cesto, vypracujte ho a dajte asi na 30 minút do chladničky.",
+    "Na náplň vyšľahajte maslo do peny (5–10 minút) a potom prišľahajte ostatné suroviny.",
+    "Formičky zľahka vysypte práškovým cukrom a tvarujte úliky.",
+    "Úliky naplňte krémom a prilepte na ne piškótu."
+  ],
+  "tipy": [
+    "Z jednej príchute je približne 30 kusov. Porcie nastavte podľa toho, koľko príchutí robíte.",
+    "Kakaová náplň obsahuje surový žĺtok."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/25415429591421127/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

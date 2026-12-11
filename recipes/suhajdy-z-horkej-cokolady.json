@@ -1,0 +1,93 @@
+{
+  "id": "suhajdy-z-horkej-cokolady",
+  "nazov": "Šuhajdy z horkej čokolády s orieškovou plnkou",
+  "popis": "Luxusnejšia verzia šuhajd bez bieleho cukru.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy",
+    "zdravé"
+  ],
+  "porcie": 24,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "85 %"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kokosový olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "ml",
+          "nazov": "mandľové mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "orechy"
+        },
+        {
+          "nazov": "lyofilizované ovocie"
+        },
+        {
+          "nazov": "sekané pistácie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V malom hrnci zohrejte mandľové mlieko s medom. Keď je horúce, za stáleho miešania pridávajte mleté orechy a mandle, kým zmes nezhustne. Odstavte a nechajte vychladnúť.",
+    "Čokoládu rozpustite s kokosovým olejom nad parou.",
+    "Do každého papierového košíčka dajte lyžicu čokolády a nechajte stuhnúť v chlade.",
+    "Pridajte lyžicu vychladnutej plnky a zalejte zvyšnou čokoládou.",
+    "Navrch dajte orechy a ovocie a nechajte opäť stuhnúť v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Rýchlo, zdravo a chutne",
+    "url": "https://www.facebook.com/rychlozdravoachutne.sk/posts/pfbid0iK5j5g2sj98r24ehpqWnqvCtyEuhfKK2BXDVNFknti6PTWzCycrb3QiAZfm8kX8fl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

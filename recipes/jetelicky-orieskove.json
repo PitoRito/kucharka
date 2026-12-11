@@ -1,0 +1,67 @@
+{
+  "id": "jetelicky-orieskove",
+  "nazov": "Ďatelinky (orieškové trojlístky)",
+  "popis": "Starý rodinný recept z troch surovín, niekde im hovoria aj koníčky.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "strúhanka",
+          "poznamka": "len ak je cesto riedke"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "celé, jeden na každý kúsok"
+        },
+        {
+          "nazov": "bielok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zmiešajte mleté lieskové orechy, práškový cukor a vajce. Ak je cesto príliš riedke, zahustite ho trochou strúhanky.",
+    "Spracované cesto nechajte odpočinúť.",
+    "Tvarujte guľôčky veľkosti oriešku a vždy tri spojte k sebe, aby vznikol trojlístok.",
+    "Celé lieskové orechy namáčajte v bielku a na každý trojlístok položte jeden doprostred.",
+    "Pečte pri 160 °C asi 10 minút."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/190858738983819/permalink/1682775979792080/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

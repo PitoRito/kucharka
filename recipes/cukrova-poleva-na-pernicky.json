@@ -1,0 +1,55 @@
+{
+  "id": "cukrova-poleva-na-pernicky",
+  "nazov": "Bielková cukrová poleva na perníčky",
+  "kategoria": "Polevy a ganache",
+  "stitky": [
+    "Vianoce",
+    "poleva",
+    "perník"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "škrob"
+        },
+        {
+          "mnozstvo": 5,
+          "mnozstvoDo": 10,
+          "jednotka": "PL",
+          "nazov": "práškový cukor",
+          "poznamka": "preosiaty"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kvapiek"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte do hustej peny.",
+    "Pridajte škrob a znova prešľahajte.",
+    "Po lyžiciach zašľahávajte preosiaty práškový cukor, kým poleva nemá hustotu, akú potrebujete (5 až 10 lyžíc).",
+    "Pridajte pár kvapiek citrónovej šťavy, prikryte fóliou a nechajte 2 hodiny odležať v chladničke.",
+    "Ak je potom príliš hustá, zrieďte ju ďalšími kvapkami citrónovej šťavy. Keď má správnu konzistenciu, môžete zdobiť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/2620314991675990"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

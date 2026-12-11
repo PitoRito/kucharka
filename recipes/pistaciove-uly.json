@@ -1,0 +1,124 @@
+{
+  "id": "pistaciove-uly",
+  "nazov": "Luxusné pistáciové úly",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "pistácie",
+    "alkohol"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistácie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pistáciová pasta"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Navyše",
+      "polozky": [
+        {
+          "nazov": "detské piškóty",
+          "poznamka": "na podklad"
+        },
+        {
+          "nazov": "biela čokoláda",
+          "poznamka": "na ozdobu"
+        },
+        {
+          "nazov": "kokosový olej",
+          "poznamka": "na zriedenie čokolády"
+        },
+        {
+          "nazov": "sušené lupienky ruží"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty a pistácie pomeľte najemno a zmiešajte s pistáciovou pastou, maslom, cukrom a rumom. Ak treba, zvláčnite mliekom.",
+    "Cesto nechajte aspoň hodinu odpočívať v chladničke, lepšie sa s ním pracuje.",
+    "Na náplň vymiešajte maslo s pistáciovou pastou a cukrom, potom vmiešajte rum a kondenzované mlieko. Dajte do vrecka s okrúhlou špičkou.",
+    "Cesto po kúskoch vkladajte do formičky vysypanej práškovým cukrom, opačným koncom varechy urobte otvor a naplňte ho krémom. Priklopte detskou piškótou.",
+    "Podľa chuti ozdobte bielou čokoládou zriedenou kokosovým olejom a posypte lupienkami ruží.",
+    "Skladujte v chlade v uzavretej dóze. Pripravte ich asi týždeň až pár dní pred sviatkami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – video",
+    "url": "https://www.facebook.com/reel/799435389807790"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

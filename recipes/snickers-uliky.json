@@ -1,0 +1,106 @@
+{
+  "id": "snickers-uliky",
+  "nazov": "Snickers úliky",
+  "popis": "Úliky s chuťou tyčinky Snickers.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "arašidy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "arašidové maslo"
+        },
+        {
+          "mnozstvo": 85,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "zmäknuté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "karamel"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "pražené, nesolené"
+        }
+      ]
+    },
+    {
+      "skupina": "Navyše",
+      "polozky": [
+        {
+          "nazov": "okrúhle piškóty",
+          "poznamka": "alebo linecké kolieska"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielu čokoládu rozpustite s arašidovým maslom a vymiešajte dohladka.",
+    "Keď nugát mierne vychladne, pridajte ostatné suroviny na cesto a vypracujte hladké cesto. Zabaľte ho do fólie a nechajte aspoň hodinu v chladničke.",
+    "Arašidy nasekajte nahrubo a zmiešajte s [karamelom](recept:karamel). Dajte do cukrárskeho vrecka.",
+    "Do formičky na úliky vložte kúsok fólie, naplňte ju cestom a v strede urobte jamku. Naplňte ju karamelom s arašidmi a uzavrite piškótou alebo lineckým koliečkom.",
+    "Úliky vychlaďte, potom ich obaľte v čokoládovej poleve a nechajte aspoň deň odležať, aby sa chute spojili."
+  ],
+  "tipy": [
+    "Z tohto množstva je 20–25 kusov."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – verisweet.cz",
+    "url": "https://www.facebook.com/reel/2664794047199712"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

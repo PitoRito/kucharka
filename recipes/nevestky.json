@@ -1,0 +1,117 @@
+{
+  "id": "nevestky",
+  "nazov": "Nevestky (orechové linecké s krémom)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 330,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "asi pol viečka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "mleté vlašské orechy",
+          "poznamka": "na obalenie okrajov"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "celé jadrá"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín vypracujte cesto (bez žĺtka, koláčiky tak budú krehkejšie) a nechajte ho deň v chladničke.",
+    "Vychladnuté cesto vyvaľkajte na asi 3 mm a vykrajujte malé kolieska (napr. 3 cm).",
+    "Pečte na plechu pri 180 °C 10–12 minút.",
+    "Z masla, cukru, orechov a rumu vymiešajte krém, kolieska ním zlepte, potrite aj okraje a obaľte ich v mletých orechoch.",
+    "Žĺtky vymiešajte s cukrom a rumom. Na stred každého koláčika dajte trochu polevy a pritlačte oriešok."
+  ],
+  "tipy": [
+    "Po dvoch dňoch zmäknú a rozplývajú sa na jazyku.",
+    "Poleva obsahuje surové žĺtky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24995390430127831/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

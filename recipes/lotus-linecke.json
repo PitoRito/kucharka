@@ -1,0 +1,89 @@
+{
+  "id": "lotus-linecke",
+  "nazov": "Lotus linecké",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "lotus"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "mnozstvoDo": 180,
+          "jednotka": "g",
+          "nazov": "Lotus krém",
+          "poznamka": "hladký"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky Lotus rozmixujte najemno a zmiešajte s múkou, práškovým cukrom, škoricou a soľou.",
+    "Pridajte studené maslo na kocky a žĺtok a vypracujte cesto.",
+    "Zabaľte ho do fólie a nechajte v chladničke odpočívať, najlepšie cez noc.",
+    "Odpočinuté cesto nechajte chvíľu povoliť pri izbovej teplote a vyvaľkajte na asi 3 mm. Vykrajujte tvary, polovici z nich vykrojte v strede otvor.",
+    "Pečte v predhriatej rúre pri 170 °C (horný aj spodný ohrev) 8–10 minút.",
+    "Úplne vychladnuté spodky potrite Lotus krémom a priklopte vrchnými dielmi s otvorom."
+  ],
+  "tipy": [
+    "Cesto je krehkejšie. Ak sa drobí, krátko ho prepracujte rukami a prípadne pridajte lyžičku studenej vody.",
+    "Ak pri valkaní praská, nechajte ho chvíľu povoliť. Najlepšie sa valká medzi dvoma papiermi na pečenie.",
+    "Neprepekajte, cesto má vďaka sušienkam prirodzene karamelovú farbu. Skladujte v uzavretej krabičke v chlade."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Poslední Tři Kila",
+    "url": "https://www.facebook.com/reel/1849376239430606"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

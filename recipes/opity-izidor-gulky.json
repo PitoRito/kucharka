@@ -1,0 +1,65 @@
+{
+  "id": "opity-izidor-gulky",
+  "nazov": "Opitý Izidor – guľky",
+  "popis": "Rýchla nepečená verzia s chuťou Opitého Izidora.",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "alkohol",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Guľky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kakaové venčeky",
+          "poznamka": "sušienky"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "marhuľový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "PL",
+          "nazov": "grécky jogurt"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na obalenie, voliteľne"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kakaové venčeky rozdrvte a zmiešajte s orechmi, džemom, jogurtom a rumom.",
+    "Rukami vytvarujte guľky a dajte ich na hodinu do chladničky.",
+    "Podľa chuti ich obaľte v rozpustenej čokoláde."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Kukucka.pecie",
+    "url": "https://www.facebook.com/reel/2202048320377179"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

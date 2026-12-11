@@ -1,0 +1,108 @@
+{
+  "id": "linecke-s-cokoladovo-malinovym-kremom",
+  "nazov": "Linecké s čokoládovo-malinovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké cesto (svetlé)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "vanilka"
+        },
+        {
+          "nazov": "lyofilizované maliny",
+          "poznamka": "voliteľne do cesta"
+        }
+      ]
+    },
+    {
+      "skupina": "Do tmavého cesta navyše",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "na každých 300 g múky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "Pikao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a ozdoba",
+      "polozky": [
+        {
+          "nazov": "malinový džem"
+        },
+        {
+          "nazov": "poleva",
+          "poznamka": "malinová, ružová alebo biela"
+        },
+        {
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, masla, práškového cukru, žĺtkov a vanilky vypracujte linecké cesto (pomer múka : maslo : cukor je 3 : 2 : 1). Na tmavú verziu pridajte kakao, do svetlej môžete primiešať lyofilizované maliny.",
+    "Cesto vyvaľkajte, vykrajujte koláčiky a pečte pri 170 °C asi 8–10 minút, kým okraje nezačnú jemne zlatnúť.",
+    "Na krém vyšľahajte maslo a po častiach doň zašľahajte Pikao. Obe musia mať izbovú teplotu.",
+    "Na spodný koláčik nastriekajte z krému krúžok a do jeho stredu malinový džem. Priklopte druhým koláčikom.",
+    "Koláčiky namáčajte v poleve a posypte lyofilizovanými malinami."
+  ],
+  "tipy": [
+    "Teplotu pôvodný recept neuvádza. Doplnená je najbežnejšia teplota pre linecké (170–180 °C, 8–10 minút), prvý plech skontrolujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/915890232255350/permalink/2590587744785582/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "casVarenia": 10
+}

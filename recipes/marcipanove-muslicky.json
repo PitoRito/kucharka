@@ -1,0 +1,97 @@
+{
+  "id": "marcipanove-muslicky",
+  "nazov": "Marcipánové mušličky zo sušeného mlieka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "cukrové perličky"
+        },
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na obaľovanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny na hmotu zmiešajte a nechajte chvíľu vychladiť.",
+    "Tvarujte malé guľôčky a obaľujte ich v práškovom cukre, aby sa nelepili na formičky.",
+    "Vo formičke na mušle vytvarujte mušličky a nechajte ich stuhnúť.",
+    "Maslo vyšľahajte s práškovým cukrom a mušličky ním slepte.",
+    "Navrch dajte perličku, spodok namočte do bielej čokolády a postavte na výšku do papierových košíčkov."
+  ],
+  "tipy": [
+    "Hmota obsahuje surové bielky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/receptyvsehodruhu/permalink/3134391066796755/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

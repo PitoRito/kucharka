@@ -1,0 +1,139 @@
+{
+  "id": "arasidove-tartaletky-so-slanym-karamelom",
+  "nazov": "Arašidové tartaletky so slaným karamelom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "arašidy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Košíčky",
+      "polozky": [
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "na tmavú verziu časť nahraďte kakaom"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "voliteľne"
+        }
+      ]
+    },
+    {
+      "skupina": "Slaný karamel",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nesolené"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Arašidová grilážka na posyp",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nesolené"
+        },
+        {
+          "nazov": "biela čokoláda",
+          "poznamka": "na srdiečka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z múky, masla, práškového cukru, žĺtku (a prípadne citrónovej kôry) vypracujte cesto a vytlačte ho do formičiek na košíčky. Pečte pri 170 °C asi 12–15 minút, kým okraje nezačnú jemne zlatnúť.",
+    "Slaný karamel: rozpustite krupicový cukor, pridajte maslo, potom smotanu a soľ. Keď sa hmota spojí, preceďte ju, aby v nej nezostali nerozpustené kúsky.",
+    "Asi dve tretiny karamelu zmiešajte s arašidmi a naplňte košíčky do dvoch tretín. Zvyšok karamelu uložte do chladničky na inokedy.",
+    "Ganache: smotanu priveďte tesne pod bod varu, pridajte čokoládu a vymiešajte dohladka. Zalejte ňou košíčky.",
+    "Grilážka: cukor rozpustite na karamel, vsypte arašidy, vylejte na papier na pečenie a nechajte úplne vychladnúť. Potom ju v mixéri rozdrvte nadrobno.",
+    "Košíčky ozdobte srdiečkami odliatymi z bielej čokolády a posypte grilážkou."
+  ],
+  "tipy": [
+    "Teplotu pôvodný recept neuvádza. Doplnená je bežná teplota pre linecké košíčky (170–180 °C), prvý plech skontrolujte.",
+    "Zvyšok grilážky vydrží v uzavretej nádobe na ďalšie pečenie."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – príspevok v skupine",
+    "url": "https://www.facebook.com/groups/peceni.cukrovinek/permalink/29287509010879813/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

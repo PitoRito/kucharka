@@ -1,0 +1,149 @@
+{
+  "id": "ischelske-torticky",
+  "nazov": "Ischelské tortičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z ½ bio citróna"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "škorica",
+          "poznamka": "voliteľne"
+        }
+      ]
+    },
+    {
+      "skupina": "Džemová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "malinový alebo ríbezľový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rum",
+          "poznamka": "alebo citrónová šťava"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mleté vlašské orechy",
+          "poznamka": "voliteľne"
+        }
+      ]
+    },
+    {
+      "skupina": "Iná plnka – orechová",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kokosový olej",
+          "poznamka": "alebo maslo"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "polovičky na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny na cesto rýchlo spojte rukami do hladkého cesta, aby sa maslo neroztopilo.",
+    "Zabaľte do fólie a nechajte aspoň 2 hodiny (najlepšie cez noc) v chladničke.",
+    "Vyvaľkajte na asi 3 mm a vykrajujte kolieska s priemerom 4–5 cm.",
+    "Pečte pri 170 °C 8–10 minút, len kým nezačnú svetlo ružovieť. Nechajte úplne vychladnúť.",
+    "Džemová plnka: džem zmiešajte s rumom (alebo citrónom) a orechmi. Kolieska zlepte po dvoch s menším množstvom plnky, aby nevytekala, a nechajte pár hodín stuhnúť pri izbovej teplote.",
+    "Orechová plnka: mäkké maslo vymiešajte s cukrom a rumom do peny a primiešajte orechy. Nastriekajte na polovicu koliesok, priklopte a nechajte stuhnúť v chlade.",
+    "Čokoládu rozpustite vo vodnom kúpeli s kokosovým olejom. Tortičky ponorte do polovice alebo potrite vrch a ozdobte polovičkou orecha.",
+    "Nechajte stuhnúť na chladnom mieste, nie v chladničke, aby čokoláda nezosivela."
+  ],
+  "tipy": [
+    "V plechovej dóze vydržia 3–4 týždne, najlepšie v chlade. Chuť sa rozvinie po 3–4 dňoch, preto ich pečte medzi prvými."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – Lenkine dobrotky",
+    "url": "https://www.facebook.com/sladke/posts/pfbid02TNiZpgpbYEzXcvRDH5D8JjpkKdXrPmjZdxsH6r6fjn8ZhncEWme721mGyPzo8wFxl"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
