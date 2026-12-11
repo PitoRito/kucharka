@@ -1,0 +1,139 @@
+{
+  "id": "cokoladovy-dort-a-la-likerova-spicka",
+  "nazov": "Čokoládový dort á la likérová špička",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "čokoláda",
+    "alkohol",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus (srdce 21 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Tmavý krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "40 %"
+        },
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "60 % kakaa"
+        }
+      ]
+    },
+    {
+      "skupina": "Likérový krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mascarpone"
+        }
+      ]
+    },
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "40 %"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mascarpone",
+          "poznamka": "do zbytku na zdobení"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobení",
+      "polozky": [
+        {
+          "nazov": "gélové farbivo",
+          "poznamka": "žluté, do části likérového krému"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky ušlehejte s cukrem do hustého sněhu, zašlehejte žloutky a olej a lehce vmíchejte mouku s kakaem.",
+    "Pečte ve formě ve tvaru srdce (21 cm) v troubě předehřáté na 170 °C asi 40 minut. Nechte vychladnout.",
+    "Tmavý krém: smetanu zahřejte téměř k varu a nalijte na nalámanou čokoládu. Promíchejte stěrkou, zakryjte fólií přímo na povrchu a nechte přes noc v lednici. Pak ji vyšlehejte.",
+    "Likérový krém: vaječný likér dejte do robotu, přisypte pudinkový prášek a cukr podle chuti a mixujte. Ke konci přidejte mascarpone.",
+    "Korpus rozřízněte na pláty a promazávejte tmavým a likérovým krémem. Dort vychlaďte.",
+    "Ganache: smetanu zahřejte (nevařte), nalijte na nalámanou čokoládu a opatrně míchejte, až vznikne hladký lesklý krém. Hned jím obalte vychlazený dort.",
+    "Do zbytku ganache vmíchejte mascarpone a spolu s likérovým krémem (část obarvěte nažluto) dort ozdobte."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí množství čokolády do tmavého krému ani velikost kelímku smetany; obvykle se na 3 kelímky (asi 600 ml) bere 200–300 g čokolády.",
+    "U vyššího dortu udělejte dvojitou dávku likérového krému."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/26992704773729710/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
