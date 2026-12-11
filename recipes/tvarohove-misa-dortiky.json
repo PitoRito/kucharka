@@ -1,0 +1,127 @@
+{
+  "id": "tvarohove-misa-dortiky",
+  "nazov": "Tvarohové Míša dortíky s čokoládou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "tvaroh",
+    "čokoláda",
+    "cheesecake"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Piškotový základ",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Tvarohová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "tučný"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krémový syr",
+          "poznamka": "např. Lučina, Philadelphia"
+        },
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost M"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kyslá smotana",
+          "poznamka": "16 %"
+        },
+        {
+          "nazov": "vanilka",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "cca 55 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        }
+      ]
+    },
+    {
+      "skupina": "Na zdobení",
+      "polozky": [
+        {
+          "nazov": "detské piškóty"
+        },
+        {
+          "nazov": "čokoládové guľôčky"
+        },
+        {
+          "nazov": "cukrové očká"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty rozmixujte najemno a smíchejte s kakaem a rozpuštěným máslem.",
+    "Rozdělte do 12 papírových košíčků ve formě na muffiny, přitlačte a dejte do lednice.",
+    "Tvaroh, sýr, cukr, vejce, zakysanou smetanu a vanilku vymíchejte do hladkého krému.",
+    "Náplň rozdělte na základy a formou lehce poklepejte, aby vyšly bublinky.",
+    "Pečte v troubě předehřáté na 150 °C asi 20 minut; střed může být ještě jemně třaslavý. Nechte vychladnout a dejte aspoň na 3 hodiny do lednice.",
+    "Smetanu zahřejte téměř k varu, zalijte nasekanou čokoládu a míchejte do hladka. Nechte mírně zchladnout.",
+    "Dortíky potřete polevou a ozdobte jako medvídky: z piškotů čumáčky, z kuliček oušká a nosíky, k tomu cukrová očka."
+  ],
+  "tipy": [
+    "Nejlepší jsou druhý den."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

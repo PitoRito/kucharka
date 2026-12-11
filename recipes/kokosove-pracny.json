@@ -1,0 +1,80 @@
+{
+  "id": "kokosove-pracny",
+  "nazov": "Kokosové pracny",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny rychle zpracujte na hladké těsto, aby se máslo nerozpustilo.",
+    "Zabalte a nechte aspoň 2 hodiny, nejlépe přes noc, v lednici.",
+    "Malé kousky těsta vtlačte do nevymazaných formiček a udělejte důlek. Nepřeplňujte, těsto trochu nabude.",
+    "Pečte v troubě předehřáté na 160–170 °C 10–12 minut jen dorůžova (kokos rychle hnědne).",
+    "Ještě vlažné vyklopte a hned obalte v cukru smíchaném s vanilkovým cukrem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

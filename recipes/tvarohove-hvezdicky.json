@@ -1,0 +1,75 @@
+{
+  "id": "tvarohove-hvezdicky",
+  "nazov": "Tvarohové hvězdičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "tvaroh"
+  ],
+  "porcie": 45,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "měkký, tučný v kostce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "jahodový, rybízový nebo meruňkový"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na pocukrování"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny rychle zpracujte do hladkého těsta (nepřepracovávejte).",
+    "Zabalte do fólie a nechte 2–3 hodiny v lednici.",
+    "Vyválejte asi na 3 mm a vykrajujte hvězdičky, u poloviny vykrojte uprostřed menší otvor.",
+    "Pečte na plechu s papírem v troubě předehřáté na 170 °C 10–12 minut do lehkého zrůžovění.",
+    "Vychladlé slepujte džemem a lehce pocukrujte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

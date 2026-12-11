@@ -1,0 +1,80 @@
+{
+  "id": "citronove-susenky-s-polevou",
+  "nazov": "Citronové sušenky s polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "citrón",
+    "pistácie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "měkké"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Citronová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "horúca voda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "sekané pistácie",
+          "poznamka": "na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Prosátou mouku smíchejte s cukrem, žloutky a měkkým máslem a vypracujte těsto.",
+    "Zabalte do fólie a nechte odpočinout v lednici.",
+    "Vyválejte plát 5–7 mm a vykrajujte sušenky.",
+    "Pečte na plechu s papírem v troubě předehřáté na 180 °C dozlatova.",
+    "Z cukru, horké vody a citronové šťávy umíchejte polevu (hustotu upravte). Vychladlé sušenky potřete a posypte pistáciemi."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

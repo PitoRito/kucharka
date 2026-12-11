@@ -1,0 +1,106 @@
+{
+  "id": "vanocni-susenky-kinder-bueno",
+  "nazov": "Vánoční sušenky Kinder Bueno",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "oblátky"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a náplň",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskovoorieškový krém"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, ořechů, másla, prášku do pečiva, cukrů, soli a mléka vypracujte těsto.",
+    "Zabalte do fólie a nechte aspoň hodinu v lednici.",
+    "Vyválejte na 3–4 mm a vykrajujte kolečka nebo prstýnky.",
+    "Pečte v předehřáté troubě při 180 °C 10–12 minut dozlatova.",
+    "Vychladlé sušenky potáhněte rozpuštěnou polevou a nechte ztuhnout.",
+    "Pokapejte rozpuštěnou čokoládou a doprostřed naplňte lískooříškový krém."
+  ],
+  "tipy": [
+    "Recept uvádí v surovinách i 75 g oplatek, ale postup je nepoužívá; můžete je nadrtit do těsta nebo jimi sušenky ozdobit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

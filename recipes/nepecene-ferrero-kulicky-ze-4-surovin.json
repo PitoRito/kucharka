@@ -1,0 +1,66 @@
+{
+  "id": "nepecene-ferrero-kulicky-ze-4-surovin",
+  "nazov": "Nepečené Ferrero kuličky ze 4 surovin",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy",
+    "rýchle"
+  ],
+  "porcie": 26,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Kuličky",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "např. BeBe, Petit, Digestive"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "lieskovoorieškový krém",
+          "poznamka": "např. Nutella"
+        }
+      ]
+    },
+    {
+      "skupina": "Obal",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "najemno nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky rozmixujte najemno.",
+    "Smíchejte je s lískooříškovým krémem do kompaktní hmoty.",
+    "Vytvarujte asi 26 kuliček.",
+    "Čokoládu rozpusťte ve vodní lázni nebo v mikrovlnce a vmíchejte ořechy.",
+    "Kuličky obalte v čokoládě s ořechy a nechte 1–2 hodiny ztuhnout v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

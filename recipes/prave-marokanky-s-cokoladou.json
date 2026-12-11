@@ -1,0 +1,85 @@
+{
+  "id": "prave-marokanky-s-cokoladou",
+  "nazov": "Pravé marokánky s čokoládovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "sekané mandle"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "sekané vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie",
+          "poznamka": "hořká nebo mléčná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V hrnci smíchejte smetanu, cukr, vanilkový cukr a mouku.",
+    "Za stálého míchání povařte asi 3 minuty, až směs zhoustne.",
+    "Vmíchejte kandované ovoce (nakrájené na menší kousky), mandle a ořechy a nechte vychladnout.",
+    "Lžičkou tvořte malé hromádky na plech s papírem.",
+    "Pečte v troubě předehřáté na 180 °C asi 20 minut dozlatova.",
+    "Vychladlým marokánkám potřete spodní stranu rozpuštěnou čokoládou a nechte ztuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

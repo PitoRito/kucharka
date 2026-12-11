@@ -1,0 +1,70 @@
+{
+  "id": "krehke-kokosky",
+  "nazov": "Křehké kokosky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "sneh",
+    "rýchle"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 15,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kapek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky se špetkou soli vyšlehejte do pěny.",
+    "Postupně přisypávejte cukr a vanilkový cukr a vyšlehejte pevný lesklý sníh.",
+    "Přidejte citronovou šťávu a opatrně vmíchejte kokos.",
+    "Na plech s papírem tvořte malé hromádky.",
+    "Pečte při 150–160 °C 15–20 minut, dokud okraje lehce nezezlátnou."
+  ],
+  "tipy": [
+    "Kokosky nepřepečte, uvnitř mají zůstat vláčné."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "vykrajovane-orechove-mesicky",
+  "nazov": "Vykrajované ořechové měsíčky s rumovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol",
+    "plechový koláč"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto (plech 30 × 40 cm)",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "oddělené"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "tuk",
+          "poznamka": "na vymazání"
+        },
+        {
+          "nazov": "hrubá múka",
+          "poznamka": "na vysypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Rumová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor",
+          "poznamka": "hrnek 250 ml"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "horúca voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 180 °C, plech vymažte a vysypte hrubou moukou.",
+    "Máslo vyšlehejte s cukrem do pěny, přidejte žloutky, pak prosátou mouku s kakaem a nakonec ořechy.",
+    "Z bílků vyšlehejte tuhý sníh a opatrně ho vmíchejte.",
+    "Rozetřete na plech a pečte asi 20 minut při 180 °C.",
+    "Z cukru, rumu, horké vody a oleje vyšlehejte metličkou polevu.",
+    "Ještě teplý plát polijte polevou, nechte asi 15 minut ztuhnout a vykrajujte měsíčky (ještě před úplným zaschnutím polevy)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

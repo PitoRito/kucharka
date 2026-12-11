@@ -1,0 +1,78 @@
+{
+  "id": "mini-cokoladove-spicky",
+  "nazov": "Mini čokoládové špičky (nepečené)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "detské piškóty"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "Nutella"
+        },
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "pokojové teploty"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "nebo čokoládová poleva"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "kakaové maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mixitellu, máslo a vaječný likér vyšlehejte do hladkého krému.",
+    "Piškoty rozložte na tác, který se vejde do mrazáku. Krém dejte do sáčku a na každý piškot nastříkejte špičku.",
+    "Dejte na 15–20 minut do mrazáku.",
+    "Čokoládu pomalu rozpusťte ve vodní lázni (voda nesmí vařit) a vmíchejte kakaové máslo.",
+    "Ztuhlé špičky namáčejte v čokoládě a nechte zatuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

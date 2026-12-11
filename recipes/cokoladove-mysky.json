@@ -1,0 +1,114 @@
+{
+  "id": "cokoladove-mysky",
+  "nazov": "Čokoládové myšky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Piškotovo-ořechová hmota",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ocásky",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobení",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "ks",
+          "nazov": "biele cukrárske guľôčky"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty rozmixujte najemno nebo rozdrťte válečkem.",
+    "100 g čokolády rozpusťte ve vodní lázni a nechte mírně zchladnout.",
+    "Piškoty pokapejte rumem, přidejte marmeládu, máslo, rozpuštěnou čokoládu a ořechy a promíchejte do kompaktní hmoty.",
+    "50 g čokolády dejte do sáčku a na papír nastříkejte tenké zahnuté ocásky. Nechte ztuhnout.",
+    "Hmotu i ocásky dejte na hodinu do lednice.",
+    "Tvarujte kuličky po asi 15 g a jednu stranu vytáhněte do špičky (čumáček). Nechte dalších 30 minut chladit.",
+    "Zbylou čokoládu rozpusťte s tukem ve vodní lázni.",
+    "Myšky namáčejte v polevě a dokud je měkká, připevněte ocásky, kuličky jako očka a mandlové plátky jako ouška. Nechte ztuhnout v lednici."
+  ],
+  "tipy": [
+    "Je-li hmota moc měkká, přidejte trochu piškotů. Rum lze nahradit mlékem. V uzavřené dóze v lednici vydrží 4–5 dní."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

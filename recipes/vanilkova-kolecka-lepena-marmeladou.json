@@ -1,0 +1,82 @@
+{
+  "id": "vanilkova-kolecka-lepena-marmeladou",
+  "nazov": "Vanilková kolečka lepená marmeládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "citrón"
+  ],
+  "porcie": 80,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "kůra i šťáva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "hladká múka",
+          "poznamka": "přibližně"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "rybízová nebo meruňková marmeláda"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na obalení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo vyšlehejte s cukrem, přidejte citronovou kůru a šťávu, vanilkový cukr a ořechy.",
+    "Postupně zapracujte mouku do hladkého nelepivého těsta. Zabalte a nechte 1–2 hodiny v lednici.",
+    "Vyválejte plát 3–4 mm a vykrajujte kolečka.",
+    "Pečte v troubě předehřáté na 180 °C 8–12 minut; mají zůstat světlá.",
+    "Vychladlá slepte marmeládou a obalte v moučkovém cukru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "jezci-z-piskotu",
+  "nazov": "Ježci z piškotů",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Piškotová hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandle"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Bodliny a zdobení",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "čokoládová ryža"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "mandľové nudličky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandle a piškoty umelte najemno.",
+    "Prosejte cukr s kakaem, přidejte mandle, piškoty a máslo a rukou vypracujte hladkou hmotu.",
+    "Zakryjte a nechte asi 40 minut ztuhnout v lednici.",
+    "Tvarujte kuličky po asi 12 g a jednu stranu vytáhněte do špičky jako čumáček.",
+    "Čokoládu s tukem rozpusťte ve vodní lázni a potřete hřbet a boky ježků.",
+    "Polovinu posypte čokoládovou rýží, druhé polovině zapíchejte mandlové nudličky.",
+    "Ze zbytku čokolády udělejte oči a nechte zatuhnout."
+  ],
+  "tipy": [
+    "Mandle můžete před mletím lehce opražit. Ježky připravte pár dní předem a uchovávejte v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

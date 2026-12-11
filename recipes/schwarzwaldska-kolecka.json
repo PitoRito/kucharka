@@ -1,0 +1,106 @@
+{
+  "id": "schwarzwaldska-kolecka",
+  "nazov": "Schwarzwaldská kolečka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "ganache",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 340,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "velikost L"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "višňový džem",
+          "poznamka": "višňová zavařenina"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "rozpuštěná"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoládové hobliny"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte kakaové těsto a nechte odpočinout v chladu.",
+    "Vyválejte na 3–4 mm, vykrajujte kolečka a pečte asi 10 minut při 160 °C horkovzduch nebo 180 °C horní a dolní ohřev.",
+    "Smetanu zahřejte, zalijte nasekanou bílou čokoládu a rozmíchejte. Ganache nechte vychladnout a krátce vyšlehejte.",
+    "Kolečka plňte ganache a višňovou zavařeninou.",
+    "Vrchní kolečka ozdobte rozpuštěnou čokoládou a hoblinami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

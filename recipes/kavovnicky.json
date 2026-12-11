@@ -1,0 +1,123 @@
+{
+  "id": "kavovnicky",
+  "nazov": "Kávovníčky s kávovým krémem a polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva",
+    "krém",
+    "poleva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ČL",
+          "nazov": "mletá káva"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "pokojové teploty"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "espresso",
+          "poznamka": "vlažná, nejlépe espresso"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok",
+          "poznamka": "Zlatý klas"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "espresso"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "na ozdobu"
+        },
+        {
+          "nazov": "kávové zrná",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto a nechte přes noc v lednici. Asi 2 hodiny před pečením ho vyndejte, krátce promíchejte a vyválejte na 3 mm.",
+    "Vykrajujte oblíbené tvary a pečte na plechu s papírem asi 8 minut při 180 °C. Nechte vychladnout.",
+    "Kávu (přeceďte ji od hrubé sedliny) s mlékem, cukrem a pudinkem uvařte metličkou na hustou kaši. Zakryjte fólií a nechte vychladnout.",
+    "Máslo vyšlehejte a po lžících přidávejte vychladlou kaši. Krémem spojte upečené kousky.",
+    "Do cukru po částech přilévejte espresso, až vznikne hladká lesklá poleva. Kávovníčky do ní namáčejte, nechte zatuhnout a ozdobte čokoládou a kávovým zrnem."
+  ],
+  "tipy": [
+    "Pečivo je trvanlivé, chutě se krásně rozleží. Skladujte v uzavřené dóze v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

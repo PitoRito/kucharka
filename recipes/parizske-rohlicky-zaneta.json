@@ -1,0 +1,100 @@
+{
+  "id": "parizske-rohlicky-zaneta",
+  "nazov": "Pařížské rohlíčky s kakaovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 45,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte cukr, ořechy, mouku a vejce a vypracujte hladké těsto.",
+    "Těsto dejte do sáčku se zdobicí špičkou a na plech s papírem stříkejte malé rohlíčky.",
+    "Pečte v troubě předehřáté na 150–160 °C 12–15 minut a nechte zcela vychladnout.",
+    "Vejce s cukrem a kakaem šlehejte nad vodní lázní do zhoustnutí. Mírně vychladlé spojte se změklým máslem.",
+    "Rohlíčky slepujte krémem.",
+    "Čokoládu rozpusťte s olejem, rohlíčky namáčejte a nechte zatuhnout na mřížce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

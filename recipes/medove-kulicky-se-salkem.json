@@ -1,0 +1,84 @@
+{
+  "id": "medove-kulicky-se-salkem",
+  "nazov": "Medové kuličky se Salkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, vajec, sody, rozpuštěného másla, medu a cukru vypracujte hladké těsto.",
+    "Rozválejte na plech s papírem a pečte při 180 °C 10–15 minut dozlatova.",
+    "Vychladlý plát rozmixujte najemno a část drobků odložte na obalování.",
+    "Máslo vyšlehejte se Salkem do hladkého krému.",
+    "Vmíchejte drobky, aby vznikla kompaktní hmota.",
+    "Tvarujte kuličky, obalte v odložených drobcích a nechte aspoň 2 hodiny ztuhnout v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

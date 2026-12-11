@@ -1,0 +1,80 @@
+{
+  "id": "pudinkove-stromecky",
+  "nazov": "Pudinkové stromečky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Slepení a zdobení",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "jahodový nebo rybízový, nebo Nutella"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "cukrové zdobenie",
+          "poznamka": "volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, cukru, pudinkového prášku, másla a vejce vypracujte hladké těsto.",
+    "Zabalte a nechte aspoň 30–60 minut v lednici.",
+    "Vyválejte na asi 3 mm a vykrajujte stromečky.",
+    "Skládejte na plech s papírem a pečte v troubě předehřáté na 180 °C 5–7 minut. Nechte vychladnout.",
+    "Slepte po dvou marmeládou nebo Nutellou a ozdobte čokoládovou polevou."
+  ],
+  "tipy": [
+    "Slepené nechte do druhého dne rozležet."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

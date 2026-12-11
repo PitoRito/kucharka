@@ -1,0 +1,108 @@
+{
+  "id": "karamelove-trubicky-s-orechy",
+  "nazov": "Karamelové trubičky s ořechy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "397 g"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ",
+          "poznamka": "volitelně"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "mnozstvoDo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "sekané vlašské orechy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte hladké těsto, zabalte do fólie a nechte hodinu v lednici.",
+    "Vyválejte plát silný 2–3 mm a nakrájejte obdélníky podle velikosti formiček.",
+    "Těsto obtočte kolem lehce vymazaných kovových trubiček, okraje přitiskněte.",
+    "Pečte při 170 °C 8–12 minut dozlatova. Ještě teplé opatrně stáhněte z formiček a nechte vychladnout.",
+    "Máslo vyšlehejte do pěny a po částech zašlehejte karamelové Salko. Můžete přidat špetku soli.",
+    "Krém dejte do sáčku a trubičky naplňte z obou stran. Krátce nechte zpevnit v lednici.",
+    "Konce namáčejte v rozpuštěné bílé čokoládě a ozdobte ořechy."
+  ],
+  "tipy": [
+    "Nenaplněné trubičky vydrží v suché uzavřené dóze; naplněné skladujte v lednici a spotřebujte do 3–4 dnů."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

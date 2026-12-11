@@ -1,0 +1,106 @@
+{
+  "id": "linecke-indianky-s-malinami",
+  "nazov": "Linecké indiánky s malinami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "ovocie",
+    "sneh",
+    "alkohol"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Linecké těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Sněhová čepička",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "malinový džem"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte hladké těsto, zabalte a nechte 2 hodiny v lednici.",
+    "Polovinu těsta vyválejte na 3 mm, vykrajujte kolečka a pečte při 180 °C asi 7 minut dozlatova.",
+    "Z druhé poloviny vykrajujte stejná kolečka. Z bílků a cukru vyšlehejte pevný sníh, nastříkejte čepičky a posypte lyofilizovanými malinami.",
+    "Pečte při 160 °C a pak dosušte při 120 °C 20–25 minut, dokud čepičky nezpevní.",
+    "Džem promíchejte s rumem, potřete spodní kolečka a slepte s indiánky."
+  ],
+  "tipy": [
+    "Uchovávejte v chladu a slepujte nejlépe krátce před podáváním.",
+    "Karta neuvádí, kolik minut se čepičky pečou při 160 °C; obvykle stačí asi 10 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "margotkova-srdicka",
+  "nazov": "Margotková srdíčka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "kokos",
+    "krém"
+  ],
+  "porcie": 27,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "čokoládová tyčinka Margot",
+          "poznamka": "90 g"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "mléčná nebo hořká"
+        },
+        {
+          "nazov": "sekané orechy",
+          "poznamka": "nebo kokos na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, másla, cukrů a žloutku vypracujte hladké těsto, zabalte a nechte 30–60 minut v lednici.",
+    "Vyválejte na 3–4 mm a vykrajujte srdíčka.",
+    "Pečte v troubě předehřáté na 160–165 °C 10–12 minut jen dozlatova. Nechte vychladnout.",
+    "Máslo vyšlehejte s cukrem, tyčinku Margot nastrouhejte najemno a vmíchejte.",
+    "Srdíčka slepujte krémem.",
+    "Polijte čokoládou rozpuštěnou ve vodní lázni a ozdobte oříšky nebo kokosem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

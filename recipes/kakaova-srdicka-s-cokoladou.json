@@ -1,0 +1,123 @@
+{
+  "id": "kakaova-srdicka-s-cokoladou",
+  "nazov": "Kakaová srdíčka s čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "vrchovatá"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "Salko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "změklá"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "rozpuštěná, na polevu"
+        },
+        {
+          "nazov": "marcipánové kvietky",
+          "poznamka": "obarvené kakaem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na krém vyšlehejte máslo s cukrem, zašlehejte Salko a změklou čokoládu a podle chuti rum.",
+    "Na vál prosejte mouku s cukrem a kakaem, přidejte ostatní suroviny a vypracujte měkčí těsto.",
+    "Zabalte do fólie a nechte odležet v lednici.",
+    "Vychlazené těsto vyválejte na 2–3 mm a vykrajujte srdíčka.",
+    "Pečte na plechu s papírem při 170 °C 7–8 minut.",
+    "Vychladlá srdíčka slepujte po dvou krémem ze sáčku a dejte asi na 2 hodiny do lednice.",
+    "Vršek namočte v rozpuštěné čokoládě a ozdobte marcipánovou kytičkou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

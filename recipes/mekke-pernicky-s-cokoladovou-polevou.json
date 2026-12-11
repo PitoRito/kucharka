@@ -1,0 +1,112 @@
+{
+  "id": "mekke-pernicky-s-cokoladovou-polevou",
+  "nazov": "Měkké perníčky s čokoládovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "čokoláda",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "přidá se druhý den"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "rozšlehané"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "Omega"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Heru s cukrem, medem a sodou rozehřejte za stálého míchání, až směs napění.",
+    "Stáhněte z plotny a vmíchejte 500 g prosáté mouky.",
+    "Do vlažné směsi přidejte vejce, skořici a perníkové koření a dobře promíchejte.",
+    "Přikryté nechte přes noc v lednici.",
+    "Druhý den zapracujte zbylých 50 g mouky.",
+    "Troubu předehřejte na 180 °C. Těsto po částech rozválejte na 4–5 mm a vykrajujte tvary.",
+    "Kladěte na plech s papírem s odstupem, potřete vejcem a pečte asi 10 minut.",
+    "Vychladlé namáčejte do polevy z čokolády rozpuštěné s Omegou ve vodní lázni."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

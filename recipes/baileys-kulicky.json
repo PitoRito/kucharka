@@ -1,0 +1,79 @@
+{
+  "id": "baileys-kulicky",
+  "nazov": "Baileys kuličky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "alkohol",
+    "kokos"
+  ],
+  "porcie": 22,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "nebo máslové sušenky"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 45,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 395,
+          "jednotka": "g",
+          "nazov": "Salko",
+          "poznamka": "slazené kondenzované mléko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "Baileys"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "sekané pistácie",
+          "poznamka": "nebo oříšky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušenky rozdrťte najemno.",
+    "Přidejte kakao a kokos a promíchejte.",
+    "Přilijte kondenzované mléko a Baileys a vypracujte kompaktní hmotu (je-li moc měkká, dejte ji chvíli do lednice).",
+    "Tvarujte malé kuličky a obalte je v kokosu, kakau nebo pistáciích.",
+    "Nechte aspoň 30 minut ztuhnout v lednici. Skladujte v uzavřené dóze v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

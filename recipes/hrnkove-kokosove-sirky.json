@@ -1,0 +1,71 @@
+{
+  "id": "hrnkove-kokosove-sirky",
+  "nazov": "Rychlé hrnkové sirky polité čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "sušené mlieko",
+          "poznamka": "polotučné"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "podle potřeby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse smíchejte kokos, moučkový cukr a sušené mléko.",
+    "Přidejte bílky a vypracujte pevné, nelepivé těsto.",
+    "Z kousků těsta tvarujte tenké válečky dlouhé 7–9 cm.",
+    "Nechte je proschnout, ideálně přes noc.",
+    "Konce namáčejte v rozpuštěné čokoládě a nechte zatuhnout na mřížce nebo papíru."
+  ],
+  "tipy": [
+    "Pro bezpečnost a delší trvanlivost můžete použít pasterované bílky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

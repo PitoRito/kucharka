@@ -1,0 +1,100 @@
+{
+  "id": "slepovane-pernicky-s-dzemem",
+  "nazov": "Slepované perníčky s pikantní marmeládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "ideálně T 650"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2.5,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna",
+          "poznamka": "zarovno"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "džem",
+          "poznamka": "pikantní džem nebo marmeláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na zdobení"
+        },
+        {
+          "nazov": "sekané orechy",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo, cukr a med rozehřejte. Do vlažné směsi zašlehejte vejce, přidejte koření, sodu a mouku a vypracujte těsto.",
+    "Zabalte do fólie a nechte do druhého dne v lednici (dá se vyválet i hned).",
+    "Vyválejte na 3–4 mm a vykrajujte libovolné tvary.",
+    "Pečte na plechu s papírem při 170 °C asi 10 minut.",
+    "Ještě horké potřete rozšlehaným vejcem a podle chuti posypte oříšky.",
+    "Vychladlé slepujte marmeládou a ozdobte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

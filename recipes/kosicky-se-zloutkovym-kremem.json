@@ -1,0 +1,134 @@
+{
+  "id": "kosicky-se-zloutkovym-kremem",
+  "nazov": "Košíčky se žloutkovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Ořechové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk na pečení"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Žloutkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "nazov": "čokoládová poleva",
+          "poznamka": "tmavá"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "na ozdobu"
+        },
+        {
+          "nazov": "papierové košíčky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, cukru, ořechů, vanilkového cukru, citronové kůry, žloutků a másla vypracujte těsto, zabalte a nechte 2 hodiny v lednici.",
+    "Malé kousky vtlačte do formiček na košíčky.",
+    "Pečte v troubě předehřáté na 170 °C 12–15 minut. Po vychladnutí opatrně vyklopte.",
+    "Mouku, 50 g cukru, žloutky a mléko za stálého míchání uvařte do zhoustnutí a nechte úplně vychladnout.",
+    "Máslo vyšlehejte se zbylým cukrem, po částech zašlehejte vychladlý základ a nakonec rum.",
+    "Dno košíčků potřete marmeládou a nastříkejte krém do špičky.",
+    "Vršek ozdobte čokoládovou polevou a ořechem a košíčky vložte do papírových košíčků. Nechte ztuhnout v chladu."
+  ],
+  "tipy": [
+    "Ořechy před mletím můžete krátce nasucho opražit.",
+    "Nejlepší jsou po krátkém odležení v lednici, ideálně do druhého dne.",
+    "Rum zapracujte do krému na konci; na kartě není jeho místo v postupu uvedené."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1858744152068609/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
