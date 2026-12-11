@@ -1,0 +1,57 @@
+{
+  "id": "bounty-kulicky",
+  "nazov": "Bounty kuličky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kuličky",
+      "polozky": [
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Na polevy",
+      "polozky": [
+        {
+          "nazov": "biela čokoláda"
+        },
+        {
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z kokosu a kondenzovaného mléka vypracujte hmotu a tvarujte kuličky. Necháte-li je chvíli v lednici, lépe se máčejí.",
+    "Každou čokoládu rozpusťte zvlášť a kuličky v nich máčejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

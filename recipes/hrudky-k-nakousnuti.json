@@ -1,0 +1,79 @@
+{
+  "id": "hrudky-k-nakousnuti",
+  "nazov": "Hrudky k nakousnutí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "mnozstvoDo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sekané orechy",
+          "poznamka": "nahrubo; nebo mandle, kokos, čokoládové rýže"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do prosáté mouky přidejte tuk, nasekané ořechy, žloutky a cukr.",
+    "Vypracujte vláčné těsto; podle potřeby přidejte trochu mléka.",
+    "Lžičkou vykrajujte malé hrudky a klaďte je na plech s papírem.",
+    "Pečte asi 10 minut dorůžova (asi při 170 °C).",
+    "Upečené hrudky pokapejte čokoládovou polevou."
+  ],
+  "tipy": [
+    "Karta neuvádí teplotu; doplnili jsme obvyklých 170 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

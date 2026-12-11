@@ -1,0 +1,85 @@
+{
+  "id": "pomerancove-pusinky",
+  "nazov": "Pomerančové pusinky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1/2 pomeranče, jemně nastrouhaná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo s oběma cukry vyšlehejte do pěny, přidejte mouku a škrob a důkladně vyšlehejte.",
+    "Zdobicím sáčkem stříkejte na plech s papírem pusinky o průměru 2–2,5 cm.",
+    "Pečte v troubě předehřáté na 180 °C asi 8 minut a nechte úplně vychladnout.",
+    "Máslo vyšlehejte s cukrem a opatrně přidejte šťávu a kůru. Nechte krém aspoň 2 hodiny v chladu.",
+    "Pusinky slepujte krémem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

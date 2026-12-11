@@ -1,0 +1,86 @@
+{
+  "id": "cukrovi-z-karaci",
+  "nazov": "Cukroví z Karáčí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "Hera",
+          "poznamka": "tuk"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "klinčeky",
+          "poznamka": "jemně mleté"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "nové korenie",
+          "poznamka": "kuliček, mleté"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "nastrouhaná"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny zpracujte na vále na vláčné těsto, zabalte a nechte v lednici odpočinout, klidně přes noc.",
+    "Plňte jím formičky a pečte při 180 °C dorůžova.",
+    "Ještě teplé vyklopte a obalte v cukru s vanilkou.",
+    "Uložte do krabice a nechte v chladu uležet."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

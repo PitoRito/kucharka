@@ -1,0 +1,151 @@
+{
+  "id": "brabantske-dorticky",
+  "nazov": "Brabantské dortíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "mnozstvoDo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň – varianta 1",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "rozmačkané"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň – varianta 2",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mletá káva",
+          "poznamka": "spařená 6 lžícemi vroucí vody"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň – varianta 3",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "nebo povidla či Nutella"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "stužený tuk",
+          "poznamka": "čírový led"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto a nechte ho v chladu odpočinout.",
+    "Rozválejte plát asi 0,5 cm silný, vykrajujte kolečka a upečte je dozlatova (asi při 170 °C 10 minut).",
+    "Náplň 1: mléko s cukrem svařte, přidejte ořechy, piškoty, rum a vanilkový cukor.",
+    "Náplň 2: máslo utřete se žloutky, vychladlou spařenou kávou a cukrem.",
+    "Kolečka slepujte po dvou jednou z náplní (nebo džemem, povidly či Nutellou).",
+    "Hotové polijte čokoládou rozpuštěnou s čírovým ledem."
+  ],
+  "tipy": [
+    "Karta neuvádí teplotu a čas pečení; doplnili jsme obvyklých 170 °C asi 10 minut.",
+    "Varianta 2 obsahuje syrové žloutky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

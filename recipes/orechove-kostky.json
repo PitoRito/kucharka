@@ -1,0 +1,148 @@
+{
+  "id": "orechove-kostky",
+  "nazov": "Ořechové kostky",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "plechový koláč",
+    "orechy",
+    "Vianoce",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "bielok",
+          "poznamka": "ušlehaný sníh"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "půlky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z linecké části vypracujte měkké těsto, zabalte a nechte asi 2 hodiny v lednici. Vyválejte na papíře a přeneste na plech.",
+    "Těsto propíchejte vidličkou a rovnoměrně na něj rozetřete ořechové těsto: máslo utřete s cukrem do pěny, přidejte rum, kůru a po částech mouku, ořechy a tuhý sníh z bílků.",
+    "Pečte při 170 °C asi 30–35 minut, dokud špejle nevyjde suchá.",
+    "Žloutky s cukrem utřete do hustého krému a vmíchejte rum. Polevu rozetřete na upečený ještě horký moučník a nechte zaschnout.",
+    "Řezy krájejte, dokud je moučník vlažný. Po zaschnutí pocákejte rozpuštěnou čokoládou a každý kousek ozdobte půlkou ořechu."
+  ],
+  "tipy": [
+    "Karta neuvádí teplotu ani čas pečení; doplnili jsme obvyklých 170 °C asi 30–35 minut.",
+    "Poleva je ze syrových žloutků; zahřeje se jen od horkého moučníku."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1520785649197796/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
