@@ -1,0 +1,79 @@
+{
+  "id": "makove-cukrovi-krehke",
+  "nazov": "Makové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "mak"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica",
+          "poznamka": "nemusí být"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto.",
+    "Nechte ho odpočinout v lednici.",
+    "Vyválejte a vykrajujte tvary jako u klasického lineckého.",
+    "Pečte při 180 °C asi 10 minut (hlídejte podle trouby). Výborné je slepené marmeládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

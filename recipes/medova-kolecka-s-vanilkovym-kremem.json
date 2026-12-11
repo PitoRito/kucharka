@@ -1,0 +1,121 @@
+{
+  "id": "medova-kolecka-s-vanilkovym-kremem",
+  "nazov": "Medová kolečka s vanilkovým krémem a čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "krém",
+    "čokoláda"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Medové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "plnotučné"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna",
+          "poznamka": "asi 1/4 lžičky"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok",
+          "poznamka": "37 g"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "plnotučné"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "nebo mléčná"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo ztužený tuk, volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte med, cukr, žloutky, mléko a sodu a promíchejte. Přisypejte mouku, vypracujte hladké těsto, zabalte a nechte aspoň hodinu v lednici.",
+    "Vyválejte plát 3–4 mm a vykrajujte kolečka o průměru asi 5 cm. Klaďte na plech s papírem.",
+    "Pečte v troubě předehřáté na 180 °C 8–10 minut jen lehce dozlatova a nechte vychladnout.",
+    "Z mléka a pudinkového prášku uvařte hustý pudink a nechte vychladnout. Máslo vyšlehejte s cukrem a po lžících zašlehejte pudink.",
+    "Na polovinu koleček naneste krém a přiklopte druhým kolečkem. Nechte krátce ztuhnout v lednici.",
+    "Čokoládu rozpusťte ve vodní lázni (podle potřeby s máslem) a vrchní kolečka do ní namočte nebo pokapejte. Nechte zatuhnout.",
+    "Uložte do krabičky a nechte do druhého dne odležet."
+  ],
+  "tipy": [
+    "Do těsta můžete přidat špetku skořice a citronovou kůru; spodní kolečka lze potřít rybízovou marmeládou.",
+    "Spotřebujte ideálně do 3–4 dnů."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

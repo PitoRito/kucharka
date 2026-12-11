@@ -1,0 +1,129 @@
+{
+  "id": "mocca-ovalky-s-kavovou-polevou",
+  "nazov": "Mocca oválky s kávovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá káva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá káva"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva 1",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá káva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "silná káva",
+          "poznamka": "uvařená"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva 2",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "tabuľka",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "kousek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá káva",
+          "poznamka": "není nutná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto a nechte ho v chladu odpočinout.",
+    "Vyválejte, vykrajujte oválky a pečte na plechu s papírem asi 8 minut.",
+    "Máslo vyšlehejte s cukrem a kávou. Studené oválky slepujte krémem.",
+    "Do kávy přidávejte cukr, až vznikne poleva ani řídká, ani hustá. Potřete polovinu oválku a po zaschnutí i druhou stranu.",
+    "Nechte vychladnout a ozdobte druhou polevou z čokolády rozpuštěné s máslem a podle chuti kávou."
+  ],
+  "tipy": [
+    "Karta neuvádí teplotu pečení; pro takové linecké těsto se obvykle peče při 170–180 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

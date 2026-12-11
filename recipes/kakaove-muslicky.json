@@ -1,0 +1,83 @@
+{
+  "id": "kakaove-muslicky",
+  "nazov": "Kakaové mušličky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 6,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "rozpustené maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda",
+          "poznamka": "lze i bílou, hořkou nebo růžovou"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kokosový olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce vyšlehejte s cukrem do světlé nadýchané pěny.",
+    "Postupně přidejte prosátou mouku s kakaem a práškem do pečiva.",
+    "Nakonec vmíchejte rozpuštěné máslo do hladkého těsta.",
+    "Těsto nechte 10–15 minut odpočinout v lednici.",
+    "Sáčkem naplňte lehce vymazané formičky na mušličky.",
+    "Pečte v troubě předehřáté na 180 °C asi 6 minut. Čokoládu rozpusťte s kokosovým olejem a hotové mušličky potřete nebo polijte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

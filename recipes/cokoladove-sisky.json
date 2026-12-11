@@ -1,0 +1,79 @@
+{
+  "id": "cokoladove-sisky",
+  "nazov": "Čokoládové šišky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 15,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "pokojové teploty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo vyšlehejte s cukrem a vanilkovým cukrem.",
+    "Přidejte žloutek a šlehejte do hladké směsi.",
+    "Prosejte mouku s práškem do pečiva, přidejte sůl a kakao.",
+    "Promíchejte lžící a pak rukama vypracujte pružné tvárné těsto a vytvořte kouli.",
+    "Polévkovou lžíci namočte do mouky, naberte kousek těsta a rozprostřete ho po její ploše. Nožem vytvořte vzor šišky.",
+    "Šišky klaďte na plech s papírem a pečte v troubě předehřáté na 180 °C 12–15 minut jen do lehkého zpevnění. Vychladlé můžete pocukrovat."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

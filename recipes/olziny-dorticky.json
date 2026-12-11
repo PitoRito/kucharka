@@ -1,0 +1,117 @@
+{
+  "id": "olziny-dorticky",
+  "nazov": "Olžiny dortíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 45,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "biele víno"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Mandlová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "punč"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "trochu změklého"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypání"
+        },
+        {
+          "nazov": "mandle",
+          "poznamka": "celé, na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy prosejte mouku a cukr, přidejte mandle, máslo, žloutek a víno a vypracujte hladké těsto.",
+    "Zabalte a nechte aspoň 2 hodiny, nejlépe přes noc, v lednici.",
+    "Vyválejte na 3–4 mm, vykrajujte malá kolečka nebo jiné tvary a přeneste na plech.",
+    "Pečte při 170 °C 8–12 minut, dokud okraje lehce nezezlátnou. Nechte vychladnout.",
+    "Mandle smíchejte s cukrem a skořicí, přidejte pomerančovou šťávu, punč a trochu másla a vymíchejte hustší náplň.",
+    "Na spodní kolečka naneste náplň, přiklopte druhým, lehce pocukrujte a ozdobte mandlí."
+  ],
+  "tipy": [
+    "Je-li náplň řídká, přidejte mandle. Nejlepší jsou po 2–3 dnech odležení."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

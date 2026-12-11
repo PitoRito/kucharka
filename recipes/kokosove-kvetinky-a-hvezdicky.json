@@ -1,0 +1,62 @@
+{
+  "id": "kokosove-kvetinky-a-hvezdicky",
+  "nazov": "Kokosové květinky a hvězdičky (nepečené)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na formičky",
+      "polozky": [
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "na vysypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny smíchejte dohromady.",
+    "Hmotu vtlačujte do formiček, které pokaždé vysypte cukrem.",
+    "Opatrně vyklepejte a nechte ztuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

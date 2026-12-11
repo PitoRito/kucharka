@@ -1,0 +1,91 @@
+{
+  "id": "brusinkove-hvezdicky",
+  "nazov": "Brusinkové hvězdičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "pistácie",
+    "citrón",
+    "poleva"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kapek"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "práškový cukor",
+          "poznamka": "přibližně"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdobení",
+      "polozky": [
+        {
+          "nazov": "sušené brusnice",
+          "poznamka": "nasekané"
+        },
+        {
+          "nazov": "sekané pistácie",
+          "poznamka": "nesolené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku, cukr, máslo, žloutky a citronovou šťávu zpracujte na hladké těsto.",
+    "Zabalte a nechte hodinu v lednici.",
+    "Vyválejte plát 3–4 mm a vykrajujte hvězdičky.",
+    "Pečte na plechu s papírem při 170 °C asi 12 minut dozlatova a nechte vychladnout.",
+    "Citronovou šťávu smíchejte s cukrem na hustší polevu, potřete hvězdičky, ozdobte brusinkami a pistáciemi a nechte zaschnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tiramisu-kavova-zrna",
+  "nazov": "Tiramisu kávová zrna",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "káva",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "dlhé detské piškóty"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "espresso",
+          "poznamka": "vychladlé"
+        },
+        {
+          "nazov": "škoricový cukor",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na obalení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty rozmixujte najemno.",
+    "Přidejte mascarpone, vychladlé espresso a trochu skořicového cukru.",
+    "Promíchejte na kompaktní tvarovatelnou hmotu.",
+    "Tvarujte malé oválné kousky jako kávová zrna a nožíkem do středu vtlačte rýhu.",
+    "Obalte v kakau a dejte aspoň na 30 minut do lednice."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

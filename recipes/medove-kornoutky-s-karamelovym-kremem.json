@@ -1,0 +1,96 @@
+{
+  "id": "medove-kornoutky-s-karamelovym-kremem",
+  "nazov": "Medové kornoutky s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "karamel",
+    "krém"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 5,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "sóda bikarbóna",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "karamelové Salko"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte hladké těsto, zabalte a nechte odpočinout.",
+    "Po částech vyválejte na tenký plát a vykrajujte kolečka.",
+    "Na plech s papírem dávejte jen 5–6 koleček, aby šla hned tvarovat. Pečte v troubě předehřáté na 160 °C asi 5 minut.",
+    "Ještě horká kolečka hned stočte na kornoutky (kužely) nebo trubičky.",
+    "Máslo vyšlehejte a postupně zašlehejte karamelové Salko do hladkého krému.",
+    "Vychladlé kornoutky naplňte krémem, okraje namočte do polevy a nechte ztuhnout."
+  ],
+  "tipy": [
+    "Použijte rukavice nebo utěrku, horká kolečka se tak snáz stáčejí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

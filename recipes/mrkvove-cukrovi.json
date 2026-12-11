@@ -1,0 +1,87 @@
+{
+  "id": "mrkvove-cukrovi",
+  "nazov": "Mrkvové cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaná mrkva",
+          "poznamka": "jemně"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku smíchejte s práškem do pečiva, přidejte mrkev a máslo a vypracujte hladké vláčné těsto.",
+    "Zabalte a nechte aspoň 30 minut v lednici.",
+    "Na pomoučeném vále vyválejte na 3–4 mm a vykrajujte malá kolečka.",
+    "Pečte v troubě předehřáté na 180 °C asi 15 minut, dokud nejsou lehce zlaté. Nechte vychladnout.",
+    "Máslo vyšlehejte s vanilkovým cukrem, rumem a kakaem.",
+    "Kolečka slepujte náplní a nechte přes noc odležet."
+  ],
+  "tipy": [
+    "Můžete použít i celozrnnou mouku a přidat špetku skořice. Druhý den je cukroví vláčnější."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

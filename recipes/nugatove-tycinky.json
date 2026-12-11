@@ -1,0 +1,82 @@
+{
+  "id": "nugatove-tycinky",
+  "nazov": "Nugátové tyčinky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "nazov": "prášok do pečiva",
+          "poznamka": "na špičku nože"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "Hera"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "Nutella"
+        },
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "loupaná jádra, opražená"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, prášku do pečiva, cukru, soli, vejce a tuku vypracujte těsto a nechte ho hodinu v chladu.",
+    "Vyválejte a rádýlkem vykrajujte proužky asi 1,5 × 4 cm.",
+    "Klaďte na plech s papírem a pečte v troubě předehřáté na 180 °C 8–10 minut.",
+    "Na tyčky nastříkejte Nutellu a vmáčkněte do ní 2–3 opražené lískové oříšky.",
+    "Přelijte čokoládovou polevou a nechte do druhého dne odpočinout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

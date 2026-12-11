@@ -1,0 +1,52 @@
+{
+  "id": "domaci-marcipan",
+  "nazov": "Domácí marcipán ze 2 surovin",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "základ",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 5,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mandľová múka",
+          "poznamka": "prosátá, jemně mletá"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "prosátý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny dejte do mísy.",
+    "Vypracujte kompaktní hladké těsto, nejlépe rukama.",
+    "Zabalte do fólie a nechte aspoň 30 minut v lednici."
+  ],
+  "tipy": [
+    "Marcipán můžete obarvit gelovými barvami a tvořit z něj ozdoby. V lednici v uzavřené dóze vydrží až 2 týdny."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1840297607246597/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
