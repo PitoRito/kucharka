@@ -1,0 +1,163 @@
+{
+  "id": "vanocni-kosicky-izidor-zaneta",
+  "nazov": "Vánoční košíčky Izidor",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy",
+          "poznamka": "nastrouhané"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin na těsto vypracujte hladké těsto.",
+    "Rozdělte ho do formiček na košíčky a rovnoměrně roztlačte.",
+    "Pečte při 175 °C 10–15 minut a nechte vychladnout.",
+    "Ořechy smíchejte s cukrem a vanilkovým cukrem a přidejte rum.",
+    "Vejce s cukrem (a vanilkovým cukrem) šlehejte ve vodní lázni do zhoustnutí. Vychladlé zašlehejte do změklého másla s kakaem.",
+    "Košíčky potřete rybízovou marmeládou a naplňte ořechovou směsí.",
+    "Navrch nastříkejte čokoládový krém.",
+    "Čokoládu rozpusťte s tukem a košíčky do ní namáčejte."
+  ],
+  "tipy": [
+    "Druhý den jsou ještě lepší."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

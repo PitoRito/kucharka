@@ -1,0 +1,115 @@
+{
+  "id": "kosicky-s-karamelovym-kremem-zaneta",
+  "nazov": "Košíčky s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Linecké těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko 397 g, uvařené"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "pokojové teploty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda",
+          "poznamka": "hořká nebo mléčná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej",
+          "poznamka": "nebo máslo"
+        },
+        {
+          "nazov": "sekané orechy",
+          "poznamka": "lískové, vlašské nebo mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, másla, cukru, žloutku, vanilkového cukru a soli vypracujte těsto, zabalte a nechte asi 30 minut v lednici.",
+    "Vyválejte, vykrajujte kolečka, vložte do formiček a dno propíchejte vidličkou.",
+    "Pečte v troubě předehřáté na 180 °C 12–15 minut dozlatova a nechte vychladnout.",
+    "Změklé máslo vyšlehejte do pěny a po lžících zašlehejte Salko a vanilkový cukr.",
+    "Košíčky naplňte krémem pomocí sáčku.",
+    "Čokoládu rozpusťte s olejem, košíčky pocákejte a posypte ořechy."
+  ],
+  "tipy": [
+    "Nejlepší jsou po 2–3 dnech rozležení."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

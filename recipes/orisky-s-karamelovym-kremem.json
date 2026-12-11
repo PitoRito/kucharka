@@ -1,0 +1,92 @@
+{
+  "id": "orisky-s-karamelovym-kremem",
+  "nazov": "Oříšky s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko, uvařené"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo utřete s cukrem, přidejte ořechy, mouku smíchanou s kakaem a rum. Vypracujte hladké těsto a nechte ho odpočinout v lednici.",
+    "Kousky těsta vtlačte do formiček na ořechy a pečte při 150–160 °C 10–15 minut podle velikosti. Vychladlé opatrně vyklepněte.",
+    "Salko vařte v neotevřené plechovce ponořené ve vodě 2–3 hodiny (nebo použijte hotové karamelové) a nechte vychladnout.",
+    "Změklé máslo vyšlehejte a postupně zašlehejte vychladlé Salko.",
+    "Půlky naplňte krémem, slepte a lehce obalte v moučkovém cukru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

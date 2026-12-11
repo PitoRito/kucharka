@@ -1,0 +1,108 @@
+{
+  "id": "orisky-plnene-vanilkovym-kremem",
+  "nazov": "Oříšky plněné vanilkovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Vanilkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, másla, cukru, ořechů, žloutku, kakaa a sody vypracujte hladké těsto a nechte ho odpočinout v lednici.",
+    "Tvarujte kuličky a plňte jimi formičky na oříšky. Pečte při 150–160 °C 10–15 minut podle velikosti formiček. Vychladlé vyklepněte.",
+    "Z mléka a pudinkového prášku uvařte pudink a nechte úplně vychladnout.",
+    "Máslo vyšlehejte s cukrem a postupně zašlehejte pudink.",
+    "Půlky naplňte krémem, slepte a obalte v moučkovém cukru."
+  ],
+  "tipy": [
+    "Karta uvádí ke krému i plechovku Salka s 250 g másla a jeho vaření, ale postup ho nepoužívá. Pokud chcete karamelovou verzi, použijte krém z receptu Oříšky s karamelovým krémem.",
+    "Pro výraznější chuť přidejte do krému pár kapek vanilkového extraktu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "karamelove-kosicky-s-oriskem",
+  "nazov": "Karamelové košíčky s lískovým oříškem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "nastrouhaná"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "maslo",
+          "poznamka": "kostka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "lieskové orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Salko den předem vařte v neotevřené plechovce dvě hodiny (musí být celé ponořené ve vodě) a nechte vychladnout.",
+    "Ze surovin na těsto vypracujte těsto a vmačkejte ho do formiček na košíčky.",
+    "Pečte dozlatova při 180 °C. Ještě teplé vyklopte.",
+    "Máslo vyšlehejte do pěny a postupně zašlehejte karamelové Salko.",
+    "Vychladlé košíčky naplňte krémem a ozdobte lískovým oříškem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

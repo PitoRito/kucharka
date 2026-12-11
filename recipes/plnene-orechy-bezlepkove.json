@@ -1,0 +1,95 @@
+{
+  "id": "plnene-orechy-bezlepkove",
+  "nazov": "Plněné ořechy bezlepkové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bezlepkové",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "bezlepková múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "jemně"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechový krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "jemně"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "rum",
+          "poznamka": "podle chuti, volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na těsto zpracujte do hladkého těsta, zabalte a nechte aspoň 30 minut v lednici.",
+    "Malé kuličky vtlačte v tenké vrstvě do formiček na ořechy.",
+    "Pečte při 170 °C 10–12 minut dozlatova, nechte mírně zchladnout a opatrně vyklopte.",
+    "Z mléka a pudinkového prášku uvařte hustý pudink a nechte vychladnout. Máslo vyšlehejte s cukrem, zašlehejte pudink, ořechy a případně rum.",
+    "Skořápky naplňte krémem, spojte po dvou a nechte pár dní rozležet v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

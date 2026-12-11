@@ -1,0 +1,110 @@
+{
+  "id": "oriskove-kosicky-s-medovou-naplni",
+  "nazov": "Oříškové košíčky s medovou náplní",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "med",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kandizovaná pomarančová kôra",
+          "poznamka": "nemusí být"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdobení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva",
+          "poznamka": "tmavá"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "čtvrtky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, cukru, žloutku a másla vypracujte hladké těsto, zabalte a nechte odpočinout v chladu.",
+    "Udělejte váleček, nakrájejte stejné kousky, lehce je obalte v mouce a vtlačte do vymazaných formiček.",
+    "Pečte při 160–170 °C dorůžova a nechte vychladnout.",
+    "V mléce rozpusťte med, přidejte ořechy, cukr, rum a kandovanou kůru, promíchejte a nechte vychladnout.",
+    "Náplň nastříkejte do košíčků.",
+    "Ozdobte tenkými linkami tmavé čokolády a čtvrtkou ořechu. Uchovávejte v chladu."
+  ],
+  "tipy": [
+    "Karta neuvádí čas pečení; malé košíčky bývají hotové asi za 10–12 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

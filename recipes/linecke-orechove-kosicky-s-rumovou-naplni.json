@@ -1,0 +1,101 @@
+{
+  "id": "linecke-orechove-kosicky-s-rumovou-naplni",
+  "nazov": "Linecké ořechové košíčky s rumovou náplní",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Linecké těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "pokojové teploty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle potřeby"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, másla, cukru, žloutku a citronové kůry vypracujte hladké těsto.",
+    "Zabalte a nechte několik hodin v lednici, pak ho vtlačte do formiček na košíčky.",
+    "Pečte při 180 °C dozlatova (čas záleží na velikosti formiček) a nechte vychladnout.",
+    "Piškoty rozdrťte najemno a smíchejte s ořechy, máslem a cukrem. Postupně přidávejte rum, až je náplň vláčná a tvarovatelná.",
+    "Vychladlé košíčky naplňte ořechovým krémem.",
+    "Vrch namáčejte v rozpuštěné čokoládě a nechte ztuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1832465291363162/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
