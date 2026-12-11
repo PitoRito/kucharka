@@ -1,0 +1,105 @@
+{
+  "id": "malinova-vosi-hnizda",
+  "nazov": "Malinová vosí hnízda",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "ovocie"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "kulaté nebo klasické"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na obalení"
+        }
+      ]
+    },
+    {
+      "skupina": "Malinová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "velmi změklé"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "malinový džem"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "pomarančová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 25,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty a lyofilizované maliny rozemelte, přidejte cukr, máslo a mléko a zpracujte tvárné těsto.",
+    "Kuličky těsta obalte v moučkovém cukru, vtlačte do formičky na vosí hnízda a udělejte důlek.",
+    "Máslo vyšlehejte s marmeládou, pomerančovou šťávou a kůrou.",
+    "Důlek naplňte náplní, přiklopte piškotem a vyklopte z formičky.",
+    "Uložte do chladu."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny; postup jsme doplnili podle obvyklého postupu pro vosí hnízda."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/915890232255350/permalink/2560530824457941/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "kokosova-hnizda-s-vajecnym-likerem",
+  "nazov": "Kokosová hnízda s vaječným likérem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hnízda",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "nazov": "vaječný likér"
+        },
+        {
+          "nazov": "sušené mlieko",
+          "poznamka": "trochu na zahuštění"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte kokos, cukr, máslo, bílek, mléko, sušené mléko a rum na tvárnou hmotu.",
+    "Tvarujte hnízdečka s důlkem uprostřed (můžete je vtlačit do formiček na vosí hnízda) a nechte ztuhnout v lednici.",
+    "Vaječný likér zahustěte trochou sušeného mléka a naplňte jím důlky."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny; postup jsme doplnili. Hmota obsahuje syrový bílek."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/915890232255350/permalink/2560530824457941/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

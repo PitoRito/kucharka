@@ -1,0 +1,92 @@
+{
+  "id": "plnene-trubicky-s-karamelovym-salkem",
+  "nazov": "Plněné trubičky s karamelovým Salkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a dokončení",
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "vyšlehané"
+        },
+        {
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "karamelové Salko"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčení konců"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto, zabalte do fólie a nechte přes noc v lednici.",
+    "Rozválejte ho mezi dvěma papíry na pečení a nakrájejte obdélníčky asi 4 × 3 cm. Omotejte je kolem formiček na trubičky (není třeba je vymazávat).",
+    "Klaďte na plech s papírem a pečte v troubě předehřáté na 170 °C dozlatova, asi 8 minut.",
+    "Nechte 2–3 minuty vychladnout a opatrně stáhněte z formiček.",
+    "Naplňte máslem vyšlehaným s karamelovým Salkem a konce namáčejte v čokoládě."
+  ],
+  "tipy": [
+    "Poměr másla a Salka příspěvek neuvádí; obvykle se šlehá 1 kostka másla s 1 plechovkou karamelového Salka."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/915890232255350/permalink/2560530824457941/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

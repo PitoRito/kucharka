@@ -1,0 +1,83 @@
+{
+  "id": "nepecene-sisky-s-cokoladovymi-muslickami",
+  "nazov": "Nepečené šišky s čokoládovými mušličkami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté sušienky",
+          "poznamka": "čajové"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 5,
+          "jednotka": "PL",
+          "nazov": "rum",
+          "poznamka": "podle chuti, lze vynechat"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ČL",
+          "nazov": "marhuľový džem",
+          "poznamka": "vrchovaté"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládové mušličky",
+          "poznamka": "cereálie"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na poprášení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte mleté sušenky, cukr a kakao. Přidejte změklé máslo, rum a marmeládu a propracujte na jednotnou, mírně lepivou hmotu.",
+    "Nechte asi hodinu ztuhnout v lednici.",
+    "Rukama tvarujte malé kužely a odspodu nahoru do nich zapichujte čokoládové mušličky, aby připomínaly šišky.",
+    "Lehce popraště cukrem jako sněhem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/915890232255350/permalink/2560530824457941/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
