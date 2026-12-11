@@ -1,0 +1,79 @@
+{
+  "id": "kokosove-muslicky-nepecene-se-salkem",
+  "nazov": "Kokosové mušličky nepečené se Salkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "mletý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "Salko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "nazov": "krém na plnenie",
+          "poznamka": "nebo Pikao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smíchejte všechny suroviny na hmotu.",
+    "Vtlačte ji do formiček na mušličky (nebo vosí hnízda), vyklopte a nechte ztuhnout v chladu.",
+    "Mušličky slepujte [krémem](recept:krem-z-celych-vajec-nad-parou) nebo Pikaem."
+  ],
+  "tipy": [
+    "Ručně psaný recept uvádí jen suroviny; postup jsme doplnili podle obvyklého postupu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/787378851371230/permalink/26620180334331061/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

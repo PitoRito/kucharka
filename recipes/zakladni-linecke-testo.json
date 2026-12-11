@@ -1,0 +1,63 @@
+{
+  "id": "zakladni-linecke-testo",
+  "nazov": "Základní linecké těsto",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "cesto",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "část můžete nahradit Herou"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte hladké těsto a nechte ho chvíli ztuhnout v chladu.",
+    "Rozdělte ho na dva díly a postupně je na pomoučeném vále rozválejte a vykrajujte libovolné tvary.",
+    "Klaďte na plech (jen lehce promaštěný papírem od tuku) a pečte při 170 °C asi 8–10 minut dosvětla.",
+    "Upečené kousky slepujte a zdobte podle chuti; každý druh vykrajujte jiným tvarem."
+  ],
+  "tipy": [
+    "Teplotu a čas předloha neuvádí; doplnili jsme obvyklé hodnoty pro linecké těsto."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/787378851371230/permalink/26620180334331061/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

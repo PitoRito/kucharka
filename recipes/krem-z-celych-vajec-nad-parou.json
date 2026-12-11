@@ -1,0 +1,76 @@
+{
+  "id": "krem-z-celych-vajec-nad-parou",
+  "nazov": "Krém z celých vajec nad párou",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "základ"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "Omega",
+          "poznamka": "100% tuk, rozpuštěný a vlažný"
+        }
+      ]
+    },
+    {
+      "skupina": "Na ochucení (podle chuti)",
+      "polozky": [
+        {
+          "nazov": "mleté orechy"
+        },
+        {
+          "nazov": "káva"
+        },
+        {
+          "nazov": "čokoláda"
+        },
+        {
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukr s vejci šlehejte nad párou do zhoustnutí, asi 20 minut.",
+    "Nechte vychladnout a zašlehejte máslo.",
+    "Tuk rozpusťte a vlažný zašlehejte do krému.",
+    "Krém můžete rozdělit a každou část ochutit ořechy, kávou, čokoládou, kakaem nebo kokosem."
+  ],
+  "tipy": [
+    "Krém vydrží dlouho, takže můžete udělat větší dávku a pak ji rozdělit. Hodí se do košíčků a na slepování cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/787378851371230/permalink/26620180334331061/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

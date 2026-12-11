@@ -1,0 +1,78 @@
+{
+  "id": "kosicky-krehke",
+  "nazov": "Košíčky křehké",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "Hera",
+          "poznamka": "tuk"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "prášok do pečiva",
+          "poznamka": "na špičku nože"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnění a ozdoba",
+      "polozky": [
+        {
+          "nazov": "krém na plnenie"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "nebo kandované ovoce, oříšky"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto, vyválejte ho a vykrajujte zoubkovaná kolečka.",
+    "Vložte je do formiček na košíčky a pečte při 170 °C asi 10–12 minut dozlatova.",
+    "Naplňte [krémem](recept:krem-z-celych-vajec-nad-parou) a ozdobte ovocem, nebo je naplňte hmotou ze zbytků piškotu či dětských piškotů s krémem, kandovaným ovocem, oříšky a rumem a polijte čokoládovou polevou."
+  ],
+  "tipy": [
+    "Teplotu a čas pečení předloha neuvádí; doplnili jsme obvyklých 170 °C asi 10–12 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/787378851371230/permalink/26620180334331061/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
