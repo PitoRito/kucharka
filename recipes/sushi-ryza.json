@@ -1,0 +1,71 @@
+{
+  "id": "sushi-ryza",
+  "nazov": "Sushi ryža",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "príloha",
+    "ryža",
+    "ázijské"
+  ],
+  "porcie": 300,
+  "jednotkaPorcii": "Hmotnosť suchej ryže (g):",
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "nazov": "Ryža",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "ryža na sushi"
+        },
+        {
+          "mnozstvo": 375,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "nazov": "Ochutenie",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "ryžový ocot na sushi",
+          "poznamka": "5 % kyslosť"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ryžu v studenej vode dôkladne prepláchnite, až asi 7-krát. Pridajte vodu. Do ryže pri varení nikdy nesoľte.",
+    "Hrniec prikryte, najlepšie priehľadnou pokrievkou, a počas celého varenia ju nedvíhajte. Priveďte do prudkého varu a potom 15 minút jemne varte na miernom ohni.",
+    "Hrniec odstavte, pod pokrievku vložte kuchynskú utierku a nechajte ešte 10 minút zakrytý. Ryža sa má od hrnca čisto oddeliť.",
+    "Medzitým si v rajnici zohrejte ocot, cukor a soľ, aby sa rozpustili, a mierne vychladnite.",
+    "Horúcu ryžu prevráťte do drevenej alebo sklenenej misy, nie kovovej. Opatrne ju premiešajte s octovou zmesou, skôr prekladaním ako miešaním, aby zrnká zostali celé. Nechajte 5 minút odstáť.",
+    "Potom ryžu chlaďte vejárom alebo ju občas premiešajte. Hotová ryža je prirodzene lepkavá, drží tvar a zrnká zostanú celé."
+  ],
+  "tipy": [
+    "Základné množstvo je na 300 g suchej ryže (2 šálky po 150 ml) a 2,5 šálky vody. Ak máte ryžový ocot s 6,2 % kyslosťou, na 300 g ryže stačia 3 PL.",
+    "Na väčšiu zásobu si zmiešajte 500 ml ryžového octu (6,2 %), 350 g cukru a 70 g soli. Na 300 g suchej ryže použite 40 ml tejto zmesi. Zvyšok skladujte v špajzi, hodí sa aj do šalátov."
+  ],
+  "zdroj": {
+    "nazov": "sushiraj.cz",
+    "url": "https://www.sushiraj.cz/sushi-recept/sushi-ryze-recept/"
+  },
+  "pridane": "2026-12-12",
+  "zalozky": [
+    "Slané"
+  ]
+}
