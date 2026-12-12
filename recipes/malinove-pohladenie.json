@@ -1,0 +1,93 @@
+{
+  "id": "malinove-pohladenie",
+  "nazov": "Malinové pohladenie (Tereza Bebarová)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "maliny"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "nazov": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mandľová múka"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "mrazom sušené maliny"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "studené maslo"
+        }
+      ]
+    },
+    {
+      "nazov": "Na obalenie",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "mrazom sušené maliny"
+        }
+      ]
+    },
+    {
+      "nazov": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "tuk",
+          "poznamka": "na vymastenie formičiek"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Hladkú a mandľovú múku zmiešajte s cukrom a rozdrvenými mrazom sušenými malinami. Pridajte studené maslo nakrájané na malé kocky a vypracujte hladké cesto. Zabaľte ho do fólie a dajte aspoň na 2 hodiny do chladničky.",
+    "Rúru predhrejte na 160 °C a formičky podľa potreby vymastite.",
+    "Kúsky cesta vtlačte do formičiek zhruba do polovice ich výšky, nie nad okraj.",
+    "Pečte pri 160 °C, kým sa okraje len začnú zlatiť. Presný čas závisí od veľkosti a materiálu formičiek.",
+    "Medzitým mrazom sušené maliny nadrobno rozmixujte alebo rozdrvte a zmiešajte s práškovým cukrom.",
+    "Ešte horúce sušienky opatrne vyklepnite z formičiek a obaľte v malinovo-cukrovej zmesi.",
+    "Po úplnom vychladnutí skladujte vo vzduchotesnej dóze na suchom mieste."
+  ],
+  "tipy": [
+    "Používajte studené maslo, ľahko sa spojí so sypkými surovinami. Pracujte rýchlo.",
+    "Ak je vychladnuté cesto príliš tuhé, nechajte ho chvíľu zmäknúť pri izbovej teplote.",
+    "Použite formičky podobnej veľkosti, aby sa všetko upieklo rovnako. Cesto nevtláčajte nad okraj, mohlo by sa pripáliť a pri vyklepnutí rozlomiť.",
+    "Obalovaciu zmes pripravte tesne pred použitím a udržte ju suchú, inak sa hrudkuje.",
+    "V cestíčku nenahrádzajte mrazom sušené maliny čerstvými ani mrazenými, voda zmení štruktúru cesta.",
+    "Sušienky sú krehké, vyklepávajte ich ešte teplé a opatrne."
+  ],
+  "zdroj": {
+    "nazov": "toprecepty.cz",
+    "url": "https://www.toprecepty.cz/clanky/13279-malinove-pohlazeni-podle-terezy-bebarove/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
