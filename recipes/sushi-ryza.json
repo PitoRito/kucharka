@@ -46,6 +46,17 @@
           "nazov": "soľ"
         }
       ]
+    },
+    {
+      "nazov": "Alebo hotová octová zmes",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "hotová octová zmes",
+          "poznamka": "namiesto octu, cukru a soli; príprava v tipoch"
+        }
+      ]
     }
   ],
   "postup": [
@@ -58,7 +69,7 @@
   ],
   "tipy": [
     "Základné množstvo je na 300 g suchej ryže (2 šálky po 150 ml) a 2,5 šálky vody. Ak máte ryžový ocot s 6,2 % kyslosťou, na 300 g ryže stačia 3 PL.",
-    "Na väčšiu zásobu si zmiešajte 500 ml ryžového octu (6,2 %), 350 g cukru a 70 g soli. Na 300 g suchej ryže použite 40 ml tejto zmesi. Zvyšok skladujte v špajzi, hodí sa aj do šalátov."
+    "Zásobná octová zmes: zmiešajte 500 ml ryžového octu (6,2 %), 350 g cukru a 70 g soli. Na 300 g suchej ryže použite 40 ml tejto zmesi (množstvo sa prepočíta podľa ryže). Zvyšok skladujte v špajzi, hodí sa aj do šalátov."
   ],
   "zdroj": {
     "nazov": "sushiraj.cz",
