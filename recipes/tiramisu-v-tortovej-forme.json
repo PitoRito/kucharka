@@ -1,0 +1,71 @@
+{
+  "id": "tiramisu-v-tortovej-forme",
+  "nazov": "Tiramisu v tortovej forme",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "káva",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "káva",
+          "poznamka": "silná, vychladnutá"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte s oboma cukrami dotuha a vmiešajte mascarpone.",
+    "Piškóty namáčajte v káve a ukladajte tesne vedľa seba na dno a boky tortovej formy (22 cm).",
+    "Potrite polovicou krému, pridajte ďalšiu vrstvu namočených piškót, posypte kakaom a navrstvite zvyšok krému.",
+    "Navrch dajte posledné piškóty namočené v káve a husto posypte kakaom.",
+    "Nechajte cez noc stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/tiramisu-v-tortovej-forme-r6591"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

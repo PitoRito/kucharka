@@ -1,0 +1,101 @@
+{
+  "id": "studena-piskotova-torta-s-tvarohom-a-mandarinkami",
+  "nazov": "Studená piškótová torta s tvarohom a mandarínkami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "tvaroh",
+    "ovocie",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "nazov": "káva",
+          "poznamka": "silná, horúca"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "tučný"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie a želé",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "mandarínky v konzerve"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pudingový prášok"
+        },
+        {
+          "mnozstvo": 200,
+          "mnozstvoDo": 250,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na plech poukladajte piškóty a polejte ich horúcou kávou.",
+    "Tvaroh s kyslou smotanou a vanilkovým cukrom vyšľahajte do peny. Zvlášť vyšľahajte šľahačku, zľahka ju vmiešajte a dochuťte práškovým cukrom.",
+    "Krém natrite na piškóty, poukladajte mandarínky, pridajte ďalšiu vrstvu piškót a polejte kávou.",
+    "Šťavu z kompótu uvarte s vodou, cukrom a pudingovým práškom do zhustnutia a vylejte na tortu (alebo použite hotové želé z vrecka).",
+    "Nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/dokonala-studena-torta-s-kremom-ovocim-a-zele-r6116"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

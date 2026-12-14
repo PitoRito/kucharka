@@ -1,0 +1,81 @@
+{
+  "id": "nepecena-jablkova-torta-s-piskotami",
+  "nazov": "Nepečená jablková torta s piškótami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rumová aróma",
+          "poznamka": "alebo rum"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká nahrubo nastrúhajte do hrnca, pridajte cukor, citrónovú šťavu, arómu a klinčeky, zalejte 200 ml vody a asi 10 minút mierne duste. Klinčeky vyberte.",
+    "V 400 ml studenej vody rozmiešajte pudingové prášky, vlejte k jablkám a za stáleho miešania varte asi 10 minút.",
+    "Tortovú formu (asi 23–24 cm) vypláchnite studenou vodou a na dno poukladajte piškóty.",
+    "Zalejte tretinou jablkovej zmesi, pridajte vrstvu piškót, ďalšiu tretinu, znova piškóty a navrch zvyšok zmesi.",
+    "Nechajte stuhnúť v chladničke, najlepšie cez noc."
+  ],
+  "tipy": [
+    "Ten istý recept je v zbierke aj pod názvom „Osviežujúci nepečený jablkový koláč s piškótami“."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-jablkova-torta-s-piskotami-r6491"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

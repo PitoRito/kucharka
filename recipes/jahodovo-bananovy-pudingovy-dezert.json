@@ -1,0 +1,73 @@
+{
+  "id": "jahodovo-bananovy-pudingovy-dezert",
+  "nazov": "Jahodovo-banánový pudingový dezert s piškótami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "banán"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 24,
+          "jednotka": "ks",
+          "nazov": "dlhé detské piškóty"
+        },
+        {
+          "nazov": "jahody",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "banán",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "jahodový puding"
+        },
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jahody umyte a nakrájajte na malé kúsky.",
+    "Každý puding uvarte zvlášť v polovici mlieka s 3 lyžicami cukru.",
+    "Menšiu formu vyložte fóliou a na dno poukladajte piškóty. Navrstvite polovicu vanilkového pudingu, jahody, polovicu jahodového pudingu a piškóty.",
+    "Pridajte druhú polovicu vanilkového pudingu, banány, zvyšok jahodového pudingu a posledné piškóty, ktoré jemne vtlačte.",
+    "Nechajte vychladnúť a potom aspoň 5 hodín v chladničke. Vyklopte a podávajte."
+  ],
+  "tipy": [
+    "Recept uvádza spolu 700 ml mlieka, ale pri pudingoch 450 ml na každý; ak chcete hustejší puding, ostaňte pri 350 ml na balíček."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/rychly-nepeceny-jahodovo-bananovy-dezert-pripraveny-za-15-minut-r930"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

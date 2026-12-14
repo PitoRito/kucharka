@@ -1,0 +1,72 @@
+{
+  "id": "smotanovy-dezert-s-piskotami-a-malinami",
+  "nazov": "Smotanový dezert s piškótami a malinami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 45,
+          "jednotka": "ks",
+          "nazov": "dlhé detské piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "maliny",
+          "poznamka": "alebo iné ovocie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na podávanie",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "mnozstvoDo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kyslú smotanu zmiešajte s kryštálovým a vanilkovým cukrom.",
+    "Na dno formy poukladajte piškóty, navrstvite smotanu a trochu ovocia a opakujte, kým nespotrebujete suroviny.",
+    "Nechajte v chladničke najlepšie cez noc, aby piškóty zmäkli.",
+    "Podávajte so šľahačkou a ovocím."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nesmrtelny-nepeceny-smotanovy-dezert-pripraveny-za-5-minut-r3149"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

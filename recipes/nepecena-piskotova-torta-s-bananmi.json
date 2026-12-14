@@ -1,0 +1,64 @@
+{
+  "id": "nepecena-piskotova-torta-s-bananmi",
+  "nazov": "Nepečená piškótová torta s banánmi",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "banán",
+    "torta",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na poprášenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte dotuha, vmiešajte kyslú smotanu a oslaďte.",
+    "Tortovú formu vyložte fóliou a na dno poukladajte piškóty.",
+    "Navrstvite krém a kolieska banánov a opakujte, kým nespotrebujete suroviny.",
+    "Poprášte kakaom a nechajte cez noc stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-piskotova-torta-s-bananmi-r3344"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

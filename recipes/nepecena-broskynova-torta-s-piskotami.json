@@ -1,0 +1,79 @@
+{
+  "id": "nepecena-broskynova-torta-s-piskotami",
+  "nazov": "Nepečená broskyňová torta s dvojfarebnými piškótami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "okrúhle piškóty",
+          "poznamka": "svetlé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "kakaové piškóty",
+          "poznamka": "okrúhle tmavé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "broskyne v konzerve"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakaový nápoj",
+          "poznamka": "instantný"
+        },
+        {
+          "nazov": "čokoládová ryža",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kyslú smotanu vymiešajte so stužovačom a cukrom na hustý krém.",
+    "Na dno tortovej formy poukladajte tmavé piškóty a pokvapkajte ich šťavou z kompótu. Rozotrite tretinu krému.",
+    "Pridajte vrstvu svetlých a tmavých piškót a tenké plátky broskýň, potom druhú tretinu krému a ďalšie broskyne.",
+    "Navrch poukladajte piškóty plochou stranou nahor.",
+    "Do zvyšného krému vmiešajte kakaový nápoj, rozotrite ho navrch a posypte čokoládovou ryžou.",
+    "Zakryte a nechajte pol dňa v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-broskynova-torta-r2083"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

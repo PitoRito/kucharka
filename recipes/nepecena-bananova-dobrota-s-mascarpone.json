@@ -1,0 +1,75 @@
+{
+  "id": "nepecena-bananova-dobrota-s-mascarpone",
+  "nazov": "Nepečená banánová dobrota s mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "banán"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 340,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding bez varenia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Dno formy vyložte piškótami a poukladajte na ne kolieska banánov.",
+    "Mascarpone vyšľahajte s kondenzovaným mliekom.",
+    "V mlieku rozšľahajte pudingový prášok na hustý puding, pridajte vanilku a zmiešajte s mascarponovou hmotou.",
+    "Vmiešajte vyšľahanú šľahačku.",
+    "Krém rozotrite na banány, navrch poukladajte piškóty a nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jednoducha-nepecena-bananova-dobrota-r2244"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

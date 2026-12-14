@@ -1,0 +1,77 @@
+{
+  "id": "nepeceny-srnci-chrbat-s-piskotami",
+  "nazov": "Nepečený srnčí chrbát s piškótami a orieškami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kokosový olej",
+          "poznamka": "alebo maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "nasekané"
+        }
+      ]
+    },
+    {
+      "skupina": "Piškóty",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "detské piškóty"
+        },
+        {
+          "nazov": "pomarančová šťava",
+          "poznamka": "na namáčanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Nad parou rozpustite čokoládu s kondenzovaným mliekom a olejom.",
+    "Odstavte, ihneď vmiešajte preosiate kakao a nasekané orechy. Ak je hmota príliš hustá, zrieďte ju trochou teplého mlieka alebo smotany.",
+    "Formu na srnčí chrbát vyložte alobalom.",
+    "Na dno dajte tenkú vrstvu plnky, poukladajte piškóty namočené v pomarančovej šťave a striedajte vrstvy, kým nespotrebujete suroviny. Skončite plnkou.",
+    "Zakryte alobalom a nechajte v chladničke aspoň 4 hodiny, najlepšie cez noc."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepeceny-srnci-chrbat-s-piskotami-a-orieskami-r4758"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

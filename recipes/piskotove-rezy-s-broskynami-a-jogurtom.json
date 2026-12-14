@@ -1,0 +1,72 @@
+{
+  "id": "piskotove-rezy-s-broskynami-a-jogurtom",
+  "nazov": "Piškótové rezy s broskyňami a jogurtovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "cukrárske piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "biely jogurt",
+          "poznamka": "veľký smotanový, alebo 2 smotany na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "med",
+          "poznamka": "tekutý"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "konzerva",
+          "nazov": "broskyne v konzerve"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Broskyne sceďte (šťavu si nechajte), nechajte odkvapkať a nakrájajte na rezance.",
+    "Jogurt zmiešajte s kyslou smotanou, medom a stužovačom a dochuťte cukrom.",
+    "Piškóty krátko namáčajte v broskyňovej šťave a vyložte nimi dno formy. Prelejte krémom a poukladajte broskyne.",
+    "Vrstvy opakujte 2–3-krát; navrchu musí byť krém, na ktorý rozložte zvyšné ovocie.",
+    "Nechajte cez noc v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/piskotove-rezy-s-broskynami-r3776"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

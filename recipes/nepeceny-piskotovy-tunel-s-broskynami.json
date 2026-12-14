@@ -1,0 +1,81 @@
+{
+  "id": "nepeceny-piskotovy-tunel-s-broskynami",
+  "nazov": "Nepečený piškótový tunel s broskyňami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "alkohol",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "cukrárske piškóty",
+          "poznamka": "dlhé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "broskyne v konzerve"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "mandľový likér",
+          "poznamka": "alebo rum"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kyslú smotanu prešľahajte vareškou s vanilkovým a práškovým cukrom.",
+    "Formu na biskupský chlebíček vyložte fóliou. Piškóty krátko namáčajte v mlieku zmiešanom s likérom a vyložte nimi dno.",
+    "Potrite trochou krému, poukladajte scedené nakrájané broskyne, znova krém a ďalšiu vrstvu piškót. Vrstvy opakujte.",
+    "Navrch dajte tenkú vrstvu krému, posypte kokosom a nechajte v chladničke najlepšie cez noc stuhnúť.",
+    "Vyklopte, odstráňte fóliu a podľa chuti ozdobte."
+  ],
+  "tipy": [
+    "Najlepší je pripravený deň vopred, aby piškóty cez noc zmäkli."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepeceny-piskotovy-tunel-s-broskynami-r7190"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
