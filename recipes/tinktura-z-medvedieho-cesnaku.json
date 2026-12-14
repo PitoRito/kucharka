@@ -1,0 +1,44 @@
+{
+  "id": "tinktura-z-medvedieho-cesnaku",
+  "nazov": "Tinktúra z medvedieho cesnaku",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "alkohol",
+    "nakladané"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "nazov": "medvedí cesnak",
+          "poznamka": "toľko listov, koľko sa zmestí do pohára"
+        },
+        {
+          "nazov": "pálenka",
+          "poznamka": "aspoň 40 %, na zaliatie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Listy medvedieho cesnaku umyte, osušte a nakrájajte nadrobno.",
+    "Natlačte ich do pohára až po okraj a zalejte alkoholom.",
+    "Uzavrite a nechajte 14 dní na slnku.",
+    "Preceďte a skladujte v chladničke."
+  ],
+  "tipy": [
+    "Pôvodný recept ju volá „domáce antibiotikum“ a odporúča 10 kvapiek denne rozriedených v pohári vody. Nie je to liek; pri zdravotných ťažkostiach sa poraďte s lekárom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/domace-antibiotikum-z-medvedieho-cesnaku-r7564"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

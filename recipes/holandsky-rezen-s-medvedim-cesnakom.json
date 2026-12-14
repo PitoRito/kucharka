@@ -1,0 +1,104 @@
+{
+  "id": "holandsky-rezen-s-medvedim-cesnakom",
+  "nazov": "Holandský rezeň s medvedím cesnakom",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "mleté mäso",
+    "syr",
+    "obed"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Mäsová zmes",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mleté bravčové mäso"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "eidam"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "lístok",
+          "nazov": "medvedí cesnak"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "strúhanka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Trojobal",
+      "polozky": [
+        {
+          "nazov": "hladká múka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "strúhanka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na vyprážanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Podávanie",
+      "polozky": [
+        {
+          "nazov": "zemiaky",
+          "poznamka": "varené"
+        },
+        {
+          "nazov": "pažítka",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mäso zmiešajte s nastrúhaným syrom, nasekaným medvedím cesnakom, vajcami, soľou a korením a zahustite strúhankou.",
+    "Vytvarujte karbonátky a obaľte ich v múke, vajci a strúhanke.",
+    "Vyprážajte vo fritéze alebo v rozpálenom oleji dozlatova.",
+    "Podávajte so zemiakmi a pažítkou."
+  ],
+  "tipy": [
+    "Teplotu a čas recept neuvádza; bežne sa vypráža pri 170–175 °C asi 4–5 minút z každej strany, kým mäso nie je prepečené."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/holandsky-rezen-s-medvedim-cesnakom-r3856"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Hlavné jedlá"
+  ]
+}

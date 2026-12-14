@@ -1,0 +1,61 @@
+{
+  "id": "salat-z-medvedieho-cesnaku-s-vajickom",
+  "nazov": "Ľahký šalát z medvedieho cesnaku s vajíčkom",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "zdravé",
+    "rýchle",
+    "večera",
+    "vegetariánske"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "medvedí cesnak"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "uhorka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana",
+          "poznamka": "alebo biely jogurt"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia uvarte natvrdo, olúpte a nakrájajte na plátky.",
+    "Pridajte nakrájanú uhorku, nadrobno nakrájaný medvedí cesnak a smotanu a osoľte.",
+    "Premiešajte a nechajte aspoň 10 minút postáť."
+  ],
+  "tipy": [
+    "Môžete pridať pór, papriku, kukuricu alebo paradajku."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/lahky-salat-z-medvedieho-cesnaku-s-vajickom-r3595"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

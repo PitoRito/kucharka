@@ -1,0 +1,100 @@
+{
+  "id": "jarna-plnka-s-medvedim-cesnakom",
+  "nazov": "Jarná plnka s medvedím cesnakom a údeným mäsom",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "veľká noc",
+    "obed"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "rožky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "teplé"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na opraženie a vymastenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "údené mäso"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "uvarené natvrdo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "zväzok",
+          "nazov": "jarná cibuľka",
+          "poznamka": "zelená časť"
+        },
+        {
+          "nazov": "medvedí cesnak",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "špenát",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "surové"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rožky nakrájajte na kocky, zalejte teplým mliekom a nechajte napučať.",
+    "Na masle krátko opražte nadrobno nakrájanú cibuľu, pridajte nakrájané údené mäso a nechajte vychladnúť.",
+    "K vytlačeným rožkom pridajte nakrájané uvarené vajcia, jarnú cibuľku, medvedí cesnak, špenát a mäso s cibuľou.",
+    "Surové vajcia rozšľahajte so soľou a korením, vmiešajte do zmesi spolu s práškom do pečiva.",
+    "Navrstvite do vymasteného pekáča a pečte pri 180 °C asi 45 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jarna-alebo-aj-velkonocna-plnka-s-medvedim-cesnakom-r7521"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Hlavné jedlá"
+  ]
+}

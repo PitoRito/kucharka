@@ -1,0 +1,51 @@
+{
+  "id": "maslo-s-medvedim-cesnakom",
+  "nazov": "Maslo s medvedím cesnakom do mrazničky",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "nátierka",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "medvedí cesnak"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "bylinková soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s medvedím cesnakom a soľou krátko rozmixujte (alebo ručne zmiešajte) a dochuťte.",
+    "Zabaľte do fólie do tvaru valčeka a nechajte stuhnúť v chladničke.",
+    "Nakrájajte na centimetrové kolieska a uchovávajte v mrazničke."
+  ],
+  "tipy": [
+    "Hodí sa na hrianky a chlieb, na steak či grilované ryby, alebo pod dusené mäso a do praženice."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/maslo-s-medvedim-cesnakom-a-bylinkovou-solou-do-mraznicky-r6446"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Omáčky a prílohy"
+  ]
+}

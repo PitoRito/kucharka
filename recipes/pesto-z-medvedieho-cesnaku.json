@@ -1,0 +1,50 @@
+{
+  "id": "pesto-z-medvedieho-cesnaku",
+  "nazov": "Pesto z medvedieho cesnaku",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "nakladané",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "zväzok",
+          "nazov": "medvedí cesnak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "slnečnicový olej"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Listy opláchnite, osušte a nakrájajte.",
+    "S olejom ich rozmixujte najemno (alebo nasekajte nožom) a osoľte.",
+    "Naplňte do pohárov, pevne uzavrite a uchovávajte v chladničke."
+  ],
+  "tipy": [
+    "Pôvodný recept tvrdí, že v chladničke vydrží do ďalšej sezóny; pre istotu ho skladujte pod vrstvou oleja alebo zamrazte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/pesto-z-medvedieho-cesnaku-r3832"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Omáčky a prílohy"
+  ]
+}

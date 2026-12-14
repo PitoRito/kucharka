@@ -1,0 +1,50 @@
+{
+  "id": "tvarohova-natierka-s-medvedim-cesnakom",
+  "nazov": "Tvarohová nátierka s medvedím cesnakom",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "nátierka",
+    "tvaroh",
+    "rýchle",
+    "raňajky"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "vanička",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "zväzok",
+          "nazov": "medvedí cesnak",
+          "poznamka": "veľký, jemne posekaný"
+        },
+        {
+          "nazov": "bylinková soľ",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh zmiešajte s posekaným medvedím cesnakom a dochuťte bylinkovou soľou.",
+    "Nechajte chvíľu postáť v chladničke, aby sa chute spojili."
+  ],
+  "tipy": [
+    "Ak medvedí cesnak rozdrvíte v mažiari, chuť bude výraznejšia."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/tvarohova-natierka-s-medvedim-cesnakom-a-bylinkovou-solou-r6445"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

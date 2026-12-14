@@ -1,0 +1,37 @@
+{
+  "id": "medvedi-cesnak-na-uskladnenie",
+  "nazov": "Medvedí cesnak na uskladnenie",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "rady"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "nazov": "medvedí cesnak",
+          "poznamka": "podľa množstva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Listy dôkladne umyte a osušte.",
+    "Nakrájajte na rezance a natlačte do čistých suchých fliaš s uzáverom až po okraj.",
+    "V chladničke vydrží asi 3 týždne ako čerstvý; väčšie množstvo uchovajte v mrazničke a odoberajte podľa potreby."
+  ],
+  "tipy": [
+    "Hodí sa do nátierok, na zemiaky alebo na chlieb s maslom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/medvedi-cesnak-na-uskladnenie-r3902"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}
