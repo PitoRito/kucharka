@@ -1,0 +1,87 @@
+{
+  "id": "nepecena-kakaova-rolada-s-kokosovym-kremom",
+  "nazov": "Nepečená kakaová roláda s kokosovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "roláda",
+    "kokos",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "káva",
+          "poznamka": "uvarená a vychladnutá"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty rozmixujte na prášok, pridajte cukor a kakao a krátko premixujte.",
+    "Postupne prilievajte vychladnutú kávu, kým nevznikne hmota.",
+    "Rozotrite ju v tenkej vrstve na potravinársku fóliu a nechajte stuhnúť v chladničke na rovnej ploche.",
+    "Maslo vyšľahajte s cukrom do peny, vmiešajte kokos a krém rozotrite na kakaovú vrstvu.",
+    "Opatrne zrolujte, nechajte stuhnúť v chladničke, potom obaľte v kokose a nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/recept-na-vynikajucu-nepecenu-vianocnu-roladu-s-kokosom-r8540"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "kokosovo-rumova-rolada-zo-susienok",
+  "nazov": "Kokosovo-rumová roláda zo sušienok",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "roláda",
+    "kokos",
+    "alkohol",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Sušienkové cesto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "približne"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosový krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "+ na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte najemno, pridajte cukor, kakao, rum a postupne mlieko, kým nevznikne kompaktná lepivá hmota.",
+    "Maslo vymiešajte s tvarohom a cukrom do peny, pridajte kokos a krátko prešľahajte.",
+    "Cesto rozvaľkajte medzi dvoma papiermi na tenší plát, natrite krémom a pomocou papiera zrolujte.",
+    "Obaľte v kokose, nechajte stuhnúť v chladničke a nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kokosovo-rumove-sialenstvo-pripravene-za-10-minut-r7807"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

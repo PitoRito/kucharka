@@ -1,0 +1,56 @@
+{
+  "id": "extra-kakaove-gulicky-s-kondenzovanym-mliekom",
+  "nazov": "Extra kakaové guličky s kondenzovaným mliekom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte na prášok a trochu si ho odložte na obaľovanie.",
+    "Maslo rozpustite, odstavte a vmiešajte kondenzované mlieko a kakao.",
+    "Zmes pridajte k sušienkam a vypracujte hmotu (ak treba, pridajte ešte mlieko).",
+    "Tvarujte guličky, obaľte ich v odloženom prášku a nechajte hodinu v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/extra-kakaove-gulicky-bez-pecenia-so-salkom-hotove-za-10-minut-r7919"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

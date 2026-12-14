@@ -1,0 +1,58 @@
+{
+  "id": "bounty-dukatiky-nepecene",
+  "nazov": "Nepečené kokosové dukátiky s čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "+ na obalenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos zmiešajte s kondenzovaným mliekom a rozpustenou bielou čokoládou.",
+    "Tretinu hmoty oddeľte a vmiešajte do nej rozpustenú horkú čokoládu.",
+    "Svetlú hmotu roztlačte prstami na potravinársku fóliu, na ňu položte valček z tmavej hmoty a pomocou fólie zrolujte.",
+    "Nechajte stuhnúť v chladničke, obaľte v kokose a nakrájajte na dukátiky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/rychle-nepecene-bounty-dukatiky-z-3-surovin-r7998"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nepecene-kokosky-z-troch-surovin",
+  "nazov": "Nepečené kokosky z troch surovín",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "rýchle",
+    "čokoláda"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos zmiešajte s kondenzovaným mliekom v pomere 1 : 1 a rukami spracujte hmotu.",
+    "Tvarujte guľky asi po 20 g.",
+    "Čokoládu rozpustite nad parou, guľky v nej obaľte, uložte na papier alebo mriežku a nechajte stuhnúť v chlade."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/najrychlejsi-vianocny-recept-nepecene-kokosky-z-3-surovin-r8240"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

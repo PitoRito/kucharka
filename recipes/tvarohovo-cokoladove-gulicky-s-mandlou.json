@@ -1,0 +1,64 @@
+{
+  "id": "tvarohovo-cokoladove-gulicky-s-mandlou",
+  "nazov": "Tvarohovo-čokoládové guličky s mandľou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "tvaroh",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "nazov": "maslové sušienky",
+          "poznamka": "podľa potreby, rozmixované"
+        },
+        {
+          "nazov": "mandle",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "nastrúhaná, na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh vymiešajte s medom a kyslou smotanou.",
+    "Postupne pridávajte rozmixované sušienky, kým sa z hmoty nedajú mokrými rukami tvarovať guličky. Do stredu každej vložte mandľu.",
+    "Guličky dvakrát obaľte v nastrúhanej čokoláde a nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/tvarohovo-cokoladove-gulicky-bez-pecenia-r8027"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "kosicky-s-orechovou-naplnou-a-gastanovou-cokoladou",
+  "nazov": "Košíčky s orechovou náplňou a gaštanovou čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "čokoládové tyčinky",
+          "poznamka": "s gaštanovou náplňou"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tyčinky rozpustite s tukom vo vodnom kúpeli na hladkú zmes.",
+    "Papierové košíčky naplňte do polovice rozpustenou čokoládou a nechajte stuhnúť; zvyšok čokolády si odložte.",
+    "Medzitým zohrejte vo vodnom kúpeli všetky suroviny na náplň, odstavte a nechajte vychladnúť.",
+    "Na stuhnutú čokoládu dajte lyžičku náplne a zalejte zvyšnou čokoládou.",
+    "Nechajte stuhnúť a skladujte v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/najlepsi-recept-na-vianocne-kosicky-z-ladovych-gastanov-r8560"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

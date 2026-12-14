@@ -1,0 +1,76 @@
+{
+  "id": "kolaciky-lenivej-gazdinky",
+  "nazov": "Koláčiky lenivej gazdinky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "krém",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "čokoládový puding"
+        },
+        {
+          "mnozstvo": 450,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "lieskovoorieškový krém"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "okrúhle sušienky"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "čokoládová ryža"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mlieka a pudingového prášku uvarte puding a nechajte vychladnúť.",
+    "Maslo vyšľahajte s cukrom do peny a po lyžiciach zašľahajte puding a orieškový krém.",
+    "Krémom slepte okrúhle sušienky (môžete použiť aj upečené linecké kolieska).",
+    "Namočte do polevy a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kolaciky-lenivej-gazdinky-vianocne-nepecene-vianocne-pecivo-r7803"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

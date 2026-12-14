@@ -1,0 +1,64 @@
+{
+  "id": "chudobne-kolieska-so-salkom",
+  "nazov": "Chudobné kolieska z piškót a sušienok",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "rýchle",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "dlhé detské piškóty"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "konzerva",
+          "nazov": "sladené kondenzované mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva",
+          "poznamka": "na obalenie"
+        },
+        {
+          "nazov": "orechy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty a sušienky rozmixujte na prášok.",
+    "Pridajte kondenzované mlieko a vypracujte jednotnú hmotu.",
+    "Na fólii z nej vytvarujte valček, pevne ho zabaľte a dajte aspoň na 2 hodiny do chladničky.",
+    "Ostrým nožom nakrájajte kolieska, namočte ich do polevy a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/len-tri-suroviny-piskoty-susienky-a-salko-chudobne-vianocne-kolieska-s-bohatou-chutou-r8261"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

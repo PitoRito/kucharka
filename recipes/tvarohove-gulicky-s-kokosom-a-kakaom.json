@@ -1,0 +1,61 @@
+{
+  "id": "tvarohove-gulicky-s-kokosom-a-kakaom",
+  "nazov": "Tvarohové guličky s kokosom a kakaom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "tvaroh",
+    "kokos",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "+ na obalenie"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh s cukrom vymixujte dohladka a vmiešajte kokos.",
+    "Hmotu rozdeľte na polovicu a do jednej vmiešajte kakao.",
+    "Tvarujte malé guličky a obaľte ich v kokose.",
+    "Uložte do chladničky a podávajte vychladené."
+  ],
+  "tipy": [
+    "S tvarohom vydržia len pár dní v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/moj-recept-na-vianocne-nepecene-tvarohove-gulicky-z-troch-surovin-za-10-minut-r8547"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

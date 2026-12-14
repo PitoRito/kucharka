@@ -1,0 +1,75 @@
+{
+  "id": "marlenka-gulicky-s-karamelom",
+  "nazov": "Medové guličky z plátov s karamelovým mliekom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "med",
+    "orechy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "medové pláty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "plechovka",
+          "nazov": "karamelizované kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "hrsť",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "sekané orechy"
+        },
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "alebo mliečna"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Medové pláty najemno nasekajte alebo nastrúhajte, pridajte mleté orechy a med.",
+    "Zvlášť vymiešajte mäkké maslo s karamelovým mliekom a vmiešajte do orechovej zmesi. Hmotu nechajte stuhnúť v chladničke.",
+    "Tvarujte guličky, obaľte ich v sekaných orechoch a potom v rozpustenej čokoláde."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/genialne-marlenka-gulicky-so-salkom-ktore-mate-pripravene-za-par-minut-r8230"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

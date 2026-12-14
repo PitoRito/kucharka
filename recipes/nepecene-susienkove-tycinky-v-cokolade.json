@@ -1,0 +1,54 @@
+{
+  "id": "nepecene-susienkove-tycinky-v-cokolade",
+  "nazov": "Nepečené sušienkové tyčinky v čokoláde",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "arašidy",
+    "čokoláda",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "maslové alebo karamelové"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "alebo lieskovoorieškový krém, prípadne pol na pol"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte.",
+    "Dôkladne ich vymiešajte s arašidovým maslom (alebo s orieškovým krémom, prípadne každú polovicu s iným) a dajte do mrazničky.",
+    "Rozpustite čokoládu.",
+    "Z vychladnutej hmoty tvarujte tyčinky, obaľte ich v čokoláde a klaďte na mriežku. Zvyšnou čokoládou ich pokvapkajte a nechajte stuhnúť v chlade."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-tycinky-z-troch-ingrediencii-r8241"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "bananovo-susienkove-gulky-v-cokolade",
+  "nazov": "Banánovo-sušienkové guľky v čokoláde",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "banán",
+    "rýchle",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "prezreté"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na obalenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte na prášok a primiešajte banány roztlačené vidličkou na kašu.",
+    "Tvarujte guličky a nechajte ich stuhnúť v chladničke.",
+    "Namočte ich do rozpustenej čokolády, nechajte vytuhnúť a podľa chuti ešte pokvapkajte čokoládou."
+  ],
+  "tipy": [
+    "Prezreté banány dodajú dosť sladkosti; so žltými banánmi hmotu ochutnajte a prípadne doslaďte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/vianocne-cokoladove-gulky-z-3-surovin-pripravene-za-10-minut-r8238"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

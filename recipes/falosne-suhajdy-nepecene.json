@@ -1,0 +1,61 @@
+{
+  "id": "falosne-suhajdy-nepecene",
+  "nazov": "Nepečené falošné šuhajdy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "stužený tuk",
+          "poznamka": "kocka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pudingový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "želé cukríky",
+          "poznamka": "s cukrovým posypom"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pripravte papierové košíčky a želé cukríky nakrájajte.",
+    "Tuk rozpustite nad parou, pridajte práškový cukor a metličkou dôkladne spojte.",
+    "Pridajte pudingový prášok a miešajte, aby nevznikli hrudky.",
+    "Lyžicou plňte košíčky, do každého pridajte kúsky cukríkov a navrch ešte trochu hmoty.",
+    "Podľa chuti ozdobte a nechajte stuhnúť."
+  ],
+  "tipy": [
+    "Pôvodný recept uvádza 1 ks stuženého tuku (kocku, asi 250 g) a 1 balíček pudingového prášku konkrétnej značky; druh pudingu si zvoľte podľa chuti."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-vianocne-falosne-suhajdy-ktore-su-neskutocne-dobre-r8574"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
