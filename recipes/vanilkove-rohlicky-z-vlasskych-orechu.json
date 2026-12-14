@@ -1,0 +1,71 @@
+{
+  "id": "vanilkove-rohlicky-z-vlasskych-orechu",
+  "nazov": "Vanilkové rohlíčky z vlašských ořechů",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku, cukr a ořechy nasypte na vál, přidejte změklé máslo a vypracujte nelepivé těsto.",
+    "Nechte aspoň hodinu odpočinout v chladu (ne v lednici, jinak ztuhne a drolí se). Kdyby se drolilo hned, přidejte trochu másla.",
+    "Na lehce pomoučeném vále tvarujte rukama rohlíčky a klaďte je na plech s papírem.",
+    "Pečte při 180 °C 7–10 minut.",
+    "Ještě horké hned obalte ve směsi moučkového a vanilkového cukru."
+  ],
+  "tipy": [
+    "Z 1 kg mouky vyjde jedna střední krabice cukroví.",
+    "S větším množstvím cukru v těstě jsou rohlíčky tužší.",
+    "Místo másla můžete použít Heru (1 : 1) a místo vlašských ořechů mleté mandle."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "marcipanove-mini-stoly",
+  "nazov": "Marcipánové mini štoly",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření a obalení",
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "kousek, rozpuštěné"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse promíchejte sypké suroviny, mandle, rozinky, kandované ovoce a citronovou kůru.",
+    "Přidejte změklé máslo, vejce, rum a na malé kostičky nakrájený marcipán a vypracujte nelepivé těsto.",
+    "Odebírejte kousky asi po 20 g a tvarujte malé válečky.",
+    "Pečte na plechu s papírem při 160 °C asi 15 minut.",
+    "Rozpusťte kousek másla, vmíchejte do něj lžíci rumu a potřete jím ještě horké štoly. Hned je obalte v moučkovém cukru."
+  ],
+  "tipy": [
+    "Vyjde asi 60 kusů.",
+    "Jsou vláčné; autorka je peče asi 3 dny před Vánoci."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

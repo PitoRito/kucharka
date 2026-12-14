@@ -1,0 +1,76 @@
+{
+  "id": "linecke-cukrovi-klasicke",
+  "nazov": "Linecké cukroví s marmeládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "nebo marmeláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, obou cukrů, změklého másla, žloutků a citronové kůry vypracujte hladké nelepivé těsto.",
+    "Nechte chvíli odpočinout v chladu (ne v lednici). Drolí-li se, přidejte trochu másla.",
+    "Těsto po částech vyválejte na pomoučeném vále a vykrajujte tvary.",
+    "Pečte na plechu s papírem při 180 °C asi 7 minut.",
+    "Vychladlé nechte nejlépe do druhého dne, pak slepujte marmeládou."
+  ],
+  "tipy": [
+    "Autorka dělá obvykle dvojitou dávku.",
+    "Na tekutou domácí marmeládu pozor, cukroví by změklo; hodí se tužší a pikantnější.",
+    "Do těsta můžete přidat kakao, bude tmavé (čokoládové)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "plnene-orechy-s-maslovym-kremem",
+  "nazov": "Plněné ořechy s máslovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo Hera"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "na tmavé ořechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Formičky na ořechy vymažte máslem, aby šly upečené dobře vyklopit.",
+    "Všechny suroviny na těsto vypracujte do hladkého nelepivého těsta a hned plňte formičky. Nenaplňujte je po okraj, těsto při pečení nabude.",
+    "Uprostřed udělejte lehce důlek, aby se pak dobře plnily.",
+    "Pečte v předehřáté troubě 8–10 minut při 180 °C.",
+    "Vychladlé plňte ořechovou náplní (smíchejte všechny její suroviny) nebo klasickým máslovým krémem s pudinkem, slepte a posypte cukrem."
+  ],
+  "tipy": [
+    "Z dvojité dávky vyjde asi 40 slepených ořechů.",
+    "Kakao do těsta nebo krému přidejte podle toho, jak tmavé ořechy chcete."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

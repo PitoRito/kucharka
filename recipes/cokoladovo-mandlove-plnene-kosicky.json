@@ -1,0 +1,121 @@
+{
+  "id": "cokoladovo-mandlove-plnene-kosicky",
+  "nazov": "Čokoládovo-mandlové plněné košíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "změklé"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na vymazání formiček"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "džem",
+          "poznamka": "pikantní, nemusí být"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "mandľové lupienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte tuhé nelepivé těsto.",
+    "Formičky důkladně vymažte máslem a naplňte těstem asi do 3/4 (ne po okraj).",
+    "Pečte při 160 °C asi 15 minut, nechte lehce vychladnout a hned vyklopte.",
+    "Náplň: máslo, ořechy, oba cukry, trochu mléka a rum smíchejte, případně přidejte lžíci marmelády. Naplňte košíčky.",
+    "Vršky polijte (nebo namočte) v čokoládě a posypte plátky mandlí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

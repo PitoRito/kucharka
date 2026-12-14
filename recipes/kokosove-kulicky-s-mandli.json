@@ -1,0 +1,60 @@
+{
+  "id": "kokosove-kulicky-s-mandli",
+  "nazov": "Kokosové kuličky s mandlí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ks",
+          "nazov": "lúpané mandle"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos smíchejte se Salkem, musí vzniknout tuhá hmota, která se moc nelepí.",
+    "Do kousků hmoty vložte mandli a vytvarujte kuličky.",
+    "Obalte je v kokosu a nechte v chladu."
+  ],
+  "tipy": [
+    "Z dávky vyjde asi 40 kuliček."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

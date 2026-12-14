@@ -1,0 +1,88 @@
+{
+  "id": "arasidove-hvezdicky",
+  "nazov": "Arašídové hvězdičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "arašidy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté arašidy",
+          "poznamka": "najemno"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém (jedna z možností)",
+      "polozky": [
+        {
+          "nazov": "karamelizované kondenzované mlieko",
+          "poznamka": "karamelový krém se Salkem a máslem"
+        },
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "Nugeta",
+          "poznamka": "arašídová pomazánka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "arašidy",
+          "poznamka": "drcené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny na těsto vypracujte na vále do hladkého nelepivého těsta.",
+    "Vyválejte a vykrajujte hvězdičky.",
+    "Pečte v troubě předehřáté na 180 °C asi 7 minut.",
+    "Potírejte karamelovým krémem nebo arašídovou pomazánkou a slepujte.",
+    "Vršky namočte do čokoládové polevy a posypte drcenými arašídy."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí množství karamelového krému; obvykle se šlehá 1 plechovka karamelového Salka s asi 150–250 g másla."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

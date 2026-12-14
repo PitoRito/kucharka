@@ -1,0 +1,98 @@
+{
+  "id": "orechove-trubicky-plnene-karamelovym-kremem",
+  "nazov": "Ořechové trubičky plněné karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao",
+          "poznamka": "menší, nemusí být"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "karamelizované kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "orechy",
+          "poznamka": "sekané"
+        },
+        {
+          "nazov": "čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na vál prosejte mouku, cukr a kakao, přidejte ořechy a udělejte důlek. Do něj rozklepněte vejce, kolem rozmístěte tuk a vypracujte těsto.",
+    "Těsto rozválejte natenko, vykrajujte kolečka a obalujte jimi kovové trubičky.",
+    "Pečte asi 10 minut při 180 °C. Ještě horké stáhněte z formiček a nechte vychladnout.",
+    "Krém: změklé máslo vyšlehejte a po lžičkách přidávejte karamelové Salko. Nesladí se.",
+    "Vychladlé trubičky naplňte krémem, konce namočte v čokoládě a posypte ořechy."
+  ],
+  "tipy": [
+    "Autorka dělá dvojitou dávku těsta a jednu dávku krému.",
+    "Příspěvek uvádí „1 máslo“; počítá se běžná kostka 250 g."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

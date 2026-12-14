@@ -1,0 +1,71 @@
+{
+  "id": "kokosky-brtnicky",
+  "nazov": "Kokosky – brtníčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Kokosky",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "linecké kolieska",
+          "poznamka": "upečená, pod kokosky"
+        },
+        {
+          "nazov": "čokoládový krém"
+        },
+        {
+          "nazov": "pikantný džem"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy rozklepněte celá vejce a vyšlehejte je s cukrem do pěny. Vmíchejte kokos.",
+    "Lžičkou tvořte na plech kopečky a pečte při 180 °C asi 10–12 minut dozlatova.",
+    "Upečené kokosky lepte krémem na linecká kolečka; mezi krém a kokosku dejte trochu pikantní marmelády.",
+    "Spodek namočte do čokoládové polevy."
+  ],
+  "tipy": [
+    "Linecká kolečka upečte podle receptu na [linecké cukroví](recept:linecke-cukrovi-klasicke). Místo nich se hodí i domácí piškot."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

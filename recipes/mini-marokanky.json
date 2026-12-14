@@ -1,0 +1,98 @@
+{
+  "id": "mini-marokanky",
+  "nazov": "Mini marokánky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechy a ovoce",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandle"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mléko, mouku a cukr zahřívejte ve vodní lázni do zhoustnutí, pak přidejte máslo.",
+    "Do husté hmoty vmíchejte mandle, rozinky, ořechy a kandované ovoce.",
+    "Lžičkou tvořte na plech s papírem malé placičky.",
+    "Pečte při 200 °C tak dlouho, až okraje mírně zhnědnou.",
+    "Obracečkou je sundejte a nechte vychladnout na rovném plechu (třeba venku), aby se nezkroutily.",
+    "Spodní stranu namočte v čokoládě."
+  ],
+  "tipy": [
+    "Z jedné dávky je dost kousků a vydrží vláčné celé svátky.",
+    "Ořechy můžete nahradit podle chuti, gramáž ale zachovejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

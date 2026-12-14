@@ -1,0 +1,90 @@
+{
+  "id": "makove-cukrovi-s-povidly",
+  "nazov": "Makové cukroví s povidly",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "mak"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mletý mak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "studené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "mletá škorica",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "nazov": "slivkový lekvár",
+          "poznamka": "povidla"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suché suroviny dejte na vál a nakrájejte na ně studené máslo na malé kousky. Přidejte žloutek a rychle vypracujte hladké těsto.",
+    "Zabalte ho do sáčku a nechte aspoň hodinu v chladu.",
+    "Vyválejte na plát asi 3 mm silný a vykrajujte tvary.",
+    "Pečte na plechu s papírem při 180 °C asi 8–10 minut, nesmí moc zhnědnout.",
+    "Vychladlé slepujte povidly a nakonec pocukrujte."
+  ],
+  "tipy": [
+    "Povidla dodají cukroví výraznou chuť."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

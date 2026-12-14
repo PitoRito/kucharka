@@ -1,0 +1,107 @@
+{
+  "id": "vosi-hnizda-z-detskych-piskotu",
+  "nazov": "Vosí hnízda z dětských piškotů",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 440,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 480,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 270,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "detské piškóty",
+          "poznamka": "celé, na spodek"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin na hmotu vypracujte pevné nelepivé těsto. Drolí-li se, přidejte máslo a rum; lepí-li se, přidejte mleté piškoty.",
+    "Do formičky vložte igelitový sáček (aby se hmota nelepila) a naplňte ji hmotou. Opačným koncem vařečky udělejte uprostřed jamku na náplň.",
+    "Vyšlehejte máslo s cukrem, žloutky a rumem a zdobicím sáčkem jím naplňte jamky.",
+    "Zalepte piškotem a lehce přimáčkněte, pak hnízdo vyklopte."
+  ],
+  "tipy": [
+    "Piškot můžete lehce pokapat rumem, bude vláčnější."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "cokoladove-kulicky-s-visni",
+  "nazov": "Čokoládové kuličky s višní",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "mnozstvoDo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na obalení"
+        },
+        {
+          "nazov": "višne v rume"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo smíchejte s moučkovým cukrem, kakaem a rumem a přidejte mleté piškoty a kokos.",
+    "Udělejte pevnou, lehce mazlavou hmotu. Je-li moc suchá, přidejte máslo nebo rum, je-li řídká, piškoty.",
+    "Do kousků hmoty vložte višeň a ručně vytvarujte kuličky.",
+    "Obalte je v kokosu a skladujte v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

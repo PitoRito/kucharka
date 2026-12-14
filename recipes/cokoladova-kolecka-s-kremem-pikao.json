@@ -1,0 +1,93 @@
+{
+  "id": "cokoladova-kolecka-s-kremem-pikao",
+  "nazov": "Čokoládová kolečka s krémem Pikao",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "holandské"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "plechovka",
+          "nazov": "Pikao"
+        },
+        {
+          "nazov": "čokoládový pudingový prášok",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte pevné těsto a vyválejte z něj pláty.",
+    "Vykrajujte kolečka a pečte v troubě předehřáté na 180 °C asi 8 minut. Nechte vychladnout.",
+    "Krém: změklé máslo vyšlehejte s trochou čokoládového pudinkového prášku a přidejte Pikao. Cukr už nepřidávejte, krém je dost sladký.",
+    "Kolečka slepujte krémem a vršky polijte čokoládovou polevou. Ozdobte podle libosti."
+  ],
+  "tipy": [
+    "Autorka dělá obvykle dvojitou dávku.",
+    "Na ozdobu se hodí půlka mandle, vlašského ořechu nebo lentilka.",
+    "Do krému můžete nastrouhat i čokoládovou tyčinku Margot."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25105318069135066/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
