@@ -1,0 +1,83 @@
+{
+  "id": "konakove-spicky",
+  "nazov": "Koňakové špičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na vysypání"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "+ na přilepení"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "vaječný likér"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení (volitelně)",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškoty rozdrťte a smíchejte s cukrem, máslem, kakaem a rumem. Vypracujte těsto.",
+    "Kousky těsta vtlačujte do malých likérových štamprliček vysypaných moučkovým cukrem. Prstem nebo obrácenou vařečkou namočenou v cukru vytlačte důlek a vyklopte.",
+    "Máslo utřete s vaječným koňakem do krému.",
+    "Důlky naplňte krémem a přilepte na ně piškot. Můžete polít čokoládovou polevou."
+  ],
+  "tipy": [
+    "Množství másla a likéru na krém sbírka neuvádí; obvykle se dává asi 100 g másla a 3–4 lžíce likéru."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "maslove-kokosove-kulicky",
+  "nazov": "Máslové kokosové kuličky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "jemná kokosová moučka"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na obalení"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "+ na obalení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vše smíchejte a tvarujte kuličky.",
+    "Obalte je v kakau smíchaném s moučkovým cukrem, nebo v kokosové moučce.",
+    "Nechte v chladu uležet."
+  ],
+  "tipy": [
+    "Vejce jsou v kuličkách syrová; použijte co nejčerstvější."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

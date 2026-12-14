@@ -1,0 +1,63 @@
+{
+  "id": "karamelove-oplatky-se-salkem",
+  "nazov": "Karamelové oplatky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "nepečené",
+    "karamel",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "nasekané"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "tortové oblátky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukr upalte na karamel, vmíchejte celé máslo a kondenzované mléko a vařte do husté kaše.",
+    "Přidejte nasekané ořechy.",
+    "Vrstvěte střídavě oplatku a krém; končete oplatkou.",
+    "Zatižte, nechte ztuhnout a krájejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

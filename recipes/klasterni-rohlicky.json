@@ -1,0 +1,76 @@
+{
+  "id": "klasterni-rohlicky",
+  "nazov": "Klášterní rohlíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nastrouhané"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo rostlinný tuk"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "nastrouhané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vše zpracujte na těsto a nechte ho v chladu odpočinout.",
+    "Válejte váleček, nakrájejte na stejné kousky a tvarujte rohlíčky.",
+    "Pečte na plechu s papírem v předehřáté troubě zvolna.",
+    "Vychladlé rohlíčky potřete navrchu čokoládovou polevou, obalte v oříšcích a nechte ztuhnout."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá asi 160 °C zhruba 12–15 minut dosvětla."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

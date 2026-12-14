@@ -1,0 +1,78 @@
+{
+  "id": "vanilkove-rohlicky-se-dvema-vanilkovymi-cukry",
+  "nazov": "Vanilkové rohlíčky s ořechy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté orechy",
+          "poznamka": "jemně"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo krátce utřete s cukrem a vanilkovým cukrem a přidejte žloutek.",
+    "Vmíchejte jemně mleté ořechy s moukou a důkladně zpracujte. Všechny suroviny mají mít stejnou teplotu.",
+    "Těsto nechte 1–2 hodiny odpočinout při pokojové teplotě.",
+    "Tvarujte rohlíčky, upečte je a obalte v moučkovém cukru s vanilkou."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá 170 °C asi 10–12 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "suhajdy-s-kastanovou-cokoladou",
+  "nazov": "Šuhajdy s kaštanovou čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "kaštanová čokoláda",
+          "poznamka": "tabulky"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "nazov": "mandle",
+          "poznamka": "loupané, nebo oříšky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokolády rozehřejte se ztuženým tukem.",
+    "Kondenzované mléko vařte v plechovce 2 hodiny, nechte vychladnout a ušlehejte s tukem.",
+    "Do papírových košíčků dejte vrstvu čokolády a nechte zatuhnout, pak krém, oříšek nebo mandli a znovu čokoládu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

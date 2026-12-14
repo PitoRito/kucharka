@@ -1,0 +1,83 @@
+{
+  "id": "kolacky-z-ovesnych-vlocek",
+  "nazov": "Koláčky z ovesných vloček",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "hrozienka",
+          "poznamka": "hrst"
+        },
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "hrst"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "pikantní"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto.",
+    "Tvořte koláčky o průměru asi 3 cm a doprostřed udělejte důlek.",
+    "Do důlku dejte pikantní zavařeninu a upečte."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá 180 °C asi 12–15 minut.",
+    "Množství rozinek a oříšků sbírka neuvádí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

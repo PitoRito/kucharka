@@ -1,0 +1,72 @@
+{
+  "id": "kremrole-s-jablecnym-snehem",
+  "nazov": "Kremrole s jablečným sněhem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Jablečný sníh",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "jablká",
+          "poznamka": "jemně nastrouhaná"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto a nechte ho hodinu uležet v lednici.",
+    "Tence ho rozválejte, nakrájejte na proužky 2 cm široké a navíjejte je s přesahem na kovové trubičky.",
+    "Upečte na vymazaném plechu a nechte vychladnout.",
+    "Do misky dejte jablka, cukr a bílky a šlehejte, až je sníh tuhý. Vychladlé kremrole jím naplňte."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá 180 °C asi 12–15 minut dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

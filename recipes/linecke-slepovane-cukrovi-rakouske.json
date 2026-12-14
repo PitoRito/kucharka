@@ -1,0 +1,74 @@
+{
+  "id": "linecke-slepovane-cukrovi-rakouske",
+  "nazov": "Linecké slepované cukroví s vařenými žloutky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na pocukrování"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok",
+          "poznamka": "vařené, prolisované"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "šťáva a kůra"
+        }
+      ]
+    },
+    {
+      "skupina": "Na slepení",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem",
+          "poznamka": "nebo malinový"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte na vál, smíchejte s cukrem a přidejte nasekané studené máslo. Rozdrobte ho dlaněmi.",
+    "Do důlku uprostřed dejte prolisované žloutky, šťávu a nastrouhanou kůru z citronu a vypracujte těsto. Nechte ho hodinu v chladu.",
+    "Rozválejte plát 5 mm silný, vykrajujte tvary a u poloviny vykrojte střed.",
+    "Pečte v mírně vyhřáté troubě dorůžova.",
+    "Slepte pikantní zavařeninou; „okaté“ tvary nejdřív pocukrujte a pak je přilepte k plným."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá 160–170 °C asi 8–10 minut.",
+    "Do těsta patří výhradně máslo."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

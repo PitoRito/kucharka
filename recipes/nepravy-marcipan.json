@@ -1,0 +1,71 @@
+{
+  "id": "nepravy-marcipan",
+  "nazov": "Nepravý marcipán ze sušeného mléka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na vysypání"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "nazov": "posýpka",
+          "poznamka": "barevná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zpracujte na těsto.",
+    "Tvořte kuličky a obalte je v barevném máčku.",
+    "Nebo formičky na čokoládu vysypte cukrem, kousek těsta obalte v cukru, napěchujte do formičky, vyklopte a nechte oschnout."
+  ],
+  "tipy": [
+    "Bílek je v hmotě syrový."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

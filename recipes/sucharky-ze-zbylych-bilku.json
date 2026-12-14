@@ -1,0 +1,69 @@
+{
+  "id": "sucharky-ze-zbylych-bilku",
+  "nazov": "Suchárky ze zbylých bílků",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "+ na formu"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "+ na formu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky ušlehejte v pevný sníh a zašlehejte polovinu cukru. Zbylý cukr jen lehce vmíchejte.",
+    "Střídavě přikapávejte rozpuštěné vlažné máslo a přidávejte mouku.",
+    "Těsto upečte ve vymazané a vysypané úzké formě.",
+    "Prochladlý piškot nakrájejte na řezy a na plechu je v mírné troubě usušte.",
+    "Teplé obalte ve vanilkovém cukru."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá piškot 170 °C asi 25 minut, sušení při 120 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

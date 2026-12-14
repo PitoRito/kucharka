@@ -1,0 +1,114 @@
+{
+  "id": "cokoladove-sulanky",
+  "nazov": "Čokoládové šulánky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "alkohol",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Piškot",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "voda",
+          "poznamka": "studená"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "rumová aróma"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Na namáčení",
+      "polozky": [
+        {
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žloutky utřete s cukrem a vodou, přidejte mouku a sníh z 6 bílků a upečte piškot.",
+    "Cukr se 1/4 l vody svařte.",
+    "Upečený piškot rozdrobte do mísy, přidejte rozkrájené rozinky, ořechy, kandované ovoce a kakao a zalijte cukrovou vodou. Přidejte rumovou tresť a trochu rumu a vše dobře promíchejte.",
+    "Tvořte malé šišky, namáčejte je v čokoládě rozehřáté s tukem a nechte ztuhnout."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá na piškot 170 °C asi 25–30 minut.",
+    "Množství čokolády a tuku na namáčení sbírka neuvádí; počítejte asi se 200 g čokolády a 50 g tuku."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

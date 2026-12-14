@@ -1,0 +1,83 @@
+{
+  "id": "strudl-z-piva",
+  "nazov": "Štrúdl z piva",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "ovocie"
+  ],
+  "porcie": 3,
+  "jednotkaPorcii": "Štrúdle:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "PL",
+          "nazov": "pivo"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "hrsť",
+          "nazov": "strúhanka"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, tuku a piva zadělejte těsto a nechte ho přes noc uležet.",
+    "Druhý den těsto rozdělte na 3 díly a rozválejte.",
+    "Posypte strouhankou a nastrouhanými jablky, přidejte rozinky a ořechy a zasypte skořicí s cukrem. Zabalte do štrúdlů.",
+    "Pečte dozlatova."
+  ],
+  "tipy": [
+    "Teplotu sbírka neuvádí; pro takové cukroví se obvykle používá 180 °C asi 35–40 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (vánoční sbírka receptů knihovny)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25146547335012139/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
