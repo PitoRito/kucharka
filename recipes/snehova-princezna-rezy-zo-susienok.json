@@ -1,0 +1,73 @@
+{
+  "id": "snehova-princezna-rezy-zo-susienok",
+  "nazov": "Snehová princezná – rezy zo sušienok s kokosom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "kokos",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "pohár",
+          "nazov": "ríbezľový džem",
+          "poznamka": "alebo černicový"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu s cukrom vyšľahajte dotuha, vmiešajte najemno nastrúhanú bielu čokoládu a tvaroh a vareškou spojte.",
+    "Na podložku do formy alebo rámika poukladajte sušienky a zakryte ich dvoma tretinami krému.",
+    "Poukladajte ďalšie sušienky a potrite ich džemom.",
+    "Pridajte poslednú vrstvu sušienok a zvyšok krému.",
+    "Bohato posypte kokosom a nechajte stuhnúť v chladničke, najlepšie cez noc."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/recept-na-nepecene-bebe-rezy-zasnezena-princezna-lahodny-kokosovy-dezert-snov-r8714"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

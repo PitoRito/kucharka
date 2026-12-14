@@ -1,0 +1,98 @@
+{
+  "id": "krupicovo-pudingovy-cheesecake-s-cernicami",
+  "nazov": "Nepečený krupicovo-pudingový koláč s černicami",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krupicový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "detská krupica"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "kryštálový cukor",
+          "poznamka": "1 hrnček"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "tortové želé",
+          "poznamka": "červené"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "černice",
+          "poznamka": "alebo iné ovocie podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte, zmiešajte s maslom a natlačte na dno formy (24 cm) vyloženej papierom.",
+    "Mlieko s cukrom, pudingovým práškom a krupicou uvarte na hustú kašu a vmiešajte maslo. Nalejte na základ a nechajte vychladnúť.",
+    "Poukladajte ovocie a zalejte ho želé pripraveným podľa návodu.",
+    "Nechajte dobre stuhnúť a podávajte vychladené."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/recept-na-nepeceny-letny-krupicovo-pudingovy-cheesecake-s-cernicami-r9232"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

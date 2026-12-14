@@ -1,0 +1,75 @@
+{
+  "id": "mramorovy-susienkovy-rez-s-cokoladovou-polevou",
+  "nazov": "Mramorový sušienkový rez s čokoládovou polevou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding bez varenia"
+        }
+      ]
+    },
+    {
+      "skupina": "Sušienky a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kyslú smotanu zmiešajte s vanilkovým cukrom, rumom a polovicou balíčka pudingu bez varenia.",
+    "Sušienky ukladajte nastojato jednu k druhej a zlepujte ich krémom.",
+    "Krémom natrite aj boky a vrch a nechajte stuhnúť v chladničke.",
+    "Smotanu zohrejte, odstavte, rozpustite v nej čokoládu a polejte rez."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/lahodny-mramorovy-bebe-rez-bez-pecenia-s-kremovou-cokoladovou-polevou-r8667"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

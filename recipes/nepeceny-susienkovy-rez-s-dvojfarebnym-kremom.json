@@ -1,0 +1,89 @@
+{
+  "id": "nepeceny-susienkovy-rez-s-dvojfarebnym-kremom",
+  "nazov": "Nepečený sušienkový rez s dvojfarebným maslovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "nazov": "kukuričný škrob",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Sušienky",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky",
+          "poznamka": "môžu byť aj kakaové"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z vody, pudingového prášku, škrobu, vanilkového cukru a žĺtka uvarte kašu a nechajte vychladnúť.",
+    "Maslo vyšľahajte s práškovým cukrom a vmiešajte kašu.",
+    "Krém rozdeľte na dve časti a do jednej vmiešajte kakao.",
+    "Sušienky striedavo natierajte svetlým a tmavým krémom a ukladajte ich vedľa seba. Krémom natrite aj vrch a boky.",
+    "Nechajte niekoľko hodín, ideálne do druhého dňa, stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "V chladničke vydrží 2–3 dni."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepeceny-susienkovy-rez-s-vybornym-maslovym-kremom-r10059"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

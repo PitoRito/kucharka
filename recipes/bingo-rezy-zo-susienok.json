@@ -1,0 +1,76 @@
+{
+  "id": "bingo-rezy-zo-susienok",
+  "nazov": "Bingo rezy zo sušienok",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "banán",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "balíček",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "banánový puding"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "karamelový puding"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 2.1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Každú dvojicu pudingov uvarte v 700 ml mlieka so 40 g cukru a do horúceho pudingu vmiešajte 100 g masla.",
+    "Do pekáča (38 × 25 cm) poukladajte sušienky a pokryte ich banánovým pudingom.",
+    "Pridajte sušienky a karamelový puding, potom sušienky a vanilkový puding a navrch poslednú vrstvu sušienok. Nechajte vychladnúť.",
+    "Navrch rozotrite vyšľahanú šľahačku a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jednoduchy-recept-na-nepecene-bingo-rezy-z-bebe-susienok-r9138"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

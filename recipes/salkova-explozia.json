@@ -1,0 +1,60 @@
+{
+  "id": "salkova-explozia",
+  "nazov": "Salková explózia",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "karamelizované kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte s mascarpone dotuha a rozdeľte na polovicu.",
+    "Do jednej časti vmiešajte obyčajné kondenzované mlieko, do druhej karamelové.",
+    "Dno guľatej formy (23 cm) vyložte sušienkami, navrstvite karamelovú hmotu, potom sušienky a svetlú hmotu. Vrstvy opakujte, kým nespotrebujete všetko.",
+    "Nechajte v chladničke aspoň 12 hodín stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/salkova-explozia-nepeceny-salko-dezert-moja-kaloricka-bomba-na-obalenie-nervov-r8860"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

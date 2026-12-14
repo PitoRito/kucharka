@@ -1,0 +1,113 @@
+{
+  "id": "knoppers-rezy-s-kokosovou-a-orieskovou-naplnou",
+  "nazov": "Oblátkové rezy s kokosovou a orieškovou náplňou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "kokos",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Kokosová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        }
+      ]
+    },
+    {
+      "skupina": "Oriešková náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "lieskovoorieškový krém"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nahrubo pomleté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Oblátky a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "tortové oblátky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mlieko s cukrom priveďte do varu, odstavte a nechajte vychladnúť. Maslo vyšľahajte do peny, pridajte sušené mlieko s kokosom a za stáleho šľahania tenkým prúdom prilievajte osladené mlieko. Ochuťte vanilkou.",
+    "Maslo vyšľahajte s kakaom do peny a vmiešajte orieškový krém a orechy.",
+    "Na prvú oblátku natrite orieškovú náplň, priložte druhú, natrite kokosovú náplň a priklopte treťou oblátkou.",
+    "Vrch polejte čokoládou rozpustenou s maslom a nechajte stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/recept-na-domace-sviatocne-knoppers-rezy-genialny-nepeceny-dezert-s-kokosovo-orieskov-r9022"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

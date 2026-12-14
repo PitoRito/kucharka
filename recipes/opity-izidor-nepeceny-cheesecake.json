@@ -1,0 +1,120 @@
+{
+  "id": "opity-izidor-nepeceny-cheesecake",
+  "nazov": "Nepečený koláč na spôsob opitého Izidora",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "orechy",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Orechová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "alebo podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 330,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozdrvte na prášok, zmiešajte s maslom a natlačte na dno guľatej formy (24 cm) vyloženej papierom.",
+    "Orechy, cukor a rum spojte a postupne prilievajte mlieko, kým sa hmota nedá ľahko roztierať. Rozotrite ju na základ.",
+    "Z pudingového prášku a mlieka uvarte hustý puding a nechajte mierne vychladnúť. Maslo vyšľahajte s cukrom a kakaom do peny a postupne vmiešajte puding. Krém rozotrite na orechy.",
+    "Smotanu zohrejte, rozpustite v nej nalámanú čokoládu a polejte koláč.",
+    "Nechajte dobre stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepeceny-cheesecake-na-sposob-oblubenych-rezov-s-nazvom-opity-izidor-r8891"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

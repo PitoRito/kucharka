@@ -1,0 +1,116 @@
+{
+  "id": "rezy-ladove-nebo",
+  "nazov": "Rezy ľadové nebo",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "dezert",
+    "plechový koláč",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "casVarenia": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "horúce, na poliatie"
+        }
+      ]
+    },
+    {
+      "skupina": "Žĺtkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1.2,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "nastrúhaná, na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Plech (42 × 36 cm) vyložte papierom na pečenie.",
+    "Bielky vyšľahajte s cukrom do peny a vmiešajte múku s práškom do pečiva. Pečte pri 180 °C dozlatova.",
+    "Upečený korpus prepichajte vidličkou a polejte horúcim mliekom.",
+    "Žĺtky s oboma cukrami vymiešajte nad parou. V mlieku rozmiešajte škrob, zohrejte, pridajte žĺtkovú zmes a varte do zhustnutia. Nechajte vychladnúť.",
+    "Maslo vyšľahajte do peny a postupne zašľahajte vychladnutý krém. Šľahačku vyšľahajte dotuha a dajte na pol hodiny do chladničky.",
+    "Na korpus natrite žĺtkový krém, navrch šľahačku a nechajte stuhnúť. Pred podávaním posypte čokoládou."
+  ],
+  "tipy": [
+    "Čas pečenia korpusu recept neuvádza; tenký bielkový korpus pri 180 °C býva hotový asi za 15–20 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/vyskusajte-moj-recept-na-rezy-ladove-nebo-pocas-letnych-horucich-dni-skvele-osviezia-r9320"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

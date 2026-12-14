@@ -1,0 +1,107 @@
+{
+  "id": "bounty-rezy-s-krupicou-a-kokosom",
+  "nazov": "Kokosové rezy s krupicou a čokoládovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosový krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková aróma"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "krupica"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "+ na posypanie"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "čokoládový puding"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na dno plechu alebo misy (asi 20 × 30 cm) poukladajte sušienky; nenamáčajte ich.",
+    "Mlieko s cukrom a krupicou uvarte za stáleho miešania na hustú kašu. Horúcu odstavte a vmiešajte maslo, kokos a arómu. Rozotrite na sušienky.",
+    "Pudingový prášok, kakao, cukor a mlieko rozmiešajte bez hrudiek a uvarte hustý krém. Do horúceho vmiešajte nalámanú čokoládu.",
+    "Krém rozotrite na kokosovú vrstvu, nechajte vychladnúť v chlade a pred podávaním posypte kokosom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/zabudnite-na-tycinky-z-obchodu-tieto-nepecene-bounty-rezy-su-100-krat-stavnatejsie-r10701"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

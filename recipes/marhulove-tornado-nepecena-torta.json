@@ -1,0 +1,121 @@
+{
+  "id": "marhulove-tornado-nepecena-torta",
+  "nazov": "Marhuľové tornádo – nepečená torta",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "torta"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "1. krém",
+      "polozky": [
+        {
+          "nazov": "maslové sušienky",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "marhuľový puding"
+        },
+        {
+          "nazov": "kryštálový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 62,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "polovica zo 125 g"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        }
+      ]
+    },
+    {
+      "skupina": "2. krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "nazov": "kryštálový cukor",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrch",
+      "polozky": [
+        {
+          "nazov": "marhuľový džem",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "na pokvapkanie"
+        },
+        {
+          "nazov": "ovocie",
+          "poznamka": "podľa chuti, napr. marhule"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "citrónové želé"
+        },
+        {
+          "mnozstvo": 700,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na dno tortovej formy poukladajte sušienky.",
+    "Mlieko s pudingmi a cukrom uvarte dohusta a nechajte zakryté fóliou vychladnúť. Zašľahajte polovicu mäkkého masla a mascarpone a krém navrstvite na sušienky.",
+    "Pridajte druhú vrstvu sušienok, potrite džemom a pokvapkajte citrónom.",
+    "Smotanu vyšľahajte so stužovačom, mascarpone a cukrom a navrstvite. Nechajte dobre vychladiť a poukladajte ovocie.",
+    "Želé rozmiešajte v 700 ml prevarenej vody, miešajte do mierneho schladnutia a zalejte ovocie.",
+    "Nechajte do druhého dňa stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "Recept uvádza 125 g masla, ale do krému dáva len polovicu; zvyšok sa v postupe nepoužíva."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-torta-s-marhulami-osviezujuce-marhulove-tornado-r9317"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

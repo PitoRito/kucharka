@@ -1,0 +1,117 @@
+{
+  "id": "cheesecake-pohare-s-jahodovym-zele",
+  "nazov": "Cheesecake poháre s jahodami a jahodovým želé",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "cheesecake",
+    "do pohára",
+    "ovocie"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušienky"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "nazov": "jahody",
+          "poznamka": "nadrobno nakrájané"
+        }
+      ]
+    },
+    {
+      "skupina": "Jahodové želé",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "jahody"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "trochu"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "plátok",
+          "nazov": "želatína"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "jahody",
+          "poznamka": "čerstvé"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky rozmixujte, zmiešajte s maslom a rozdeľte na dno pohárikov.",
+    "Bielu čokoládu rozpustite vo vodnom kúpeli. Mascarpone zmiešajte s kyslou smotanou, cukrom, smotanou a semienkami z vanilky.",
+    "Trochu krému vmiešajte do čokolády a potom čokoládu vráťte do celého krému, aby sa nezrazil. Krátko premiešajte.",
+    "Na základ dajte trochu krému, nakrájané jahody a zakryte krémom.",
+    "Jahody s trochou vody povarte a rozmixujte. Želatínu namočte v studenej vode, vyžmýkajte a vmiešajte do horúcej zmesi, minútu povarte a odstavte.",
+    "Teplé želé nalejte navrch, nechajte trochu vychladnúť, poukladajte jahody a nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-osviezujuce-cheesecake-pohare-s-jahodami-a-jahodovym-zele-r10123"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

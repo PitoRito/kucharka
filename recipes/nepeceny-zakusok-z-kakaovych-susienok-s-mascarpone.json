@@ -1,0 +1,68 @@
+{
+  "id": "nepeceny-zakusok-z-kakaovych-susienok-s-mascarpone",
+  "nazov": "Nepečený zákusok z kakaových sušienok s mascarpone",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "balíček",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smotanu vyšľahajte so stužovačom a postupne vmiešajte mascarpone, kyslú smotanu a vanilkový cukor.",
+    "Na dno formy poukladajte sušienky a potrite ich krémom. Opakujte, kým nespotrebujete krém a sušienky.",
+    "Vrch posypte kakaom a nechajte v chlade poriadne stuhnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jednoduchy-nepeceny-zakusok-z-bebe-keksov-ktory-je-hotovy-raz-dva-a-prekona-aj-tirami-r9182"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

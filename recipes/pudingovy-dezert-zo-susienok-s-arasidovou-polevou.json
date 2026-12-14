@@ -1,0 +1,106 @@
+{
+  "id": "pudingovy-dezert-zo-susienok-s-arasidovou-polevou",
+  "nazov": "Pudingový dezert zo sušienok s arašidovou polevou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "arašidy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Puding",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "mnozstvoDo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrstvy a poleva",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nasekané, alebo iné orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do hrnca rozbite vajce, pridajte soľ, oba cukry, múku a škrob a vymiešajte dohladka.",
+    "Postupne prilejte mlieko a za stáleho miešania uvarte hustý puding. Vmiešajte maslo a odstavte.",
+    "Na dno misy poukladajte sušienky a polejte časťou pudingu; zopakujte ešte dvakrát.",
+    "Čokoládu rozpustite so smotanou, vmiešajte arašidy a polejte dezert.",
+    "Nechajte niekoľko hodín v chladničke a nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kral-vsetkych-nepecenych-dezertov-z-bebe-susienok-s-video-receptom-ho-zvladnete-aj-vy-r9759"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

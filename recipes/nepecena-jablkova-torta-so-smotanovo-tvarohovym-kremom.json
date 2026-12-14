@@ -1,0 +1,102 @@
+{
+  "id": "nepecena-jablkova-torta-so-smotanovo-tvarohovym-kremom",
+  "nazov": "Nepečená jablková torta so smotanovo-tvarohovým krémom",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "ovocie",
+    "torta",
+    "tvaroh",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Jablková vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "jablká"
+        },
+        {
+          "nazov": "kryštálový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "mletá škorica",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "klinčeky",
+          "poznamka": "nemusia byť"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "cukrárske piškóty",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "vanička",
+          "nazov": "tvaroh"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká nakrájajte na kocky, zalejte 200 ml vody, pridajte cukor, citrónovú šťavu, škoricu a klinčeky a varte. Keď zmäknú, roztlačte ich a ešte chvíľu povarte.",
+    "Zahustite pudingom rozmiešaným v 400 ml vody, krátko povarte, odstavte a ochuťte rumom.",
+    "Tortovú formu (24 cm) vypláchnite vodou a striedavo vrstvite piškóty a jablkovú zmes. Nechajte 1–2 hodiny stuhnúť v chladničke.",
+    "Smotanu vyšľahajte s cukrom, stužovačom a tvarohom a ozdobte ňou tortu. Posypte škoricou alebo ozdobte ovocím."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-jablkova-torta-s-piskotami-a-nadychanym-smotanovo-tvarohovym-kremom-r9991"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

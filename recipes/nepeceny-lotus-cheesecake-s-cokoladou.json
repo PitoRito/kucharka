@@ -1,0 +1,94 @@
+{
+  "id": "nepeceny-lotus-cheesecake-s-cokoladou",
+  "nazov": "Nepečený Lotus cheesecake s čokoládovou polevou",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "cheesecake",
+    "lotus"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "sušienky Lotus"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 5,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky pomeľte, zmiešajte s maslom a natlačte na dno formy vyloženej papierom.",
+    "Mascarpone vyšľahajte s práškovým cukrom, zvlášť vyšľahajte smotanu s vanilkovým cukrom a obe hmoty ručne spojte (môžete pridať aj rozdrvené sušienky).",
+    "Krém rozotrite na základ a uhlaďte.",
+    "Čokoládu s olejom a mliekom krátko rozpustite (napr. 30 sekúnd v mikrovlnke) a polejte vrch.",
+    "Nechajte cez noc stuhnúť v chladničke a ozdobte sušienkami alebo šľahačkou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepeceny-lotus-cheesecake-s-cokoladovou-polevou-r9260"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

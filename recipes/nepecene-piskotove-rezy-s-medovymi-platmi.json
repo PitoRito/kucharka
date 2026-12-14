@@ -1,0 +1,109 @@
+{
+  "id": "nepecene-piskotove-rezy-s-medovymi-platmi",
+  "nazov": "Nepečené piškótové rezy s medovými plátmi",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "nepečené",
+    "dezert",
+    "med",
+    "alkohol",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Vrstvy",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "medové pláty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "cukrárske piškóty",
+          "poznamka": "veľké"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "na namáčanie"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mlieka, múky, pudingového prášku a vanilkového cukru uvarte hustú kašu a nechajte vychladnúť.",
+    "Maslo vyšľahajte s práškovým cukrom a zašľahajte vychladnutú kašu.",
+    "Na veľký plech poukladajte medový plát, navrstvite polovicu krému a piškóty namočené v mlieku s rumom.",
+    "Navrstvite zvyšok krému, priklopte druhým plátom a polejte čokoládou rozpustenou s olejom.",
+    "Nechajte pár hodín odležať, kým pláty nezmäknú."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-piskotove-rezy-s-nahradou-za-peceny-korpus-r8731"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}
