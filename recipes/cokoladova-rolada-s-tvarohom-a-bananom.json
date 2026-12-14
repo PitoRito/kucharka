@@ -1,0 +1,103 @@
+{
+  "id": "cokoladova-rolada-s-tvarohom-a-bananom",
+  "nazov": "Čokoládová roláda s tvarohom a banánom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "tvaroh",
+    "banán"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Tvarohová vrstva",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "nazov": "banán",
+          "poznamka": "podľa dĺžky rolády"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tvaroh vymiešajte s vajcom, cukrami a smotanou dohladka a rozotrite na plech (26 × 37 cm) vyložený papierom.",
+    "Žĺtky vyšľahajte s cukrom, vmiešajte múku s kakaom a práškom do pečiva a zľahka sneh z bielkov. Cesto nalejte na tvarohovú vrstvu.",
+    "Pečte pri 180 °C 15–18 minút.",
+    "Plát vyklopte na vlhkú utierku posypanú cukrom a zrolujte. Nechajte mierne vychladnúť.",
+    "Rozviňte, položte celé banány, znova zrolujte a nechajte vychladnúť. Poprášte cukrom a nakrájajte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/cokoladova-rolada-s-tvarohom-a-bananom-r112"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "slahackova-rolada-s-malinami",
+  "nazov": "Šľahačková roláda s malinami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "maliny",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "nazov": "krupicový cukor",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "ovocná pasta",
+          "poznamka": "z lesného ovocia"
+        },
+        {
+          "nazov": "maliny",
+          "poznamka": "alebo iné ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrami do peny, pridajte olej, opatrne vmiešajte múky a nakoniec sneh z bielkov.",
+    "Rozotrite na plech s papierom a pečte pri 180 °C asi 10 minút.",
+    "Mascarpone vyšľahajte so smotanou a cukrom, pridajte ovocnú pastu a vyšľahajte dotuha.",
+    "Vychladnutý plát natrite krémom, posypte malinami a zrolujte."
+  ],
+  "tipy": [
+    "Plát zrolujte ešte teplý aj s papierom a nechajte vychladnúť, aby pri plnení nepraskal."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slahackova-rolada-s-malinami-r3544"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

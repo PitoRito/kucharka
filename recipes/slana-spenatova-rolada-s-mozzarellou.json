@@ -1,0 +1,82 @@
+{
+  "id": "slana-spenatova-rolada-s-mozzarellou",
+  "nazov": "Slaná špenátová roláda s mozzarellou",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "špenát",
+    "syr",
+    "vegetariánske"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "špenát",
+          "poznamka": "čerstvé listy"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mozzarella"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špenát umyte a osušte.",
+    "Žĺtky zmiešajte s olejom, mliekom, soľou a korením a pridajte preosiatu múku s práškom do pečiva.",
+    "Bielky so štipkou soli vyšľahajte dotuha, jemne vmiešajte a pridajte špenát.",
+    "Vylejte na plech s papierom (asi 25 × 30 cm) a pečte pri 180 °C asi 20 minút.",
+    "Horúci plát hneď posypte nahrubo nastrúhanou mozzarellou, zrolujte, zabaľte do utierky a nechajte vychladnúť.",
+    "Podávajte nakrájanú ako prílohu k mäsu alebo ako chuťovku."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slana-spenatova-rolada-so-syrom-r778"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

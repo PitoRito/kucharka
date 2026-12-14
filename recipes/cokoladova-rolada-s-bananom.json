@@ -1,0 +1,106 @@
+{
+  "id": "cokoladova-rolada-s-bananom",
+  "nazov": "Čokoládová roláda s banánom a dvojfarebným krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "banán",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Plech (25 × 35 cm) vyložte papierom, rúru vyhrejte na 180 °C.",
+    "Žĺtky vymiešajte s cukrom, pridajte kakao a prášok do pečiva a jemne vmiešajte sneh z bielkov. Pečte 7–10 minút, zrolujte s papierom a nechajte vychladnúť.",
+    "Múku rozmiešajte v mlieku a varte do zhustnutia. Odstavte, vmiešajte vajce a nechajte vychladnúť.",
+    "Maslo vyšľahajte do peny a postupne zašľahajte mliečnu zmes. Do väčšej časti vmiešajte kakao a práškový cukor, do menšej vanilkový cukor.",
+    "Plát potrite svetlým krémom, navrch kakaovým (trochu si nechajte), na okraj položte banány a zrolujte.",
+    "Potrite zvyšným krémom, ozdobte a nechajte 2 hodiny v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/cokoladova-rolada-s-bananom-r575"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "banana-split-rolada",
+  "nazov": "Banana split roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "banán",
+    "čokoláda",
+    "ganache"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 25,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda",
+          "poznamka": "studená alebo minerálka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka a ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "250 ml smotany zohrejte, rozpustite v nej 125 g čokolády a nechajte poriadne vychladnúť.",
+    "Bielky vyšľahajte dotuha a striedavo zašľahajte vodu a vanilkový cukor. Žĺtky vyšľahajte s cukrom, pridajte múku, škrob a prášok do pečiva a vareškou spojte so snehom.",
+    "Pečte na plechu s papierom pri 200 °C 10–12 minút, zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "Banány pokvapkajte citrónom. Vychladnutú čokoládovú smotanu vyšľahajte, natrite na plát, uložte banány a zrolujte.",
+    "Ozdobte šľahačkou zo zvyšnej smotany a rozpustenou čokoládou a dajte do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/banana-split-rolada-r897"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

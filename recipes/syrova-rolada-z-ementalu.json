@@ -1,0 +1,70 @@
+{
+  "id": "syrova-rolada-z-ementalu",
+  "nazov": "Syrová roláda z ementálu",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "syr",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "ementál"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "uvarené natvrdo, nakrájané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "tavený syr",
+          "poznamka": "kocky"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "šunka",
+          "poznamka": "šunková saláma"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo zmiešajte s taveným syrom, vajcami a nadrobno nakrájanou cibuľou a salámou.",
+    "Ementál vložte do dobre uzavretého (radšej dvojitého) mikroténového vrecka a varte 15 minút vo vriacej vode.",
+    "Teplý syr vyvaľkajte, natrite plnkou a zrolujte.",
+    "Zabaľte do fólie a nechajte aspoň 2 hodiny v chladničke. Vydrží aj tri dni."
+  ],
+  "tipy": [
+    "Recept nehovorí, či sú vajcia surové; v plnke tohto typu sa dávajú uvarené natvrdo."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/syrova-rolada-r1347"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

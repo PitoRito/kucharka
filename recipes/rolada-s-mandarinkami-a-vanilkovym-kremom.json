@@ -1,0 +1,122 @@
+{
+  "id": "rolada-s-mandarinkami-a-vanilkovym-kremom",
+  "nazov": "Roláda s mandarínkami a vanilkovým krémom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mandarínková šťava"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob",
+          "poznamka": "alebo hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie",
+      "polozky": [
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "mandarínky",
+          "poznamka": "čerstvé, olúpané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte so soľou dotuha. Žĺtky vymiešajte s cukrom, pridajte mandarínkovú šťavu, múku s práškom do pečiva a kakaom a zľahka vmiešajte sneh.",
+    "Pečte na plechu s papierom pri 180 °C 10–15 minút, hneď zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "300 ml mlieka zohrejte. Vo zvyšku rozmiešajte žĺtok, pudingový prášok, cukry a škrob, vlejte do horúceho mlieka a uvarte hustý krém.",
+    "Mierne vychladnutý krém zmiešajte s maslom, kým sa nerozpustí.",
+    "Plát rozviňte, natrite krémom, na jeden okraj poukladajte mandarínky, pevne zrolujte a nechajte vychladnúť."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/rolada-s-mandarinkou-a-vanilkovym-kremom-r976"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

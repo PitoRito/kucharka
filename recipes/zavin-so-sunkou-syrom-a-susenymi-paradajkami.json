@@ -1,0 +1,96 @@
+{
+  "id": "zavin-so-sunkou-syrom-a-susenymi-paradajkami",
+  "nazov": "Závin so šunkou, syrom a sušenými paradajkami",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "syr",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "lístkové cesto"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "tvrdý syr"
+        },
+        {
+          "nazov": "muškátový oriešok",
+          "poznamka": "štipka"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené paradajky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "šunka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená cibuľa"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potretie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpustené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sezamové semienka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Lístkové cesto rozvaľkajte na tenký plát.",
+    "Vajcia vyšľahajte s nastrúhaným syrom, soľou, korením a muškátovým orieškom a natrite na cesto.",
+    "Poukladajte paradajky namočené v horúcej vode (alebo olúpané čerstvé), šunku, prípadne ďalší syr a nakrájanú cibuľu.",
+    "Zrolujte, potrite olejom zmiešaným s maslom a posypte sezamom.",
+    "Pečte na plechu s papierom pri 180 °C asi 35 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/zavin-plneny-sunkou-syrom-a-paradajkami-r630"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

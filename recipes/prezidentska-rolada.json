@@ -1,0 +1,93 @@
+{
+  "id": "prezidentska-rolada",
+  "nazov": "Prezidentská roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "kokos",
+    "bielky",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 35,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "smotanový pudingový prášok"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "stužovač šľahačky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky so soľou vyšľahajte dotuha a postupne zašľahajte cukor a kakao.",
+    "Rozotrite na plech (38 × 30 cm) s papierom a pečte v rúre vyhriatej na 190 °C 15 minút. Sledujte, aby nevyschlo, inak sa bude lámať.",
+    "V mlieku rozpustite cukor, pridajte pudingový prášok a uvarte hustú kašu. Nechajte vychladnúť. Smotanu vyšľahajte so stužovačom a zašľahajte puding.",
+    "Na teplý plát natrite asi polovicu krému, posypte kokosom a zrolujte.",
+    "Fóliu posypte kokosom, natrite zvyšný krém, položte naň roládu a zabaľte. Nechajte cez noc v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/prezidentska-rolada-r488"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

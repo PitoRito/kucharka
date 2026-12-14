@@ -1,0 +1,101 @@
+{
+  "id": "mini-tvarohove-roladky-so-skoricou",
+  "nazov": "Mini kakaové roládky s tvarohom a škoricou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "tvaroh",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom a vanilkou, vmiešajte múku s práškom do pečiva a kakaom a nakoniec sneh z bielkov.",
+    "Tenko rozotrite na plech s papierom a pečte v rúre vyhriatej na 200 °C asi 10 minút.",
+    "Plát rozkrojte na polovice, zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "Maslo vyšľahajte s cukrom a postupne zašľahajte tvaroh. Natrite na pláty a zrolujte.",
+    "Nechajte aspoň hodinu v chladničke a posypte cukrom so škoricou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/mini-tvarohove-roladky-fotopostup-r1086"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
