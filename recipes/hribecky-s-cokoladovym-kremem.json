@@ -1,0 +1,90 @@
+{
+  "id": "hribecky-s-cokoladovym-kremem",
+  "nazov": "Hříbečky s čokoládovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na kloboučky",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoládový krém",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo vyšlehejte s vejcem a cukrem do pěny, přisypte prosátou mouku s ořechy a vypracujte hladké těsto. Zabalte do fólie a nechte několik hodin v lednici.",
+    "Z těsta vymodelujte nožičky a kloboučky. Do kloboučků vmáčkněte důlky, aby se pak dobře lepily.",
+    "Pečte na plechu s papírem při 170 °C a nechte vychladnout.",
+    "Čokoládu na kloboučky rozpusťte ve vodní lázni, potřete jí kloboučky a nechte ztuhnout.",
+    "Rozpuštěnou čokoládu na krém vyšlehejte s máslem a krémem vlepte nožičky do důlků v kloboučcích. Nechte ztuhnout v chladu."
+  ],
+  "tipy": [
+    "Čas pečení časopis neuvádí; malé hříbečky se obvykle pečou 10–12 minut dosvětla."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

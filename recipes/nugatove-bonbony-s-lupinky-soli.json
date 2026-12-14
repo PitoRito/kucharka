@@ -1,0 +1,61 @@
+{
+  "id": "nugatove-bonbony-s-lupinky-soli",
+  "nazov": "Nugátové bonbony s lupínky soli",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "nugát"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vločková soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu s máslem rozpusťte ve vodní lázni, přidejte nugát a vyšlehejte hladký krém.",
+    "Oříšky opražte v troubě při 180 °C, nechte vychladnout, zbavte slupek a nasekejte.",
+    "Do hliníkových nebo pevných papírových košíčků nalijte část krému, přidejte půl lžičky oříšků a zalijte zbytkem krému.",
+    "Nechte ztuhnout a posypte špetkou soli."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

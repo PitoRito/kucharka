@@ -1,0 +1,85 @@
+{
+  "id": "kulicky-ze-suseneho-ovoce",
+  "nazov": "Kuličky ze sušeného ovoce",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené marhule"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "datle",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "menšie sušené figy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nastrouhané"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "nastrouhané"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušené ovoce umelte na masovém strojku na jemnou hmotu, vmíchejte rum a oříšky. Hmota má být pevná; je-li řídká, přidejte oříšky, je-li tuhá, rum.",
+    "Ovocnou hmotu rozdělte na malé kousky a vytvarujte kuličky.",
+    "Polevu rozehřejte ve vodní lázni.",
+    "Polovinu kuliček obalte v oříšcích, druhou namočte do polevy.",
+    "Až poleva ztuhne, dejte kuličky do papírových košíčků."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

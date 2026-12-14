@@ -1,0 +1,96 @@
+{
+  "id": "jablka-v-zupanu",
+  "nazov": "Jablka v županu z listového těsta",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "med"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Jablka",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "lístkové cesto"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "jablká",
+          "poznamka": "menší"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "mleté piškóty"
+        }
+      ]
+    },
+    {
+      "skupina": "Medová šlehačka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Listové těsto rozválejte, nakrájejte na 6 čtverců a potřete je rozpuštěným máslem.",
+    "Jablka oloupejte a vykrojte jádřinec. Doprostřed čtverců nasypte strouhané piškoty a položte na ně jablko.",
+    "Středy jablek naplňte ořechy smíchanými s medem. Rohy těsta spojte nad jablkem do šátečku.",
+    "Potřete rozšlehaným vejcem a pečte na plechu s papírem při 190 °C asi 45 minut.",
+    "Smetanu vyšlehejte s medem a skořicí a podávejte k jablkům."
+  ],
+  "tipy": [
+    "Teplý dezert můžete posypat cukrem s vanilkovým cukrem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

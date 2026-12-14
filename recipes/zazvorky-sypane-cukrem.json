@@ -1,0 +1,72 @@
+{
+  "id": "zazvorky-sypane-cukrem",
+  "nazov": "Zázvorky sypané cukrem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce, žloutky a citronovou šťávu vyšlehejte s cukrem do pěny. Přidejte zázvor a mouku prosátou s práškem do pečiva.",
+    "Vypracujte pevné těsto a nechte ho při pokojové teplotě asi 10 minut odpočinout.",
+    "Rozválejte na plát asi 1 mm, vykrajujte tvary, rozložte na plechy a nechte do druhého dne schnout.",
+    "Pečte při 160 °C asi 20 minut a nechte vychladnout na mřížce."
+  ],
+  "tipy": [
+    "Nejlépe chutnají po dvou týdnech rozležení.",
+    "Hrnek s vodou v troubě zabrání praskání."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

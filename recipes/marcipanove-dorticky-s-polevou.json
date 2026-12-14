@@ -1,0 +1,55 @@
+{
+  "id": "marcipanove-dorticky-s-polevou",
+  "nazov": "Marcipánové dortíčky s polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mliečna čokoládová poleva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva",
+          "poznamka": "hořká"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Marcipán propracujte a na pocukrované desce rozválejte na plát 2 cm silný. Nakrájejte kostky 3 × 3 cm a nechte je půl hodiny v lednici ztuhnout.",
+    "Mléčnou polevu rozehřejte ve vodní lázni, kostičky v ní postupně namáčejte a nechte na papíře ztuhnout.",
+    "Hořkou polevu rozehřejte a naplňte jí papírový sáček.",
+    "Na dortíčky nastříkejte ornament, nechte zaschnout a dejte do papírových košíčků."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

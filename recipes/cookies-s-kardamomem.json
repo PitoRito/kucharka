@@ -1,0 +1,78 @@
+{
+  "id": "cookies-s-kardamomem",
+  "nazov": "Cookies s kardamomem a meruňkami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na posypání"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletý kardamóm"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "kandizovaná pomarančová kôra"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "sušené marhule"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte a promíchejte s cukrem, kardamomem a solí. Přidejte vejce a změklé máslo a vypracujte hladké těsto.",
+    "Zapracujte najemno nakrájenou pomerančovou kůru a meruňky. Vytvořte dva válečky o průměru 4 cm, zabalte je do fólie a nechte v lednici ztuhnout.",
+    "Válečky nakrájejte na plátky asi 1 cm silné.",
+    "Pečte na plechu s papírem při 180 °C asi 15 minut. Před podáváním pocukrujte."
+  ],
+  "tipy": [
+    "Místo pomerančové kůry můžete dát směs kandovaného ovoce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

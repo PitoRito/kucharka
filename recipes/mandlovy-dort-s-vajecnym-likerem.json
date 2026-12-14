@@ -1,0 +1,144 @@
+{
+  "id": "mandlovy-dort-s-vajecnym-likerem",
+  "nazov": "Ořechový dort s vaječným likérem",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "torta",
+    "Vianoce",
+    "alkohol"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Dielky:",
+  "casPripravy": 100,
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Korpus",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "+ na formu"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "najemno nastrouhané"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na formu"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandarínky v konzerve"
+        }
+      ]
+    },
+    {
+      "skupina": "Mléčná hmota na potažení",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "mandľová aróma",
+          "poznamka": "několik kapek"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládové hviezdičky"
+        },
+        {
+          "nazov": "cukrové zdobenie",
+          "poznamka": "vločky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bílků ušlehejte pevný sníh, postupně zašlehejte cukr a žloutky a vmíchejte mouku s ořechy.",
+    "Těsto nalijte do vymazané a vysypané formy o průměru 24 cm a pečte při 160 °C asi 45 minut. Nechte vychladnout ve formě, vyklopte a vodorovně rozkrojte na tři pláty.",
+    "Mléko, cukr a pudinkový prášek uvařte na hustý krém a za stálého míchání nechte vychladnout. Rozšlehejte ho, přidejte likér a nakrájené máslo a vyšlehejte dohladka.",
+    "Krém rozdělte na tři díly. Do dvou vmíchejte okapané mandarinky a potřete jimi spodní dva pláty. Pláty položte na sebe a třetím dílem krému potřete povrch i boky. Dejte do lednice.",
+    "Sušené mléko prosejte s cukrem, přidejte med, vodu a aroma a vypracujte pevnou hmotu (případně přidejte vodu).",
+    "Na pocukrované desce ji rozválejte na tenký plát a potáhněte jím dort. Ze zbytku vymodelujte ozdobný okraj a povrch ozdobte hvězdičkami."
+  ],
+  "tipy": [
+    "Časopis ho nazývá mandlový dort; mandlová chuť je v potahové hmotě, v korpusu jsou vlašské ořechy."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

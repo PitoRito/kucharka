@@ -1,0 +1,90 @@
+{
+  "id": "orechove-rolady-s-hrebickem",
+  "nazov": "Ořechové roládky s hřebíčkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "med"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "nahrubo nastrouhané"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "nazov": "klinčeky",
+          "poznamka": "mleté, na špičku nože"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "med"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku s cukrem prosejte do mísy, přidejte oříšky, změklý tuk a vejce a vypracujte tužší těsto. Zabalte do fólie a nechte aspoň 2 hodiny v lednici.",
+    "Oříšky na náplň lehce opražte na tuku, odstavte a vmíchejte skořici, hřebíček a mírně zahřátý med.",
+    "Těsto rozválejte na plát 5 mm, potřete náplní a opatrně stočte do rolády. Zabalte do fólie a nechte v chladu ztuhnout.",
+    "Ztuhlou roládu nakrájejte na kolečka 1 cm silná, položte na vymazaný plech a pečte při 170 °C dozlatova."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

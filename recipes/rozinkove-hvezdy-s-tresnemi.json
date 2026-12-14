@@ -1,0 +1,96 @@
+{
+  "id": "rozinkove-hvezdy-s-tresnemi",
+  "nazov": "Rozinkové hvězdy s třešněmi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 90,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "lúpané mandle"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "klinčeky",
+          "poznamka": "mletý"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoládová poleva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "biela čokoládová poleva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované čerešne"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozinky umelte na masovém strojku. Mouku prosejte s cukrem, přidejte najemno nastrouhané mandle, žloutky, rozinky, hřebíček, skořici a kůru a vypracujte vláčné těsto.",
+    "Rozválejte na plát 3 mm a vykrajujte hvězdy. Pečte na plechu s papírem při 160 °C asi 15 minut a nechte vychladnout.",
+    "Mléčnou i bílou polevu zvlášť rozpusťte v horké vodní lázni. Hvězdy namočte do mléčné polevy.",
+    "Malým kornoutkem nastříkejte doprostřed bílou polevu a párátkem ji roztáhněte do stran, aby vznikl ornament. Do středu dejte kandovanou třešeň a nechte zaschnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

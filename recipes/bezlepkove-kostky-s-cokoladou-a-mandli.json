@@ -1,0 +1,86 @@
+{
+  "id": "bezlepkove-kostky-s-cokoladou-a-mandli",
+  "nazov": "Bezlepkové kostky s čokoládou a mandlí",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "bezlepkové",
+    "čokoláda",
+    "plechový koláč",
+    "Vianoce"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "loupané"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kukuričný škrob",
+          "poznamka": "nebo bezlepková mouka"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ks",
+          "nazov": "lúpané mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu rozpusťte ve vodní lázni a nechte lehce vychladnout.",
+    "Změklé máslo utřete s cukrem do pěny, postupně zašlehejte vejce a vmíchejte mandle, čokoládu a škrob.",
+    "Rozetřete na plech s papírem a pečte při 175 °C asi 45 minut.",
+    "Čokoládu na polevu rozpusťte s trochou vody, potřete zchladlý korpus, nakrájejte na kostky a každou ozdobte mandlí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

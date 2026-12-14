@@ -1,0 +1,100 @@
+{
+  "id": "linecke-kosicky-se-svestkami",
+  "nazov": "Linecké košíčky se švestkami",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "sušené slivky",
+          "poznamka": "bez pecek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku promíchejte s cukrem, uprostřed udělejte důlek, vyklepněte do něj žloutky, přidejte pokrájené máslo a kůru a rychle vypracujte vláčné těsto. Zabalte do fólie a nechte aspoň půl hodiny v lednici.",
+    "V kastrůlku rozpusťte máslo, lehce na něm opražte ořechy, přisypte cukr a stáhněte z plotny. Přidejte skořici, rum a nakrájené švestky a promíchejte.",
+    "Těsto rozválejte na 1–2 mm a vykrajujte kolečka a hvězdičky.",
+    "Vymazané formičky vyložte kolečky, naplňte švestkovou náplní a zakryjte hvězdičkami.",
+    "Pečte při 160 °C dozlatova, hned vyklopte a před podáváním pocukrujte."
+  ],
+  "tipy": [
+    "Čas pečení časopis neuvádí; drobné košíčky se obvykle pečou 10–12 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "plnene-orechy-s-vanilkovym-a-rumovym-kremem",
+  "nazov": "Plněné ořechy s vanilkovým a rumovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "najemno nastrouhané"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na posypání"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "čtvrtky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte s cukrem, přidejte ořechy, máslo na kousky, žloutek a kakao a vypracujte pevné těsto. Nechte hodinu v chladu.",
+    "Kousky těsta vtlačte do formiček na ořechy a pečte na plechu při 180 °C asi 8 minut.",
+    "Krátce zchladněte ve formičkách, pak vyklopte na mřížku.",
+    "Máslo s cukrem, vanilkovým cukrem a rumem vyšlehejte do pěny. Potřete jím polovinu ořechů, doprostřed vmáčkněte kousek vlašského ořechu a slepte s druhou polovinou.",
+    "Uložte do krabice a nechte asi týden odležet. Před podáváním posypte cukrem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

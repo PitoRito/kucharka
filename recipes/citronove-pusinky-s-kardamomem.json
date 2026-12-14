@@ -1,0 +1,76 @@
+{
+  "id": "citronove-pusinky-s-kardamomem",
+  "nazov": "Citronové pusinky s kardamomem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "bezlepkové"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 25,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 42,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "ze 2 malých vajec"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na poprášení"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu, najemno"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletý kardamóm"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kokos",
+          "poznamka": "najemno mletý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Citronovou šťávu s asi 30 g krupicového cukru svařte na sirup.",
+    "Bílky šlehejte se zbylým krupicovým cukrem do sněhu a za stálého šlehání opatrně přilévejte sirup. Pak šlehejte na nízkou rychlost do úplného zchladnutí.",
+    "Ručně vmíchejte moučkový cukr, citronovou kůru, kardamom a kokos.",
+    "Cukrářským sáčkem nastříkejte na plech s papírem pusinky a lehce je popraště cukrem.",
+    "Pečte asi 5 minut při 120 °C, pak při 100 °C ještě dosušte."
+  ],
+  "tipy": [
+    "Pusinky můžete slepit marmeládou nebo je přilepit na linecké hvězdičky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

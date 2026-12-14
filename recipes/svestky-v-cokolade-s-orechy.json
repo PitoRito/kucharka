@@ -1,0 +1,60 @@
+{
+  "id": "svestky-v-cokolade-s-orechy",
+  "nazov": "Švestky v čokoládě s ořechy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené slivky",
+          "poznamka": "bez pecek"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Švestky podélně nařízněte, vložte do nich půlku nebo čtvrtku ořechu a uzavřete.",
+    "Čokoládu s tukem rozpusťte ve vodní lázni.",
+    "Švestky napíchněte na špejli, ponořte do čokolády, nechte okapat na mřížce nebo papíře a navrch vtlačte půlku ořechu.",
+    "Nechte ztuhnout v lednici."
+  ],
+  "tipy": [
+    "Místo švestek se hodí sušené meruňky; plnit je můžete i kandovaným ovocem, lískovými oříšky nebo ananasem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "skvarkove-pracny-se-skorici",
+  "nazov": "Škvarkové pracny se skořicí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 55,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "škvarky"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na obalení"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "bravčová masť",
+          "poznamka": "+ na formičky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba (volitelně)",
+      "polozky": [
+        {
+          "nazov": "čokoládové hobliny"
+        },
+        {
+          "nazov": "mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Škvarky umelte najemno, nesmí v nich být tvrdé kousky.",
+    "Mouku s cukrem a skořicí prosejte do mísy, přidejte škvarky, sádlo (podle tučnosti škvarků), žloutek a vejce a vypracujte kompaktní těsto. Zabalte do fólie a nechte nejlépe do druhého dne v lednici.",
+    "Troubu rozehřejte na 180 °C. Formičky pečlivě vyčistěte, osušte a vymažte sádlem.",
+    "Kousky těsta vtlačte do formiček, dejte na plech a pečte asi 12–15 minut dozlatova. Krátce zchladněte a opatrně vyklepněte.",
+    "Ještě teplé obalte v moučkovém cukru, nebo je postříkejte čokoládou a posypte mandlemi."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

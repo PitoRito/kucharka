@@ -1,0 +1,136 @@
+{
+  "id": "kastanova-srdicka-s-citronovou-polevou",
+  "nazov": "Kaštanová srdíčka s citronovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Kaštany",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "jedlé gaštany"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "stužený tuk",
+          "poznamka": "rostlinný"
+        },
+        {
+          "nazov": "cukrové zdobenie",
+          "poznamka": "červená srdíčka"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kaštany nařízněte a pečte na plechu při 180 °C asi 20 minut, až začnou praskat. Oloupejte je, nakrájejte, zalijte mlékem, uvařte doměkka, nechte vychladnout a rozmixujte. Polovinu použijte do těsta, zbytek do náplně.",
+    "Mouku prosejte s cukrem a kakaem, přidejte vanilkový cukr, žloutek, rum, polovinu kaštanů a tuk na kousky a vypracujte hladké těsto. Nechte hodinu v lednici.",
+    "Rozválejte na plát 3 mm a vykrajujte srdíčka. Pečte na plechu při 180 °C asi 12 minut a nechte vychladnout.",
+    "Zbylé kaštany vyšlehejte s máslem, oběma cukry a skořicí. Polovinu srdíček potřete krémem a slepte se zbylými.",
+    "Z bílku, šťávy a cukru utřete hladkou polevu, srdíčka jí ozdobte a přilepte cukrová srdíčka."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

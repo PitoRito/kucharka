@@ -1,0 +1,84 @@
+{
+  "id": "parizske-rohlicky-s-bilou-cokoladou",
+  "nazov": "Pařížské rohlíčky s bílou čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Korpusy",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "umleté"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva",
+          "poznamka": "tmavá"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ořechy, cukr a bílky smíchejte a nechte 12 hodin odležet. Pak směs zahřejte ve vodní lázni, až zhoustne.",
+    "Zatepla ji cukrářským sáčkem nastříkejte na plech s papírem do oválů asi 6 cm dlouhých. Pečte při 160 °C dorůžova a nechte vychladnout (teplé se lámou).",
+    "Smetanu svařte, odstavte, přidejte kousky bílé čokolády a šlehejte, dokud se nerozpustí. Vmíchejte žloutky a dejte asi na hodinu do lednice.",
+    "Ztuhlou smetanu šlehejte a přidávejte kousky změklého másla. Hladký krém nastříkejte na korpusy.",
+    "Rohlíčky dejte na dvě hodiny do lednice, pak je ponořte do rozpuštěné tmavé polevy a nechte zaschnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

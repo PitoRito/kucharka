@@ -1,0 +1,94 @@
+{
+  "id": "plnene-zazvorky-s-pikantni-zavareninou",
+  "nazov": "Plněné zázvorky s pikantní zavařeninou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "Hera",
+          "poznamka": "nebo jiný tuk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "džem",
+          "poznamka": "pikantní, podle chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte s práškem do pečiva, přidejte mandle, oba cukry, sůl, zázvor, tuk na kousky a vejce.",
+    "Vypracujte hladké těsto, zabalte do fólie a nechte asi hodinu v chladu.",
+    "Rozválejte plát asi 0,5 cm silný a vykrajujte zázvorky.",
+    "Přeneste je na plech s papírem a koncem vařečky do nich udělejte důlky (při pečení se trochu zavírají).",
+    "Pečte při 180 °C dorůžova, hned sundejte z plechu a po vychladnutí důlky naplňte marmeládou."
+  ],
+  "tipy": [
+    "Hrnek s vodou v troubě zabrání praskání."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

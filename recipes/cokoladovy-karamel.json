@@ -1,0 +1,54 @@
+{
+  "id": "cokoladovy-karamel",
+  "nazov": "Čokoládový karamel",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 70,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 105,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 600,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo rozpusťte v hrnci o průměru asi 25 cm, přidejte cukr a za stálého míchání nechte zkaramelizovat do světle hnědé barvy.",
+    "Přilijte smetanu a za častého míchání vařte asi 1 1/4 hodiny; posledních 15 minut míchejte bez přestání.",
+    "Čokoládu nasekejte, rozpusťte ve vodní lázni, nechte trochu zchladnout, vmíchejte do karamelu a nechte přejít varem.",
+    "Formu 24 × 24 cm vyložte papírem, nalijte karamel a nechte přes noc ztuhnout. Vyklopte, odstraňte papír a nakrájejte na kousky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

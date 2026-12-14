@@ -1,0 +1,79 @@
+{
+  "id": "vanilkove-rohlicky-s-neloupanymi-mandlemi",
+  "nazov": "Vanilkové rohlíčky s neloupanými mandlemi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "neloupané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku s cukrem a vanilkovým cukrem prosejte na vál, přidejte změklé máslo na kousky, mandle a vejce a vypracujte vláčné těsto.",
+    "Zabalte do fólie a nechte aspoň hodinu v lednici.",
+    "Znovu propracujte, rozdělte na malé dílky a vytvarujte rohlíčky. Pečte na plechu s papírem při 180 °C asi 15 minut.",
+    "Nechte mírně zchladnout a ještě vlažné obalte ve směsi moučkového a vanilkového cukru."
+  ],
+  "tipy": [
+    "Rohlíčky tvarujte chladnýma rukama, aby se těsto nezahřálo. Můžete je obalit i v cukru s kakaem nebo namočit konečky do čokolády."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "pernikova-chaloupka-z-casopisu",
+  "nazov": "Perníková chaloupka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "perník",
+    "med"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Chaloupky:",
+  "casPripravy": 180,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "ražná múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "Hera"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Obě mouky, sodu, cukr, vejce, Heru a med prohněťte a ochuťte perníkovým kořením, zázvorem, kůrou a kakaem. Zabalte do fólie a dejte na 2 hodiny do lednice.",
+    "Těsto rozválejte. Na jednu chaloupku vykrojte dvakrát střechu, dvakrát čelní a dvakrát boční stěnu. Pečte na vymazaném plechu při 180 °C asi 8 minut.",
+    "Ještě horké perníčky potřete vejcem a nechte do druhého dne odležet. Hrany, které budete lepit, lehce ostrouhejte, aby k sobě lépe pasovaly.",
+    "Z bílku, citronové šťávy a cukru ušlehejte lesklou polotuhou polevu; je-li moc tekutá, přidejte cukr.",
+    "Polevu dejte do sáčku s malou dírkou a ozdobte díly. Nechte je zaschnout.",
+    "Díly slepte polevou: nejdřív čelní strany a boky, pak přilepte střechu. Nechte asi hodinu ztuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

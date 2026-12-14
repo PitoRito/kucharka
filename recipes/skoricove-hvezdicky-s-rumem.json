@@ -1,0 +1,98 @@
+{
+  "id": "skoricove-hvezdicky-s-rumem",
+  "nazov": "Skořicové hvězdičky s rumem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 70,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "loupané"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Prosátou mouku promíchejte s mandlemi, cukrem, skořicí a kůrou, přidejte žloutek a změklé máslo a vypracujte hladké těsto. Nechte hodinu v lednici.",
+    "Rozválejte na tenký plát a vykrajujte hvězdičky. Pečte na plechu s papírem při 170 °C dozlatova a nechte vychladnout.",
+    "Hvězdičky slepte po dvou rybízovou marmeládou.",
+    "Z citronové šťávy, cukru a rumu utřete lesklou polevu, potřete hvězdičky, ozdobte a nechte zaschnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

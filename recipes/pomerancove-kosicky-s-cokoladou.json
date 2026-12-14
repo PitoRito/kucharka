@@ -1,0 +1,99 @@
+{
+  "id": "pomerancove-kosicky-s-cokoladou",
+  "nazov": "Pomerančové košíčky s čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 90,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "pomarančová kôra"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "pomaranč",
+          "poznamka": "nejlépe bio"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "želírovací cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Máslo nakrájejte na kostky a nechte povolit. Utřete ho s cukrem a žloutkem, přidejte kůru a mouku. Těsto nechte přes noc v chladu.",
+    "Rozválejte ho na tenký plát, vykrajujte kolečka velikosti košíčků a vyložte jimi formičky. Pečte při 180 °C asi 13 minut dozlatova.",
+    "Pomeranč oloupejte a odstraňte bílou kůru. Dílky dejte s želírovacím cukrem do rendlíku, přidejte skořici a povařte na sirup. Uchovejte ho v chladu.",
+    "Čokoládu s máslem rozpusťte ve vodní lázni.",
+    "Cukrářským sáčkem naplňte košíčky sirupem, překryjte čokoládou a případně ozdobte perličkami."
+  ],
+  "tipy": [
+    "Košíčky vydrží asi 14 dní."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

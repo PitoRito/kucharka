@@ -1,0 +1,98 @@
+{
+  "id": "skoricove-kyticky-s-mandlemi-a-nutellou",
+  "nazov": "Skořicové kytičky s mandlemi a Nutellou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo sádlo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "nazov": "tuk na pečenie",
+          "poznamka": "na plech"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "lúpané mandle"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "Nutella"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Na vál prosejte mouku, přidejte změklý tuk na kousky, cukr a vejce a lehce prohněťte. Přidejte skořici, kůru a šťávu a vypracujte hladké pevné těsto. Přikryjte utěrkou a nechte 30 minut v chladu.",
+    "Rozválejte na plát 2 mm, vykrajujte kytičky a pečte na vymazaném plechu při 180 °C dozlatova. Hned je sesuňte na rovnou podložku vychladnout.",
+    "Polovinu kytiček potřete čokoládovou polevou a ozdobte mandlí. Na druhou polovinu nastříkejte Nutellu.",
+    "Obě poloviny slepte a nechte ztuhnout."
+  ],
+  "tipy": [
+    "Místo mandlí můžete použít vlašské ořechy nebo polevu posypat kokosem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

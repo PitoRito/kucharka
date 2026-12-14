@@ -1,0 +1,100 @@
+{
+  "id": "pernicky-s-cokoladovou-polevou-a-mandlemi",
+  "nazov": "Perníčky s čokoládovou polevou a mandlemi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník",
+    "med"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "g",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kandizovaná pomarančová kôra"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "lúpané mandle"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V kastrůlku při mírné teplotě zahřejte med s máslem a cukrem, dokud se cukr nerozpustí (nevařte). Odstavte a vmíchejte sůl, koření, sodu a pomerančovou kůru. Nechte vychladnout a vmíchejte vejce.",
+    "Mouku smíchejte s kakaem, přidejte medovou hmotu a vypracujte těsto. Zabalte do fólie a nechte do druhého dne v lednici.",
+    "Rozválejte plát asi 1/2 cm silný, vykrajujte kolečka a pečte při 180 °C asi 15 minut. Nechte vychladnout.",
+    "Čokoládu rozpusťte ve vodní lázni, potřete perníčky a ozdobte mandlemi."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "kornoutky-s-peprmintovym-likerem",
+  "nazov": "Čokoládové kornoutky s peprmintovým likérem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Kornoutky",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "peprmintový likér"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z papíru na pečení vystřihněte 10 koleček o průměru asi 8 cm, stočte je do kornoutků a zajistěte izolepou.",
+    "Vnitřek štětečkem potřete rozpuštěnou čokoládou, nechte ztuhnout a naneste druhou vrstvu.",
+    "Změklé máslo utřete s cukrem dohladka, přidejte likér smíchaný se sušeným mlékem a vyšlehejte krém.",
+    "Ze ztuhlých kornoutků sloupněte papír a cukrářským sáčkem je naplňte krémem. Nechte v lednici ztuhnout."
+  ],
+  "tipy": [
+    "Likér můžete nahradit vaječným koňakem, Baileys nebo griotkou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

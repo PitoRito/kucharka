@@ -1,0 +1,53 @@
+{
+  "id": "liskove-orisky-v-karamelu",
+  "nazov": "Lískové oříšky v karamelu",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "karamel",
+    "orechy"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vodu s cukrem přiveďte k varu, přidejte oříšky a skořici a za stálého míchání vařte, dokud se voda neodpaří.",
+    "Pak dál při střední teplotě míchejte, až cukr zkaramelizuje a obalí oříšky.",
+    "Vysypte je na papír na pečení, dvěma vidličkami od sebe oddělte a nechte vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "brownies-s-bilou-cokoladou",
+  "nazov": "Brownies s bílou čokoládou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "čokoláda",
+    "orechy"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "casVarenia": 25,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "nasekaná"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "vyloupané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu rozpusťte za stálého míchání nad vodní párou, přidejte máslo a nechte vychladnout.",
+    "Vejce vyšlehejte s cukrem a postupně přidávejte čokoládu s máslem. Po dílech přisypte prosátou mouku, bílou čokoládu a ořechy a vymíchejte hladké těsto.",
+    "Nalijte na plech s papírem a pečte při asi 160 °C zhruba 25 minut. Nechte vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "bezlepkove-cepicky-s-orisky",
+  "nazov": "Bezlepkové čepičky s oříšky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "bezlepkové",
+    "orechy"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "lúpané mandle",
+          "poznamka": "200 g do těsta, zbytek na ozdobu"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "klinčeky",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "muškátový oriešok",
+          "poznamka": "nastrouhaný"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kandizovaná pomarančová kôra"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kandizované čerešne"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ks",
+          "nazov": "oblátky",
+          "poznamka": "kulaté bezlepkové"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Oříšky a 200 g mandlí nasekejte najemno, hřebíček rozdrťte.",
+    "Vejce vyšlehejte s hnědým a vanilkovým cukrem do pěny, přisypte koření a citronovou kůru. Přidejte mandle s oříšky, 100 g nadrobno nakrájené pomerančové kůry a 100 g třešní a dobře promíchejte.",
+    "Na plech s papírem rozložte oplatky a lžící na ně navršte kopečky těsta. Pečte při 160 °C asi 20 minut a nechte vychladnout.",
+    "Z bílku, cukru a citronové šťávy utřete hladkou polevu. Ještě vlažné cukroví jí potřete a ozdobte zbylými mandlemi, třešněmi a pomerančovou kůrou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

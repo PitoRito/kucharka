@@ -1,0 +1,80 @@
+{
+  "id": "anyzky-s-bilkovou-polevou",
+  "nazov": "Anýzky s bílkovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletý aníz"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte s cukrem na vál, přidejte máslo na kousky, žloutek a anýz a vypracujte pevné těsto. Nechte 30 minut v lednici.",
+    "Rozválejte plát asi 3 mm silný a vykrajujte vločky. Pečte na plechu při 180 °C asi 15 minut a nechte vychladnout na mřížce.",
+    "Z bílku, cukru a citronové šťávy utřete hladkou lesklou polevu, potřete vločky a nechte zaschnout."
+  ],
+  "tipy": [
+    "Polevu můžete ochutit pár kapkami esence, likéru, čokoládou nebo instantní kávou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

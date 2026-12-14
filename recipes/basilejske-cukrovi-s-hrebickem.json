@@ -1,0 +1,95 @@
+{
+  "id": "basilejske-cukrovi-s-hrebickem",
+  "nazov": "Basilejské cukroví s hřebíčkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "neloupané"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "klinčeky",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "višňová šťava"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypání",
+      "polozky": [
+        {
+          "nazov": "trstinový cukor",
+          "poznamka": "hrubý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandle promíchejte s cukrem, moukou, kakaem, kořením a vanilkovým cukrem. Přidejte višňovou šťávu.",
+    "Ze dvou bílků ušlehejte pevný sníh a zlehka ho zabalte do sypké směsi. Hmotu nechte hodinu v lednici.",
+    "Rozválejte na plát 6 mm a vykrajujte srdíčka.",
+    "Přeneste je na plech s papírem, potřete rozšlehaným zbylým bílkem a posypte třtinovým cukrem.",
+    "Pečte při 160 °C asi 15 minut."
+  ],
+  "tipy": [
+    "Místo višňové šťávy můžete dát trochu třešňovice nebo rumu; místo mandlí lískové oříšky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

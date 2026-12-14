@@ -1,0 +1,60 @@
+{
+  "id": "karamelovy-krem-s-mascarpone",
+  "nazov": "Karamelový krém s mascarpone",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "karamel"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Sklenice (250 ml):",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukr se 100 ml vody zahřívejte při střední teplotě, dokud se nerozpustí a nezíská zlatohnědou karamelovou barvu.",
+    "Odstavte, vmíchejte máslo s mascarpone a dochuťte špetkou soli. Je-li potřeba, ještě vše krátce ohřejte, aby se karamel rozpustil.",
+    "Nalijte do čistých uzavíratelných sklenic a nechte vychladnout."
+  ],
+  "tipy": [
+    "Hodí se do dezertů, na pečivo i na vánoční cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

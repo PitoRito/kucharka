@@ -1,0 +1,83 @@
+{
+  "id": "ochucene-snehove-pusinky",
+  "nazov": "Ochucené sněhové pusinky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "bezlepkové"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Pusinky",
+      "polozky": [
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 55,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "kukuričný škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "pomarančová kôra"
+        },
+        {
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "nazov": "pistácie",
+          "poznamka": "mleté"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Polovinu krupicového cukru se 40 ml vody přiveďte k varu a vařte na hustý sirup. Mezitím začněte šlehat bílky se zbylým krupicovým cukrem a solí.",
+    "Sirup je hotový, když z ponořeného kovového očka jde vyfouknout bublinka. Pak ho tenkým pramínkem přilévejte k bílkům a šlehejte do vláčného tuhého sněhu.",
+    "Vmíchejte moučkový cukr smíchaný se škrobem.",
+    "Sáčkem s hladkou trubičkou stříkejte na plech s papírem malé pusinky a posypte je pomerančovou kůrou, drobenými malinami nebo pistáciemi.",
+    "Pečte při 120 °C. Až pusinky nafouknou a povrch ztuhne, snižte na 100 °C a dosušte asi hodinu."
+  ],
+  "tipy": [
+    "Časopis je zdobí i květy chrpy."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

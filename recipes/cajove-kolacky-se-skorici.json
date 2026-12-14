@@ -1,0 +1,107 @@
+{
+  "id": "cajove-kolacky-se-skorici",
+  "nazov": "Čajové koláčky se skořicí",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "škrob"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "čokoládové hobliny"
+        },
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "půlky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Prosátou mouku, cukr, změklé máslo, kakao a skořici zpracujte v hladké těsto. Zabalte do fólie a dejte do lednice.",
+    "Mléko s likérem a škrobem uvařte do zhoustnutí a nechte vychladnout. Máslo vyšlehejte s cukrem a postupně přidávejte vychladlý základ.",
+    "Těsto rozválejte na 1–2 mm a vykrajujte trojlístky. Pečte na plechu s papírem při 160 °C asi 5 minut a nechte vychladnout.",
+    "Koláčky slepte krémem a nechte ztuhnout. Polijte čokoládovou polevou a ozdobte hoblinkami nebo půlkami ořechů."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

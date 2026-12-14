@@ -1,0 +1,100 @@
+{
+  "id": "marcipanova-kolecka-s-orechy",
+  "nazov": "Marcipánová kolečka s ořechy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        }
+      ]
+    },
+    {
+      "skupina": "Bílková hmota",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kandizovaný zázvor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Marcipán propracujte s cukrem, skořicí a bílky, přidejte ořechy s mandlemi a vypracujte kompaktní těsto.",
+    "Rozválejte na plát asi 6 mm a vykrajujte kolečka o průměru 5 cm. Klaďte je na plech s papírem.",
+    "Bílky s krupicovým cukrem a citronovou šťávou ušlehejte na pevný sníh a vmíchejte prosátý moučkový cukr.",
+    "Sáčkem s hladkou trubičkou nastříkejte na kolečka bochánky a na každý dejte kousek zázvoru.",
+    "Pečte při 150 °C asi 30 minut, troubu vypněte a cukroví v ní nechte dosušit."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

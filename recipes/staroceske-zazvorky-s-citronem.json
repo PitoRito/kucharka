@@ -1,0 +1,84 @@
+{
+  "id": "staroceske-zazvorky-s-citronem",
+  "nazov": "Staročeské zázvorky s citronem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník"
+  ],
+  "porcie": 45,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 360,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletý zázvor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na plech"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "nazov": "cukrové perličky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce a žloutky utřete s cukrem aspoň 20 minut do pěny.",
+    "Přisypte prosátou mouku, zázvor a citronovou kůru a vypracujte pevné těsto. Rozválejte ho na plát.",
+    "Plech vymažte nebo vyložte papírem. Vykrajujte různé tvary, rozložte je na plech a nechte přes noc v chladu.",
+    "Pečte při 170 °C asi 10–12 minut dozlatova. Rozšlehaným bílkem přilepte perličky."
+  ],
+  "tipy": [
+    "Po vychladnutí je uložte do krabičky a nechte asi 14 dní rozležet."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

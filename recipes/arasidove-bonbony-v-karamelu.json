@@ -1,0 +1,55 @@
+{
+  "id": "arasidove-bonbony-v-karamelu",
+  "nazov": "Arašídové bonbony v karamelu",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "karamel",
+    "arašidy"
+  ],
+  "porcie": 16,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "slané arašidy",
+          "poznamka": "pražené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukr, smetanu a máslo dejte do širokého kastrolu a za stálého míchání vařte při střední teplotě asi 45 minut.",
+    "Formu 24 × 24 cm vyložte papírem, nalijte karamel, navrch rozsypte arašídy a uhlaďte lžící.",
+    "Nechte asi 10 minut tuhnout, až je karamel pružný, ale ne tvrdý. Vyjměte z formy, odstraňte papír a nakrájejte na kousky 2,5 × 4 cm.",
+    "Skladujte v chladu a suchu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

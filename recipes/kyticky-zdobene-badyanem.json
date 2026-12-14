@@ -1,0 +1,81 @@
+{
+  "id": "kyticky-zdobene-badyanem",
+  "nazov": "Kytičky zdobené badyánem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 150,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "badián",
+          "poznamka": "roztlučený"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "badián",
+          "poznamka": "celé hvězdičky"
+        },
+        {
+          "nazov": "ríbezľový džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte prosátou mouku, cukr, badyán, máslo a žloutky a vypracujte hladké těsto. Zabalte do fólie a nechte hodinu v lednici.",
+    "Na pomoučeném vále rozválejte na 4 mm a vykrajujte kytičky. Klaďte je na plech s papírem.",
+    "Polovinu kytiček potřete rozšlehaným vejcem a do středu přilepte hvězdičku badyánu.",
+    "Pečte při 160 °C dozlatova a nechte vychladnout a rozležet.",
+    "Po týdnu či dvou slepte vždy jednu kytičku s badyánem a jednu bez něj rybízovou marmeládou."
+  ],
+  "tipy": [
+    "Cukroví můžete slepovat i jinou marmeládou, čokoládou nebo Nutellou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

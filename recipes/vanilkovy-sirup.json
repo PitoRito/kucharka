@@ -1,0 +1,48 @@
+{
+  "id": "vanilkovy-sirup",
+  "nazov": "Vanilkový sirup",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "základ"
+  ],
+  "porcie": 2,
+  "jednotkaPorcii": "Lahve (600 ml):",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 800,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 800,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do hrnce nasypte 100 g cukru a nechte ho zkaramelizovat.",
+    "Přilijte 800 ml vody, přiveďte k varu a vařte, dokud se karamel nerozpustí.",
+    "Vanilkové lusky podélně rozpůlte a vyškrábněte dřeň. Zbylý cukr, dřeň i lusky dejte do hrnce a vařte, dokud se cukr nerozpustí.",
+    "Lusky vložte do čistých lahví, zalijte sirupem, uzavřete a nechte aspoň den odstát."
+  ],
+  "tipy": [
+    "Chutná k vanilkové zmrzlině."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": []
+}

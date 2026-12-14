@@ -1,0 +1,81 @@
+{
+  "id": "skoricove-hvezdicky-z-beze",
+  "nazov": "Skořicové hvězdičky z bezé",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bezlepkové"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "najemno"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "nazov": "tuk na pečenie",
+          "poznamka": "na plech"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bílků ušlehejte pevný sníh a po částech zašlehejte oba cukry. Vmíchejte mandle a skořici.",
+    "Těsto rozválejte na vále posypaném cukrem na 3 mm a vykrajujte malé hvězdičky. Klaďte je na vymazaný plech.",
+    "Pečte (spíš sušte) při 140 °C zvolna 30–40 minut. Velmi opatrně sejměte a nechte vychladnout.",
+    "Polovinu hvězdiček potřete marmeládou, slepte se zbylými a povrch posypte skořicí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

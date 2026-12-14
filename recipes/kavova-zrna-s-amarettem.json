@@ -1,0 +1,86 @@
+{
+  "id": "kavova-zrna-s-amarettem",
+  "nazov": "Kávová zrna s amarettem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "káva",
+    "alkohol"
+  ],
+  "porcie": 10,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "instantná káva",
+          "poznamka": "velké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "amaretto",
+          "poznamka": "nebo jiný likér"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "mleté sušienky"
+        }
+      ]
+    },
+    {
+      "skupina": "Obal",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "kakao",
+          "poznamka": "+ na posypání"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na vál"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu a máslo rozpusťte ve vodní lázni a nechte vychladnout.",
+    "Vmíchejte rozpustnou kávu, likér a sušenky. Z hladké hmoty vymodelujte asi 10 kávových zrn a nechte je do druhého dne v lednici ztuhnout.",
+    "Marcipán propracujte s kakaem a na vále posypaném cukrem rozválejte na plát.",
+    "Vykrajujte obdélníčky, obalte jimi zrna a posypte je kakaem."
+  ],
+  "tipy": [
+    "Zrna můžete zabalit do celofánu jako bonbony."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

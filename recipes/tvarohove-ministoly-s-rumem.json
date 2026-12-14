@@ -1,0 +1,98 @@
+{
+  "id": "tvarohove-ministoly-s-rumem",
+  "nazov": "Tvarohové ministoly s rumem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "tvaroh",
+    "alkohol"
+  ],
+  "porcie": 16,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "ml",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mäkký tvaroh"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "loupané, nasekané"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1 pomeranče"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "rozpuštěné"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozinky propláchněte, zalijte rumem a nechte přes noc nabobtnat.",
+    "Mouku prosejte s cukrem a práškem do pečiva, přidejte tvaroh, mandle, kůru a změklé máslo. Nakonec přidejte rozinky s rumem a vypracujte hladké těsto.",
+    "Rozdělte ho na dvě části, z každé vytvořte váleček asi 40 cm dlouhý, mírně ho rozválejte na šířku 8 cm a nakrájejte na 8 kousků. Každý přehněte a tvarujte malé štoly.",
+    "Pečte na plechu s papírem při 180 °C asi čtvrt hodiny.",
+    "Ještě horké potřete rozpuštěným máslem a posypte moučkovým cukrem."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

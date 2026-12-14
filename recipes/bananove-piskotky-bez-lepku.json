@@ -1,0 +1,88 @@
+{
+  "id": "bananove-piskotky-bez-lepku",
+  "nazov": "Banánové piškotky bez lepku",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "bezlepkové",
+    "čokoláda"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "margarín",
+          "poznamka": "bez mléčných složek"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "banán"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "bezlepkové piškóty"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 200,
+          "mnozstvoDo": 250,
+          "jednotka": "g",
+          "nazov": "čokoládová poleva",
+          "poznamka": "hořká"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Margarín s cukrem, rumem a kakaem vyšlehejte do pěny. Banány oloupejte a nakrájejte na kolečka 3–4 mm silná.",
+    "Každý piškot lehce potřete kakaovou náplní, na polovinu položte kolečko banánu a přiklopte zbylými piškoty krémem dolů. Nechte v lednici ztuhnout.",
+    "Marcipán tence rozválejte a vykrajujte sněhové vločky.",
+    "Slepené piškoty namočte do rozpuštěné polevy, položte na papír a ozdobte marcipánovými vločkami."
+  ],
+  "tipy": [
+    "Místo marcipánu můžete použít kupované zdobení."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

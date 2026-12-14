@@ -1,0 +1,110 @@
+{
+  "id": "marcipanove-hvezdy-s-bilou-polevou",
+  "nazov": "Marcipánové hvězdy s bílou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "smotanový syr",
+          "poznamka": "lučina, ricotta nebo mascarpone"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoládová poleva"
+        },
+        {
+          "nazov": "kandizované ovocie",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Marcipán propracujte se změklým máslem, přidejte oba cukry, mouku a žloutek a vypracujte pevné těsto. Nechte hodinu v lednici.",
+    "Rozválejte na plát 3 mm a vykrajujte hvězdy; u některých vykrojte uprostřed malou hvězdičku. Pečte při 180 °C asi 12 minut.",
+    "Čokoládu s tukem rozpusťte v horké vodní lázni, odstavte a zašlehejte sýr a rum. Nechte ztuhnout.",
+    "Plné hvězdy potřete náplní a přiklopte hvězdami s výkrojem nebo plnými.",
+    "Plné hvězdy namočte do bílé polevy a ozdobte hvězdičkami nebo kandovaným ovocem."
+  ],
+  "tipy": [
+    "Tvaroh se do náplně nehodí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

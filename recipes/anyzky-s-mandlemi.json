@@ -1,0 +1,67 @@
+{
+  "id": "anyzky-s-mandlemi",
+  "nazov": "Anýzky s mandlemi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "mletý aníz"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "mandle",
+          "poznamka": "celé, nebo vlašské či lískové ořechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce vyšlehejte s moučkovým cukrem do husté pěny a vmíchejte mouku prosátou s anýzem.",
+    "Těsto dejte do cukrářského sáčku s hladkou trubičkou.",
+    "Na plech s papírem nastříkejte malé bochánky a do každého lehce vtiskněte mandli.",
+    "Pečte při 180 °C krátce, asi 10 minut."
+  ],
+  "tipy": [
+    "Místo mandlí můžete použít kousky sušeného nebo kandovaného ovoce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "orechove-uly-s-kavou-a-kakaem",
+  "nazov": "Ořechové úly s kávou a kakaem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "káva"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "instantná káva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda",
+          "poznamka": "horká"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "nazov": "mleté piškóty",
+          "poznamka": "na zahuštění"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "na obalení a posypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "ks",
+          "nazov": "detské piškóty",
+          "poznamka": "kulaté"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo utřete s cukrem a marmeládou. Kávu rozpusťte ve dvou lžících horké vody a vmíchejte do krému.",
+    "Přisypte ořechy a vypracujte kompaktní hmotu; je-li řídká, zahustěte ji mletými piškoty.",
+    "Tvořte kuličky, lehce je obalte v kakau a vtlačte do formičky na úly (bez důlku, úly se neplní). Vyklopte a nechte do druhého dne zaschnout.",
+    "Piškoty potřete marmeládou a přitiskněte na ně úly. Hotové cukroví poprašte kakaem."
+  ],
+  "tipy": [
+    "Místo kulatých piškotů se hodí i jiné sušenky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

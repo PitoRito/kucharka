@@ -1,0 +1,88 @@
+{
+  "id": "hvezdicky-s-kokosovym-kremem",
+  "nazov": "Hvězdičky s kokosovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kokos",
+          "poznamka": "jemně mletý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo utřete se žloutkem a cukrem do pěny, prosejte k němu mouku s kakaem a vypracujte kompaktní těsto. Zabalte do fólie a dejte na 3 hodiny do lednice.",
+    "Těsto nechte povolit při pokojové teplotě, rozválejte a vykrajujte hvězdičky. Pečte při 170 °C 12 minut a nechte vychladnout.",
+    "Čokoládu rozpusťte ve vodní lázni, nechte vychladnout a zašlehejte do másla pokojové teploty.",
+    "Přidejte rum a kokos. Cukrářským sáčkem slepte vždy dvě hvězdičky a povrch ozdobte. Nechte přes noc ztuhnout v chladné místnosti."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

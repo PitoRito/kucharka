@@ -1,0 +1,78 @@
+{
+  "id": "pistaciove-bonbony-s-piniovymi-orisky",
+  "nazov": "Pistáciové bonbony s piniovými oříšky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "pistácie"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 35,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "nesolené"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "píniové oriešky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na podsypání"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoládová poleva"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "pistácie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "píniové oriešky",
+          "poznamka": "opražené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pistácie a piniové oříšky nastrouhejte najemno, smíchejte s cukrem a zapracujte do marcipánu.",
+    "Na pocukrované ploše rozválejte plát asi 15 mm silný, vykrajujte hvězdičky nebo srdíčka a nechte zaschnout.",
+    "Bonbony do poloviny namočte do rozpuštěné polevy a nechte ztuhnout na mřížce.",
+    "Vršek potřete štětečkem trochou vody, posypte nasekanými pistáciemi a ozdobte opraženými piniovými oříšky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

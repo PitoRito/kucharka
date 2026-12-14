@@ -1,0 +1,105 @@
+{
+  "id": "kosicky-s-kokosovym-kremem",
+  "nazov": "Košíčky s kokosovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "čokoláda"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 70,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 25,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "+ na formičky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "kokosové mlieko"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "cukrové perličky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, obou cukrů, kakaa, vejce a změklého másla vypracujte hladké těsto a nechte ho asi 30 minut v lednici.",
+    "Formičky vymažte, vtlačte do nich kousky těsta a pečte na plechu při 180 °C asi 20 minut. Krátce zchladněte a vyklopte.",
+    "Smetanu, máslo, kokosové mléko a kokos za stálého míchání přiveďte k varu a krátce povařte. Odstavte, přidejte nalámanou čokoládu a nechte ji rozpustit. Vychladlý krém nechte přes noc v lednici.",
+    "Krém nechte povolit při pokojové teplotě, nastříkejte ho cukrářským sáčkem do košíčků a ozdobte perličkami."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

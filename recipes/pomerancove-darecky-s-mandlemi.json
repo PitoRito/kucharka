@@ -1,0 +1,113 @@
+{
+  "id": "pomerancove-darecky-s-mandlemi",
+  "nazov": "Pomerančové dárečky s mandlemi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 90,
+  "ingrediencie": [
+    {
+      "skupina": "Kakaové těsto",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Světlé těsto",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1/2 pomeranče"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 220,
+          "jednotka": "g",
+          "nazov": "pomarančový džem"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kakaové těsto: mouku prosejte s cukrem, přidejte mandle, kakao, změklé máslo a žloutek a vypracujte vláčné těsto. Stejně připravte světlé těsto z mouky, cukru, ořechů, másla, žloutku a kůry. Obě nechte přes noc v lednici.",
+    "Těsta rozválejte, z každého vykrajujte stejně velké čtverečky a pečte na plechu s papírem při 180 °C asi 10 minut.",
+    "Po vychladnutí slepte vždy světlý a tmavý čtvereček marmeládou.",
+    "Povrch zlehka potřete marmeládou, nechte zaschnout a ozdobte mašličkami z marcipánu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

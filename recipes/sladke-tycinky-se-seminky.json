@@ -1,0 +1,92 @@
+{
+  "id": "sladke-tycinky-se-seminky",
+  "nazov": "Sladké tyčinky se semínky",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "orechy",
+    "med"
+  ],
+  "porcie": 16,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 45,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sušené marhule"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sušené brusnice"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mandľové lupienky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "drcené"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "slnečnicové semienka"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica",
+          "poznamka": "nebo jiné koření"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ovoce, mandle, ořechy, vločky a semínka promíchejte v míse.",
+    "V kastrůlku za stálého míchání rozehřejte med, cukr, máslo a skořici, dokud se nerozpustí. Přelijte suchou směs a důkladně promíchejte.",
+    "Plech s vyšším okrajem vyložte papírem, rozetřete na něj hmotu a uhlaďte lžící.",
+    "Pečte při 160 °C asi půl hodiny dozlatova. Krátce zchladněte a nakrájejte na obdélníčky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

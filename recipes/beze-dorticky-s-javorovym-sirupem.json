@@ -1,0 +1,100 @@
+{
+  "id": "beze-dorticky-s-javorovym-sirupem",
+  "nazov": "Bezé dortíčky s javorovým sirupem",
+  "kategoria": "Dezerty",
+  "stitky": [
+    "orechy",
+    "Vianoce"
+  ],
+  "porcie": 6,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Korpusy",
+      "polozky": [
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "bielok",
+          "poznamka": "z 8 vajec"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Smetanový krém",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "smotanový syr",
+          "poznamka": "Lučina"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "33 %"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "javorový sirup",
+          "poznamka": "nebo med"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "vlašské orechy",
+          "poznamka": "jádra"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bílků a krupicového cukru ušlehejte pevný sníh. Opatrně vmíchejte ořechy a mouku prosátou s práškem do pečiva.",
+    "Cukrářským sáčkem nastříkejte na plech s papírem asi 12 kulatých korpusů a posypte je moučkovým cukrem.",
+    "Pečte při 120 °C asi 20 minut, pak snižte na 100 °C a dosušte 5 minut. Nechte zcela vychladnout.",
+    "Sýr vyšlehejte se smetanou a pomalu přilijte sirup.",
+    "Vždy dvě kolečka slepte krémem a krémem ozdobte i vršek. Pokapejte sirupem a posypte ořechy."
+  ],
+  "tipy": [
+    "Místo vlašských ořechů se hodí pekanové."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Dezerty"
+  ]
+}

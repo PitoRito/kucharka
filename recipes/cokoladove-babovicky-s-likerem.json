@@ -1,0 +1,116 @@
+{
+  "id": "cokoladove-babovicky-s-likerem",
+  "nazov": "Čokoládové bábovičky s likérem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 50,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "lieskové orechy",
+          "poznamka": "najemno nastrouhané"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "klinčeky",
+          "poznamka": "mleté"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "vaječný likér"
+        }
+      ]
+    },
+    {
+      "skupina": "Dohotovení",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoládová poleva"
+        },
+        {
+          "nazov": "čokoládové hviezdičky"
+        },
+        {
+          "nazov": "cukrové perličky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo nakrájejte, oříšky nastrouhejte, čokoládu rozpusťte. Máslo promíchejte s oříšky, čokoládou, cukrem, kakaem, moukou a kořením a vypracujte hladké těsto. Nechte 30 minut v lednici.",
+    "Kousky těsta vtlačte do formiček na košíčky a pečte při 180 °C asi 20 minut. Nechte mírně zchladnout a vyklopte.",
+    "Bílou čokoládu rozpusťte. Máslo vyšlehejte, přidejte zchladlou čokoládu a likér a vyšlehejte krém.",
+    "Krém nastříkejte na bábovičky a dejte do lednice ztuhnout.",
+    "Vršky namočte do rozpuštěné bílé polevy a ozdobte hvězdičkou a perličkou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

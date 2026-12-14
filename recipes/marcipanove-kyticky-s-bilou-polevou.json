@@ -1,0 +1,74 @@
+{
+  "id": "marcipanove-kyticky-s-bilou-polevou",
+  "nazov": "Marcipánové kytičky s bílou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 450,
+          "jednotka": "g",
+          "nazov": "marcipán"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kandizované čerešne"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kandizovaný zázvor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "sušené marhule"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na podsypání"
+        }
+      ]
+    },
+    {
+      "skupina": "Polevy",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mliečna čokoládová poleva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "biela čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Třešně, zázvor a meruňky nakrájejte na velmi malé kousky.",
+    "Marcipán rozdělte na tři díly a do každého zapracujte jeden druh ovoce.",
+    "Z každého dílu vytvořte asi 30 kuliček a rozložte je na pocukrovaný tácek.",
+    "Mléčnou polevu rozpusťte, kuličky po třech (z každého druhu jednu) namáčejte a na papíře spojte do kytiček.",
+    "Až ztuhnou, přestříkejte je rozpuštěnou bílou polevou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (stránky z časopisu)",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25337677299232474/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
