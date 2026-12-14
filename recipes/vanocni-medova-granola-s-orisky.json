@@ -1,0 +1,83 @@
+{
+  "id": "vanocni-medova-granola-s-orisky",
+  "nazov": "Vánoční medová granola s oříšky",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "Vianoce",
+    "raňajky",
+    "orechy",
+    "med",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrsť",
+          "nazov": "kešu orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrsť",
+          "nazov": "mandle"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "slnečnicové semienka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "arašidové maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kokosový olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 160 °C.",
+    "Všechny suroviny dobře promíchejte v míse.",
+    "Rozprostřete na plech s pečicím papírem a pečte asi 20 minut, občas promíchejte.",
+    "Nechte úplně vychladnout a uchovávejte ve vzduchotěsné nádobě."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

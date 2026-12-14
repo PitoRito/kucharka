@@ -1,0 +1,94 @@
+{
+  "id": "peceny-caj-z-lesniho-ovoce-s-vanilkou",
+  "nazov": "Pečený čaj z lesního ovoce s vanilkou",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "Vianoce",
+    "čaj",
+    "ovocie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "čerešne"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "višne"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "ríbezle",
+          "poznamka": "červený a černý"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "citrón"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "badián"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 175 °C.",
+    "Ovoce omyjte, třešně a višně vypeckujte, rybíz odstopkujte.",
+    "Citrony nakrájejte na plátky, nebo z nich vymačkejte šťávu.",
+    "Ovoce rozložte do hlubšího plechu, přidejte koření a semínka z vanilkového lusku.",
+    "Zakápněte citronem a posypte cukrem.",
+    "Pečte asi 30–45 minut, dokud se cukr nerozpustí a ovoce nezměkne.",
+    "Horkou směs rozdělte do čistých sklenic, uzavřete a nechte vychladnout."
+  ],
+  "tipy": [
+    "Podávání: 2–3 lžičky směsi zalijte horkou vodou.",
+    "Skladujte v chladu a temnu, po otevření v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Nápoje"
+  ]
+}

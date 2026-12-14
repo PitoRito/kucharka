@@ -1,0 +1,64 @@
+{
+  "id": "krupave-mandle-v-cokolade-a-cukru",
+  "nazov": "Křupavé mandle v čokoládě a cukru",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "čokoláda",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mandle dejte na plech, promíchejte se 2 lžícemi moučkového cukru a pečte při 160 °C asi 10 minut, dokud nevoní.",
+    "Čokoládu rozpusťte a vmíchejte do ní perníkové koření a vanilkový extrakt.",
+    "Čokoládu nalijte na mandle a promíchejte, aby se obalily.",
+    "Přesuňte je do uzavíratelné nádoby se zbytkem cukru, uzavřete a protřepejte.",
+    "Nechte alespoň 30 minut odležet."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

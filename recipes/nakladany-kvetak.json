@@ -1,0 +1,111 @@
+{
+  "id": "nakladany-kvetak",
+  "nazov": "Nakládaný květák",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Zelenina",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "karfiol",
+          "poznamka": "střední, asi 1–1,2 kg"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená paprika"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "mrkva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        }
+      ]
+    },
+    {
+      "skupina": "Nálev",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "l",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "ocot",
+          "poznamka": "8 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "horčičné semienko"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "čierne korenie",
+          "poznamka": "kuličky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "nové korenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Květák rozeberte na menší růžičky, mrkev nakrájejte na kolečka, papriku a cibuli na proužky.",
+    "Vodu, ocet, cukr, sůl a koření přiveďte k varu a 5 minut povařte.",
+    "Zeleninu naskládejte do čistých sklenic a přidejte plátky česneku.",
+    "Zalijte horkým nálevem a uzavřete.",
+    "Sterilujte 20 minut při 85–90 °C."
+  ],
+  "tipy": [
+    "Uchovávejte v chladu a temnu.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "levandulovy-med",
+  "nazov": "Levandulový med",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "med",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 454,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "asi 400–500 ml"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "sušené levanduľové kvety",
+          "poznamka": "potravinářské kvality"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Med jemně zahřejte na 60 °C; nesmí se vařit.",
+    "Přidejte levandulové květy, promíchejte a udržujte při 60 °C asi 15 minut.",
+    "Nechte 1–2 dny odležet, aby se vůně rozvinula.",
+    "Med přeceďte přes jemné sítko do čistých suchých skleniček."
+  ],
+  "tipy": [
+    "Skladujte v chladu a temnu; vydrží několik měsíců.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

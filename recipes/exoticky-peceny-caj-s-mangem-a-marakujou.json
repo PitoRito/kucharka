@@ -1,0 +1,86 @@
+{
+  "id": "exoticky-peceny-caj-s-mangem-a-marakujou",
+  "nazov": "Exotický pečený čaj s mangem, marakujou a malinami",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "Vianoce",
+    "čaj",
+    "ovocie",
+    "jedlý darček",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "mango"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "marakuja"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "pomaranč"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mrazené maliny"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "rum"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mango a banány oloupejte a nakrájejte na kostky, pomeranče oloupejte a nakrájejte.",
+    "Marakuju rozkrojte a lžičkou vyberte dužinu se semínky.",
+    "Ovoce kromě malin dejte do hlubokého pekáče, přidejte cukr, skořici a semínka z vanilky a promíchejte.",
+    "Pečte 30 minut při 180 °C a několikrát promíchejte; maliny přidejte až ke konci pečení.",
+    "Horkou směs naplňte do nahřátých čistých skleniček, do každé přidejte lžičku rumu, zavíčkujte a otočte dnem vzhůru.",
+    "Po úplném vychladnutí uchovávejte v lednici."
+  ],
+  "tipy": [
+    "Podávání: 3–4 lžičky směsi zalijte horkou vodou.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Nápoje"
+  ]
+}

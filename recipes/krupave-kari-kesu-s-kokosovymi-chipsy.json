@@ -1,0 +1,96 @@
+{
+  "id": "krupave-kari-kesu-s-kokosovymi-chipsy",
+  "nazov": "Křupavé kari kešu s kokosovými chipsy",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "kokos",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kešu orechy",
+          "poznamka": "natural"
+        },
+        {
+          "mnozstvo": 35,
+          "jednotka": "g",
+          "nazov": "kokosové lupienky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kokosový olej",
+          "poznamka": "rozpuštěný"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "javorový sirup"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "kari"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá rímska rasca"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "údená paprika"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "kajenské korenie",
+          "poznamka": "nebo chilli vločky"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "limetková kôra",
+          "poznamka": "z 1 limetky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "limetková šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 160 °C a plech vyložte pečicím papírem.",
+    "V míse promíchejte kokosový olej, javorový sirup, kari, kmín, papriku, chilli a sůl.",
+    "Přidejte kešu, dobře promíchejte a rozprostřete v jedné vrstvě na plech.",
+    "Pečte 10 minut, promíchejte, přidejte kokosové chipsy a pečte ještě 6–8 minut; hlídejte, aby se kokos nepřipálil.",
+    "Nechte 15 minut vychladnout a pak vmíchejte limetkovou kůru a pár kapek šťávy.",
+    "Nejkřupavější jsou v uzavřené sklenici 3–5 dní po úplném vychladnutí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

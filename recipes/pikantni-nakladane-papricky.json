@@ -1,0 +1,83 @@
+{
+  "id": "pikantni-nakladane-papricky",
+  "nazov": "Pikantní nakládané papričky",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Papriky",
+      "polozky": [
+        {
+          "mnozstvo": 1.8,
+          "jednotka": "kg",
+          "nazov": "chilli papričky",
+          "poznamka": "dlouhé pálivé"
+        },
+        {
+          "mnozstvo": 1.36,
+          "jednotka": "kg",
+          "nazov": "paprika",
+          "poznamka": "sladká červená a zelená"
+        }
+      ]
+    },
+    {
+      "skupina": "Nálev",
+      "polozky": [
+        {
+          "mnozstvo": 1.2,
+          "jednotka": "l",
+          "nazov": "ocot",
+          "poznamka": "s 5% kyselostí"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ČL",
+          "nazov": "soľ",
+          "poznamka": "zavařovací"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Papriky omyjte. Malé nechte celé a nařízněte je 2–4 zářezy, větší rozčtvrťte.",
+    "Papriky opečte nebo blanšírujte, aby šla stáhnout slupka.",
+    "Naplňte jimi sklenice.",
+    "Ocet, vodu, sůl, cukr a česnek přiveďte k varu a 10 minut mírně povařte.",
+    "Česnek vyjměte a horkým nálevem zalijte papriky.",
+    "Sterilujte ve vroucí vodní lázni 10 minut (do nadmořské výšky 305 m; výše je třeba čas prodloužit podle ověřené tabulky)."
+  ],
+  "tipy": [
+    "Použijte sklenice 250–500 ml a ocet přesně 5 %; poměry neměňte, ocet neubírejte.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

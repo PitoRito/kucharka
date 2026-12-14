@@ -1,0 +1,89 @@
+{
+  "id": "nakladana-feta-s-bylinkami",
+  "nazov": "Nakládaná feta s bylinkami",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "feta",
+          "poznamka": "řecká"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "čierne korenie",
+          "poznamka": "kuličky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "tymián",
+          "poznamka": "snítky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "oregano",
+          "poznamka": "snítky čerstvého + 1/4 ČL sušeného"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená chilli paprička",
+          "poznamka": "malá"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "olivový olej",
+          "poznamka": "extra panenský"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Fetu nakrájejte na kostky asi 3 cm.",
+    "Do čisté sklenice dejte pepř a česnek a pak střídavě vrstvěte fetu a bylinky.",
+    "Přidejte citronovou šťávu a zalijte olejem, aby byla feta zcela ponořená.",
+    "Nechte v lednici marinovat alespoň týden."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

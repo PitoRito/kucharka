@@ -1,0 +1,83 @@
+{
+  "id": "vanocni-granola-s-cokoladou-a-kokosem",
+  "nazov": "Vánoční granola s čokoládou a kokosem",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "Vianoce",
+    "raňajky",
+    "orechy",
+    "čokoláda",
+    "kokos",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "orechy",
+          "poznamka": "vlašské, lískové, mandle"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kokosové lupienky"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "med",
+          "poznamka": "nebo javorový sirup"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kokosový olej"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %, nasekaná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 160 °C.",
+    "V míse promíchejte vločky, ořechy, kokos, kakao a skořici.",
+    "Přidejte med a rozpuštěný kokosový olej a vše dobře promíchejte.",
+    "Směs rozprostřete na plech s pečicím papírem a pečte 20–25 minut, v polovině promíchejte.",
+    "Po vychladnutí vmíchejte nasekanou čokoládu a uchovávejte v uzavřené nádobě."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

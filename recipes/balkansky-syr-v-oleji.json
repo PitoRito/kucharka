@@ -1,0 +1,83 @@
+{
+  "id": "balkansky-syr-v-oleji",
+  "nazov": "Balkánský sýr v oleji",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "balkánsky syr"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrsť",
+          "nazov": "petržlenová vňať"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "rozmarín",
+          "poznamka": "snítka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "chilli paprička"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "zelené olivy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "olivový olej"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "slnečnicový olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sýr nakrájejte na kostky.",
+    "Do čisté sklenice střídavě vrstvěte sýr, bylinky, česnek, chilli a olivy.",
+    "Zalijte oběma oleji a nechte v lednici rozležet asi 3 dny."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. (do 4 °C), připravujte v malém množství a brzy spotřebujte.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

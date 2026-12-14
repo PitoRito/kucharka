@@ -1,0 +1,91 @@
+{
+  "id": "pomerancovo-skoricovy-peceny-caj",
+  "nazov": "Pomerančovo-skořicový pečený čaj s jablky, hruškami a malinami",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "Vianoce",
+    "čaj",
+    "ovocie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Ovoce (celkem 1 kg)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "pomaranč"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hrušky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maliny"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "bez kůry, dužina nakrájená"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "badián"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu rozehřejte na 220 °C a připravte čisté skleničky.",
+    "Omyté a nakrájené ovoce dejte do hlubokého pekáčku, přidejte cukr, dužinu citronu a koření.",
+    "Přikryjte víkem nebo alobalem a pečte 30 minut.",
+    "Odkryjte a pečte ještě asi 15 minut; během pečení 3–4× promíchejte a zkontrolujte, že ovoce pustilo šťávu.",
+    "Horkou směs rozdělte do skleniček, uzavřete a otočte dnem vzhůru.",
+    "Po vychladnutí skladujte v chladu a temnu."
+  ],
+  "tipy": [
+    "Podávání: 3–4 lžičky směsi zalijte 250 ml horké vody; ovoce můžete přecedit nebo sníst.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Nápoje"
+  ]
+}

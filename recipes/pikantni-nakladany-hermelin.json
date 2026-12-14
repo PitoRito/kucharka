@@ -1,0 +1,115 @@
+{
+  "id": "pikantni-nakladany-hermelin",
+  "nazov": "Pikantní nakládaný hermelín",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "hermelín"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "červená cibuľa"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "červená paprika",
+          "poznamka": "nakládaná kapie"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "nakladané feferónky"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ks",
+          "nazov": "papričky jalapeño",
+          "poznamka": "podle pálivosti"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletá sladká paprika"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "nové korenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "borievky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "slnečnicový olej",
+          "poznamka": "podle potřeby"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "chilli paprička",
+          "poznamka": "do pasty"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Hermelíny podélně rozkrojte na poloviny.",
+    "Čtyři stroužky česneku utřete se solí, chilli papričkou a mletou paprikou.",
+    "Směsí potřete řezné plochy sýrů a poloviny opět spojte.",
+    "Zbylý česnek nakrájejte na plátky, cibuli na kolečka a kapie na menší kousky.",
+    "Do čisté sklenice vrstvěte hermelíny, cibuli, česnek, feferonky, jalapeños a koření.",
+    "Vše zalijte olejem."
+  ],
+  "tipy": [
+    "Nechte v lednici uležet alespoň 3–5 dní, aby se chutě propojily.",
+    "Množství chilli do pasty karta neuvádí; počítala jsem s jednou papričkou.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

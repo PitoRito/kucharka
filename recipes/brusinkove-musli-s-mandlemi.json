@@ -1,0 +1,82 @@
+{
+  "id": "brusinkove-musli-s-mandlemi",
+  "nazov": "Brusinkové müsli s mandlemi",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "Vianoce",
+    "raňajky",
+    "orechy",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sušené brusnice"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sušené ovocie",
+          "poznamka": "např. nesířené meruňky, švestky nebo banán"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "plátky, nebo kokosové plátky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "slnečnicové semienka",
+          "poznamka": "nebo dýňová"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 160 °C.",
+    "V kastrolu rozpusťte máslo, přidejte cukr a míchejte, až se spojí. Odstavte.",
+    "Přidejte vločky, brusinky, nakrájené sušené ovoce, mandle, nasekané ořechy a semínka a opatrně promíchejte.",
+    "Směs rozprostřete do pekáčku vyloženého pečicím papírem.",
+    "Pečte asi 30 minut dozlatova.",
+    "Nechte úplně vychladnout a uložte do čisté suché sklenice."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

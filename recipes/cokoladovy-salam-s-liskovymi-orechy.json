@@ -1,0 +1,91 @@
+{
+  "id": "cokoladovy-salam-s-liskovymi-orechy",
+  "nazov": "Čokoládový salám s lískovými ořechy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "orechy",
+    "káva"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet porcií:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "50–60 %"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "lieskovoorieškové maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "javorový sirup"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "káva",
+          "poznamka": "espresso, volitelně"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "lieskové orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "mleté lieskové orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu rozpusťte ve vodní lázni.",
+    "Ohřejte smetanu, vmíchejte do ní lískooříškové máslo a postupně ji spojte s čokoládou.",
+    "Přidejte javorový sirup, kakao a espresso.",
+    "Vmíchejte nalámané piškoty a nasekané ořechy.",
+    "Nechte 15–20 minut zhoustnout, pomocí potravinářské fólie vytvarujte váleček, obalte ho v mletých lískových ořeších a nechte ztuhnout v lednici."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

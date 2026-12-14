@@ -1,0 +1,78 @@
+{
+  "id": "cokoladova-kura-s-ovocem-a-orisky",
+  "nazov": "Čokoládová kůra s ovocem a oříšky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "orechy",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Počet plátov:",
+  "casPripravy": 10,
+  "casVarenia": 5,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "min. 70 %"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "směs – pekany, kešu, pistácie, makadamie, nahrubo nasekané"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "lyofilizované maliny"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "sušené ovocie",
+          "poznamka": "rozinky, brusinky, nasekané meruňky"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "vločková soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Hořkou a bílou čokoládu rozpusťte zvlášť ve vodní lázni.",
+    "Plech vyložte pečicím papírem a čokoládu nechte 10 minut zchladnout.",
+    "Hořkou čokoládu rozetřete na obdélník asi 20 × 25 cm.",
+    "Pokapejte ji bílou čokoládou a párátkem vytvořte mramorování.",
+    "Posypte ořechy, sušeným ovocem, malinami a vločkovou solí a nechte ztuhnout v chladu.",
+    "Nalámejte na nepravidelné kousky a zabalte jako dárek."
+  ],
+  "tipy": [
+    "Uchovávejte v uzavřené nádobě a spotřebujte do 2 týdnů.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

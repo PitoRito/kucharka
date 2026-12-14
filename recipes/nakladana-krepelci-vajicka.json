@@ -1,0 +1,109 @@
+{
+  "id": "nakladana-krepelci-vajicka",
+  "nazov": "Nakládaná křepelčí vajíčka",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Do sklenic",
+      "polozky": [
+        {
+          "nazov": "prepeličie vajcia",
+          "poznamka": "podle potřeby"
+        },
+        {
+          "nazov": "cibuľa",
+          "poznamka": "červená nebo bílá"
+        },
+        {
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "paprika",
+          "poznamka": "barevná, nebo mrkev"
+        },
+        {
+          "nazov": "rastlinný olej",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Sladkokyselý nálev",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 1.2,
+          "jednotka": "l",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "čierne korenie",
+          "poznamka": "kuličky"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "nové korenie"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "horčičné semienko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny na nálev přiveďte k varu a asi 5 minut povařte.",
+    "Křepelčí vajíčka uvařte natvrdo a oloupejte.",
+    "Cibuli a papriku nakrájejte na menší kousky.",
+    "Do čistých sklenic vrstvěte vajíčka, zeleninu a česnek.",
+    "Přidejte trochu oleje a zalijte horkým nálevem.",
+    "Uzavřete a nechte v lednici odležet alespoň 4–5 dní."
+  ],
+  "tipy": [
+    "Uchovávejte v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

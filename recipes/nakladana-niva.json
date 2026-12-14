@@ -1,0 +1,65 @@
+{
+  "id": "nakladana-niva",
+  "nazov": "Nakládaná niva",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "nazov": "plesňový syr",
+          "poznamka": "niva"
+        },
+        {
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "cibuľa"
+        },
+        {
+          "nazov": "chilli"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "celé"
+        },
+        {
+          "nazov": "nové korenie"
+        },
+        {
+          "nazov": "bobkový list"
+        },
+        {
+          "nazov": "rastlinný olej",
+          "poznamka": "na zalití"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Nivu rozkrojte na tenčí části, potřete prolisovaným česnekem a posypte chilli.",
+    "Nakrájejte ji na kostky a do čisté sklenice vrstvěte s cibulí a kořením.",
+    "Zalijte olejem."
+  ],
+  "tipy": [
+    "Množství koření a cibule volte podle chuti.",
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. (do 4 °C), připravujte v malém množství a brzy spotřebujte.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

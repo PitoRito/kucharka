@@ -1,0 +1,72 @@
+{
+  "id": "marinovana-mozzarella",
+  "nazov": "Marinovaná mozzarella",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mozzarella",
+          "poznamka": "mini kuličky"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "olivový olej",
+          "poznamka": "nebo podle potřeby"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "píniové oriešky"
+        },
+        {
+          "nazov": "bazalka"
+        },
+        {
+          "nazov": "oregano"
+        },
+        {
+          "nazov": "chilli vločky"
+        },
+        {
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mozzarellu slijte a dobře osušte.",
+    "Piniové oříšky nasucho opražte a nechte vychladnout.",
+    "Sýr promíchejte s bylinkami, chilli, solí a oříšky.",
+    "Vrstvěte do čisté skleničky s česnekem a bylinkami, zalijte olejem a uložte do lednice."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. S čerstvým česnekem a bylinkami spotřebujte do 4 dnů.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

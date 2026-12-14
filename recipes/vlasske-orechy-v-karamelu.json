@@ -1,0 +1,58 @@
+{
+  "id": "vlasske-orechy-v-karamelu",
+  "nazov": "Vlašské ořechy v karamelu",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "karamel",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "lze vynechat"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukr zalijte vodou a svařte na sirup, až začne bublat.",
+    "Přidejte ořechy a za stálého míchání zahřívejte; cukr nejprve zkrystalizuje a potom začne karamelizovat.",
+    "Jakmile jsou ořechy lehce zlatavé, odstavte je a případně vmíchejte máslo.",
+    "Rozložte je na pečicí papír, oddělte a nechte vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

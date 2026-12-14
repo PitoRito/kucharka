@@ -1,0 +1,87 @@
+{
+  "id": "svestkove-catni",
+  "nazov": "Švestkové čatní",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "Vianoce",
+    "omáčka",
+    "ovocie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "slivky",
+          "poznamka": "vypeckované"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "šalotka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "nazov": "čerstvý zázvor",
+          "poznamka": "kousek"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "jablčný ocot"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hnedý cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "pomarančová šťava"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "červené víno"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Švestky a šalotky nakrájejte na proužky. Hřebíček vložte do čajového sítka nebo plátěného sáčku.",
+    "Přidejte ostatní suroviny.",
+    "Přiveďte k varu a na mírném plameni vařte 30–40 minut za občasného míchání, dokud směs nezměkne a nezhoustne.",
+    "Hřebíček vyjměte.",
+    "Horké čatní naplňte do čistých skleniček."
+  ],
+  "tipy": [
+    "Po vychladnutí uchovávejte v lednici; recept není ověřený pro skladování ve spíži.",
+    "Výborné k sýrům, pečenému masu a paštikám.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Omáčky a prílohy"
+  ]
+}

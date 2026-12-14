@@ -1,0 +1,89 @@
+{
+  "id": "cokoladove-kosicky-s-arasidovou-naplni",
+  "nazov": "Čokoládové košíčky s arašídovou náplní",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "arašidy"
+  ],
+  "porcie": 12,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidové maslo",
+          "poznamka": "hladké"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "vanilkový extrakt"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakaové nibs",
+          "poznamka": "volitelně"
+        }
+      ]
+    },
+    {
+      "skupina": "Čokoláda",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mliečna čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do formy na muffiny připravte 12 papírových nebo silikonových košíčků.",
+    "Smíchejte arašídové máslo, med, cukr, vanilku a sůl a vmíchejte kakaové nibs.",
+    "Ze směsi vytvořte 12 kuliček, zploštěte je na malé placičky a dejte je na 10–15 minut do mrazáku.",
+    "Hořkou a mléčnou čokoládu rozpusťte společně ve vodní lázni nebo krátce v mikrovlnné troubě.",
+    "Do každého košíčku dejte lžičku čokolády a rozetřete ji po dně.",
+    "Vložte arašídovou placičku, zalijte zbytkem čokolády, lehce poklepejte formou a nechte ztuhnout."
+  ],
+  "tipy": [
+    "V uzavřené nádobě v lednici vydrží až 2 týdny.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

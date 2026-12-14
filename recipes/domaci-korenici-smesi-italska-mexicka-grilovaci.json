@@ -1,0 +1,155 @@
+{
+  "id": "domaci-korenici-smesi-italska-mexicka-grilovaci",
+  "nazov": "Domácí kořenicí směsi: italská, mexická a grilovací",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "korenie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Italská směs",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "sušená bazalka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "tymián",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rozmarín",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "česnekový prášek"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "cibuľový prášok"
+        }
+      ]
+    },
+    {
+      "skupina": "Mexická směs",
+      "polozky": [
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "sušená petržlenová vňať"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "česnekový prášek"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "cibuľový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "chilli prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "paprika",
+          "poznamka": "mletá"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "mletá rímska rasca"
+        }
+      ]
+    },
+    {
+      "skupina": "Grilovací směs",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "sušená bazalka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "šalvia",
+          "poznamka": "sušená"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "tymián",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "saturejka",
+          "poznamka": "sušená"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra",
+          "poznamka": "sušená"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny každé směsi zvlášť důkladně promíchejte.",
+    "Nasypte je do čistých a dokonale suchých skleniček a pevně uzavřete."
+  ],
+  "tipy": [
+    "Uchovávejte v chladu, suchu a temnu.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

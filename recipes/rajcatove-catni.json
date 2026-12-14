@@ -1,0 +1,77 @@
+{
+  "id": "rajcatove-catni",
+  "nazov": "Rajčatové čatní",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "Vianoce",
+    "omáčka",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Na asi 1 kg",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "červená cibuľa"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "paradajky",
+          "poznamka": "zralá"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "čerstvý zázvor",
+          "poznamka": "2 cm"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "trstinový cukor",
+          "poznamka": "světlý"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "vínny ocot",
+          "poznamka": "červený"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "chilli vločky",
+          "poznamka": "sušené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všechny suroviny dejte do velkého hrnce.",
+    "Vařte na středním plameni asi 45 minut, dokud se rajčata nerozvaří.",
+    "Zvyšte teplotu a za stálého míchání vařte ještě 20 minut, až směs zhoustne do džemové konzistence.",
+    "Naplňte čisté skleničky a uzavřete."
+  ],
+  "tipy": [
+    "Uchovávejte v lednici; recept není ověřený pro skladování ve spíži.",
+    "Výborné k sýrům, topinkám a pečenému masu.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Omáčky a prílohy"
+  ]
+}

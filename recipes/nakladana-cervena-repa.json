@@ -1,0 +1,96 @@
+{
+  "id": "nakladana-cervena-repa",
+  "nazov": "Nakládaná červená řepa",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Zelenina",
+      "polozky": [
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "kg",
+          "nazov": "cvikla"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "cibuľa"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "nové korenie"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "ks",
+          "nazov": "čierne korenie",
+          "poznamka": "kuličky"
+        }
+      ]
+    },
+    {
+      "skupina": "Nálev",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "ocot",
+          "poznamka": "8 %"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Řepu důkladně omyjte, uvařte doměkka (asi 40–60 minut) a nechte vychladnout.",
+    "Oloupejte ji a nakrájejte na plátky nebo kostky.",
+    "Cibuli nakrájejte na tenká kolečka a česnek na plátky.",
+    "Do čistých sklenic vrstvěte řepu, cibuli, česnek a koření.",
+    "Vodu, ocet, cukr a sůl přiveďte k varu a krátce povařte.",
+    "Horkým nálevem zalijte sklenice, uzavřete a sterilujte 20 minut při 85–90 °C."
+  ],
+  "tipy": [
+    "Skladujte na tmavém a chladném místě, po otevření v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

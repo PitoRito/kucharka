@@ -1,0 +1,68 @@
+{
+  "id": "cokoladovy-fudge-s-pistaciemi",
+  "nazov": "Čokoládový fudge s pistáciemi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "pistácie"
+  ],
+  "porcie": 64,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "min. 70 %"
+        },
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "pistácie",
+          "poznamka": "nesolené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu nasekejte.",
+    "Dejte ji do hrnce s kondenzovaným mlékem, máslem a solí a na mírném ohni za stálého míchání nechte rozpustit a spojit.",
+    "Pistácie nahrubo nasekejte a vmíchejte.",
+    "Směs rozetřete do formy 23 × 23 cm a povrch uhlaďte.",
+    "Nechte vychladnout a ztuhnout v lednici.",
+    "Nakrájejte na malé kostičky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

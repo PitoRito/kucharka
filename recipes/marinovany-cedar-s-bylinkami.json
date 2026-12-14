@@ -1,0 +1,70 @@
+{
+  "id": "marinovany-cedar-s-bylinkami",
+  "nazov": "Marinovaný čedar s bylinkami",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "čedar"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "olivový olej",
+          "poznamka": "extra panenský"
+        },
+        {
+          "nazov": "rozmarín",
+          "poznamka": "nebo tymián"
+        },
+        {
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "nazov": "čierne korenie"
+        },
+        {
+          "nazov": "chilli vločky",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "strúčik",
+          "nazov": "cesnak",
+          "poznamka": "volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čedar nakrájejte na kostky asi 1,5 cm.",
+    "Do čisté sklenice je vrstvěte s bylinkami a kořením.",
+    "Zalijte olejem, aby byl sýr ponořený, a uchovávejte v lednici.",
+    "Před podáváním nechte krátce povolit při pokojové teplotě."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. Spotřebujte do 3 dnů a nenechávejte stát při pokojové teplotě.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

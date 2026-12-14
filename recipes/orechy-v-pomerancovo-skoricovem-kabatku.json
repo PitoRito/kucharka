@@ -1,0 +1,59 @@
+{
+  "id": "orechy-v-pomerancovo-skoricovem-kabatku",
+  "nazov": "Ořechy v pomerančovo-skořicovém kabátku",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "škorica",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "loupané půlky"
+        },
+        {
+          "mnozstvo": 225,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "pomarančová šťava",
+          "poznamka": "z 1 pomeranče doplněná vodou"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 180 °C, ořechy rozložte na plech s pečicím papírem a pečte 15 minut.",
+    "V rendlíku smíchejte cukr se zředěnou pomerančovou šťávou a nechte cukr rozpustit. Přiveďte k varu a bez míchání vařte do 120 °C.",
+    "Odstavte, přidejte skořici a upečené ořechy a míchejte, dokud směs nezhoustne a nepřestane být krémová.",
+    "Nechte vychladnout, ořechy od sebe oddělte a uchovávejte v uzavřené nádobě."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

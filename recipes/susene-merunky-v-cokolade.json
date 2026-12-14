@@ -1,0 +1,52 @@
+{
+  "id": "susene-merunky-v-cokolade",
+  "nazov": "Sušené meruňky v čokoládě",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "ovocie"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "ks",
+          "nazov": "sušené marhule",
+          "poznamka": "velké poloviny"
+        },
+        {
+          "mnozstvo": 340,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "nebo bílá, jemně nasekaná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Plechy vyložte pečicím papírem.",
+    "Čokoládu rozpusťte a temperujte.",
+    "Každou meruňku namočte zhruba do poloviny do čokolády, nechte okapat a položte na papír.",
+    "Nechte ztuhnout při pokojové teplotě nebo asi 15 minut v lednici."
+  ],
+  "tipy": [
+    "V uzavřené nádobě v lednici vydrží až 2 týdny.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

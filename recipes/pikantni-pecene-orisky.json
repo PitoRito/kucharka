@@ -1,0 +1,83 @@
+{
+  "id": "pikantni-pecene-orisky",
+  "nazov": "Pikantní pečené oříšky",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "směs"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "čakankový sirup",
+          "poznamka": "lze nahradit medem"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "chilli"
+        },
+        {
+          "nazov": "údená paprika",
+          "poznamka": "podle chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Posyp",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kokosový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "pomarančová kôra",
+          "poznamka": "sušená, nebo citronová"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "mletá škorica"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ořechy smíchejte se sirupem, chilli a uzenou paprikou.",
+    "Rozložte je na plech vyložený pečicím papírem a pečte 10 minut při 180 °C.",
+    "Smíchejte kokosový cukr, sůl, kůru a skořici, posypte jimi ořechy a pečte ještě 5 minut.",
+    "Nechte zcela vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

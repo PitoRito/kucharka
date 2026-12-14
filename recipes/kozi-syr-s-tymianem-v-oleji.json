@@ -1,0 +1,68 @@
+{
+  "id": "kozi-syr-s-tymianem-v-oleji",
+  "nazov": "Kozí sýr s tymiánem v oleji",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kozí syr",
+          "poznamka": "čerstvý měkký"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "olivový olej",
+          "poznamka": "extra panenský"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "nazov": "ružové korenie"
+        },
+        {
+          "nazov": "koriandrové semienka"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "tymián",
+          "poznamka": "čerstvý"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze sýra tvořte malé kuličky.",
+    "Do čisté skleničky je vrstvěte s pepřem, koriandrem, citronovou kůrou, česnekem a tymiánem a průběžně zalévejte olejem.",
+    "Nechte několik hodin rozležet v lednici."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. S čerstvým česnekem a bylinkami spotřebujte do 4 dnů.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

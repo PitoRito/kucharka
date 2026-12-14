@@ -1,0 +1,85 @@
+{
+  "id": "ostra-orechova-smes",
+  "nazov": "Ostrá ořechová směs",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "arašidy",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mandle"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "para orechy",
+          "poznamka": "nepražené"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "pražené arašidy"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "chilli vločky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "údená paprika"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "trstinový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "chia semienka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "citrón",
+          "poznamka": "bio"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse smíchejte citronovou šťávu, jemně nastrouhanou citronovou kůru a olej.",
+    "Přidejte chilli, uzenou papriku, třtinový cukr a chia semínka a dobře promíchejte.",
+    "Vsypte ořechy, zalijte je kořeněnou směsí a vše důkladně promíchejte.",
+    "Rozložte na plech vyložený pečicím papírem a pečte asi 10 minut při 180 °C.",
+    "Nechte vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

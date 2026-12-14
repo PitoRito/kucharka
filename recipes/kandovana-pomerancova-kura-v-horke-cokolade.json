@@ -1,0 +1,66 @@
+{
+  "id": "kandovana-pomerancova-kura-v-horke-cokolade",
+  "nazov": "Kandovaná pomerančová kůra v hořké čokoládě",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "ovocie"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "pomaranč"
+        },
+        {
+          "mnozstvo": 210,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ml",
+          "nazov": "svetlý kukuričný sirup"
+        },
+        {
+          "mnozstvo": 115,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kůru z pomerančů nakrájejte na proužky.",
+    "Třikrát ji krátce povařte v čisté vodě a vodu pokaždé slijte.",
+    "Cukr, vodu a kukuřičný sirup přiveďte k varu.",
+    "Přidejte kůru a mírně vařte asi 25 minut.",
+    "Kůru nechte okapat a oschnout.",
+    "Polovinu každého proužku namočte do rozpuštěné temperované čokolády a nechte zatuhnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

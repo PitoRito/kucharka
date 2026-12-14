@@ -1,0 +1,109 @@
+{
+  "id": "domaci-utopence-s-pivem",
+  "nazov": "Domácí utopence s pivem",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "alkohol"
+  ],
+  "porcie": 8,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Špekáčky",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "špekáčiky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "velká"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "horčica",
+          "poznamka": "plnotučná"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "mletý"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "chilli papričky",
+          "poznamka": "malé"
+        }
+      ]
+    },
+    {
+      "skupina": "Nálev",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "ocot"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "ml",
+          "nazov": "pivo"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "nové korenie"
+        },
+        {
+          "mnozstvo": 16,
+          "jednotka": "ks",
+          "nazov": "čierne korenie",
+          "poznamka": "kuličky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Špekáčky oloupejte a podélně nařízněte z obou stran.",
+    "Hořčici smíchejte s mletým pepřem a potřete jí vnitřek špekáčků. Cibuli nakrájejte na půlkolečka.",
+    "Do špekáčků vložte cibuli a chilli papričku a zajistěte je párátkem.",
+    "Pivo, sůl, cukr, bobkový list, nové koření a celý pepř přiveďte k varu a krátce povařte.",
+    "Nechte nálev zchladnout a přidejte ocet.",
+    "Špekáčky naskládejte do čistých sklenic, zalijte vlažným nálevem, uzavřete a nechte v lednici alespoň týden odležet."
+  ],
+  "tipy": [
+    "Utopence nejsou sterilovaná konzerva: uchovávejte je stále v lednici, ideálně do 4 °C.",
+    "Zbylou cibuli můžete přidat do sklenice mezi špekáčky.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

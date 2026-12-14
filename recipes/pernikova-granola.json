@@ -1,0 +1,84 @@
+{
+  "id": "pernikova-granola",
+  "nazov": "Perníková granola",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "Vianoce",
+    "raňajky",
+    "orechy",
+    "perník",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "ovsené vločky"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "med",
+          "poznamka": "tekutý"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rastlinný olej",
+          "poznamka": "neutrální"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "tekvicové semienka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "mandle, kešu nebo lískové"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "mandle",
+          "poznamka": "plátky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "lyofilizované brusnice"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 150 °C.",
+    "Smíchejte med, olej a perníkové koření.",
+    "Přidejte vločky, semínka a ořechy a dobře promíchejte.",
+    "Rozprostřete na plech s pečicím papírem a pečte 10 minut.",
+    "Promíchejte a pečte dalších 10 minut; na poslední 2–3 minuty přidejte plátky mandlí.",
+    "Nechte vychladnout a vmíchejte lyofilizované brusinky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

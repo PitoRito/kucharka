@@ -1,0 +1,65 @@
+{
+  "id": "susena-rajcata-s-bylinkami",
+  "nazov": "Sušená rajčata s bylinkami a mořskou solí",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 3.2,
+          "mnozstvoDo": 3.6,
+          "jednotka": "kg",
+          "nazov": "paradajky",
+          "poznamka": "pevné zralé, nejlépe švestková"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušená bazalka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "tymián",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bylinky a sůl promíchejte v misce.",
+    "Rajčata omyjte, osušte, rozpulte (podle velikosti i na víc dílů) a rozložte na plech nebo síta.",
+    "Lehce je posypte bylinkovou solí.",
+    "Sušte v sušičce potravin nebo v troubě na nízkou teplotu, dokud nejsou rajčata zcela suchá.",
+    "Sušení může trvat až asi 12 hodin podle velikosti rajčat a obsahu vody."
+  ],
+  "tipy": [
+    "Úplně usušená rajčata uchovávejte v čisté, suché, vzduchotěsné sklenici na chladném a suchém místě. Nepřidávejte olej.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "domaci-korenici-smesi-recka-cajunska-chilli-limetkova",
+  "nazov": "Domácí kořenicí směsi: řecká, cajunská a chilli-limetková",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "korenie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Řecká směs",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "česnekový prášek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sušená bazalka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "oregano"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "rozmarín",
+          "poznamka": "nasekaný"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "tymián"
+        },
+        {
+          "mnozstvo": 0.75,
+          "jednotka": "ČL",
+          "nazov": "muškátový oriešok",
+          "poznamka": "mletý"
+        }
+      ]
+    },
+    {
+      "skupina": "Cajunská směs",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mletá sladká paprika"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "česnekový prášek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "cibuľový prášok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kajenské korenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "tymián",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra",
+          "poznamka": "sušená"
+        }
+      ]
+    },
+    {
+      "skupina": "Chilli-limetková směs",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mletý koriander"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "česnekový prášek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "limetková kôra",
+          "poznamka": "sušená"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cibuľový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá rímska rasca"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny každé směsi zvlášť důkladně promíchejte.",
+    "Uchovávejte v uzavřené suché skleničce."
+  ],
+  "tipy": [
+    "Řecká směs se hodí na saláty, pečené brambory, zeleninu a ryby; cajunská na ryby, hovězí, vepřové a kuřecí maso; chilli-limetková na kuřecí maso, krevety, grilované maso a zeleninu.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

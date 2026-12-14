@@ -1,0 +1,118 @@
+{
+  "id": "vanocni-nakladany-hermelin",
+  "nazov": "Vánoční nakládaný hermelín",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr"
+  ],
+  "porcie": 4,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 25,
+  "narocnost": "snadná",
+  "ingrediencie": [
+    {
+      "skupina": "Sýr a zelenina",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "hermelín"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "cibuľa",
+          "poznamka": "červená nebo bílá"
+        }
+      ]
+    },
+    {
+      "skupina": "Kořeněná pasta",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá sladká paprika"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "rozmarín",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "rastlinný olej",
+          "poznamka": "trochu"
+        }
+      ]
+    },
+    {
+      "skupina": "Do sklenice",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "nové korenie",
+          "poznamka": "kuličky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "ml",
+          "nazov": "rastlinný olej",
+          "poznamka": "např. slunečnicový nebo řepkový"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Hermelíny podélně rozkrojte. Z horních polovin můžete vykrojit hvězdičky nebo jiné vánoční tvary.",
+    "V misce smíchejte papriku, rozmarýn, oregano a sůl a s trochou oleje vytvořte hustou kašičku.",
+    "Potřete jí řezné plochy a obě poloviny opět přiklopte.",
+    "Cibuli nakrájejte na tenká kolečka a česnek na plátky.",
+    "Do čisté sklenice vrstvěte hermelíny, cibuli, česnek, pepř, nové koření a bobkový list (můžete přidat i snítky rozmarýnu).",
+    "Zalijte olejem, aby byly sýry ponořené, uzavřete a nechte v lednici alespoň 24 hodin, ideálně 2–3 dny."
+  ],
+  "tipy": [
+    "Chutná i s chilli, sušenými rajčaty, pepřovou směsí nebo tymiánem.",
+    "Skladujte v lednici nejvýše 7–10 dní.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

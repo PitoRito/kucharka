@@ -1,0 +1,83 @@
+{
+  "id": "pikantni-cesnekova-omacka",
+  "nazov": "Pikantní česneková omáčka",
+  "kategoria": "Omáčky a prílohy",
+  "stitky": [
+    "omáčka",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 12,
+          "jednotka": "ks",
+          "nazov": "chilli papričky"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "paradajkový pretlak",
+          "poznamka": "balení"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrnček",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "několik lžic"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "vínny ocot"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "sójová omáčka"
+        },
+        {
+          "nazov": "citrónová šťava"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Chilli papričky omyjte a nasekejte nadrobno.",
+    "Česnek oloupejte a prolisujte společně se solí.",
+    "Obojí dejte do hrnce a přidejte rajčatový protlak a cukr.",
+    "Přilijte několik lžic vody, ocet, sójovou omáčku a citronovou šťávu.",
+    "Přiveďte k varu a vařte asi 8 minut.",
+    "Přelijte do sklenice a uchovávejte v lednici."
+  ],
+  "tipy": [
+    "Uchovávejte v lednici; recept není ověřený pro skladování ve spíži.",
+    "Dávkujte opatrně – skvěle se hodí k masu.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Omáčky a prílohy"
+  ]
+}

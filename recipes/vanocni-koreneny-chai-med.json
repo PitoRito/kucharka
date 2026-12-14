@@ -1,0 +1,75 @@
+{
+  "id": "vanocni-koreneny-chai-med",
+  "nazov": "Vánoční kořeněný med (chai med)",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "med",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "kardamóm",
+          "poznamka": "tobolky, lehce podrcené"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "nazov": "čerstvý zázvor",
+          "poznamka": "1–2 cm, nebo 1 ČL sušeného"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "celé"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "badián",
+          "poznamka": "volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Koření lehce podrťte, aby uvolnilo aroma.",
+    "Vložte ho do čisté suché sklenice a zalijte medem.",
+    "Dobře promíchejte, uzavřete a nechte 7–14 dní rozležet při pokojové teplotě.",
+    "Pak med přeceďte přes jemné sítko a uchovávejte v čisté skleničce."
+  ],
+  "tipy": [
+    "Hodí se do čaje, kávy, horkého mléka, jogurtu, kaší, na palačinky i do vánočního pečení.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ochucene-soli-cesnekova-bylinkova-chilli-limetkova",
+  "nazov": "Ochucené soli: česnekovo-bylinková, bylinková a chilli-limetková",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "korenie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Česnekovo-bylinková sůl",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 5,
+          "jednotka": "strúčik",
+          "nazov": "cesnak"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "hrnček",
+          "nazov": "hrubá soľ",
+          "poznamka": "necelý"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "hrnček",
+          "nazov": "čerstvé bylinky",
+          "poznamka": "rozmarýn, tymián, šalvěj, bazalka"
+        }
+      ]
+    },
+    {
+      "skupina": "Bylinková sůl",
+      "polozky": [
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "hrnček",
+          "nazov": "hrubá soľ",
+          "poznamka": "nejodizovaná"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušené bylinky",
+          "poznamka": "např. rozmarýn, tymián nebo oregano"
+        }
+      ]
+    },
+    {
+      "skupina": "Chilli-limetková sůl",
+      "polozky": [
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "hrnček",
+          "nazov": "hrubá soľ"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "chilli vločky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "limetková kôra",
+          "poznamka": "sušená"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "údená paprika"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Česnekovo-bylinková: česnek nasekejte se solí, přidejte nahrubo nasekané bylinky a společně zpracujte. Rozprostřete na plech, troubu zahřejte na 95 °C, vypněte ji a nechte v ní plech přes noc. Před uložením nechte směs zcela doschnout.",
+    "Bylinková: sůl a sušené bylinky promíchejte nebo krátce rozmixujte, rozprostřete v tenké vrstvě na plech a pečte 10 minut při 150 °C. Nechte vychladnout.",
+    "Chilli-limetková: vše promíchejte, rozprostřete v tenké vrstvě na plech a pečte 10 minut při 150 °C. Nechte vychladnout.",
+    "Soli uložte do vzduchotěsných skleniček."
+  ],
+  "tipy": [
+    "Uchovávejte v čistých, dokonale suchých a uzavřených skleničkách na chladném a suchém místě.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "cesnek-v-cervenem-vine",
+  "nazov": "Česnek v červeném víně",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "cesnak",
+          "poznamka": "oloupané stroužky"
+        },
+        {
+          "nazov": "červené víno",
+          "poznamka": "suché, tolik, aby byl česnek ponořený"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "několik kuliček"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bobkový list"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "chilli vločky",
+          "poznamka": "sušené, volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Česnek oloupejte a zkontrolujte, že jsou stroužky pevné a nepoškozené.",
+    "Vložte je do čisté sklenice.",
+    "Přidejte pepř, bobkový list a případně chilli.",
+    "Zalijte neředěným suchým červeným vínem.",
+    "Sklenici uzavřete a uložte do lednice."
+  ],
+  "tipy": [
+    "V lednici vydrží asi 4 měsíce. Není to zavařenina do spíže.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pomerancovy-med-se-skorici-a-hrebickem",
+  "nazov": "Pomerančový med se skořicí a hřebíčkem",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "med",
+    "škorica",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 454,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "pomaranč",
+          "poznamka": "bio – kůra a tenké plátky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "klinčeky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pomeranč důkladně omyjte, osušte a nakrájejte na tenké plátky; kůru nastrouhejte nebo nakrájejte na proužky.",
+    "Do čisté suché sklenice dejte plátky a kůru pomeranče, skořici a hřebíček.",
+    "Zalijte medem a dobře uzavřete.",
+    "Nechte 7–14 dní rozležet při pokojové teplotě a sklenici pravidelně obracejte, aby se vše promíchalo.",
+    "Pak můžete med přecedit a uchovávat v čisté skleničce."
+  ],
+  "tipy": [
+    "Skladujte v chladu a temnu; vydrží několik měsíců.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "brusinkovo-pomerancovy-peceny-caj",
+  "nazov": "Brusinkovo-pomerančový pečený čaj",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "Vianoce",
+    "čaj",
+    "ovocie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Na 4 skleničky po 150 ml",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "hrušky"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "pomaranč"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "brusnice",
+          "poznamka": "čerstvé nebo mražené"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "nazov": "čerstvý zázvor",
+          "poznamka": "1 cm, volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sklenice a víčka umyjte, vyvařte a nechte oschnout.",
+    "Troubu předehřejte na 180 °C.",
+    "Jablka a hrušku zbavte jádřinců a nakrájejte na malé kostičky i se slupkou; pomeranč oloupejte a nakrájejte.",
+    "Ovoce smíchejte v pekáči s brusinkami, citronovou šťávou, cukrem, skořicí, hřebíčkem a případně nastrouhaným zázvorem.",
+    "Pečte asi 60 minut, každých 20 minut promíchejte, dokud ovoce nepustí šťávu a ta nezhoustne jako sirup.",
+    "Hřebíčky vyjměte.",
+    "Horkou směs naplňte do skleniček až po okraj, pevně uzavřete a na 10 minut otočte dnem vzhůru."
+  ],
+  "tipy": [
+    "Podávání: 1–2 lžičky do hrnku zalijte horkou vodou.",
+    "Trvanlivost zdroj neuvádí; bez ověřeného konzervačního postupu čaj uchovávejte v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Nápoje"
+  ]
+}

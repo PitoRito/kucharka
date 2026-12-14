@@ -1,0 +1,116 @@
+{
+  "id": "ochucene-soli-citrusova-uzena-provensalska",
+  "nazov": "Ochucené soli: citrusová, uzená a provensálská",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "korenie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Citrusová sůl (asi 300 g)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hrubá soľ",
+          "poznamka": "mořská"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 bio citronu"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1 bio pomeranče"
+        }
+      ]
+    },
+    {
+      "skupina": "Uzená sůl (asi 250 g)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hrubá soľ",
+          "poznamka": "mořská"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "údená paprika"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "granulovaný cesnak",
+          "poznamka": "sušený česnek"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušená cibuľa"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "mletý"
+        }
+      ]
+    },
+    {
+      "skupina": "Provensálská sůl (asi 250 g)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hrubá soľ",
+          "poznamka": "mořská"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "tymián",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "rozmarín",
+          "poznamka": "sušený"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "oregano",
+          "poznamka": "sušené"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sušená bazalka"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Citrusová: kůru nastrouhejte bez bílé hořké části, promíchejte se solí, rozprostřete na plech s pečicím papírem a sušte v troubě při 50–60 °C asi 3–4 hodiny (nebo přes noc při pokojové teplotě), dokud není směs úplně suchá.",
+    "Uzená: všechny suroviny důkladně promíchejte a nechte den odležet, aby se chutě propojily.",
+    "Provensálská: bylinky jemně promněte v dlaních, promíchejte se solí a nechte 1–2 dny odležet."
+  ],
+  "tipy": [
+    "Skladujte v uzavřených suchých skleničkách na tmavém a chladném místě; vydrží až 6 měsíců.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

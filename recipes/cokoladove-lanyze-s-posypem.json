@@ -1,0 +1,75 @@
+{
+  "id": "cokoladove-lanyze-s-posypem",
+  "nazov": "Čokoládové lanýže s posypem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda",
+    "jedlý darček",
+    "ganache",
+    "pistácie"
+  ],
+  "porcie": 50,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Ganache",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "70 %"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "hustá"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nesolené"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "pistácie",
+          "poznamka": "nasekané"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Čokoládu nasekejte najemno a dejte do mísy.",
+    "Smetanu s máslem pomalu zahřejte, až se máslo rozpustí a smetana začne mírně probublávat; nevařte ji prudce.",
+    "Odstavte, nalijte na čokoládu a míchejte dohladka.",
+    "Nechte vychladnout a dejte alespoň na 4 hodiny do lednice.",
+    "Ztuhlou směs nabírejte lžičkou, rychle tvarujte kuličky a hned je obalujte v kakau, pistáciích nebo kokosu."
+  ],
+  "tipy": [
+    "Uchovávejte v uzavřené nádobě v lednici až 3 dny, zamrazit je lze až na měsíc.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

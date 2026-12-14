@@ -1,0 +1,79 @@
+{
+  "id": "ovoce-v-rumu-s-korenim",
+  "nazov": "Ovoce v rumu s kořením",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "ovocie",
+    "alkohol",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "ovocie",
+          "poznamka": "zralé – třešně, višně, švestky, meruňky, broskve, hrozny, jablka, hrušky"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "rum",
+          "poznamka": "40 %"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vanilkový struk",
+          "poznamka": "nebo 1 ČL vanilkového extraktu"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 4,
+          "mnozstvoDo": 6,
+          "jednotka": "ks",
+          "nazov": "klinčeky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "badián"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ovoce omyjte, odpeckujte a větší kousky nakrájejte.",
+    "Do čisté sklenice vrstvěte ovoce, cukr a koření.",
+    "Zalijte rumem, aby bylo ovoce zcela ponořené.",
+    "Uzavřete a nechte alespoň 2–4 týdny v chladu a temnu proležet."
+  ],
+  "tipy": [
+    "Uchovávejte v chladu a temnu, po otevření v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "domaci-peceny-caj-na-plech",
+  "nazov": "Domácí pečený čaj na plech",
+  "kategoria": "Nápoje",
+  "stitky": [
+    "Vianoce",
+    "čaj",
+    "ovocie",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Na jeden plech",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "kg",
+          "nazov": "ovocie",
+          "poznamka": "na kostičky – jablka, hrušky, švestky, rybíz, maliny, broskve, pomeranče"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1–2 citronů"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "škorica",
+          "poznamka": "celá"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "badián"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle chuti, volitelně"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Nakrájené ovoce dejte do hlubokého plechu.",
+    "Přidejte cukr, citronovou šťávu, koření a případně rum a promíchejte.",
+    "Pečte v troubě vyhřáté na 180 °C asi hodinu.",
+    "Horký čaj i s kořením naplňte do čistých sklenic, otřete okraje, zavíčkujte a otočte dnem vzhůru."
+  ],
+  "tipy": [
+    "Podávání: 2 lžičky do hrnku zalijte horkou vodou, dávkujte podle chuti.",
+    "Původní zdroj doporučuje pro delší skladování sklenice ještě 30 minut sterilovat, ale neuvádí jak. Bez sterilace čaj uchovávejte v lednici.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Nápoje"
+  ]
+}

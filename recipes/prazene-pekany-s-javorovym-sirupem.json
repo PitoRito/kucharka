@@ -1,0 +1,53 @@
+{
+  "id": "prazene-pekany-s-javorovym-sirupem",
+  "nazov": "Pražené pekany s javorovým sirupem a mořskou solí",
+  "kategoria": "Jedlé darčeky",
+  "stitky": [
+    "Vianoce",
+    "orechy",
+    "jedlý darček"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "pekanové orechy"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "javorový sirup"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vločková soľ",
+          "poznamka": "mořská"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Troubu předehřejte na 165 °C.",
+    "Pekany promíchejte s javorovým sirupem, aby byly rovnoměrně obalené.",
+    "Rozložte je v jedné vrstvě na plech s pečicím papírem.",
+    "Pečte 12 minut, v polovině promíchejte a ke konci hlídejte, aby se nespálily.",
+    "Horké ořechy hned posypte vločkovou solí, přesuňte je i s papírem na mřížku a oddělte, dokud je poleva ještě měkká. Nechte 15 minut vychladnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ],
+  "tipy": [
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ]
+}

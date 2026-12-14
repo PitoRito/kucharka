@@ -1,0 +1,83 @@
+{
+  "id": "citronove-marinovane-provolone",
+  "nazov": "Citronové marinované provolone",
+  "kategoria": "Zaváranie",
+  "stitky": [
+    "Vianoce",
+    "nakladané",
+    "jedlý darček",
+    "syr",
+    "citrón"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "provolone"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "ml",
+          "nazov": "olivový olej",
+          "poznamka": "extra panenský"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "citrónová šťava",
+          "poznamka": "čerstvá"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "strúčik",
+          "nazov": "cesnak",
+          "poznamka": "na plátky"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "feniklové semienka"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie",
+          "poznamka": "směs pepřů"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "chilli vločky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sýr nakrájejte na kostky.",
+    "Smíchejte olej, citronovou šťávu a kůru, česnek a koření.",
+    "Marinádou zalijte sýr, uzavřete a nechte v lednici marinovat 8 hodin až 3 dny.",
+    "Před podáváním krátce temperujte."
+  ],
+  "tipy": [
+    "Nejde o trvanlivou zavařeninu: uchovávejte v lednici. Spotřebujte do 3 dnů.",
+    "Recept pochází z karty vytvořené pomocí AI; množství a časy si raději ohlídejte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině (karty s recepty na jedlé dárky)",
+    "url": "https://www.facebook.com/groups/bezvarecepty/permalink/1871053194171038/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}
