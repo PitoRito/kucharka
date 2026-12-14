@@ -1,0 +1,69 @@
+{
+  "id": "orechove-ulky",
+  "nazov": "Ořechové úlky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 55,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na obalení"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "krupica"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "maslový krém"
+        },
+        {
+          "nazov": "linecké kolieska",
+          "poznamka": "upečená"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a tvořte kuličky.",
+    "Kuličky obalte v moučkovém cukru a vtlačte do formiček na vosí úly.",
+    "Vyklepněte je a nechte do druhého dne zaschnout.",
+    "Naplňte máslovým krémem a slepte s lineckým kolečkem."
+  ],
+  "tipy": [
+    "Kolečka upečte z [lineckých hvězdiček](recept:linecke-hvezdicky)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

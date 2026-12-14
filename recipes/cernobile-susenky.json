@@ -1,0 +1,85 @@
+{
+  "id": "cernobile-susenky",
+  "nazov": "Černobílé sušenky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 45,
+  "casVarenia": 12,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "+ na válení"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku smíchejte s práškem do pečiva, přidejte tuk, vejce, cukr a vanilkový cukr a vypracujte hladké těsto.",
+    "Do poloviny zapracujte kakao a mléko. Obě poloviny zabalte do fólie a dejte do lednice.",
+    "Na pomoučeném vále vyválejte obdélníky. Světlé těsto položte na fólii a potřete bílkem, položte na něj tmavé a také potřete bílkem.",
+    "Pomocí fólie srolujte z delší strany a dejte na hodinu do lednice.",
+    "Roládu nakrájejte na 30 kousků a pečte na plechu v silně vyhřáté troubě asi 12 minut."
+  ],
+  "tipy": [
+    "„Silně vyhřátá trouba“ znamená asi 200 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

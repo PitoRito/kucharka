@@ -1,0 +1,86 @@
+{
+  "id": "zazvorky-s-bilkovou-polevou",
+  "nazov": "Zázvorky s bílkovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 600,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "strúhaný zázvor",
+          "poznamka": "nastrouhaný"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "ČL",
+          "nazov": "zázvorová šťava"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a rozválejte ho na placku asi 4 mm silnou.",
+    "Vykrajujte cukroví a přeneste ho na plech s papírem. Nechte do druhého dne sušit.",
+    "Pečte v troubě vyhřáté na 170 °C dorůžova.",
+    "Bílek umíchejte s cukrem na polevu a vychladlé cukroví ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

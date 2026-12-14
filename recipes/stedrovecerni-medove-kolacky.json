@@ -1,0 +1,106 @@
+{
+  "id": "stedrovecerni-medove-kolacky",
+  "nazov": "Štědrovečerní medové koláčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "alkohol"
+  ],
+  "porcie": 140,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté mandle",
+          "poznamka": "neloupané"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1/2 citronu"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "slivkový lekvár"
+        },
+        {
+          "nazov": "rumová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho 2 dny v chladu.",
+    "Tvarujte kuličky o průměru 2–3 cm a klaďte je na plech s papírem.",
+    "Pomoučeným koncem vařečky udělejte uprostřed důlek a naplňte ho povidly.",
+    "Pečte ve středně vyhřáté troubě.",
+    "Vychladlé potřete rumovou polevou."
+  ],
+  "tipy": [
+    "Kniha uvádí jen „středně vyhřátou troubu“; obvykle 170 °C asi 10–12 minut.",
+    "Rumovou polevu udělejte z moučkového cukru rozmíchaného s rumem a troškou vody."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

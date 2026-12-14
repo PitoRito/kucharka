@@ -1,0 +1,94 @@
+{
+  "id": "puncove-koule",
+  "nazov": "Punčové koule",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "2 balíčky, drcené nebo mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao",
+          "poznamka": "hořké"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "džem",
+          "poznamka": "marmeláda"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "rum",
+          "poznamka": "Tuzemák"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "ovocný sirup",
+          "poznamka": "nebo ovocná šťáva"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ve vodní lázni pomalu rozpusťte máslo s nalámanou čokoládou.",
+    "Přidejte cukr, piškoty, ořechy, kakao, marmeládu, rum a šťávu a důkladně propracujte.",
+    "Je-li hmota hustá, přidejte šťávu nebo rum; je-li řídká a lepivá, přidejte piškoty.",
+    "Nechte odpočinout v chladu, tvarujte kuličky a obalte je v kokosu.",
+    "Ukládejte do papírových košíčků a skladujte v chladu."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "cukrovi-z-vajecneho-konaku",
+  "nazov": "Cukroví z vaječného koňaku",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 10,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor",
+          "poznamka": "nebo vanilková tresť"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "pomarančová kôra",
+          "poznamka": "z 1 pomeranče"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z ingrediencí na těsto vypracujte hladké těsto, zabalte ho do fólie a nechte asi hodinu v chladu.",
+    "Vyválejte, vykrajujte tvary a pečte na plechu s papírem při 180 °C asi 8–10 minut dosvětla.",
+    "Náplň: mléko s pudinkovým práškem svařte na hustý pudink a nechte vychladnout. Máslo vymixujte s cukrem a likérem a postupně přidávejte vychladlý pudink.",
+    "Vychladlé cukroví slepujte náplní.",
+    "Žloutek, cukr a likér vymíchejte na hladkou polevu, potřete jí vršky a ozdobte."
+  ],
+  "tipy": [
+    "Příspěvek uvádí jen suroviny. Postup, teplotu a čas pečení jsem doplnila podle běžného postupu pro linecké cukroví (180 °C, 8–10 minut)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "orechove-slepovanky",
+  "nazov": "Ořechové slepovánky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 100,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Nádivka",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "slivkový lekvár"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva",
+          "poznamka": "tmavá"
+        },
+        {
+          "nazov": "biela čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho 2 hodiny v chladu.",
+    "Vyválejte, vykrajujte obdélníčky a pečte na plechu s papírem ve středně vyhřáté troubě.",
+    "Polovinu kousků namočte do tmavé čokoládové polevy a nechte okapat na mřížce.",
+    "Smíchejte suroviny na nádivku a slepte jí vždy čokoládový a nepolitý kousek.",
+    "Povrch postříkejte bílou polevou."
+  ],
+  "tipy": [
+    "Kniha uvádí jen „středně vyhřátou troubu“; obvykle se to peče při 170 °C asi 8–10 minut dosvětla."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

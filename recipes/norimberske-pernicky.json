@@ -1,0 +1,138 @@
+{
+  "id": "norimberske-pernicky",
+  "nazov": "Norimberské perníčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mandle",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté lieskové orechy",
+          "poznamka": "směs s vlašskými"
+        }
+      ]
+    },
+    {
+      "skupina": "Koření",
+      "polozky": [
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "klinčeky",
+          "poznamka": "rozdrcené"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Citronová poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "voda",
+          "poznamka": "horká"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1/2 citronu"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V teplém mléce rozpusťte cukr a med, přidejte olej a zašlehejte vejce.",
+    "Vmíchejte mouku s práškem do pečiva, mandle a ořechy, pak koření, kůru a citronovou šťávu.",
+    "Vypracujte vláčné těsto a nechte ho aspoň hodinu odpočinout v chladu.",
+    "Vyválejte plát asi 4 mm silný, vykrajujte tvary a pečte na plechu s papírem v předehřáté troubě.",
+    "Smíchejte cukr s horkou vodou a citronovou šťávou na polevu. Vychladlé perníčky jí potřete a ozdobte čokoládou."
+  ],
+  "tipy": [
+    "Teplota na fotce není čitelná; takové perníčky se obvykle pečou při 170 °C asi 10 minut.",
+    "Perníčky upečte aspoň 14 dní před svátky, aby změkly."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "orechove-dorticky-v-kosicku",
+  "nazov": "Ořechové dortíčky v košíčku",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo rostlinný tuk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "Ořechová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo rostlinný tuk"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "nastrouhané"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "strúhanka"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "vlašské orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, obou cukrů, změklého tuku, žloutků a citronové šťávy vypracujte vláčné těsto a vyválejte ho na 3 mm.",
+    "Vykrajujte kolečka o něco větší než formičky a vyložte jimi košíčky.",
+    "Náplň: tuk utřete s cukrem, přidejte vejce, žloutek a rum a vmíchejte ořechy a strouhanku. Naplňte košíčky.",
+    "Formičky položte na plech a pečte v předehřáté troubě zvolna.",
+    "Košíčky vyklopte, povrch ozdobte čokoládovou polevou a kouskem ořechu."
+  ],
+  "tipy": [
+    "Teplota není uvedena („zvolna“); obvykle 160 °C asi 15–20 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "jezci-s-cokoladou-uvnitr",
+  "nazov": "Ježci s čokoládou uvnitř",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dovnitř",
+      "polozky": [
+        {
+          "nazov": "čokoláda na varenie",
+          "poznamka": "kousky"
+        },
+        {
+          "nazov": "orechy",
+          "poznamka": "nebo mandle"
+        }
+      ]
+    },
+    {
+      "skupina": "Na polití a posypání",
+      "polozky": [
+        {
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "mleté orechy"
+        },
+        {
+          "nazov": "čokoládová ryža"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, cukru, tuku, másla a vejce vypracujte těsto a rozdělte ho na menší dílky.",
+    "Do každého dílku zabalte kousek čokolády, ořech nebo mandli a tvarujte menší kulaté ježky se zvednutým čumáčkem. Při pečení se těsto trochu rozleje.",
+    "Pečte při 160 °C asi 15 minut do růžova.",
+    "Vychladlá tělíčka namočte do rozpuštěné čokolády a posypte kokosem, strouhanými ořechy nebo čokoládovou rýží. Čokoládou domalujte očka a čumáček."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

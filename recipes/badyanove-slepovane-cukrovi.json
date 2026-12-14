@@ -1,0 +1,104 @@
+{
+  "id": "badyanove-slepovane-cukrovi",
+  "nazov": "Badyánové slepované cukroví",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 80,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "+ na vál"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo Hera"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "citrónová kôra"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "badián",
+          "poznamka": "umletá hvězdička"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a ozdoba",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem",
+          "poznamka": "nebo malinový, pikantní"
+        },
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "citrónová šťava"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce vyšlehejte s cukrem a máslem, přidejte mouku s práškem do pečiva, ořechy, badyán a kůru a vypracujte těsto.",
+    "Na pomoučeném vále ho rozválejte a vykrajujte kolečka nebo čtverečky.",
+    "Pečte na plechu s papírem dozlatova.",
+    "Vychladlé slepujte džemem.",
+    "Z cukru, citronové šťávy a vody udělejte polevu, potřete jí vršky a ozdobte zdobičkami."
+  ],
+  "tipy": [
+    "Příspěvek neuvádí teplotu; takové cukroví se obvykle peče při 170 °C asi 8–10 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

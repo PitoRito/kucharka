@@ -1,0 +1,77 @@
+{
+  "id": "kakaove-kolacky-plnene-visnemi",
+  "nazov": "Kakaové koláčky plněné višněmi",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 25,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 60,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "višňový džem"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "nebo bílá poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku smíchejte s cukrem, kakaem a solí, přidejte změklé sádlo a vypracujte hladké těsto.",
+    "Zabalte ho do fólie a nechte nejlépe přes noc v lednici.",
+    "Tvořte kuličky, lehce je stlačte a koncem vařečky udělejte důlek.",
+    "Pečte na plechu s papírem při 150 °C asi 20 minut.",
+    "Vychladlé koláčky naplňte višňovým džemem a ozdobte rozpuštěnou bílou čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

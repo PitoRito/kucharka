@@ -1,0 +1,76 @@
+{
+  "id": "linecke-hvezdicky",
+  "nazov": "Linecké hvězdičky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 110,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 480,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem"
+        },
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho 2 hodiny v chladu.",
+    "Vyválejte a vykrajujte hvězdičky se středem i bez středu. Klaďte je na plech s papírem.",
+    "Pečte ve středně vyhřáté troubě dosvětla.",
+    "Hvězdičky bez středu potřete marmeládou a přiklopte pocukrovanými hvězdičkami s vykrojeným středem."
+  ],
+  "tipy": [
+    "Kniha uvádí jen „středně vyhřátou troubu“; obvykle se to peče při 170 °C asi 8–10 minut dosvětla.",
+    "Ze stejného těsta můžete upéct i košíčky nebo kolečka pod kokosky a úly."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

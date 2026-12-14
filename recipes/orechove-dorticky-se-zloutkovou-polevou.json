@@ -1,0 +1,90 @@
+{
+  "id": "orechove-dorticky-se-zloutkovou-polevou",
+  "nazov": "Ořechové dortíčky se žloutkovou polevou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 70,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 90,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "maslový krém"
+        },
+        {
+          "nazov": "lieskové orechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho 2 hodiny v chladu.",
+    "Vyválejte, vykrajujte kolečka a pečte na plechu s papírem ve středně vyhřáté troubě.",
+    "Žloutky utřete s cukrem a podle hustoty přidejte trochu rumu. Polovinu koleček namočte do polevy.",
+    "Do polozaschlé polevy vtiskněte lískový ořech.",
+    "Kolečka slepujte máslovým krémem."
+  ],
+  "tipy": [
+    "Kniha uvádí jen „středně vyhřátou troubu“; obvykle se to peče při 170 °C asi 8–10 minut dosvětla."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

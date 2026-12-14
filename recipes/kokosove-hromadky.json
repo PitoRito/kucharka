@@ -1,0 +1,55 @@
+{
+  "id": "kokosove-hromadky",
+  "nazov": "Kokosové hromádky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos"
+  ],
+  "porcie": 40,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "oblátky",
+          "poznamka": "kolečka jedlého papíru"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky smíchejte s kokosem a moučkovým cukrem do husté hmoty.",
+    "Kolečka jedlého papíru rozložte na plech a na každé dejte trochu směsi.",
+    "Sušte v troubě při 130 °C."
+  ],
+  "tipy": [
+    "Čas sušení není uveden; obvykle 20–30 minut, dokud hromádky lehce nezezlátnou."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

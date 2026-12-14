@@ -1,0 +1,120 @@
+{
+  "id": "laskonky-s-pralinkovym-kremom",
+  "nazov": "Laskonky s pralinkovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bielky",
+    "karamel"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Porcie:",
+  "casPripravy": 120,
+  "ingrediencie": [
+    {
+      "skupina": "Pralinková pasta",
+      "polozky": [
+        {
+          "mnozstvo": 175,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "slnečnicový olej"
+        }
+      ]
+    },
+    {
+      "skupina": "Laskonky",
+      "polozky": [
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "Zlatý klas"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 190,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Pralinková pasta: orechy pražte na plechu s papierom pri 180 °C asi 8 minút. Cukor skaramelizujte, pridajte orechy, premiešajte a vylejte na plech s papierom.",
+    "Po vychladnutí polovicu rozmixujte na griláž a zvyšok mixujte na hladkú pastu (pomôže lyžička oleja).",
+    "Laskonky: bielky s kryštálovým cukrom šľahajte vo vodnom kúpeli, kým sa cukor nerozpustí. Potom ich v mixéri šľahajte na najvyššie otáčky do tuhého snehu.",
+    "Postupne zapracujte práškový cukor a mleté orechy. Hmotu natrite do formy na laskonky na plechu s papierom, zarovnajte a formu opatrne odstráňte.",
+    "Pred pečením nechajte chvíľu zaschnúť. Pečte pri 120 °C asi 15 minút, potom pri 80 °C asi 30 minút; hotové sa dajú ľahko odlepiť.",
+    "Krém: mlieko s polovicou cukru priveďte do varu. Zvyšný cukor, vajce, žĺtok, Zlatý klas a múku rozšľahajte, vlejte do mlieka a za stáleho miešania varte hustý puding aspoň 3 minúty.",
+    "Puding vychlaďte pod fóliou. Maslo vyšľahajte do peny, po lyžiciach pridávajte puding, potom pralinkovú pastu a nakoniec griláž.",
+    "Krém nastriekajte na laskonky a zlepujte ich."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

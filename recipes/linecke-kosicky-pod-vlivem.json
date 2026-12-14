@@ -1,0 +1,149 @@
+{
+  "id": "linecke-kosicky-pod-vlivem",
+  "nazov": "Linecké košíčky pod vlivem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "nazov": "ríbezľový džem"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň I",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "vlašské orechy",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "mnozstvoDo": 8,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň II",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobení",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "nazov": "mandľové lupienky",
+          "poznamka": "nebo cukrářské zdobení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku prosejte s cukrem a práškem do pečiva, přidejte pokrájené máslo, vanilkový cukr a vejce. Vypracujte těsto a nechte hodinu odležet.",
+    "Troubu předehřejte na 180 °C. Malé kousky těsta vtlačte v tenké vrstvě do formiček (není třeba je vymazávat).",
+    "Pečte podle velikosti 5–7 minut. Ještě teplé košíčky opatrně vyklepněte a nechte vychladnout.",
+    "Marmeládu dobře rozmíchejte, případně trochu nařeďte. Ořechy promíchejte s cukrem a rumem.",
+    "Ve vodní lázni vyšlehejte vejce s cukrem do zhoustnutí, zchlaďte a vyšlehejte s rumem, máslem a kakaem.",
+    "Do košíčků dejte trochu marmelády, větší kuličku ořechové směsi a nakonec ozdobte krémem. Dejte do chladu ztuhnout.",
+    "Ve vodní lázni rozehřejte čokoládu s tukem, vychlazené košíčky v ní namočte a ozdobte plátkem mandle."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "dvoubarevne-pracny",
+  "nazov": "Dvoubarevné pracny",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 140,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 230,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie",
+          "poznamka": "rozpuštěný a vychladlý"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do mísy dejte mouku, cukr, ořechy a rozpuštěný vychladlý tuk a vypracujte těsto.",
+    "Rozdělte ho na dvě půlky a do jedné zapracujte kakao. Nechte 2 hodiny v chladu.",
+    "Do formiček na pracny vtlačte kousek světlého a kousek tmavého těsta.",
+    "Pečte v mírně vyhřáté troubě.",
+    "Vychladlé pracny vyklopte a obalte v moučkovém cukru smíchaném s vanilkovým."
+  ],
+  "tipy": [
+    "Kniha uvádí jen „mírně vyhřátou troubu“; pracny se obvykle pečou při 160 °C asi 10–12 minut."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

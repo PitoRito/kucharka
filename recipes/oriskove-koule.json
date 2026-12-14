@@ -1,0 +1,67 @@
+{
+  "id": "oriskove-koule",
+  "nazov": "Oříškové koule",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "strouhaná"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu, pro děti slazené kondenzované mléko"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V míse smíchejte 150 g ořechů, čokoládu, cukr, piškoty a změklé máslo.",
+    "Přidejte rum nebo kondenzované mléko, aby vzniklo tužší těsto.",
+    "Tvarujte menší kuličky a obalte je ve zbylých ořeších.",
+    "Nechte na tácku oschnout a podávejte v papírových košíčcích."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

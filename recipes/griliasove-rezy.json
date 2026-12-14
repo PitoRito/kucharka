@@ -1,0 +1,72 @@
+{
+  "id": "griliasove-rezy",
+  "nazov": "Griliášové řezy",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "karamel"
+  ],
+  "porcie": 170,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "jemně sekané"
+        }
+      ]
+    },
+    {
+      "skupina": "Dále",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "tortové oblátky",
+          "poznamka": "obdélníkové"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "V hrnci nebo větší pánvi na mírném ohni rozpusťte cukr na karamel.",
+    "Přidejte nakrájený tuk a míchejte, až se rozpustí. Vmíchejte kondenzované mléko a vařte 5 minut.",
+    "Nakonec přidejte ořechy a vařte ještě 3 minuty za stálého míchání, aby se hmota nepřipálila.",
+    "Nechte mírně vychladnout a ještě teplou rozetřete mezi oplatky.",
+    "Naplněné oplatky položte na sebe a zatižte. Druhý den každý oplatek rozkrojte podélně na 3 pásy a ty na řezy asi 2 cm široké."
+  ],
+  "tipy": [
+    "Ořechy musí být nasekané nadrobno, jinak by se oplatky při krájení odlepovaly."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

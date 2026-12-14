@@ -1,0 +1,64 @@
+{
+  "id": "lahodne-karamelky",
+  "nazov": "Lahodné karamelky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 30,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "trstinový cukor",
+          "poznamka": "tmavě hnědý"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "zlatý sirup"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "melasa"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "PL",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "na vymazání alobalu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Velký plech vyložte alobalem a potřete ho tukem.",
+    "Všechny suroviny dejte do kastrolu se silným dnem a vařte na středním plameni 25–30 minut za pravidelného míchání.",
+    "Jakmile směs zhoustne, tvořte velkou lžící na alobal vyšší placičky a nechte vychladnout.",
+    "Uložte do vzduchotěsné krabičky; vydrží až 3 měsíce."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/25013158028351071/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
