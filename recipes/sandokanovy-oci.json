@@ -1,0 +1,86 @@
+{
+  "id": "sandokanovy-oci",
+  "nazov": "Sandokanovy oči",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "I. hmota",
+      "polozky": [
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "stužený tuk",
+          "poznamka": "kokosový, 1/2 balíčku"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "lentilky"
+        }
+      ]
+    },
+    {
+      "skupina": "II. kakaová náplň",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štamprle",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "trochu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk rozpusťte (nevařte) a zamíchejte do něj sušené mléko, cukr a kokos.",
+    "Na dno formiček na vajíčka dejte lentilku a nalijte hmotu do poloviny.",
+    "Máslo, ořechy, rum a kakao zpracujte na náplň a dejte ji navrch.",
+    "Zbytkem bílé hmoty zalijte a nechte ztuhnout v chladu, pak vyklopte."
+  ],
+  "tipy": [
+    "Poslední krok je v sešitu nečitelný („je bílá spolužka“); doplnila jsem zalití zbytkem bílé hmoty."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

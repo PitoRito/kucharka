@@ -1,0 +1,78 @@
+{
+  "id": "rumove-koule-z-piskotu",
+  "nazov": "Rumové koule z piškotů",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "štamprle",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "nebo čokoládová rýže"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tuk utřete s cukrem, kakaem a vejcem.",
+    "Vmíchejte piškoty a rum a vypracujte hmotu.",
+    "Tvořte kuličky, obalte je a nechte ztuhnout v chladu."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví.",
+    "Obalení v sešitu není uvedeno; hodí se kokos nebo čokoládová rýže."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

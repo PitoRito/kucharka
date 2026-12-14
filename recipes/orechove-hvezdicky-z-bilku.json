@@ -1,0 +1,52 @@
+{
+  "id": "orechove-hvezdicky-z-bilku",
+  "nazov": "Ořechové hvězdičky z bílků",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "+ na vál"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ořechy, bílky a cukr spojte v těsto a dobře ho vypracujte.",
+    "Na pocukrovaném vále ho vyválejte a vykrajujte hvězdičky.",
+    "Pečte v mírné troubě (asi 140–150 °C), až zaschnou a lehce zrůžovějí."
+  ],
+  "tipy": [
+    "„Mírná trouba“ znamená asi 150–160 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

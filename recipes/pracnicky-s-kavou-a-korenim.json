@@ -1,0 +1,82 @@
+{
+  "id": "pracnicky-s-kavou-a-korenim",
+  "nazov": "Pracničky s kávou a kořením",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "káva",
+          "poznamka": "trochu vařené"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "nazov": "klinčeky",
+          "poznamka": "mleté, trochu"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "mletá škorica",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "prášok do pečiva",
+          "poznamka": "na špičku nože"
+        }
+      ]
+    },
+    {
+      "skupina": "Na formičky",
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "na vymazání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho chvíli v chladu.",
+    "Formičky na pracny vymažte, vtlačte do nich těsto.",
+    "Pečte při 170 °C asi 10–12 minut a ještě teplé vyklopte."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

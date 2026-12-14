@@ -1,0 +1,67 @@
+{
+  "id": "mocca-cukrovi-s-kavovym-zrnkem",
+  "nazov": "Mocca cukroví s kávovým zrnkem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva"
+  ],
+  "porcie": 20,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie",
+          "poznamka": "nebo máslo"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 20,
+          "jednotka": "ks",
+          "nazov": "kávové zrná"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin vypracujte těsto a nechte ho chvíli v chladu.",
+    "Vyválejte, vykrajujte oválky a do každého vtiskněte kávové zrnko.",
+    "Pečte při 170 °C asi 8–10 minut dosvětla."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví.",
+    "Oválky můžete slepovat kávovým krémem jako [mocca oválky](recept:mocca-ovalky-z-maminina-sesitu)."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

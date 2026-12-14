@@ -1,0 +1,54 @@
+{
+  "id": "sadlove-bochanky",
+  "nazov": "Sádlové bochánky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "bravčová masť"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin zpracujte těsto a tvořte malé kuličky.",
+    "Pečte na plechu s papírem při 170 °C asi 12–15 minut."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "mocca-ovalky-z-maminina-sesitu",
+  "nazov": "Mocca oválky z maminčina sešitu",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie",
+          "poznamka": "nebo máslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "kávový krém"
+        },
+        {
+          "nazov": "kávová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze všech surovin dobře vypracujte těsto a nechte ho chvíli v chladu.",
+    "Vyválejte, vykrajujte oválky a pečte při 170 °C asi 8–10 minut.",
+    "Upečené spojte kávovým krémem a polijte kávovou polevou."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví.",
+    "Kávový krém: 100 g másla utřete s 70 g cukru a lžičkou mleté kávy. Polevu udělejte z moučkového cukru a silné kávy."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

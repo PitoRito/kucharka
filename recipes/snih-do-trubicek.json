@@ -1,0 +1,40 @@
+{
+  "id": "snih-do-trubicek",
+  "nazov": "Sníh do trubiček",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém",
+    "bielky"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky s cukrem šlehejte nad párou, dokud se cukr nerozpustí a sníh není hustý a lesklý.",
+    "Sundejte z páry a šlehejte do vychladnutí. Plňte jím trubičky nebo košíčky."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

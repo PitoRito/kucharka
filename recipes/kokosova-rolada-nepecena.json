@@ -1,0 +1,88 @@
+{
+  "id": "kokosova-rolada-nepecena",
+  "nazov": "Kokosová roláda (nepečená)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "1 malé"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "káva",
+          "poznamka": "vařená, podle potřeby"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "+ na posypání"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kokos, cukr, kakao, máslo a rum vypracujte s takovým množstvím kávy, aby vzniklo tvárné těsto.",
+    "Vyválejte ho mezi fóliemi na obdélník.",
+    "Máslo utřete s cukrem a kokosem, náplň rozetřete na těsto a stočte do rolády.",
+    "Obalte v kokosu, nechte ztuhnout v chladu a krájejte na plátky."
+  ],
+  "tipy": [
+    "„1 malé máslo“ v receptu znamená 125 g."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

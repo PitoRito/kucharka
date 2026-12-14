@@ -1,0 +1,88 @@
+{
+  "id": "medove-pernicky-z-maminina-sesitu",
+  "nazov": "Medové perníčky z maminčina sešitu",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "perník",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "ČL",
+          "nazov": "perníkové korenie",
+          "poznamka": "nejlépe anýz, skořice a fenykl"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "poleva",
+          "poznamka": "cukrová, na zdobení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Mouku a cukr prosejte na vál, přidejte koření a sodu. Uprostřed udělejte důlek, nalijte do něj med a přidejte máslo a vejce.",
+    "Vypracujte hladké těsto a nechte ho několik hodin odpočinout.",
+    "Vyválejte, vykrajujte tvary a pečte v horké troubě (asi 180–190 °C) 8–10 minut.",
+    "Po upečení potřete vejcem a zdobte polevou z kornoutku."
+  ],
+  "tipy": [
+    "Sešit uvádí jen „horkou troubu“; perníčky se obvykle pečou při 180–190 °C."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

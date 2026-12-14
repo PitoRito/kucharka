@@ -1,0 +1,50 @@
+{
+  "id": "nepecene-marcipanky-ze-suseneho-mleka",
+  "nazov": "Nepečené marcipánky ze sušeného mléka",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "mandľová aróma",
+          "poznamka": "trochu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Změklé máslo vypracujte se sušeným mlékem, cukrem a aromatem na hladkou hmotu.",
+    "Vtlačte do formiček, vyklopte a nechte oschnout."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "vanocka-z-maminina-sesitu",
+  "nazov": "Vánočka z maminčina sešitu",
+  "kategoria": "Pečivo a cestá",
+  "stitky": [
+    "Vianoce",
+    "kysnuté"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "kg",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "tuk na pečenie",
+          "poznamka": "nebo máslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "droždie"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko",
+          "poznamka": "asi"
+        },
+        {
+          "nazov": "soľ"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Do těsta",
+      "polozky": [
+        {
+          "nazov": "hrozienka"
+        },
+        {
+          "nazov": "mandle"
+        },
+        {
+          "nazov": "orechy"
+        },
+        {
+          "nazov": "kandizované ovocie"
+        },
+        {
+          "nazov": "sušené slivky"
+        },
+        {
+          "nazov": "datle"
+        },
+        {
+          "nazov": "menšie sušené figy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Droždí rozdrobte do trochy vlažného mléka s lžičkou cukru a nechte vzejít kvásek.",
+    "Do mouky přidejte zbytek cukru, sůl, kůru, vanilkový cukr, žloutky, rozpuštěný tuk, kvásek a vlažné mléko a vypracujte hladké těsto.",
+    "Zapracujte ovoce a ořechy a nechte hodinu kynout.",
+    "Upleťte vánočku, nechte ještě 30 minut kynout, potřete vejcem a posypte mandlemi.",
+    "Pečte při 170 °C asi 50–60 minut."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví.",
+    "Množství ovoce a ořechů není uvedeno; obvykle se dává celkem asi 200–300 g."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

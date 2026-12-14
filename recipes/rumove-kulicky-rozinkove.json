@@ -1,0 +1,71 @@
+{
+  "id": "rumove-kulicky-rozinkove",
+  "nazov": "Rumové kuličky rozinkové",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "na namočení"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "mleté"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "kousek"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "nebo mleté ořechy"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Rozinky namočte na 24 hodin do rumu.",
+    "Smíchejte je s ořechy, cukrem, kakaem a kouskem másla a vše zpracujte.",
+    "Tvořte kuličky a obalte je v kokosu nebo v ořeších."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

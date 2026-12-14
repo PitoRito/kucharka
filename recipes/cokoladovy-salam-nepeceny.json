@@ -1,0 +1,70 @@
+{
+  "id": "cokoladovy-salam-nepeceny",
+  "nazov": "Čokoládový salám (nepečený)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "detské piškóty",
+          "poznamka": "rozdrcené"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle potřeby"
+        },
+        {
+          "nazov": "mleté orechy",
+          "poznamka": "podle potřeby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vejce, cukr a kakao třete půl hodiny do pěny (s máslem).",
+    "Přidejte rozdrcené piškoty a podle potřeby rum a mleté ořechy.",
+    "Vytvarujte válec, zabalte do fólie a nechte v lednici ztuhnout. Krájejte na plátky."
+  ],
+  "tipy": [
+    "Recept obsahuje syrová vejce; použijte čerstvá."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

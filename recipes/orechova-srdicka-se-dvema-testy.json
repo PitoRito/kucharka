@@ -1,0 +1,101 @@
+{
+  "id": "orechova-srdicka-se-dvema-testy",
+  "nazov": "Ořechová srdíčka ze dvou těst",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "I. těsto (pečené)",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo tuk"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "citrónová kôra"
+        },
+        {
+          "nazov": "citrónová šťava"
+        }
+      ]
+    },
+    {
+      "skupina": "II. těsto (nepečené)",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "na zadělání"
+        }
+      ]
+    },
+    {
+      "skupina": "Na spojení",
+      "polozky": [
+        {
+          "nazov": "džem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z mouky, másla, žloutků, cukru, citronové kůry a šťávy vypracujte těsto a nechte ho chvíli v chladu.",
+    "Vyválejte, vykrajujte srdíčka a pečte při 170 °C asi 8–10 minut dosvětla.",
+    "Cukr, máslo, ořechy a kakao zadělejte rumem na tuhé nepečené těsto, vyválejte ho a vykrajujte stejná srdíčka.",
+    "Pečené a nepečené srdíčko spojte džemem."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

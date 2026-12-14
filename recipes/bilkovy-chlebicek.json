@@ -1,0 +1,77 @@
+{
+  "id": "bilkovy-chlebicek",
+  "nazov": "Bílkový chlebíček",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 8,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 260,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "orechy"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "hrozienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        }
+      ]
+    },
+    {
+      "skupina": "Na potření",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z bílků ušlehejte tuhý sníh, postupně zašlehejte cukr.",
+    "Ořechy, rozinky a kandované ovoce smíchejte s moukou a pomalu vmíchejte do sněhu.",
+    "Nalijte do vymazané a vysypané formy na chlebíček a potřete žloutkem.",
+    "Pečte v mírné troubě (asi 150–160 °C) zhruba 50–60 minut. Vychladlý krájejte na tenké plátky."
+  ],
+  "tipy": [
+    "„Mírná trouba“ znamená asi 150–160 °C.",
+    "Čas pečení není v sešitu uveden; zkoušejte špejlí."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

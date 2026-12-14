@@ -1,0 +1,61 @@
+{
+  "id": "vosi-uly-z-maminina-sesitu",
+  "nazov": "Vosí úly z maminčina sešitu",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "nepečené"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "maslový krém",
+          "poznamka": "nebo sníh do trubiček"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ořechy, cukr a bílek spojte v těsto.",
+    "Vtlačte do formiček na úlky, vyklepněte a nechte zaschnout.",
+    "Naplňte krémem a slepte s lineckým kolečkem nebo piškotem."
+  ],
+  "tipy": [
+    "Recept je ze starého ručně psaného sešitu a uvádí hlavně suroviny; postup jsem doplnila podle běžného postupu pro takové cukroví.",
+    "Náplň: hodí se [sníh do trubiček](recept:snih-do-trubicek) nebo máslový krém."
+  ],
+  "zdroj": {
+    "nazov": "Facebook – příspěvek ve skupině",
+    "url": "https://www.facebook.com/groups/755445974548948/permalink/24918401974493344/"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
