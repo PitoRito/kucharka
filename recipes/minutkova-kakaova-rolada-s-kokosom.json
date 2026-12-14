@@ -1,0 +1,77 @@
+{
+  "id": "minutkova-kakaova-rolada-s-kokosom",
+  "nazov": "Minútková kakaová roláda s kokosom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "nepečené",
+    "kokos",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "ml",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "sladené kondenzované mlieko"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky pomeľte na prášok, zmiešajte s kakaom a postupne pridávajte vodu, kým nevznikne mäkké pružné cesto.",
+    "Maslo roztlačte vidličkou a vymiešajte s kokosom, kondenzovaným mliekom a cukrom dohladka.",
+    "Cesto opatrne vyvaľkajte medzi dvoma papiermi na tenký obdĺžnik.",
+    "Natrite plnku, opatrne zrolujte, zabaľte do fólie a dajte na 30 minút do chladničky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/minutkova-kakaova-rolada-s-kokosom-r1540"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

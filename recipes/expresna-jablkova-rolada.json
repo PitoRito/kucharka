@@ -1,0 +1,72 @@
+{
+  "id": "expresna-jablkova-rolada",
+  "nazov": "Expresná jablková roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "ovocie",
+    "škorica",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 10,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "jablká"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "škoricový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na poprášenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká nahrubo nastrúhajte, ochuťte škoricovým cukrom a rozprestrite na plech vyložený papierom.",
+    "Vajcia vyšľahajte s cukrom do tuhej peny a vmiešajte múku s práškom do pečiva. Cesto rozotrite na jablká.",
+    "Pečte v rúre vyhriatej na 180 °C asi 20 minút.",
+    "Plát otočte jablkami nahor, stiahnite papier a pomocou nového papiera zrolujte. Nechajte vychladnúť.",
+    "Nakrájajte a poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/expresna-rolada-z-jablk-staci-nastruhat-zaliat-cestom-a-hotovo-r8087"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

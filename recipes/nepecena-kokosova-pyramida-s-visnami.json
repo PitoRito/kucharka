@@ -1,0 +1,97 @@
+{
+  "id": "nepecena-kokosova-pyramida-s-visnami",
+  "nazov": "Nepečená kokosová pyramída s višňami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "nepečené",
+    "kokos",
+    "ovocie",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "ml",
+          "nazov": "káva",
+          "poznamka": "zrnková, aj s usadeninou"
+        },
+        {
+          "mnozstvo": 15,
+          "jednotka": "ml",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "kompotované višne",
+          "poznamka": "alebo čerešne, scedené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte hmotu a rozdeľte ju na jeden veľký a tri malé diely. Rozvaľkajte ich medzi fóliami.",
+    "Suroviny na krém vyšľahajte do peny.",
+    "Malé pláty potrite trochou krému, poukladajte višne a zrolujte.",
+    "Veľký plát potrite krémom a položte naň malé rolky do trojuholníka (dve dole, jednu hore).",
+    "Zviňte do pyramídy, pritlačte, potrite zvyšným krémom a posypte kokosom. Nechajte stuhnúť v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-kokosova-pyramida-s-visnami-r3377"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

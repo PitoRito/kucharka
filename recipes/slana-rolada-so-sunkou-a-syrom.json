@@ -1,0 +1,84 @@
+{
+  "id": "slana-rolada-so-sunkou-a-syrom",
+  "nazov": "Slaná roláda so šunkou a syrom",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "syr",
+    "tvaroh",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana",
+          "poznamka": "alebo biely jogurt"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "špenát",
+          "poznamka": "alebo čatní"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "tvaroh",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "šunka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "syr",
+          "poznamka": "plátkový, podľa potreby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte do peny a vmiešajte soľ, múku s práškom do pečiva, smotanu a špenát alebo čatní.",
+    "Rozotrite na plech s papierom a pečte v rúre vyhriatej na 180 °C dozlatova.",
+    "Upečený plát hneď zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "Rozviňte, potrite tvarohom, poukladajte šunku a syr a zrolujte.",
+    "Zapečte pri 200 °C 8–10 minút, aby sa syr roztopil."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slana-rolada-so-sunkou-a-syrom-r358"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

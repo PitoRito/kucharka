@@ -1,0 +1,100 @@
+{
+  "id": "karfiolova-rolada-bez-muky",
+  "nazov": "Karfiolová roláda bez múky",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "roláda",
+    "zdravé",
+    "syr",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "karfiol"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mozzarella"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "oregano"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "čierne korenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "paradajkový pretlak"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mozzarella"
+        },
+        {
+          "nazov": "šunka",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "párky",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "klobása",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "parmezán",
+          "poznamka": "alebo gouda, na posypanie"
+        },
+        {
+          "nazov": "oregano",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Karfiol rozmixujte na drobnú „krupicu“, vsypte do vriacej osolenej vody a varte 3–4 minúty. Sceďte, dobre vytlačte vodu a osušte utierkou.",
+    "Zmiešajte s vajcom a nastrúhanou mozzarellou, rozotrite na plech s papierom, posypte oreganom a korením a pečte pri 220 °C 10 minút.",
+    "Mierne vychladnutý plát (na papieri) potrite pretlakom, posypte oreganom a rozložte plnku.",
+    "Pomocou papiera zrolujte, papier odstráňte, roládu narežte, posypte syrom a oreganom a pečte ešte 12 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slana-rolada-bez-pouzitia-muky-r826"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Hlavné jedlá"
+  ]
+}

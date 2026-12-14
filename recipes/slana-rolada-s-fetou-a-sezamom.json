@@ -1,0 +1,79 @@
+{
+  "id": "slana-rolada-s-fetou-a-sezamom",
+  "nazov": "Slaná roláda s fetou, sezamom a arašidmi",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "syr",
+    "arašidy",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 9,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 7,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "feta"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "sezamové semienka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "arašidy",
+          "poznamka": "nasekané"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku rozmiešajte s mliekom, pridajte žĺtky a nakoniec vmiešajte sneh z bielkov.",
+    "Rozotrite na plech (28 × 42 cm) s papierom a pečte pri 170 °C asi 15 minút.",
+    "Plát s papierom preložte na vlhkú utierku, zrolujte a nechajte vychladnúť. Potom stiahnite papier.",
+    "Sezam opražte na panvici, ku koncu pridajte arašidy.",
+    "Fetu nastrúhajte, zmiešajte so smotanou a natrite na plát. Posypte sezamom s arašidmi, pevne zrolujte a nechajte pár hodín v chladničke."
+  ],
+  "tipy": [
+    "Plnku môžete obmeniť, napr. šunkou nakrájanou na rezance, spareným špenátom, kukuricou alebo klobásou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slana-rolada-r595"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

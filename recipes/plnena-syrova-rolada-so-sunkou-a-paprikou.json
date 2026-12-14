@@ -1,0 +1,78 @@
+{
+  "id": "plnena-syrova-rolada-so-sunkou-a-paprikou",
+  "nazov": "Plnená syrová roláda so šunkou a paprikou",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "syr",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "údený syr",
+          "poznamka": "parenica alebo iný syr, ktorý sa vo vrecku roztopí"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "tavený syr"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "šunka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "zelená paprika"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "uvarené natvrdo"
+        },
+        {
+          "nazov": "kapia",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Syr vložte do dobre uzavretého mikroténového vrecka a varte vo vode, kým sa neroztopí. Horúci ho vyvaľkajte na plát.",
+    "Tavený syr vymiešajte s maslom a smotanou a natrite na plát.",
+    "Poukladajte šunku, papriku, kapiu a vajce, zakryte šunkou a zrolujte.",
+    "Zabaľte do alobalu a nechajte aspoň 3 hodiny alebo cez noc stuhnúť v chladničke. Nakrájajte a ozdobte zeleninou."
+  ],
+  "tipy": [
+    "Recept uvádza len „syr“; na tento spôsob sa používa syr, ktorý sa vo vrecku roztaví do pružného plátu (napr. neúdená parenica alebo mozzarella)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/plnena-syrova-rolada-r3199"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

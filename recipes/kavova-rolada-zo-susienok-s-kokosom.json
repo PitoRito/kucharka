@@ -1,0 +1,95 @@
+{
+  "id": "kavova-rolada-zo-susienok-s-kokosom",
+  "nazov": "Kávová roláda zo sušienok s kokosovou plnkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "nepečené",
+    "kokos",
+    "káva"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Tmavé cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslové sušienky",
+          "poznamka": "pomleté nie úplne najemno"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 12,
+          "jednotka": "PL",
+          "nazov": "káva",
+          "poznamka": "uvarená instantná"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "tabuľka",
+          "nazov": "horká čokoláda",
+          "poznamka": "rozpustená"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "mnozstvoDo": 3,
+          "jednotka": "PL",
+          "nazov": "voda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Sušienky zmiešajte s práškovým cukrom a kakaom, pridajte rozpustenú čokoládu a kávu a rukami spracujte. Ak je hmota sypká, pridajte kávu.",
+    "Maslo vyšľahajte s práškovým cukrom a pridajte kokos. Kryštálový cukor rozpustite vo vode, prilejte ku kokosovej hmote a vyšľahajte.",
+    "Obe hmoty dajte na chvíľu do mrazničky, aby sa s nimi lepšie pracovalo.",
+    "Obe rozvaľkajte na rovnako veľké pláty, svetlý položte na tmavý a zrolujte.",
+    "Zabaľte do fólie a nechajte odležať v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kakaova-rolada-s-kokosovou-plnkou-r34"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

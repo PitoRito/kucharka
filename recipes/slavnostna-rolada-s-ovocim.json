@@ -1,0 +1,119 @@
+{
+  "id": "slavnostna-rolada-s-ovocim",
+  "nazov": "Slávnostná roláda s ovocím v srnčom chrbte",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "ovocie",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 500,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kukuričný škrob"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Ovocie a poleva",
+      "polozky": [
+        {
+          "nazov": "banán",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "jahody",
+          "poznamka": "alebo maliny, čučoriedky"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "olej"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom do tuhej peny a vareškou vmiešajte múku. Rozotrite na veľký plech s papierom a pečte pri 180 °C 15 minút. Nechajte vychladnúť.",
+    "450 ml mlieka zohrejte s oboma cukrami. V zvyšku mlieka rozmiešajte žĺtky, škrob a múku, vlejte do horúceho mlieka a uvarte hustý puding. Nechajte vychladnúť.",
+    "Maslo vyšľahajte s práškovým cukrom a postupne zašľahajte puding.",
+    "Plát rozkrojte na tri časti. Jednu uložte do formy na srnčí chrbát, natrite krémom, poukladajte banány a zakryte krémom.",
+    "Položte druhý plát, krém a ďalšie ovocie a nakoniec tretí plát.",
+    "Nechajte cez noc v chladničke, vyklopte a ozdobte čokoládou rozpustenou s olejom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/slavnostna-rolada-s-ovocim-r3174"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

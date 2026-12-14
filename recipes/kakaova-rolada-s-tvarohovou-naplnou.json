@@ -1,0 +1,102 @@
+{
+  "id": "kakaova-rolada-s-tvarohovou-naplnou",
+  "nazov": "Kakaová roláda s tvarohovou náplňou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "tvaroh"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "mäkký"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "cukrárska poleva",
+          "poznamka": "punčová, alebo čokoláda"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky vyšľahajte so soľou na sneh. Žĺtky zmiešajte s cukrom, múkou a kakaom a postupne vmiešajte sneh.",
+    "Vylejte na plech s papierom a pečte pri 180 °C 10 minút.",
+    "Plát s papierom položte na vlhkú utierku, zrolujte a nechajte vychladnúť.",
+    "Tvaroh vymiešajte s cukrami a maslom. Roládu rozviňte, odlepte papier, natrite plnku a zrolujte.",
+    "Potrite polevou, ozdobte a nechajte v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kakaova-rolada-s-tvarohovou-naplnou-r2423"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

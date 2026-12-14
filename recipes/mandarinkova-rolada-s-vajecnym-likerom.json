@@ -1,0 +1,115 @@
+{
+  "id": "mandarinkova-rolada-s-vajecnym-likerom",
+  "nazov": "Mandarínková roláda s vaječným likérom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "ovocie",
+    "tvaroh",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 35,
+  "casVarenia": 15,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "tvaroh",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 5,
+          "jednotka": "PL",
+          "nazov": "vaječný likér"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "konzerva",
+          "nazov": "mandarínky v konzerve"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "čokoláda"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "smotana na šľahanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom, pridajte vodu, múku s kakaom a nakoniec jemne vmiešajte sneh zo soľou vyšľahaných bielkov.",
+    "Pečte na plechu s papierom pri 180 °C 12–15 minút. Po 2–3 minútach zrolujte aj s papierom a nechajte vychladnúť.",
+    "Tvaroh vymiešajte s cukrom a likérom a vareškou vmiešajte šľahačku.",
+    "Roládu rozviňte, natrite plnku, poukladajte odkvapkané mandarínky a zrolujte. Dajte do chladničky.",
+    "Čokoládu rozpustite so smotanou nad parou, mierne vychladnutú natrite na roládu a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jednoducha-mandarinkova-rolada-r3355"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

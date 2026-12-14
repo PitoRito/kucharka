@@ -1,0 +1,84 @@
+{
+  "id": "zemiakova-rolada-so-sunkou-a-syrom",
+  "nazov": "Zemiaková roláda so šunkou a syrom",
+  "kategoria": "Hlavné jedlá",
+  "stitky": [
+    "roláda",
+    "syr",
+    "večera"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "zemiaky"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "parmezán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "soľ",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "čierne korenie",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "nazov": "šunka",
+          "poznamka": "podľa potreby"
+        },
+        {
+          "nazov": "plátkový syr",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zemiaky nakrájajte na kocky, uvarte v osolenej vode a roztlačte na kašu s maslom, soľou, korením a parmezánom.",
+    "Pridajte vajce a múku a spracujte mäkké nelepivé cesto. Nechajte hodinu v chladničke.",
+    "Cesto vyvaľkajte na papieri na pečenie, do stredu uložte šunku a syr a pomocou papiera zrolujte.",
+    "Pečte na plechu pri 170 °C 25–30 minút. Najlepšia je vychladnutá, dá sa podávať aj teplá."
+  ],
+  "tipy": [
+    "Množstvo múky je orientačné, závisí od toho, aké vodnaté sú zemiaky. Zo zvyšnej kaše z predošlého dňa netreba cesto nechávať odpočívať."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/zemiakova-rolada-so-sunkou-a-syrom-r2422"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané",
+    "Hlavné jedlá"
+  ]
+}

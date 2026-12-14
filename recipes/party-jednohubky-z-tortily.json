@@ -1,0 +1,68 @@
+{
+  "id": "party-jednohubky-z-tortily",
+  "nazov": "Párty jednohubky z tortíl",
+  "kategoria": "Raňajky a večere",
+  "stitky": [
+    "roláda",
+    "syr",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "tortily"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "smotanový syr",
+          "poznamka": "alebo iná nátierka"
+        },
+        {
+          "nazov": "cesnak",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "šunka",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "syr",
+          "poznamka": "plátkový, podľa chuti"
+        },
+        {
+          "nazov": "paprika",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "údený losos",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "olivy",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Tortily rozložte tak, aby sa prekrývali a vytvorili jeden obdĺžnik.",
+    "Potrite smotanovým syrom zmiešaným s prelisovaným cesnakom.",
+    "Poukladajte šunku, syr, lososa, papriku, prípadne šalát alebo listy špenátu.",
+    "Pevne zrolujte, nakrájajte na tenké kúsky, prepichnite špáradlom a navrch napichnite olivu."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/party-jednohubky-ktore-pripravite-rychlejsie-ako-klasicke-jednohubky-r1945"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Slané"
+  ]
+}

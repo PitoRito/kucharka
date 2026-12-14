@@ -1,0 +1,71 @@
+{
+  "id": "stracciatella-rolada-bez-muky",
+  "nazov": "Stracciatella roláda bez múky",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "čokoláda",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "soľ"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "horká čokoláda",
+          "poznamka": "nasekaná alebo hoblinky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom do hustej peny a po častiach pridajte preosiate kakao. Stierkou vmiešajte sneh z bielkov so soľou.",
+    "Rozotrite na plech s papierom a pečte pri 200 °C 7–10 minút (skúška špajdľou).",
+    "Plát prikryte čistým papierom, obráťte, zložte papier z pečenia a s novým papierom zrolujte. Nechajte vychladnúť.",
+    "Vyšľahajte šľahačku a vmiešajte čokoládu.",
+    "Roládu rozviňte, potrite šľahačkou, pevne zrolujte, zabaľte do alobalu a nechajte aspoň hodinu v chladničke. Poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/stracciatella-rolada-bez-muky-r2627"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

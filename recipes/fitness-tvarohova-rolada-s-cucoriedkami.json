@@ -1,0 +1,76 @@
+{
+  "id": "fitness-tvarohova-rolada-s-cucoriedkami",
+  "nazov": "Fitness tvarohová roláda s čučoriedkami",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "zdravé",
+    "tvaroh",
+    "ovocie",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "vanička",
+          "nazov": "tvaroh"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "kelímok",
+          "nazov": "biely jogurt",
+          "poznamka": "malý"
+        },
+        {
+          "nazov": "sladidlo",
+          "poznamka": "alebo med, podľa chuti"
+        },
+        {
+          "nazov": "čučoriedky",
+          "poznamka": "môžu byť mrazené"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s medom do peny, po lyžiciach pridajte kakao a vareškou vmiešajte sneh z bielkov.",
+    "Tenko rozotrite na plech s papierom a pečte pri 200 °C asi 10 minút.",
+    "Plát zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "Tvaroh vymiešajte s jogurtom a sladidlom, natrite na plát, do stredu dajte čučoriedky a zrolujte.",
+    "Zabaľte do alobalu a nechajte pár hodín v chladničke."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/fitness-tvarohova-rolada-s-cucoriedkami-r3121"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

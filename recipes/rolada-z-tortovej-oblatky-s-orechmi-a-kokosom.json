@@ -1,0 +1,98 @@
+{
+  "id": "rolada-z-tortovej-oblatky-s-orechmi-a-kokosom",
+  "nazov": "Roláda z tortovej oblátky s orechmi a kokosom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "nepečené",
+    "orechy",
+    "kokos",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Orechová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 175,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        }
+      ]
+    },
+    {
+      "skupina": "Ďalej",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "tortové oblátky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán",
+          "poznamka": "alebo iné ovocie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Cukor skaramelizujte, odstavte a opatrne prilejte mlieko. Povarte, kým sa karamel nerozpustí, vmiešajte orechy a odstavte.",
+    "Maslo s cukrom a vodou chvíľu povarte, odstavte a vmiešajte sušené mlieko a kokos.",
+    "Na oblátku natrite teplú orechovú plnku, na ňu teplú kokosovú.",
+    "Uložte banány a zrolujte, kým sú plnky teplé a oblátka sa ohýba.",
+    "Zabaľte do alobalu a nechajte vychladiť v chladničke. Nakrájajte a ozdobte."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/rolada-z-tortovych-oplatok-r106"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

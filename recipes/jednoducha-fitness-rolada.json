@@ -1,0 +1,68 @@
+{
+  "id": "jednoducha-fitness-rolada",
+  "nazov": "Jednoduchá fitness roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "zdravé",
+    "tvaroh",
+    "bezlepkové"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "tvaroh",
+          "poznamka": "nízkotučný"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "trstinový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky zmiešajte s kakaom a medom a opatrne vmiešajte tuhý sneh z bielkov.",
+    "Rozotrite na plech s papierom a pečte pri 175 °C 10–15 minút.",
+    "Tvaroh zmiešajte s cukrom, natrite na vychladnutý plát a zrolujte."
+  ],
+  "tipy": [
+    "Plát po upečení hneď zrolujte aj s papierom (alebo vlhkou utierkou), aby pri plnení nepraskal."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/jednoducha-fitness-rolada-r1898"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

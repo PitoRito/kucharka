@@ -1,0 +1,80 @@
+{
+  "id": "uplne-jednoducha-jablkova-rolada",
+  "nazov": "Úplne jednoduchá jablková roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "ovocie",
+    "škorica"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 15,
+  "casVarenia": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 5,
+          "mnozstvoDo": 6,
+          "jednotka": "ks",
+          "nazov": "jablká"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "trochu"
+        },
+        {
+          "nazov": "mletá škorica",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "polohrubá múka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na posypanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Jablká nakrájajte na tenké mesiačiky a poukladajte na plech s papierom. Pokvapkajte citrónom a posypte škoricou (prípadne cukrom).",
+    "Žĺtky vyšľahajte s cukrom, pridajte vodu, múku s práškom do pečiva a jemne vmiešajte sneh z bielkov.",
+    "Cesto rozotrite na jablká a pečte pri 180 °C 15–20 minút.",
+    "Po 5 minútach plát pomocou papiera otočte jablkami nahor, zrolujte a nechajte vychladnúť.",
+    "Pred podávaním poprášte cukrom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/uplne-jednoducha-jablkova-rolada-r2637"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

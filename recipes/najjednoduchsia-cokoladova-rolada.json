@@ -1,0 +1,99 @@
+{
+  "id": "najjednoduchsia-cokoladova-rolada",
+  "nazov": "Najjednoduchšia čokoládová roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "čokoláda",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "voda"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 165,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 350,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "nazov": "kakao",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žĺtky vyšľahajte s cukrom, pridajte vodu a striedavo vmiešajte sneh z bielkov a múku.",
+    "Tenko rozotrite na papier na plechu a pečte pri 220 °C asi 10 minút. Plát zrolujte do utierky a nechajte vychladnúť.",
+    "Z mlieka, cukrov a pudingového prášku uvarte hustý puding a nechajte vychladnúť, občas premiešajte.",
+    "Zašľahajte maslo a vmiešajte kakao.",
+    "Plát potrite krémom, zrolujte a stuhnutú roládu polejte rozpustenou čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/najjednoduchsia-cokoladova-rolada-r3087"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

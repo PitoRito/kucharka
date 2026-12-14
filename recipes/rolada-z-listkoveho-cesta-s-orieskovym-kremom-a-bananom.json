@@ -1,0 +1,62 @@
+{
+  "id": "rolada-z-listkoveho-cesta-s-orieskovym-kremom-a-bananom",
+  "nazov": "Roláda z lístkového cesta s orieškovým krémom a banánom",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "banán",
+    "orechy",
+    "rýchle"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "lístkové cesto"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "lieskovoorieškový krém"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "nasekané"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce",
+          "poznamka": "na potretie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Lístkové cesto rozvaľkajte na tenký plát a potrite orieškovým krémom.",
+    "Posypte orechmi (môžete pridať hrozienka alebo sušené ovocie).",
+    "Na okraj položte banány, boky prehnite a zrolujte.",
+    "Preložte na plech s papierom, potrite rozšľahaným vajcom a pečte v rúre vyhriatej na 190 °C 25 minút."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/fenomenalna-super-rychla-rolada-s-nutelou-a-bananom-r2636"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

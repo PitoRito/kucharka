@@ -1,0 +1,91 @@
+{
+  "id": "mini-roladky-s-bananom-a-slahackou",
+  "nazov": "Mini roládky s banánom a šľahačkou",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "banán",
+    "med"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor",
+          "poznamka": "1/2 hrnčeka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilková esencia"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "1/2 hrnčeka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "med"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 60,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie",
+          "poznamka": "1/4 hrnčeka"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "banán"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vajcia vyšľahajte s cukrom a vanilkou do peny, zľahka vmiešajte múku a nakoniec maslo zmiešané s medom.",
+    "Nalejte na plech s papierom a pečte v rúre vyhriatej na 180 °C 10–15 minút.",
+    "Upečený plát zrolujte s vlhkou utierkou a nechajte vychladnúť.",
+    "Rozotrite tenkú vrstvu šľahačky, do stredu položte banán a zrolujte.",
+    "Podľa chuti ozdobte čokoládou."
+  ],
+  "tipy": [
+    "Hrnčekové miery sú prepočítané približne (1/2 hrnčeka cukru ≈ 100 g, múky ≈ 70 g)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/mini-roladky-s-bananom-a-slahackou-r2041"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "nepecena-kakaovo-kokosova-rolada",
+  "nazov": "Nepečená kakaovo-kokosová roláda",
+  "kategoria": "Koláče a torty",
+  "stitky": [
+    "roláda",
+    "nepečené",
+    "kokos"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kakaové cesto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslové sušienky"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Kokosová plnka",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "nazov": "sušené mlieko",
+          "poznamka": "podľa potreby, nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Kakao, cukor a mlieko rozvarte na miernom ohni, pridajte 100 g masla a nechajte ho rozpustiť. Odstavte a vmiešajte sušienky pomleté na prášok.",
+    "150 g masla vyšľahajte do peny, krátko zašľahajte práškový cukor a vmiešajte kokos (a sušené mlieko).",
+    "Kakaovú hmotu rozotrite na fóliu do obdĺžnika a navrch rozotrite kokosovú.",
+    "Opatrne zrolujte, zabaľte a nechajte v chladničke poriadne stuhnúť. Krájajte ostrým nožom."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecena-kokosova-rolada-r2308"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké",
+    "Torty a koláče"
+  ]
+}
