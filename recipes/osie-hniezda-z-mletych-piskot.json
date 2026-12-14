@@ -1,0 +1,100 @@
+{
+  "id": "osie-hniezda-z-mletych-piskot",
+  "nazov": "Osie hniezda z mletých piškót",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "voda"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "detské piškóty",
+          "poznamka": "na priklopenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z prísad vypracujte hladké cesto.",
+    "Maslo, cukor, žĺtky a rum vymiešajte na náplň (alebo použite vaječný likér).",
+    "Malé kúsky cesta vtláčajte do formičiek, koncom varešky urobte jamku a naplňte ju.",
+    "Priklopte piškótou, vyklopte z formičky a nechajte stuhnúť v chladničke."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/osie-hniezda-r1721"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

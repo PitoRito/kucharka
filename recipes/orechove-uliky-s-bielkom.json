@@ -1,0 +1,73 @@
+{
+  "id": "orechove-uliky-s-bielkom",
+  "nazov": "Orechové úliky s bielkom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "mnozstvoDo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "strúhanka"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "likér",
+          "poznamka": "alebo marmeláda na plnenie"
+        },
+        {
+          "nazov": "detské piškóty"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na poliatie, nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Všetky suroviny na hmotu zmiešajte, tvarujte malé guľôčky, obaľte ich v práškovom cukre a vtlačte do formičky.",
+    "Prstom alebo rúčkou varešky urobte jamku a naplňte ju likérom alebo marmeládou.",
+    "Spodok priklopte piškótou a úle môžete poliať čokoládou."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/orechove-uliky-r2433"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

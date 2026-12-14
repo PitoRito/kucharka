@@ -1,0 +1,118 @@
+{
+  "id": "tucniaci-z-osich-hniezd",
+  "nazov": "Tučniaci z osích hniezd",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Maslový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Zdobenie",
+      "polozky": [
+        {
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "nazov": "biela čokoládová poleva",
+          "poznamka": "na oči"
+        },
+        {
+          "nazov": "kandizované ovocie",
+          "poznamka": "na zobáčiky"
+        },
+        {
+          "nazov": "lúpané mandle",
+          "poznamka": "polovičky na krídelká"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte hmotu a vo formičke tvarujte osie hniezda.",
+    "Na krém uvarte z mlieka a múky hustú kašu a nechajte ju vychladnúť. Maslo vyšľahajte s cukrom a po lyžiciach zašľahajte kašu a rum.",
+    "Hniezda naplňte krémom a postavte na okrúhle piškóty.",
+    "Vrch a chrbát hniezda natrite čokoládovou polevou (bruško nechajte svetlé) a na boky prilepte polovičky mandlí ako krídla.",
+    "Zobáčik urobte z trojuholníčka kandizovaného ovocia a oči špajdľou zo svetlej polevy."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky).",
+    "Pôvodný recept postup krému neuvádza; je to bežný varený maslový krém z uvedených surovín."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-vianocne-pecivo-tucniacikovia-r4868"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

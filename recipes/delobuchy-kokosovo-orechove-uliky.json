@@ -1,0 +1,136 @@
+{
+  "id": "delobuchy-kokosovo-orechove-uliky",
+  "nazov": "Delobuchy – kokosovo-orechové úliky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "kokos",
+    "orechy",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké kolieska",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "stužený tuk",
+          "poznamka": "napr. Hera, vychladený"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový pudingový prášok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "1. vrstva (orechová)",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 270,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "2. vrstva (kokosová)",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos"
+        },
+        {
+          "mnozstvo": 6,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčanie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku aspoň dvakrát preosejte, pridajte nastrúhaný studený tuk, žĺtky, cukor, puding a vanilkový cukor a vypracujte hladké cesto. Zabaľte ho do fólie a nechajte 2–3 hodiny v chladničke.",
+    "Cesto rozvaľkajte na 3–4 mm a vykrajujte kolieska veľké ako spodok formičky. Pečte v rúre vyhriatej na 180 °C asi 10 minút.",
+    "Suroviny na každú vrstvu zvlášť dôkladne spracujte na jednotnú hmotu.",
+    "Do formičky (zľahka vysypanej práškovým cukrom) vtlačte najprv svetlú kokosovú vrstvu, potom tmavú orechovú a prilepte lineckým kolieskom.",
+    "Nechajte stuhnúť v chladničke a potom namáčajte v rozpustenej čokoláde."
+  ],
+  "tipy": [
+    "Podľa autorky sú veľmi sladké, cukru v náplniach môžete pokojne ubrať.",
+    "Pôvodne sa tvarovali v odmerke na kávu; funguje aj formička na úliky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kokosovo-orechove-maskrtenie-delobuchy-r2742"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

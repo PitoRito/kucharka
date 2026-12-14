@@ -1,0 +1,113 @@
+{
+  "id": "nepecene-uliky-s-visnou-a-citronovym-kremom",
+  "nazov": "Nepečené úliky s višňou a citrónovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "ovocie",
+    "alkohol",
+    "kokos"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "pomleté"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "marhuľový džem",
+          "poznamka": "zohriaty"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "z 1 citróna"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "ks",
+          "nazov": "kompotované višne"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "alebo čokoláda"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo s oboma cukrami vyšľahajte do peny, postupne pridajte citrónovú šťavu a krém dajte do chladničky.",
+    "Pomleté sušienky zmiešajte s cukrom a kakaom, pridajte teplý džem, rum a po troškách mlieko, kým sa z cesta nedajú tvarovať guľky. Nechajte pol hodiny v chladničke.",
+    "Formičky vysypte práškovým cukrom a naplňte cestom. Do stredu urobte jamku, naplňte krémom a vložte višňu.",
+    "Úliky klaďte na okrúhle piškóty a posypte kokosom alebo namočte v čokoláde."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-vianocne-pecivo-r316"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

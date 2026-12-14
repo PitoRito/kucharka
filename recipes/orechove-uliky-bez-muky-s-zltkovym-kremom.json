@@ -1,0 +1,98 @@
+{
+  "id": "orechove-uliky-bez-muky-s-zltkovym-kremom",
+  "nazov": "Orechové úliky bez múky so žĺtkovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 20,
+  "ingrediencie": [
+    {
+      "skupina": "Úliky",
+      "polozky": [
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "kakaové sušienky",
+          "poznamka": "pomleté"
+        },
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        },
+        {
+          "nazov": "mlieko",
+          "poznamka": "podľa potreby"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy, cukor a kakao premiešajte, pridajte pomleté sušienky a vidličkou spenené bielky, potom maslo a rum a rukou dobre spracujte. Ak treba, pridajte trochu mlieka.",
+    "Žĺtky vymiešajte s cukrom nad parou do peny a nechajte vychladnúť. Maslo vyšľahajte do peny a vmiešajte žĺtkovú hmotu.",
+    "Formičky pocukrujte a naplňte hmotou, v strede urobte jamku, naplňte krémom a uhlaďte.",
+    "Môžete ich ozdobiť čokoládou alebo podávať len tak."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/orechove-uliky-bez-muky-a-bez-pecenia-r314"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

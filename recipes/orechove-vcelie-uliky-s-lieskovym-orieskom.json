@@ -1,0 +1,90 @@
+{
+  "id": "orechove-vcelie-uliky-s-lieskovym-orieskom",
+  "nazov": "Orechové včelie úliky s lieskovým orieškom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "čokoláda",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 40,
+  "ingrediencie": [
+    {
+      "skupina": "Hmota",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "sušienky",
+          "poznamka": "rozmixované na prach"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "likér"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "vanilková esencia"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "celé"
+        },
+        {
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčanie, nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Orechy, cukor, rozmixované sušienky, likér a vanilku dôkladne premiešajte.",
+    "Postupne prilievajte maslo rozpustené s čokoládou, kým sa z hmoty nedá vytvarovať jedna guľa (prípadne pridajte viac masla). Dajte na 15 minút do chladničky.",
+    "Formičky jemne vysypte práškovým cukrom a vtláčajte do nich menšie kúsky hmoty.",
+    "Do stredu vložte lieskový oriešok, spodok priklopte piškótou a úlik opatrne vyberte. Môžete ho namočiť do rozpustenej čokolády."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/orechove-vcelie-uliky-nepecene-vianocne-cukrovinky-r2465"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

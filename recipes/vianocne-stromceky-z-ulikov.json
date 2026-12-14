@@ -1,0 +1,132 @@
+{
+  "id": "vianocne-stromceky-z-ulikov",
+  "nazov": "Vianočné stromčeky z úlikov",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "krém",
+    "čokoláda"
+  ],
+  "porcie": 30,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Základ",
+      "polozky": [
+        {
+          "mnozstvo": 30,
+          "jednotka": "ks",
+          "nazov": "linecké kolieska",
+          "poznamka": "priemer asi 5 cm, kakaové alebo kúpené guľaté sušienky"
+        },
+        {
+          "nazov": "hmota na nepečené guľky",
+          "poznamka": "podľa obľúbeného receptu, napr. orechové úliky"
+        },
+        {
+          "nazov": "džem",
+          "poznamka": "na prilepenie"
+        },
+        {
+          "nazov": "vaječný likér",
+          "poznamka": "na plnenie, nemusí byť"
+        },
+        {
+          "nazov": "horká čokoláda",
+          "poznamka": "s kúskom stuženého tuku"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "na zdobenie"
+        },
+        {
+          "nazov": "cukrové perličky",
+          "poznamka": "na zdobenie"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém č. 1 (šľahaný)",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "kyslá smotana"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "kokosový puding bez varenia"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor",
+          "poznamka": "alebo podľa chuti"
+        },
+        {
+          "nazov": "potravinárske farbivo",
+          "poznamka": "zelené, ak chcete zelené stromčeky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém č. 2 (pudingový)",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "pistáciový puding"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor",
+          "poznamka": "alebo podľa chuti"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z nepečenej hmoty vytvarujte vo formičke úliky (môžete ich naplniť vaječným likérom) a džemom ich prilepte na linecké kolieska.",
+    "Nechajte ich do druhého dňa spevnieť v chladničke.",
+    "Rozpustite horkú čokoládu s kúskom tuku, každý kus chyťte za koliesko, ponorte hlavou dolu a nechajte čokoládu dobre stuhnúť.",
+    "Krém č. 1: všetky suroviny vyšľahajte spolu. Krém č. 2: z mlieka, pudingu a 50 g cukru uvarte hustý puding a za občasného miešania ho nechajte vychladnúť; maslo vyšľahajte so zvyšným cukrom do peny a po lyžiciach zašľahajte puding.",
+    "Krémom ozdobte úliky zdobiacim vreckom do tvaru stromčeka, nechajte hodinu stuhnúť a posypte kokosom a perličkami."
+  ],
+  "tipy": [
+    "Recept na kolieska a na hmotu úlikov autorka neuvádí – použite vlastný obľúbený (napr. linecké a orechové úliky).",
+    "Krémy sú dve alternatívy; krém č. 1 vystačí asi na 27 stromčekov.",
+    "Formička autorky mala priemer 3,5 cm a výšku 4 cm."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/vianocne-stromceky-r2555"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

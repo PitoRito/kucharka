@@ -1,0 +1,95 @@
+{
+  "id": "nepecene-tortove-lizanky",
+  "nazov": "Nepečené tortové lízanky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "orechy",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "vlašské orechy"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "štipka",
+          "nazov": "škorica"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mäkké"
+        },
+        {
+          "mnozstvo": 3,
+          "mnozstvoDo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "na obaľovanie, prípadne do cesta"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "horká čokoláda"
+        },
+        {
+          "nazov": "cukrové zdobenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty s orechmi rozmixujte, nakoniec pridajte kakao a škoricu. Pridajte kúsky mäkkého masla a rum a rukami vypracujte vláčne cesto (podľa potreby pridajte rum alebo mleté piškóty). Nechajte chvíľu stuhnúť v chladničke.",
+    "Kúsky cesta vytvarujte do šišky, zľahka obaľte v práškovom cukre, zapichnite tyčinku a vtlačte do formičky na lízanky. Lízanky opatrne vyberte, zapichnite do stojana a nechajte poriadne stuhnúť v chladničke, pokojne do druhého dňa.",
+    "Čokoládu nasekajte, dve tretiny rozpustite vo vodnom kúpeli, odstavte a vmiešajte zvyšok. Miešajte, kým sa nerozpustí a neschladí – horká na asi 28 °C, biela na asi 30 °C.",
+    "Lízanky celé namočte, nechajte odkvapkať, a keď čokoláda začne matnieť, ozdobte ich.",
+    "Druhy čokolády používajte postupne; napríklad hubky namočte celé do bielej a potom len klobúčik do horkej."
+  ],
+  "tipy": [
+    "Potrebujete súpravu na tortové lízanky (formičky a tyčinky) a stojan.",
+    "Skladujte v chlade, pred podávaním nechajte pár minút pri izbovej teplote."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-tortove-lizanky-r4876"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

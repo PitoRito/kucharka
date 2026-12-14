@@ -1,0 +1,112 @@
+{
+  "id": "nepecene-vcelie-ule-s-rumovym-kremom",
+  "nazov": "Nepečené včelie úle s rumovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "rum"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "ČL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 35,
+          "jednotka": "ks",
+          "nazov": "okrúhle piškóty"
+        },
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na poliatie, nemusí byť"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Piškóty pomeľte valčekom alebo v mixéri na jemný prášok, pridajte ostatné suroviny na cesto a vypracujte ho.",
+    "Maslo, cukor, žĺtok a rum vymiešajte na hladký krém.",
+    "Menšie kúsky cesta vtláčajte do formičky, rúčkou varešky v nich urobte jamku, naplňte ju krémom a priklopte okrúhlou piškótou.",
+    "Nechajte deň až dva odležať, aby piškóty zmäkli. Úle môžete aj poliať čokoládou."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/nepecene-vcelie-ule-poliate-cokoladou-r4756"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

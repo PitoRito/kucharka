@@ -1,0 +1,123 @@
+{
+  "id": "kokosovi-tucniaci",
+  "nazov": "Kokosoví tučniaci",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "nepečené",
+    "kokos",
+    "alkohol",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Kokosové cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "strúhaný kokos",
+          "poznamka": "jemný"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 80,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "ml",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončenie",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "detské piškóty"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "čokoládová poleva"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balenie",
+          "nazov": "lúpané mandle"
+        },
+        {
+          "nazov": "marcipán",
+          "poznamka": "červený, na zobáčiky"
+        },
+        {
+          "nazov": "cukrové zdobenie",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do misky preosejte cukor, pridajte kokos, maslo izbovej teploty, bielok, rum a mlieko a spracujte cesto. Nechajte ho odpočinúť v chladničke.",
+    "Zmäknuté maslo vyšľahajte s cukrom a vanilkou, pridajte rum a znova vyšľahajte.",
+    "Z kokosovej hmoty tvarujte guľky, obaľte ich v práškovom cukre a vtlačte do formičky. Vyberte, naplňte krémom a priklopte piškótou. Nechajte stuhnúť v chlade.",
+    "Väčšiu časť hniezda natrite polevou, bruško nechajte biele. Na boky prilepte polovičky mandlí a z marcipánu urobte oči a zobáčik."
+  ],
+  "tipy": [
+    "Na tvarovanie potrebujete formičku na osie hniezda (úliky)."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/kokosovy-tucniaci-r3882"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
