@@ -1,0 +1,57 @@
+{
+  "id": "zloutkove-krehulky",
+  "nazov": "Žloutkové křehulky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "pár kapek"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na vymazání formiček"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Žloutky, cukry a citronovou šťávu šlehejte asi 4 minuty, až hmota zhoustne a zesvětlá.",
+    "Lžičkou ji nalijte do vymazaných formiček do poloviny (těsto naběhne).",
+    "Pečte při 150 °C, a jakmile vyběhne (asi 10 minut), stáhněte na 50–70 °C a dosušte asi 10 minut, až jdou vyklepnout."
+  ],
+  "tipy": [
+    "Chutnají jako rakvičky. Na horkovzduch se nevyplatily."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

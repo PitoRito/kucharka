@@ -1,0 +1,64 @@
+{
+  "id": "vanilkove-rohlicky-mala-davka",
+  "nazov": "Vanilkové rohlíčky (malá dávka)",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "klasika"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 110,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalení",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "s vanilkovým cukrem"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto a tvarujte rohlíčky.",
+    "Upečte a ještě teplé obalte v cukru s vanilkou."
+  ],
+  "tipy": [
+    "Teplota v receptu chybí; vanilkové rohlíčky se běžně pečou při 170–180 °C asi 10 minut, jen do světle zlaté."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

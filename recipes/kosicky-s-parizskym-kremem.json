@@ -1,0 +1,121 @@
+{
+  "id": "kosicky-s-parizskym-kremem",
+  "nazov": "Košíčky s pařížským krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké košíčky",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "nebo moučka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "trocha"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "nazov": "džem",
+          "poznamka": "nebo brusinky"
+        },
+        {
+          "nazov": "vanilkový krém",
+          "poznamka": "nebo jiný světlý krém"
+        }
+      ]
+    },
+    {
+      "skupina": "Pařížský krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na polití"
+        },
+        {
+          "nazov": "mandle",
+          "poznamka": "na ozdobu"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z lineckého těsta upečte ve formičkách košíčky.",
+    "Vejce, cukr a kakao šlehejte ve vodní lázni do zhoustnutí (asi 20 minut). Po vychladnutí postupně zašlehejte do másla.",
+    "Na dno dejte marmeládu nebo brusinky, trochu světlého krému a navrch čepičku z pařížského krému.",
+    "Polijte čokoládou a ozdobte mandlí."
+  ],
+  "tipy": [
+    "Teplota pečení v receptu chybí; křehké těsto se obvykle peče při 170–180 °C asi 8–12 minut do světle zlaté barvy."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

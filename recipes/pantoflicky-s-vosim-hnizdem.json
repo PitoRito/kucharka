@@ -1,0 +1,142 @@
+{
+  "id": "pantoflicky-s-vosim-hnizdem",
+  "nazov": "Pantoflíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecké těsto (stačí poloviční dávka)",
+      "polozky": [
+        {
+          "mnozstvo": 250.0,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150.0,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100.0,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "nebo moučka"
+        },
+        {
+          "mnozstvo": 1.0,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "trocha"
+        }
+      ]
+    },
+    {
+      "skupina": "Vršky",
+      "polozky": [
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "podle potřeby více"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "mleté orechy"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podle potřeby"
+        }
+      ]
+    },
+    {
+      "skupina": "Žloutkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trocha"
+        }
+      ]
+    },
+    {
+      "skupina": "Ozdoba",
+      "polozky": [
+        {
+          "nazov": "kandizované čerešne",
+          "poznamka": "nebo višně, kousky"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Do lineckého těsta přidejte trochu ořechů, vykrajujte oválky a upečte.",
+    "Z piškotů, cukru, másla, kakaa, mléka a ořechů vypracujte hmotu; přidávejte máslo a rum, dokud se nepřestane drolit. Vtlačte ji do poloviny otvírací formičky na vosí hnízda.",
+    "Cukr se žloutky uvařte ve vodní lázni na hustý krém, nechte prochladnout a vmíchejte máslo a trochu rumu.",
+    "Na oválek nastříkejte krém, přiklopte vršek a ozdobte krémem a kouskem kandované višně."
+  ],
+  "tipy": [
+    "Teplota pečení v receptu chybí; křehké těsto se obvykle peče při 170–180 °C asi 8–12 minut do světle zlaté barvy."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

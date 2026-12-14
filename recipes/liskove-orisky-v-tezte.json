@@ -1,0 +1,70 @@
+{
+  "id": "liskove-orisky-v-tezte",
+  "nazov": "Lískové oříšky v těstě",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň a obalení",
+      "polozky": [
+        {
+          "nazov": "lieskové orechy",
+          "poznamka": "1 na každou kuličku"
+        },
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "s vanilkou"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto, odštipujte stejné kousky a do každého zabalte jeden oříšek.",
+    "Pečte asi 10–12 minut při 180 °C, dokud spodek kuličky nezrůžoví.",
+    "Horké obalte v cukru s vanilkou."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

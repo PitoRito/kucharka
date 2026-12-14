@@ -1,0 +1,76 @@
+{
+  "id": "marokanky-se-slehackou",
+  "nazov": "Marokánky se šlehačkou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Suroviny",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "ml",
+          "nazov": "smotana na šľahanie"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "kandizované ovocie"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "orechy",
+          "poznamka": "různé"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 20,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Smetanu, cukry a přes cedník prosetou mouku za stálého míchání svařte. Odstavte a vmíchejte ořechy a nakrájené kandované ovoce.",
+    "Na plech s papírem dávejte lžičkou malé hromádky (roztečou se).",
+    "Pečte při asi 150 °C 15–20 minut dozlatova. Teplé můžete nožem upravit do kulata, vychladnutím ztuhnou.",
+    "Spodky namočte v čokoládě."
+  ],
+  "tipy": [
+    "Vyplatí se dělat dvojitou dávku."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

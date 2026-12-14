@@ -1,0 +1,100 @@
+{
+  "id": "parizske-rohlicky-z-bilkove-hmoty",
+  "nazov": "Pařížské rohlíčky z bílkové hmoty",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bielky",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "polohrubá múka",
+          "poznamka": "opravdu jen 10 g"
+        }
+      ]
+    },
+    {
+      "skupina": "Pařížský krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na polití"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bílky s cukrem šlehejte nad párou do zhoustnutí (10–15 minut). Odstavte a vmíchejte ořechy a mouku.",
+    "Stříkejte rohlíčky na papír a pečte při 150 °C asi 10 minut, pak dosušte asi 5 minut při 120 °C.",
+    "Vejce, cukry a kakao šlehejte ve vodní lázni do zhoustnutí (asi 20 minut), po vychladnutí zašlehejte do másla s tukem.",
+    "Krém nastříkejte na rohlíčky a polijte čokoládou."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

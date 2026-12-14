@@ -1,0 +1,87 @@
+{
+  "id": "karamelove-rohlicky-krehke",
+  "nazov": "Karamelové rohlíčky křehké",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo ztužený tuk"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "1 plechovka, vařená 2 hodiny"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na polití"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto a upečte ve formičkách na rohlíčky (hodně naběhnou a jsou velmi křehké).",
+    "Neotevřenou plechovku kondenzovaného mléka vařte 2 hodiny ve vodě (musí být stále ponořená). Po vychladnutí zašlehejte do změklého másla. Přidejte vanilkový cukr.",
+    "Krém nastříkejte na rohlíčky a polijte čokoládou."
+  ],
+  "tipy": [
+    "Teplota pečení v receptu chybí; křehké těsto se obvykle peče při 170–180 °C asi 8–12 minut do světle zlaté barvy.",
+    "Původní recept uvádí 1 plechovku slazeného kondenzovaného mléka (397 g) a 1 máslo (250 g)."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

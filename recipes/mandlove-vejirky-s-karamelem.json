@@ -1,0 +1,90 @@
+{
+  "id": "mandlove-vejirky-s-karamelem",
+  "nazov": "Mandlové vějířky s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté mandle"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "1 plechovka, vařená 2 hodiny"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "mandle",
+          "poznamka": "1 na každý vějířek"
+        },
+        {
+          "nazov": "marcipán",
+          "poznamka": "kupovaný"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto, namačkejte ho do formiček ve tvaru vějířku a upečte.",
+    "Neotevřenou plechovku kondenzovaného mléka vařte 2 hodiny ve vodě (musí být stále ponořená). Po vychladnutí zašlehejte do změklého másla.",
+    "Na dno vějířku položte mandli, nastříkejte krém a navrch dejte marcipán vtlačený do stejné formičky."
+  ],
+  "tipy": [
+    "Teplota pečení v receptu chybí; křehké těsto se obvykle peče při 170–180 °C asi 8–12 minut do světle zlaté barvy.",
+    "Původní recept uvádí 1 plechovku slazeného kondenzovaného mléka (397 g) a 1 máslo (250 g)."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

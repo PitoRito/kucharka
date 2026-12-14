@@ -1,0 +1,128 @@
+{
+  "id": "medove-kornoutky-s-parizskym-kremem",
+  "nazov": "Medové kornoutky s pařížským a karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "med",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.25,
+          "jednotka": "ČL",
+          "nazov": "sóda bikarbóna"
+        }
+      ]
+    },
+    {
+      "skupina": "Pařížský krém",
+      "polozky": [
+        {
+          "mnozstvo": 6,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 350,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "1 plechovka, vařená 2 hodiny"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na namáčení okrajů"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Ze surovin vypracujte těsto, vyválejte a vykrajujte kolečka.",
+    "Pečte po několika kusech asi 4 minuty při 180 °C a ihned je stáčejte kolem kužele do kornoutků, jinak rychle ztvrdnou.",
+    "Vejce, cukry a kakao šlehejte ve vodní lázni do zhoustnutí (asi 20 minut), po vychladnutí zašlehejte do másla s tukem.",
+    "Neotevřenou plechovku kondenzovaného mléka vařte 2 hodiny ve vodě (musí být stále ponořená). Po vychladnutí zašlehejte do změklého másla.",
+    "Kornoutky naplňte krémy (po naplnění změknou) a okraje namočte do čokolády."
+  ],
+  "tipy": [
+    "Původní recept uvádí 1 plechovku slazeného kondenzovaného mléka (397 g) a 1 máslo (250 g)."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "muslicky-s-marcipanem",
+  "nazov": "Mušličky s marcipánem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Linecká kolečka",
+      "polozky": [
+        {
+          "mnozstvo": 500,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "krupicový cukor",
+          "poznamka": "nebo moučka"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "z 1 citronu"
+        },
+        {
+          "nazov": "citrónová šťava",
+          "poznamka": "trocha"
+        }
+      ]
+    },
+    {
+      "skupina": "Marcipán",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "sušené mlieko"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "med"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "olej"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "mandľová aróma"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "ml",
+          "nazov": "voda",
+          "poznamka": "přibližně, opatrně"
+        }
+      ]
+    },
+    {
+      "skupina": "Žloutkový krém",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "trocha"
+        }
+      ]
+    },
+    {
+      "skupina": "Barva",
+      "polozky": [
+        {
+          "nazov": "potravinárske farbivo",
+          "poznamka": "červené, pár kapek"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Z lineckého těsta vykrajujte kolečka a pečte asi 6 minut při 180 °C.",
+    "Sušené mléko a cukr prosejte, přidejte med, olej, arómu a po troškách vodu. Důkladně propracujte do hustoty plastelíny (plát se při zvednutí nesmí trhat).",
+    "Marcipán vtlačte do formiček ve tvaru mušle (můžete použít i kupovaný).",
+    "Cukr se žloutky uvařte ve vodní lázni na hustý krém, nechte prochladnout a vmíchejte máslo a trochu rumu. Můžete ho obarvit dorůžova.",
+    "Na kolečko nastříkejte krém a přiklopte marcipánovou mušličkou."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

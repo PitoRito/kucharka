@@ -1,0 +1,112 @@
+{
+  "id": "orechy-s-karamelovym-kremem",
+  "nazov": "Ořechy s karamelovým krémem",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 170,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 130,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "nebo napůl se ztuženým tukem"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "nazov": "citrónová kôra",
+          "poznamka": "podle chuti"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 397,
+          "jednotka": "g",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "1 plechovka, vařená 2 hodiny"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "hrsť",
+          "nazov": "mleté orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na potření"
+        },
+        {
+          "nazov": "mleté orechy",
+          "poznamka": "na obalení"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte těsto, vtlačte ho do formiček na ořechy a upečte.",
+    "Neotevřenou plechovku kondenzovaného mléka vařte 2 hodiny ve vodě (musí být stále ponořená). Po vychladnutí zašlehejte do změklého másla. Přidejte vanilkový cukr a hrst ořechů (stačí jen část krému).",
+    "Polovinu skořápek potřete čokoládou a obalte v ořeších.",
+    "Vždy jednu obalenou a jednu suchou polovinu slepte krémem."
+  ],
+  "tipy": [
+    "Teplota pečení v receptu chybí; křehké těsto se obvykle peče při 170–180 °C asi 8–12 minut do světle zlaté barvy.",
+    "Původní recept uvádí 1 plechovku slazeného kondenzovaného mléka (397 g) a 1 máslo (250 g)."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

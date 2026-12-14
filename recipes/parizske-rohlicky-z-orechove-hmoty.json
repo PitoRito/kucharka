@@ -1,0 +1,89 @@
+{
+  "id": "parizske-rohlicky-z-orechove-hmoty",
+  "nazov": "Pařížské rohlíčky z ořechové hmoty",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Těsto",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "hladká múka"
+        }
+      ]
+    },
+    {
+      "skupina": "Pařížský krém",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 30,
+          "jednotka": "g",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Dokončení",
+      "polozky": [
+        {
+          "nazov": "čokoláda",
+          "poznamka": "na polití"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny smíchejte a sáčkem stříkejte na papír proužky asi 1 cm široké (těsto se roztéká).",
+    "Pečte při 150 °C asi 10 minut a dosušte asi 5 minut při 120 °C (větší kusy déle, 20–25 minut).",
+    "Sundávejte až po částečném vychladnutí, jinak se spodky trhají.",
+    "Vejce, cukr a kakao šlehejte ve vodní lázni do zhoustnutí (asi 20 minut). Po vychladnutí postupně zašlehejte do másla.",
+    "Krém nastříkejte na rohlíčky a polijte čokoládou. Těsto pod krémem změkne."
+  ],
+  "zdroj": {
+    "nazov": "Dorty, řezy, dobroty – Vánoční cukroví pečené",
+    "url": "https://zorka.estranky.cz/clanky/recepty/vanocni-cukrovi-pecene.html"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
