@@ -1,0 +1,96 @@
+{
+  "id": "plnene-kakaove-oriesky-s-rumovym-kremom",
+  "nazov": "Plnené kakaové oriešky s rumovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 280,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 40,
+          "jednotka": "g",
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Plnka",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "nazov": "rum"
+        },
+        {
+          "nazov": "kakao"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín vypracujte cesto a tenko ho natlačte do formičiek.",
+    "Pečte v predhriatej rúre pri 160 °C asi 8–10 minút.",
+    "Suroviny na plnku zmiešajte, vychladnuté polovičky ňou zlepte a obaľte v práškovom cukre."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky.",
+    "Množstvo rumu a kakaa do plnky recept neuvádza; pridávajte podľa chuti."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/plnene-oriesky-r2874"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

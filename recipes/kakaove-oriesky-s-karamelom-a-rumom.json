@@ -1,0 +1,95 @@
+{
+  "id": "kakaove-oriesky-s-karamelom-a-rumom",
+  "nazov": "Kakaové oriešky s karamelom a rumom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 420,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "rum",
+          "poznamka": "pre deti rumová esencia"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "sladené kondenzované mlieko",
+          "poznamka": "uvarené na karamel, alebo kúpené karamelové"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vymiešajte s cukrom do peny, pridajte orechy, múku zmiešanú s kakaom a rum. Cesto nechajte v chladničke najlepšie cez noc.",
+    "Cesto vtláčajte prstom do nevymastených formičiek a pečte pri 180 °C presne 15 minút.",
+    "Nechajte asi 5 minút vychladnúť vo formičkách, potom ich vyklopte na papier.",
+    "Kondenzované mlieko varte v plechovke asi 2,5 hodiny (alebo použite hotové karamelové). Maslo vymiešajte do peny a postupne pridajte karamel.",
+    "Oriešky naplňte krémom, zlepte a obaľte v práškovom cukre."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky.",
+    "Plechovku varte stále ponorenú vo vode."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/vianocne-pecivo-oriesky-s-karamelovym-kremom-r2937"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

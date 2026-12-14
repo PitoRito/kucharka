@@ -1,0 +1,108 @@
+{
+  "id": "popoluskin-oriesok-s-karamelom",
+  "nazov": "Popoluškin oriešok s karamelom a čokoládou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "karamel",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 180,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 240,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "žĺtok"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mletá škorica"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "mleté klinčeky"
+        }
+      ]
+    },
+    {
+      "skupina": "Karamelový krém",
+      "polozky": [
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "plechovka",
+          "nazov": "karamelizované kondenzované mlieko"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva a zdobenie",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "nazov": "strúhaný kokos",
+          "poznamka": "zafarbený nazeleno"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín vypracujte cesto a nechajte ho odležať do druhého dňa.",
+    "Plňte ním formičky a pečte pri 160 °C asi 7 minút.",
+    "Maslo vyšľahajte a po lyžiciach zašľahajte karamelové mlieko.",
+    "Vychladnuté polovičky zlepte krémom tak, aby bola špička mierne pootvorená, a krém v nej posypte zeleným kokosom.",
+    "Nechajte stuhnúť v chladničke a spodok orieška namáčajte do polevy z čokolády rozpustenej s tukom vo vodnom kúpeli."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/popoluskin-oriesok-r5200"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

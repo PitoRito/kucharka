@@ -1,0 +1,112 @@
+{
+  "id": "oriesky-s-kavovym-kremom",
+  "nazov": "Oriešky s kávovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "káva",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 70,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "kakao",
+          "poznamka": "na prifarbenie"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "ČL",
+          "nazov": "prášok do pečiva"
+        },
+        {
+          "nazov": "polohrubá múka",
+          "poznamka": "na vtláčanie"
+        },
+        {
+          "nazov": "olej",
+          "poznamka": "na formičky"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 8,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "nazov": "instantná káva",
+          "poznamka": "prášková, podľa chuti"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto trpezlivo zmiešajte rukami, kým sa nespoja.",
+    "Formičky jemne vymastite olejom. Maličké kúsky cesta z jednej strany namočte do polohrubej múky a tenko vtlačte do formičiek, aby po upečení zostala jamka na krém.",
+    "Pečte pri 180 °C asi 8–9 minút, nechajte trochu vychladnúť a vyklepnite.",
+    "Vajcia s cukrom a vanilkou šľahajte nad parou na hustý biely krém, vmiešajte kávu a za občasného miešania nechajte vychladnúť.",
+    "Zašľahajte maslo izbovej teploty, krém krátko schlaďte a plňte ním oriešky. Podľa chuti ich pocukrujte."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/oriesky-s-kavovym-kremom-r6056"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

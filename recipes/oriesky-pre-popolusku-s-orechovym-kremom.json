@@ -1,0 +1,110 @@
+{
+  "id": "oriesky-pre-popolusku-s-orechovym-kremom",
+  "nazov": "Oriešky pre Popolušku s orechovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 0.5,
+          "jednotka": "balíček",
+          "nazov": "prášok do pečiva"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "mlieko"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "nazov": "rumová aróma"
+        },
+        {
+          "mnozstvo": 125,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Zo surovín na cesto vypracujte hladké cesto.",
+    "Do nevymastených formičiek vtlačte kúsky cesta, položte ich na plech a pečte v predhriatej rúre pri 180 °C 15–18 minút. Nechajte vychladnúť a až potom vyklopte.",
+    "Vajce, mlieko, lyžicu cukru, orechy a trochu arómy uvarte nad parou na hustú kašu a nechajte vychladnúť.",
+    "Maslo vymiešajte so 100 g cukru a po lyžiciach zašľahajte vychladnutú kašu.",
+    "Polovičky slepujte krémom a obaľte v práškovom cukre."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky.",
+    "V zozname surovín je jedno vajce; podľa postupu patrí do náplne."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/3-oriesky-pre-popolusku-r5989"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

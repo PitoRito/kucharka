@@ -1,0 +1,101 @@
+{
+  "id": "oriesky-pre-popolusku-s-piskotovou-naplnou",
+  "nazov": "Oriešky pre Popolušku s piškótovou náplňou",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "čokoláda"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "casPripravy": 35,
+  "casVarenia": 7,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "krupicový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Náplň",
+      "polozky": [
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 1.5,
+          "jednotka": "PL",
+          "nazov": "práškový cukor"
+        },
+        {
+          "nazov": "maslo",
+          "poznamka": "kúsok veľkosti orecha"
+        },
+        {
+          "nazov": "voda",
+          "poznamka": "kvapka"
+        }
+      ]
+    },
+    {
+      "skupina": "Poleva",
+      "polozky": [
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "čokoláda na varenie"
+        },
+        {
+          "mnozstvo": 50,
+          "jednotka": "g",
+          "nazov": "stužený tuk"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Vypracujte linecké cesto, plňte ním formičky a pečte pri 180 °C asi 7 minút. Nechajte vychladnúť.",
+    "Suroviny na náplň zmiešajte, natierajte na polovičky a po dvoch ich zlepujte.",
+    "Špičky namočte do polevy z rozpustenej čokolády s tukom a nechajte stuhnúť."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/oriesky-pre-popolusku-r4809"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

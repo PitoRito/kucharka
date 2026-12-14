@@ -1,0 +1,106 @@
+{
+  "id": "tri-oriesky-pre-popolusku-s-pudingovym-kremom",
+  "nazov": "Tri oriešky pre Popolušku s pudingovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém",
+    "alkohol"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 320,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 400,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        },
+        {
+          "mnozstvo": 4,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "PL",
+          "nazov": "rum"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 160,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "balíček",
+          "nazov": "vanilkový puding"
+        },
+        {
+          "mnozstvo": 750,
+          "jednotka": "ml",
+          "nazov": "mlieko"
+        },
+        {
+          "nazov": "rum",
+          "poznamka": "podľa chuti"
+        }
+      ]
+    },
+    {
+      "skupina": "Na posypanie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vymiešajte s cukrom do peny, pridajte kakao, rum, orechy a nakoniec múku. Cesto nechajte v chlade najlepšie cez noc.",
+    "Plňte ním formičky a v strede urobte malú jamku na plnku.",
+    "Pečte v predhriatej rúre pri 180 °C asi 15 minút.",
+    "V mlieku uvarte pudingy a nechajte vychladnúť. Maslo vyšľahajte s cukrom a postupne zašľahajte puding a rum.",
+    "Krém natrite na jednu polovičku, priložte druhú a posypte práškovým cukrom."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/tri-oriesky-pre-popolusku-r189"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}

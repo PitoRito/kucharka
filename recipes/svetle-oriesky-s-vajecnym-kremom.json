@@ -1,0 +1,103 @@
+{
+  "id": "svetle-oriesky-s-vajecnym-kremom",
+  "nazov": "Svetlé oriešky s vaječným krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hladká múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "hrubá múka"
+        },
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 250,
+          "jednotka": "g",
+          "nazov": "mleté orechy"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        }
+      ]
+    },
+    {
+      "skupina": "Krém",
+      "polozky": [
+        {
+          "mnozstvo": 4,
+          "jednotka": "ks",
+          "nazov": "vajce"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "kryštálový cukor"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "balíček",
+          "nazov": "vanilkový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "práškový cukor",
+          "poznamka": "alebo kakao na poprášenie"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Suroviny na cesto spracujte do gule; netreba ju chladiť.",
+    "Kúsky cesta vtláčajte do formičiek tenko potretých olejom tak, aby v strede zostalo miesto na krém.",
+    "Pečte v predhriatej rúre pri 180 °C asi 8–10 minút, nechajte vychladnúť a vyklopte.",
+    "Vajcia s cukrom a vanilkou šľahajte nad parou asi 10 minút do zhustnutia a nechajte vychladnúť.",
+    "Maslo vyšľahajte a vmiešajte vaječnú hmotu. Krémom pomocou vrecka plňte oriešky a zlepujte ich.",
+    "Obaľte v práškovom cukre alebo len poprášte cukrom či kakaom."
+  ],
+  "tipy": [
+    "Potrebujete formičky na oriešky."
+  ],
+  "zdroj": {
+    "nazov": "NajRecept.sk",
+    "url": "https://najrecept.topky.sk/tip/recept/plnene-svetle-oriesky-obalene-v-praskovom-cukre-r4773"
+  },
+  "pridane": "2026-12-11",
+  "zalozky": [
+    "Sladké"
+  ]
+}
