@@ -1,0 +1,56 @@
+{
+  "id": "osie-uly",
+  "nazov": "Osie úly",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "nepečené",
+    "drobné",
+    "čokoláda",
+    "Vianoce"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "mnozstvo": 300,
+          "jednotka": "g",
+          "nazov": "mleté piškóty"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "PL",
+          "nazov": "kakao"
+        },
+        {
+          "mnozstvo": 100,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 120,
+          "jednotka": "g",
+          "nazov": "maslo"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo rozpustite a nechajte mierne vychladnúť.",
+    "Mleté piškóty zmiešajte s kakaom a práškovým cukrom.",
+    "Pridajte rozpustené maslo a všetko dobre premiešajte, aby sa zmes spojila.",
+    "Z hmoty tvarujte malé hniezdečká alebo guľky a preložte ich na tanier alebo tácku.",
+    "Dajte aspoň na 1–2 hodiny stuhnúť do chladničky."
+  ],
+  "tipy": [
+    "Postup je domyslený, pôvodný zápis obsahuje len suroviny. Pri tvarovaní skúste, či sa hmota drží. Ak je suchá, môžete pridať trochu mlieka alebo rumu, ak je príliš mastná, trochu piškótov."
+  ],
+  "zdroj": {
+    "nazov": "Vlastný recept"
+  },
+  "pridane": "2026-12-15",
+  "zalozky": [
+    "Sladké"
+  ]
+}
