@@ -29,7 +29,7 @@ Optional fields: `popis`, `casPripravy`, `casVarenia` (minutes), `narocnost`, `j
 
 - The user can edit recipes on the site, which commits to this repo: always `git pull --rebase` before changing anything.
 - Tags the user adds with "+ štítok" are personal (stored with the notes); the editor changes the recipe's own public `stitky`.
-- Favourites, notes and "Komentár pre Claude" are in the private repo `PitoRito/kucharka-data` (`udaje.json`). Never copy its contents into this public repo.
+- Favourites, notes, tried marks, ratings and "Komentár pre Claude" are in the private repo `PitoRito/kucharka-data` (`udaje.json`). Never copy its contents into this public repo yourself. The one exception is by the user's choice and done by the site, not by you: when the owner is logged in, her tried marks, ratings and notes are published to `assets/petra.json` (shown to everyone as "Petra odskúšala", "Komentár od Petry"); favourites and comments for Claude stay private. Visitors keep their own marks only in their browser. Don't edit `petra.json` by hand.
 - "spracuj komentáre": run `python tools/komentare.py` to list them; after making a change run `python tools/komentare.py --hotovo <id>`.
 - Same-dish versions are grouped in `assets/verzie.json` (`nazov`, `verzie`, `odporucany`). The recommended recipe has `"odporucanie": true` and says it was compiled by Claude. When adding a recipe for a dish that is already there, add it to the group.
 

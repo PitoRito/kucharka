@@ -110,6 +110,27 @@ async function jednaSynchronizacia() {
   throw new Error("údaje sa stále menia");
 }
 
+// Zverejní Petrine vyskúšané, hodnotenia a poznámky do assets/petra.json (obľúbené a komentáre pre Claude nie).
+async function publikuj() {
+  const cielova = {};
+  const moje = nacitaj("moje", {});
+  for (const id of Object.keys(moje).sort()) {
+    const cast = verejnaCast(moje[id]);
+    if (Object.keys(cast).length) cielova[id] = cast;
+  }
+  for (let pokus = 0; pokus < 3; pokus++) {
+    const tam = await citajSubor(GH.web, "assets/petra.json");
+    if (odtlacok(tam.data ?? {}) === odtlacok(cielova)) return;
+    try {
+      await zapisSubor(GH.web, "assets/petra.json", cielova, tam.sha, "Petrine označenia");
+      return;
+    } catch (chyba) {
+      if (chyba.status !== 409 && chyba.status !== 422) throw chyba;
+    }
+  }
+  throw new Error("verejné označenia sa stále menia");
+}
+
 function synchronizuj() {
   clearTimeout(casovacSync);
   casovacSync = null;
@@ -118,6 +139,7 @@ function synchronizuj() {
     nastavStav("Synchronizujem…");
     try {
       const zmeneneTu = await jednaSynchronizacia();
+      await publikuj();
       nastavStav("Synchronizované ✓");
       pocitadlo();
       // Prekresliť, len keď používateľka práve nepíše.

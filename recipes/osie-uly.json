@@ -12,6 +12,7 @@
   "jednotkaPorcii": "Násobok receptu:",
   "ingrediencie": [
     {
+      "skupina": "Cesto",
       "polozky": [
         {
           "mnozstvo": 300,
@@ -31,31 +32,44 @@
         {
           "mnozstvo": 120,
           "jednotka": "g",
-          "nazov": "maslo"
+          "nazov": "maslo",
+          "poznamka": "mierne povolené, izbovej teploty"
         }
-      ],
-      "nazov": "Hmota"
+      ]
     },
     {
-      "nazov": "Plnka",
+      "skupina": "Krém",
       "polozky": [
         {
-          "nazov": "maslovo salkový krém",
-          "poznamka": "maslo a salko 1:1"
+          "nazov": "maslo",
+          "poznamka": "rovnaké množstvo ako salka, 1:1"
+        },
+        {
+          "nazov": "salko",
+          "poznamka": "rovnaké množstvo ako masla, 1:1"
+        },
+        {
+          "mnozstvo": 1,
+          "jednotka": "ČL",
+          "nazov": "cukor"
+        }
+      ]
+    },
+    {
+      "skupina": "Na dokončenie",
+      "polozky": [
+        {
+          "nazov": "piškóty",
+          "poznamka": "na zaklapnutie úlikov"
         }
       ]
     }
   ],
   "postup": [
-    "Maslo rozpustite a nechajte mierne vychladnúť.",
-    "Mleté piškóty zmiešajte s kakaom a práškovým cukrom.",
-    "Pridajte rozpustené maslo a všetko dobre premiešajte, aby sa zmes spojila.",
-    "Z hmoty tvarujte malé hniezdečká alebo guľky a preložte ich na tanier alebo tácku.",
-    "Dajte aspoň na 1–2 hodiny stuhnúť do chladničky.",
-    "Stuhnuté hniezdečká naplňte [maslovo salkovým krémom](recept:maslovo-salkovy-krem)."
-  ],
-  "tipy": [
-    "Postup je domyslený, pôvodný zápis obsahuje len suroviny. Pri tvarovaní skúste, či sa hmota drží. Ak je suchá, môžete pridať trochu mlieka alebo rumu, ak je príliš mastná, trochu piškótov."
+    "Všetky suroviny na cesto vypracujte do nedrobiaceho sa cesta. Maslo nerozpúšťajte, použite mierne povolené, izbovej teploty.",
+    "Dajte na 1–2 hodiny do chladničky.",
+    "Pripravte si [maslovo salkový krém](recept:maslovo-salkovy-krem).",
+    "Cestom naplňte formičky na úliky (ak sa lepí, použite potravinársku fóliu), plňte krémom a zaklapnite piškótou."
   ],
   "zdroj": {
     "nazov": "Vlastný recept"

@@ -30,6 +30,20 @@ function uloz(kluc, hodnota) {
 
 const mojeUdaje = (id) => nacitaj("moje", {})[id] ?? {};
 
+// Petrine označenia, ktoré vidia všetci (súbor assets/petra.json). Obľúbené a komentáre pre Claude v ňom nie sú.
+let petra = {};
+
+function verejnaCast(moje) {
+  const vysledok = {};
+  if (moje.vyskusane) vysledok.vyskusane = true;
+  if (moje.hodnotenie) vysledok.hodnotenie = moje.hodnotenie;
+  if (moje.poznamka?.trim()) vysledok.poznamka = moje.poznamka.trim();
+  return vysledok;
+}
+
+// Prihlásená majiteľka vidí svoje zmeny hneď, ostatní to, čo je zverejnené.
+const petrine = (id) => (prihlasena() ? verejnaCast(mojeUdaje(id)) : petra[id] ?? {});
+
 function ulozMoje(id, zmena) {
   const vsetko = nacitaj("moje", {});
   const casy = { ...vsetko[id]?._t };
@@ -166,6 +180,7 @@ function karta(r) {
     el("div", {},
       el("h2", {}, (moje.oblubene ? "❤ " : "") + (moje.vyskusane ? "✓ " : "") + r.nazov),
       r.odporucanie ? el("p", { className: "odporucanie" }, "★ Odporúčanie od Claude") : null,
+      !prihlasena() && petrine(r.id).vyskusane ? el("p", { className: "petra-stitok" }, "✓ Petra odskúšala") : null,
       el("p", { className: "tlmeny" }, info.join(" · ")),
       el("div", { className: "stitky" }, stitkyReceptu(r).map((s) => el("span", { className: "stitok" }, s)))
     )
@@ -308,11 +323,28 @@ function odskrtavaci(text) {
   return el("li", {}, el("label", {}, el("input", { type: "checkbox" }), el("span", {}, text)));
 }
 
-function mojBlok(r) {
+// Čo o recepte zverejnila Petra: vyskúšané, hodnotenie a komentár.
+function petrinBlok(r) {
+  const blok = el("section", { className: "petra" });
+  function prekresli() {
+    const p = petrine(r.id);
+    const casti = [
+      p.vyskusane ? el("p", {}, "✓ Petra odskúšala") : null,
+      p.hodnotenie ? el("p", {}, `Petra dala ${"★".repeat(p.hodnotenie)}${"☆".repeat(5 - p.hodnotenie)}`) : null,
+      p.poznamka ? [el("h3", {}, "Komentár od Petry"), el("p", { className: "komentar-petry" }, p.poznamka)] : null
+    ].flat().filter(Boolean);
+    blok.replaceChildren(...(casti.length ? [el("h2", {}, "Petra o tomto recepte"), ...casti] : []));
+  }
+  prekresli();
+  blok.obnov = prekresli;
+  return blok;
+}
+
+function mojBlok(r, poZmene) {
   const blok = el("section", { className: "moje" });
   function prekresli() {
     const moje = mojeUdaje(r.id);
-    const zmen = (zmena) => { ulozMoje(r.id, zmena); prekresli(); };
+    const zmen = (zmena) => { ulozMoje(r.id, zmena); prekresli(); poZmene?.(); };
     blok.replaceChildren(...[
       el("h2", {}, "Moje poznámky"),
       el("div", { className: "akcie" },
@@ -328,8 +360,11 @@ function mojBlok(r) {
       el("textarea", {
         rows: 3, value: moje.poznamka ?? "", placeholder: "Čo nabudúce zmeniť, komu chutilo…",
         "aria-label": "Poznámka k receptu",
-        oninput: (e) => ulozMoje(r.id, { poznamka: e.target.value })
+        oninput: (e) => { ulozMoje(r.id, { poznamka: e.target.value }); poZmene?.(); }
       }),
+      el("p", { className: "tlmeny" }, prihlasena()
+        ? "Vyskúšané, hodnotenie a poznámka sú verejné: všetci ich uvidia ako Petrine. Obľúbené a komentár pre Claude zostávajú súkromné."
+        : "Obľúbené, vyskúšané, hodnotenie aj poznámku vidíte iba vy."),
       prihlasena() ? [
         el("h3", {}, "Komentár pre Claude"),
         el("textarea", {
@@ -372,6 +407,7 @@ function zobrazRecept(id) {
 
   let porcie = nacitaj("nakup", {})[r.id] ?? r.porcie;
   const ingrediencie = el("div");
+  const petrinBlokEl = petrinBlok(r);
 
   function prekresliIngrediencie() {
     const zaskrtnute = [...ingrediencie.querySelectorAll("input")].map((i) => i.checked);
@@ -451,7 +487,8 @@ function zobrazRecept(id) {
     ),
     zdroj || "",
     blokVerzii(r),
-    mojBlok(r)
+    petrinBlokEl,
+    mojBlok(r, () => petrinBlokEl.obnov())
   );
   prekresliIngrediencie();
 
@@ -638,6 +675,7 @@ async function start() {
   try {
     zalozky = await nacitajJson("assets/zalozky.json");
     verzie = await nacitajJson("assets/verzie.json");
+    petra = await nacitajJson("assets/petra.json").catch(() => ({}));
     const idcka = await nacitajJson("recipes/index.json");
     recepty = await nacitajRecepty(idcka);
     chybajuce = idcka.length - recepty.length;

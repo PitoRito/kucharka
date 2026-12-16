@@ -1,366 +1,365 @@
 [
- {
-  "nazov": "Makrónky",
-  "odporucany": "odporucane-makronky",
-  "verzie": [
-   "makronky-jednoduche",
-   "makronky-zaklad-matt-adlard",
-   "malinove-makronky-s-ganache",
-   "limetkove-makronky-s-ruby",
-   "makronky-so-slanym-arasidom",
-   "makronky-riesenie-problemov",
-   "boruvkove-makronky-skorapky",
-   "malinove-makronky-z-bielej-cokolady",
-   "pistaciove-makronky-s-jahodovo-rebarborovym-gelem",
-   "kavove-makronky-s-mocha-ganache",
-   "makronky-italskou-metodou",
-   "malinovo-pistaciove-makronky"
-  ]
- },
- {
-  "nazov": "Machová torta",
-  "odporucany": "odporucane-machova-torta",
-  "verzie": [
-   "machova-torta-so-spenatom",
-   "machova-torta-so-spenatom-a-snehom",
-   "machova-torta-s-jogurtovym-kremom",
-   "mechove-rezy-s-malinovym-zele",
-   "mechovy-dortik-s-mascarpone",
-   "mechacek-s-mascarpone-a-boruvkami"
-  ]
- },
- {
-  "nazov": "Veterníky",
-  "odporucany": "odporucane-veterniky",
-  "verzie": [
-   "andreine-veterniky",
-   "karamelove-veterniky-vikendove-pecenie",
-   "karamelovy-veternik-z-plechu",
-   "cokoladove-vetrniky-s-malinami",
-   "vetrnicky-carachoux"
-  ]
- },
- {
-  "nazov": "Karamelový krém",
-  "odporucany": "odporucane-karamelovy-krem",
-  "verzie": [
-   "karamelovy-krem-do-veternikov",
-   "karamelovy-krem-na-tortu",
-   "karamelovy-krem-z-3-surovin",
-   "karamelovy-krem-zo-salka",
-   "salko-maslovy-krem",
-   "karamelovy-krem-s-mascarpone"
-  ]
- },
- {
-  "nazov": "Lasagne",
-  "odporucany": "odporucane-lasagne",
-  "verzie": [
-   "lasagne-bolonske",
-   "lasagne-bravcove-s-hribmi",
-   "lasagne-pre-zaciatocnikov",
-   "lasagne-telacie-so-salviou"
-  ]
- },
- {
-  "nazov": "Ostrokyslá polievka",
-  "odporucany": "odporucane-ostrokysla-polievka",
-  "verzie": [
-   "ostrokysla-pekingska",
-   "ostrokysla-polievka",
-   "ostrokysla-rychla"
-  ]
- },
- {
-  "nazov": "Špargľová polievka",
-  "odporucany": "odporucane-spargla-polievka",
-  "verzie": [
-   "spargla-kremova-polievka",
-   "spargla-polievka-s-medvedim-cesnakom",
-   "spargla-polievka-so-susenou-sunkou"
-  ]
- },
- {
-  "nazov": "Osie hniezda",
-  "odporucany": "odporucane-osie-hniezda",
-  "verzie": [
-   "osie-hniezda-kakaove",
-   "osie-hniezda-orechove",
-   "osie-hniezda-so-zltkovym-kremom",
-   "vosie-hniezda-piskotove",
-   "malinove-vcelie-uliky",
-   "snickers-uliky",
-   "malinove-uly-s-pistaciovym-kremom",
-   "vcelie-uliky-styri-prichute",
-   "pistaciove-uly",
-   "malinova-vosi-hnizda",
-   "vosi-hnizda-z-detskych-piskotu",
-   "orechove-ulky",
-   "vosi-uly-z-maminina-sesitu",
-   "orechove-uly-s-kavou-a-kakaem",
-   "nepecene-vcelie-ule-s-rumovym-kremom",
-   "orechove-vcelie-uliky-s-lieskovym-orieskom",
-   "orechove-uliky-s-bielkom",
-   "nepecene-uliky-s-visnou-a-citronovym-kremom",
-   "orechove-uliky-bez-muky-s-zltkovym-kremom",
-   "osie-hniezda-s-rumovym-zltkovym-kremom",
-   "osie-hniezda-s-herou",
-   "osie-hniezda-z-mletych-piskot"
-  ]
- },
- {
-  "nazov": "Cesto na pizzu",
-  "odporucany": "odporucane-cesto-na-pizzu",
-  "verzie": [
-   "pizza-anestis",
-   "pizza-cesto-den-vopred",
-   "pizza-cesto-z-chladnicky",
-   "pizza-tenka"
-  ]
- },
- {
-  "nazov": "Dukátové buchtičky",
-  "odporucany": "odporucane-dukatove-buchticky",
-  "verzie": [
-   "dukatove-buchticky",
-   "dukatove-buchticky-s-hrozienkami",
-   "dukatove-buchticky-s-vanilkovym-pudingom"
-  ]
- },
- {
-  "nazov": "Laskonky",
-  "odporucany": "odporucane-laskonky",
-  "verzie": [
-   "domace-laskonky",
-   "erhartove-laskonky",
-   "orechove-laskonky-s-kavovym-kremom",
-   "krehke-laskonky-s-orechovym-kremem",
-   "kokosove-laskonky-s-karamelovym-kremom",
-   "laskonky-gabi",
-   "laskonky-s-pralinkovym-kremom"
-  ]
- },
- {
-  "nazov": "Domáca kinderláda",
-  "odporucany": "odporucane-kinderlada",
-  "verzie": [
-   "domaca-kinderlada",
-   "domaca-kinderlada-orieskova"
-  ]
- },
- {
-  "nazov": "Kinder Bueno rezy",
-  "odporucany": "odporucane-kinder-bueno-rezy",
-  "verzie": [
-   "kinder-bueno-rez",
-   "kinder-bueno-rezy"
-  ]
- },
- {
-  "nazov": "Pistáciová torta",
-  "odporucany": "odporucane-pistaciova-torta",
-  "verzie": [
-   "pistaciova-torta-s-malinami",
-   "pistaciova-torta-vikendove-pecenie",
-   "nepecena-pistaciova-torta",
-   "torta-s-pistaciovou-penou",
-   "pistaciovy-entremet",
-   "pistaciovy-mousse-cake-s-mangom",
-   "pistaciova-torta-s-mascarpone-malinami-a-jahodami"
-  ]
- },
- {
-  "nazov": "Pistáciový cheesecake",
-  "odporucany": "odporucane-pistaciovy-cheesecake",
-  "verzie": [
-   "pistaciovy-cheesecake",
-   "nepeceny-pistaciovy-cheesecake"
-  ]
- },
- {
-  "nazov": "Lotus cheesecake",
-  "odporucany": "odporucane-lotus-cheesecake",
-  "verzie": [
-   "lotus-cheesecake-jednoduchy",
-   "nepecena-lotus-torta",
-   "nepeceny-lotus-cheesecake-s-cokoladou"
-  ]
- },
- {
-  "nazov": "Míša torta",
-  "odporucany": "odporucane-misa-torta",
-  "verzie": [
-   "tvarohova-torta-misa",
-   "pruhovana-misa-torta",
-   "nepecena-misa-torticka"
-  ]
- },
- {
-  "nazov": "Banánový chlebíček",
-  "odporucany": "odporucane-bananovy-chlebicek",
-  "verzie": [
-   "bananovy-chlebicek-so-slanym-karamelom",
-   "kakaovy-bananovy-chlebicek"
-  ]
- },
- {
-  "nazov": "Maková torta",
-  "odporucany": "odporucane-makova-torta",
-  "verzie": [
-   "makova-torta-s-bielou-cokoladou",
-   "makova-torta-s-citronovym-mascarpone"
-  ]
- },
- {
-  "nazov": "Čokoládová poleva",
-  "odporucany": "odporucane-cokoladova-poleva",
-  "verzie": [
-   "poleva-zo-smotany",
-   "maslova-cokoladova-poleva",
-   "kakaova-poleva",
-   "poleva-s-rastlinnym-tukom",
-   "domaca-mliecna-poleva"
-  ]
- },
- {
-  "nazov": "Citrónový krém",
-  "odporucany": "odporucane-citronovy-krem",
-  "verzie": [
-   "lemon-curd",
-   "citronovy-krem-s-maslom"
-  ]
- },
- {
-  "nazov": "Parížske rožky",
-  "odporucany": "odporucane-parizske-rozky",
-  "verzie": [
-   "parizske-rozky",
-   "parizske-rozky-orechove",
-   "parizske-rozky-s-maslovym-kremom",
-   "parizske-rozky-z-formicky",
-   "makove-a-kokosove-ovocne-rozky",
-   "parizske-rozky-z-orechoveho-cesta",
-   "parizske-rohlicky-zaneta",
-   "parizske-rohlicky-pres-paru",
-   "parizske-rohlicky-s-bilou-cokoladou",
-   "parizske-rohlicky-s-krem-nad-parou",
-   "parizske-rohlicky-z-bilkove-hmoty",
-   "parizske-rohlicky-z-orechove-hmoty"
-  ]
- },
- {
-  "nazov": "Medové trubičky",
-  "odporucany": "odporucane-medove-trubicky",
-  "verzie": [
-   "medove-trubicky",
-   "medove-trubicky-s-pudingovo-karamelovym-kremom",
-   "medove-trubicky-s-karamelovou-naplnou",
-   "medove-kornoutky-s-karamelovym-kremem",
-   "medove-kornoutky-s-parizskym-kremem"
-  ]
- },
- {
-  "nazov": "Orechové trubičky",
-  "odporucany": "odporucane-orechove-trubicky",
-  "verzie": [
-   "orechove-nepecene-trubicky",
-   "nepecene-trubicky-s-karamelovym-salkom",
-   "orechove-trubicky-s-karamelovym-kremom",
-   "plnene-trubicky-s-karamelovym-salkem",
-   "orechove-trubicky-plnene-karamelovym-kremem"
-  ]
- },
- {
-  "nazov": "Mandľové trubičky",
-  "odporucany": "odporucane-mandlove-trubicky",
-  "verzie": [
-   "mandlove-trubicky",
-   "marcipanove-trubicky",
-   "mandlove-trubicky-s-vanilkovym-kremom"
-  ]
- },
- {
-  "nazov": "Košíčky Izidor",
-  "odporucany": "odporucane-kosicky-izidor",
-  "verzie": [
-   "orechove-kosicky-s-kremom",
-   "kosicky-izidor-s-citronom",
-   "kosicky-izidor-kakaove",
-   "orechove-kosicky-v-cokolade",
-   "kosicky-izidor-s-ribezlovou-marmeladou",
-   "vanocni-kosicky-izidor-zaneta"
-  ]
- },
- {
-  "nazov": "Raffaello guľky",
-  "odporucany": "odporucane-raffaello-gulky",
-  "verzie": [
-   "raffaello-gulky-s-mandlou",
-   "raffaello-gulky-s-oblatkami",
-   "raffaello-kulicky-z-oplatek"
-  ]
- },
- {
-  "nazov": "Linecké koláčiky",
-  "odporucany": "odporucane-linecke-kolaciky",
-  "verzie": [
-   "kavove-linecke",
-   "linecke-s-orechovou-plnkou",
-   "pudingove-cukrovi",
-   "linecke-s-makom-a-lemon-curd",
-   "citronove-kolieska",
-   "linecke-s-cokoladovo-malinovym-kremom",
-   "makovo-visnove-linecke-srdiecka",
-   "lotus-linecke",
-   "ischelske-torticky",
-   "nevestky",
-   "vanilkova-kolecka-lepena-marmeladou",
-   "linecke-s-liskovymi-orechy-a-mixitellou",
-   "linecke-cukrovi-citronove",
-   "linecke-cukrovi-kavove",
-   "linecke-cukrovi-se-tremi-kremy",
-   "linecka-kolecka-s-orechovym-kremem-a-nutellou",
-   "zakladni-linecke-testo",
-   "linecke-orechove",
-   "linecke-cukrovi-klasicke",
-   "linecke-hvezdicky",
-   "linecke-slepovane-cukrovi-rakouske",
-   "linecke-podle-manzelovy-maminky"
-  ]
- },
- {
-  "nazov": "Pistáciové cukroví",
-  "odporucany": "odporucane-pistaciove-cukrovi",
-  "verzie": [
-   "pistaciove-linecke",
-   "pistaciove-cukrovi",
-   "nepecene-pistaciove-gulocky"
-  ]
- },
- {
-  "nazov": "Linecké s pusinkou",
-  "odporucany": "odporucane-linecke-s-pusinkou",
-  "verzie": [
-   "lieskovoorieskove-pecivo",
-   "orechovo-linecke-s-pusinkou"
-  ]
- },
- {
-  "nazov": "Arašidové guľky",
-  "odporucany": "odporucane-arasidove-gulky",
-  "verzie": [
-   "arasidove-gulky-s-piskotami",
-   "arasidove-gulky-v-cokolade"
-  ]
- },
- {
-  "nazov": "Medové guľky",
-  "odporucany": "odporucane-medove-gulky",
-  "verzie": [
-   "medove-gulky",
-   "medovnikove-gulky",
-   "medovnikove-gulky-s-tekutym-karamelom",
-   "medove-kulicky-se-salkem"
-  ]
- }
+  {
+    "nazov": "Makrónky",
+    "odporucany": "odporucane-makronky",
+    "verzie": [
+      "makronky-jednoduche",
+      "makronky-zaklad-matt-adlard",
+      "malinove-makronky-s-ganache",
+      "limetkove-makronky-s-ruby",
+      "makronky-so-slanym-arasidom",
+      "makronky-riesenie-problemov",
+      "boruvkove-makronky-skorapky",
+      "malinove-makronky-z-bielej-cokolady",
+      "pistaciove-makronky-s-jahodovo-rebarborovym-gelem",
+      "kavove-makronky-s-mocha-ganache",
+      "makronky-italskou-metodou",
+      "malinovo-pistaciove-makronky"
+    ]
+  },
+  {
+    "nazov": "Machová torta",
+    "odporucany": "odporucane-machova-torta",
+    "verzie": [
+      "machova-torta-so-spenatom",
+      "machova-torta-so-spenatom-a-snehom",
+      "machova-torta-s-jogurtovym-kremom",
+      "mechove-rezy-s-malinovym-zele",
+      "mechovy-dortik-s-mascarpone",
+      "mechacek-s-mascarpone-a-boruvkami"
+    ]
+  },
+  {
+    "nazov": "Veterníky",
+    "odporucany": "odporucane-veterniky",
+    "verzie": [
+      "andreine-veterniky",
+      "karamelove-veterniky-vikendove-pecenie",
+      "karamelovy-veternik-z-plechu",
+      "cokoladove-vetrniky-s-malinami",
+      "vetrnicky-carachoux"
+    ]
+  },
+  {
+    "nazov": "Karamelový krém",
+    "odporucany": "odporucane-karamelovy-krem",
+    "verzie": [
+      "karamelovy-krem-do-veternikov",
+      "karamelovy-krem-na-tortu",
+      "karamelovy-krem-z-3-surovin",
+      "karamelovy-krem-zo-salka",
+      "salko-maslovy-krem",
+      "karamelovy-krem-s-mascarpone"
+    ]
+  },
+  {
+    "nazov": "Lasagne",
+    "odporucany": "odporucane-lasagne",
+    "verzie": [
+      "lasagne-bolonske",
+      "lasagne-bravcove-s-hribmi",
+      "lasagne-pre-zaciatocnikov",
+      "lasagne-telacie-so-salviou"
+    ]
+  },
+  {
+    "nazov": "Ostrokyslá polievka",
+    "odporucany": "odporucane-ostrokysla-polievka",
+    "verzie": [
+      "ostrokysla-pekingska",
+      "ostrokysla-polievka",
+      "ostrokysla-rychla"
+    ]
+  },
+  {
+    "nazov": "Špargľová polievka",
+    "odporucany": "odporucane-spargla-polievka",
+    "verzie": [
+      "spargla-kremova-polievka",
+      "spargla-polievka-s-medvedim-cesnakom",
+      "spargla-polievka-so-susenou-sunkou"
+    ]
+  },
+  {
+    "nazov": "Osie hniezda",
+    "odporucany": "odporucane-osie-hniezda",
+    "verzie": [
+      "osie-hniezda-kakaove",
+      "osie-hniezda-orechove",
+      "osie-hniezda-so-zltkovym-kremom",
+      "vosie-hniezda-piskotove",
+      "malinove-vcelie-uliky",
+      "snickers-uliky",
+      "malinove-uly-s-pistaciovym-kremom",
+      "vcelie-uliky-styri-prichute",
+      "pistaciove-uly",
+      "malinova-vosi-hnizda",
+      "vosi-hnizda-z-detskych-piskotu",
+      "orechove-ulky",
+      "vosi-uly-z-maminina-sesitu",
+      "orechove-uly-s-kavou-a-kakaem",
+      "nepecene-vcelie-ule-s-rumovym-kremom",
+      "orechove-vcelie-uliky-s-lieskovym-orieskom",
+      "orechove-uliky-s-bielkom",
+      "nepecene-uliky-s-visnou-a-citronovym-kremom",
+      "orechove-uliky-bez-muky-s-zltkovym-kremom",
+      "osie-hniezda-s-rumovym-zltkovym-kremom",
+      "osie-hniezda-s-herou",
+      "osie-hniezda-z-mletych-piskot"
+    ]
+  },
+  {
+    "nazov": "Cesto na pizzu",
+    "odporucany": "odporucane-cesto-na-pizzu",
+    "verzie": [
+      "pizza-anestis",
+      "pizza-cesto-den-vopred",
+      "pizza-cesto-z-chladnicky",
+      "pizza-tenka"
+    ]
+  },
+  {
+    "nazov": "Dukátové buchtičky",
+    "odporucany": "odporucane-dukatove-buchticky",
+    "verzie": [
+      "dukatove-buchticky",
+      "dukatove-buchticky-s-hrozienkami",
+      "dukatove-buchticky-s-vanilkovym-pudingom"
+    ]
+  },
+  {
+    "nazov": "Laskonky",
+    "odporucany": "odporucane-laskonky",
+    "verzie": [
+      "domace-laskonky",
+      "erhartove-laskonky",
+      "orechove-laskonky-s-kavovym-kremom",
+      "krehke-laskonky-s-orechovym-kremem",
+      "kokosove-laskonky-s-karamelovym-kremom",
+      "laskonky-gabi",
+      "laskonky-s-pralinkovym-kremom"
+    ]
+  },
+  {
+    "nazov": "Domáca kinderláda",
+    "odporucany": "odporucane-kinderlada",
+    "verzie": [
+      "domaca-kinderlada",
+      "domaca-kinderlada-orieskova"
+    ]
+  },
+  {
+    "nazov": "Kinder Bueno rezy",
+    "odporucany": "odporucane-kinder-bueno-rezy",
+    "verzie": [
+      "kinder-bueno-rez",
+      "kinder-bueno-rezy"
+    ]
+  },
+  {
+    "nazov": "Pistáciová torta",
+    "odporucany": "odporucane-pistaciova-torta",
+    "verzie": [
+      "pistaciova-torta-s-malinami",
+      "pistaciova-torta-vikendove-pecenie",
+      "nepecena-pistaciova-torta",
+      "torta-s-pistaciovou-penou",
+      "pistaciovy-entremet",
+      "pistaciovy-mousse-cake-s-mangom",
+      "pistaciova-torta-s-mascarpone-malinami-a-jahodami"
+    ]
+  },
+  {
+    "nazov": "Pistáciový cheesecake",
+    "odporucany": "odporucane-pistaciovy-cheesecake",
+    "verzie": [
+      "pistaciovy-cheesecake",
+      "nepeceny-pistaciovy-cheesecake"
+    ]
+  },
+  {
+    "nazov": "Lotus cheesecake",
+    "odporucany": "odporucane-lotus-cheesecake",
+    "verzie": [
+      "lotus-cheesecake-jednoduchy",
+      "nepecena-lotus-torta",
+      "nepeceny-lotus-cheesecake-s-cokoladou"
+    ]
+  },
+  {
+    "nazov": "Míša torta",
+    "odporucany": "odporucane-misa-torta",
+    "verzie": [
+      "tvarohova-torta-misa",
+      "pruhovana-misa-torta",
+      "nepecena-misa-torticka"
+    ]
+  },
+  {
+    "nazov": "Banánový chlebíček",
+    "odporucany": "odporucane-bananovy-chlebicek",
+    "verzie": [
+      "bananovy-chlebicek-so-slanym-karamelom",
+      "kakaovy-bananovy-chlebicek"
+    ]
+  },
+  {
+    "nazov": "Maková torta",
+    "odporucany": "odporucane-makova-torta",
+    "verzie": [
+      "makova-torta-s-bielou-cokoladou",
+      "makova-torta-s-citronovym-mascarpone"
+    ]
+  },
+  {
+    "nazov": "Čokoládová poleva",
+    "odporucany": "odporucane-cokoladova-poleva",
+    "verzie": [
+      "poleva-zo-smotany",
+      "maslova-cokoladova-poleva",
+      "kakaova-poleva",
+      "poleva-s-rastlinnym-tukom",
+      "domaca-mliecna-poleva"
+    ]
+  },
+  {
+    "nazov": "Citrónový krém",
+    "odporucany": "odporucane-citronovy-krem",
+    "verzie": [
+      "lemon-curd",
+      "citronovy-krem-s-maslom"
+    ]
+  },
+  {
+    "nazov": "Parížske rožky",
+    "odporucany": "odporucane-parizske-rozky",
+    "verzie": [
+      "parizske-rozky",
+      "parizske-rozky-orechove",
+      "parizske-rozky-s-maslovym-kremom",
+      "parizske-rozky-z-formicky",
+      "makove-a-kokosove-ovocne-rozky",
+      "parizske-rozky-z-orechoveho-cesta",
+      "parizske-rohlicky-zaneta",
+      "parizske-rohlicky-pres-paru",
+      "parizske-rohlicky-s-bilou-cokoladou",
+      "parizske-rohlicky-s-krem-nad-parou",
+      "parizske-rohlicky-z-bilkove-hmoty",
+      "parizske-rohlicky-z-orechove-hmoty"
+    ]
+  },
+  {
+    "nazov": "Medové trubičky",
+    "odporucany": "odporucane-medove-trubicky",
+    "verzie": [
+      "medove-trubicky-s-pudingovo-karamelovym-kremom",
+      "medove-trubicky-s-karamelovou-naplnou",
+      "medove-kornoutky-s-karamelovym-kremem",
+      "medove-kornoutky-s-parizskym-kremem"
+    ]
+  },
+  {
+    "nazov": "Orechové trubičky",
+    "odporucany": "odporucane-orechove-trubicky",
+    "verzie": [
+      "orechove-nepecene-trubicky",
+      "nepecene-trubicky-s-karamelovym-salkom",
+      "orechove-trubicky-s-karamelovym-kremom",
+      "plnene-trubicky-s-karamelovym-salkem",
+      "orechove-trubicky-plnene-karamelovym-kremem"
+    ]
+  },
+  {
+    "nazov": "Mandľové trubičky",
+    "odporucany": "odporucane-mandlove-trubicky",
+    "verzie": [
+      "mandlove-trubicky",
+      "marcipanove-trubicky",
+      "mandlove-trubicky-s-vanilkovym-kremom"
+    ]
+  },
+  {
+    "nazov": "Košíčky Izidor",
+    "odporucany": "odporucane-kosicky-izidor",
+    "verzie": [
+      "orechove-kosicky-s-kremom",
+      "kosicky-izidor-s-citronom",
+      "kosicky-izidor-kakaove",
+      "orechove-kosicky-v-cokolade",
+      "kosicky-izidor-s-ribezlovou-marmeladou",
+      "vanocni-kosicky-izidor-zaneta"
+    ]
+  },
+  {
+    "nazov": "Raffaello guľky",
+    "odporucany": "odporucane-raffaello-gulky",
+    "verzie": [
+      "raffaello-gulky-s-mandlou",
+      "raffaello-gulky-s-oblatkami",
+      "raffaello-kulicky-z-oplatek"
+    ]
+  },
+  {
+    "nazov": "Linecké koláčiky",
+    "odporucany": "odporucane-linecke-kolaciky",
+    "verzie": [
+      "kavove-linecke",
+      "linecke-s-orechovou-plnkou",
+      "pudingove-cukrovi",
+      "linecke-s-makom-a-lemon-curd",
+      "citronove-kolieska",
+      "linecke-s-cokoladovo-malinovym-kremom",
+      "makovo-visnove-linecke-srdiecka",
+      "lotus-linecke",
+      "ischelske-torticky",
+      "nevestky",
+      "vanilkova-kolecka-lepena-marmeladou",
+      "linecke-s-liskovymi-orechy-a-mixitellou",
+      "linecke-cukrovi-citronove",
+      "linecke-cukrovi-kavove",
+      "linecke-cukrovi-se-tremi-kremy",
+      "linecka-kolecka-s-orechovym-kremem-a-nutellou",
+      "zakladni-linecke-testo",
+      "linecke-orechove",
+      "linecke-cukrovi-klasicke",
+      "linecke-hvezdicky",
+      "linecke-slepovane-cukrovi-rakouske",
+      "linecke-podle-manzelovy-maminky"
+    ]
+  },
+  {
+    "nazov": "Pistáciové cukroví",
+    "odporucany": "odporucane-pistaciove-cukrovi",
+    "verzie": [
+      "pistaciove-linecke",
+      "pistaciove-cukrovi",
+      "nepecene-pistaciove-gulocky"
+    ]
+  },
+  {
+    "nazov": "Linecké s pusinkou",
+    "odporucany": "odporucane-linecke-s-pusinkou",
+    "verzie": [
+      "lieskovoorieskove-pecivo",
+      "orechovo-linecke-s-pusinkou"
+    ]
+  },
+  {
+    "nazov": "Arašidové guľky",
+    "odporucany": "odporucane-arasidove-gulky",
+    "verzie": [
+      "arasidove-gulky-s-piskotami",
+      "arasidove-gulky-v-cokolade"
+    ]
+  },
+  {
+    "nazov": "Medové guľky",
+    "odporucany": "odporucane-medove-gulky",
+    "verzie": [
+      "medove-gulky",
+      "medovnikove-gulky",
+      "medovnikove-gulky-s-tekutym-karamelom",
+      "medove-kulicky-se-salkem"
+    ]
+  }
 ]

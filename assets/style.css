@@ -106,3 +106,7 @@ input[type="text"], input[type="password"] { font: inherit; color: inherit; back
   header, .akcie, .moje, .filtre, .novy-stitok, .stitky button, input[type="checkbox"] { display: none !important; }
   body { background: #fff; color: #000; font-size: 12pt; }
 }
+
+.petra { margin-top: 24px; }
+.petra-stitok { color: var(--akcent); font-weight: 600; font-size: .9rem; margin: 4px 0; }
+.komentar-petry { white-space: pre-wrap; margin-top: 0; }
