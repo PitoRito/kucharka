@@ -1,0 +1,43 @@
+{
+  "id": "maslovo-salkovy-krem",
+  "nazov": "Maslovo salkový krém",
+  "kategoria": "Krémy a plnky",
+  "stitky": [
+    "krém"
+  ],
+  "porcie": 1,
+  "jednotkaPorcii": "Násobok receptu:",
+  "ingrediencie": [
+    {
+      "polozky": [
+        {
+          "nazov": "maslo",
+          "poznamka": "rovnaké množstvo ako salka, 1:1"
+        },
+        {
+          "nazov": "salko",
+          "poznamka": "rovnaké množstvo ako masla, 1:1"
+        },
+        {
+          "nazov": "cukor",
+          "mnozstvo": 1,
+          "jednotka": "ČL"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Maslo vyšľahajte s lyžičkou cukru do peny.",
+    "Keď je maslo vyšľahané, po lyžiciach doň postupne zašľahávajte salko, kým krém nemá požadovanú konzistenciu."
+  ],
+  "tipy": [
+    "Pomer masla a salka je 1:1, presné množstvá si zvoľte podľa potreby."
+  ],
+  "zdroj": {
+    "nazov": "Vlastný recept"
+  },
+  "pridane": "2026-12-16",
+  "zalozky": [
+    "Sladké"
+  ]
+}

@@ -33,6 +33,16 @@
           "jednotka": "g",
           "nazov": "maslo"
         }
+      ],
+      "nazov": "Hmota"
+    },
+    {
+      "nazov": "Plnka",
+      "polozky": [
+        {
+          "nazov": "maslovo salkový krém",
+          "poznamka": "maslo a salko 1:1"
+        }
       ]
     }
   ],
@@ -41,7 +51,8 @@
     "Mleté piškóty zmiešajte s kakaom a práškovým cukrom.",
     "Pridajte rozpustené maslo a všetko dobre premiešajte, aby sa zmes spojila.",
     "Z hmoty tvarujte malé hniezdečká alebo guľky a preložte ich na tanier alebo tácku.",
-    "Dajte aspoň na 1–2 hodiny stuhnúť do chladničky."
+    "Dajte aspoň na 1–2 hodiny stuhnúť do chladničky.",
+    "Stuhnuté hniezdečká naplňte [maslovo salkovým krémom](recept:maslovo-salkovy-krem)."
   ],
   "tipy": [
     "Postup je domyslený, pôvodný zápis obsahuje len suroviny. Pri tvarovaní skúste, či sa hmota drží. Ak je suchá, môžete pridať trochu mlieka alebo rumu, ak je príliš mastná, trochu piškótov."
