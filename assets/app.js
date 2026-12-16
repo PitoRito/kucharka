@@ -5,7 +5,7 @@ let recepty = [];
 let zalozky = [];
 let chybajuce = 0; // recepty, ktoré sa nepodarilo stiahnuť
 let verzie = []; // skupiny receptov na to isté jedlo
-const filter = { text: "", stitky: new Set(), zalozka: "", oblubene: false, vyskusane: false, nevyskusane: false };
+const filter = { text: "", stitky: new Set(), zalozka: "", oblubene: false, vyskusane: false, nevyskusane: false, petra: false };
 let zamokObrazovky = null;
 let rezimVarenia = false;
 const odskrtnute = {}; // odškrtnuté riadky receptov, kým je stránka otvorená
@@ -163,6 +163,7 @@ function vyhovuje(r) {
   if (filter.oblubene && !mojeUdaje(r.id).oblubene) return false;
   if (filter.vyskusane && !mojeUdaje(r.id).vyskusane) return false;
   if (filter.nevyskusane && mojeUdaje(r.id).vyskusane) return false;
+  if (filter.petra && !petrine(r.id).vyskusane) return false;
   const stitky = stitkyReceptu(r);
   if (![...filter.stitky].every((s) => stitky.includes(s))) return false;
   const kde = bezDiakritiky(
@@ -280,6 +281,14 @@ function zobrazZoznam() {
         }
       }, "❤ Obľúbené"),
       prepinacVyskusane("vyskusane", "nevyskusane", "✓ Vyskúšané"),
+      el("button", {
+        "aria-pressed": String(filter.petra),
+        onclick: (e) => {
+          filter.petra = !filter.petra;
+          e.target.setAttribute("aria-pressed", String(filter.petra));
+          prekresli();
+        }
+      }, "✓ Petra odskúšala"),
       prepinacVyskusane("nevyskusane", "vyskusane", "Nevyskúšané"),
       prihlasena() ? el("button", { onclick: () => { location.hash = "#/novy"; } }, "+ Nový recept") : null
     ),
