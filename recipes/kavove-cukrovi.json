@@ -1,0 +1,113 @@
+{
+  "id": "kavove-cukrovi",
+  "nazov": "Kávové cukrovinky s kávovým krémom",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "káva",
+    "biela čokoláda"
+  ],
+  "porcie": 35,
+  "jednotkaPorcii": "Počet kusov:",
+  "casVarenia": 8,
+  "ingrediencie": [
+    {
+      "skupina": "Cesto",
+      "polozky": [
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "hladká múka",
+          "poznamka": "preosiata"
+        },
+        {
+          "mnozstvo": 60,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ČL",
+          "nazov": "mletá káva",
+          "poznamka": "jemne mletá"
+        },
+        {
+          "mnozstvo": 2,
+          "jednotka": "ks",
+          "nazov": "vaječný žĺtok"
+        },
+        {
+          "mnozstvo": 140,
+          "jednotka": "g",
+          "nazov": "maslo",
+          "poznamka": "mierne zmäknuté"
+        }
+      ]
+    },
+    {
+      "skupina": "Kávový krém",
+      "polozky": [
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "biela čokoláda",
+          "poznamka": "kvalitná"
+        },
+        {
+          "mnozstvo": 75,
+          "jednotka": "g",
+          "nazov": "šľahačková smotana",
+          "poznamka": "40 %"
+        },
+        {
+          "mnozstvo": 10,
+          "jednotka": "g",
+          "nazov": "maslo"
+        },
+        {
+          "mnozstvo": 3,
+          "jednotka": "ČL",
+          "nazov": "instantná káva",
+          "poznamka": "asi"
+        }
+      ]
+    },
+    {
+      "skupina": "Na obalenie",
+      "polozky": [
+        {
+          "nazov": "tmavá čokoláda",
+          "poznamka": "nepovinné, zriedená kakaovým maslom, alebo hotová čokoládová poleva"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Múku preosejte a zmiešajte s práškovým cukrom a mletou kávou.",
+    "Pridajte žĺtky a mierne zmäknuté maslo a vypracujte cesto. Zabaľte ho do fólie a dajte aspoň na niekoľko hodín do chladničky.",
+    "Rúru predhrejte na 180 °C a plechy vyložte papierom na pečenie.",
+    "Cesto vyvaľkajte na tenšiu placku a vykrajujte ľubovoľné tvary. Môžete ho ľahko posypať múkou alebo vyvaľkať medzi dvoma fóliami.",
+    "Pečte asi 7–9 minút podľa veľkosti, kým sa jemne nezlatia.",
+    "Na krém zohrejte smotanu, vmiešajte instantnú kávu a nechajte ju rozpustiť.",
+    "Bielu čokoládu rozpustite vo vodnom kúpeli a zalejte ju teplou smotanou. Pridajte maslo a rozmixujte dohladka.",
+    "Povrch krému priamo prikryte fóliou a nechajte niekoľko hodín stuhnúť v chladničke. Krém nešľahajte, stačí ho premiešať stierkou.",
+    "Vychladnutý krém dajte do vrecka so špičkou a naneste na polovicu keksíkov. Prikryte zvyšnými polovicami a nechajte v chlade stuhnúť. S krémom nešetrite, aby keksíky nevyschli.",
+    "Podľa chuti ich môžete namočiť do čokolády. Čokoláda musí byť temperovaná, aby zostala pevná aj pri izbovej teplote.",
+    "Plňte najneskôr týždeň pred sviatkami."
+  ],
+  "tipy": [
+    "Do cesta použite jemne mletú kávu, instantná ju nenahradí. Do krému patrí naopak len instantná káva.",
+    "Na krém použite kvalitnú bielu čokoládu (kuvertúru), z bežnej obchodnej čokolády vychádza krém riedky. Ak je riedky, pomôže viac čokolády alebo masla.",
+    "Krém vydrží v chlade aspoň 2 týždne, ak je z čerstvej smotany.",
+    "Zdroj neuvádza presnú hrúbku vyváľaného cesta ani spôsob temperovania čokolády."
+  ],
+  "zdroj": {
+    "nazov": "vikendovepeceni.cz",
+    "url": "https://vikendovepeceni.cz/2018/12/kavove-cukrovi/"
+  },
+  "pridane": "2026-12-17",
+  "zalozky": [
+    "Sladké"
+  ]
+}
