@@ -1,43 +1,14 @@
 {
   "id": "parizske-rozky-z-orechoveho-cesta",
-  "nazov": "Parížske rožky z orechového cesta s kávovým maslovým krémom",
-  "kategoria": "Vianočné pečivo",
+  "nazov": "Kávovo kakaový maslový krém s čokoládou",
+  "kategoria": "Krémy a plnky",
   "stitky": [
-    "Vianoce",
-    "drobné",
-    "orechy",
     "krém",
     "čokoláda"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
-  "casVarenia": 15,
   "ingrediencie": [
-    {
-      "skupina": "Cesto",
-      "polozky": [
-        {
-          "mnozstvo": 250,
-          "jednotka": "g",
-          "nazov": "mleté orechy"
-        },
-        {
-          "mnozstvo": 250,
-          "jednotka": "g",
-          "nazov": "práškový cukor"
-        },
-        {
-          "mnozstvo": 2,
-          "jednotka": "ks",
-          "nazov": "vajce"
-        },
-        {
-          "mnozstvo": 4,
-          "jednotka": "PL",
-          "nazov": "polohrubá múka"
-        }
-      ]
-    },
     {
       "skupina": "Krém",
       "polozky": [
@@ -92,11 +63,9 @@
     }
   ],
   "postup": [
-    "Orechy, cukor, vajcia a múku spracujte na cesto, odoberajte kúsky a tvarujte rožky.",
-    "Pečte na plechu s papierom pri 170 °C asi 15 minút.",
     "Nad parou vyšľahajte vajcia s cukrami, čokoládou, kakaom a kávou. Nechajte vychladnúť a vmiešajte maslo.",
-    "Krém nastriekajte na vychladnuté rožky.",
-    "Polejte čokoládou rozpustenou s tukom. Pečte ich 4–5 dní pred sviatkami, aby zmäkli."
+    "Krém nastriekajte na rožky.",
+    "Polejte čokoládou rozpustenou s tukom. Hotové rožky nechajte 4–5 dní odležať, aby zmäkli."
   ],
   "zdroj": {
     "nazov": "NajRecept.sk",

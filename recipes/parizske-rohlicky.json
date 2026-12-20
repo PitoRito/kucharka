@@ -1,0 +1,60 @@
+{
+  "id": "parizske-rohlicky",
+  "nazov": "Parížske rohlíčky",
+  "kategoria": "Vianočné pečivo",
+  "stitky": [
+    "Vianoce",
+    "drobné",
+    "orechy",
+    "bielky"
+  ],
+  "porcie": 60,
+  "jednotkaPorcii": "Počet kusov:",
+  "ingrediencie": [
+    {
+      "skupina": "Pusinky",
+      "polozky": [
+        {
+          "mnozstvo": 3,
+          "jednotka": "ks",
+          "nazov": "bielok"
+        },
+        {
+          "mnozstvo": 150,
+          "jednotka": "g",
+          "nazov": "práškový cukor"
+        },
+        {
+          "mnozstvo": 200,
+          "jednotka": "g",
+          "nazov": "mleté vlašské orechy"
+        }
+      ]
+    },
+    {
+      "skupina": "Parížska šľahačka",
+      "polozky": [
+        {
+          "nazov": "parížska šľahačka",
+          "poznamka": "recept sa doplní"
+        }
+      ]
+    }
+  ],
+  "postup": [
+    "Bielky s cukrom vyšľahajte, vmiešajte orechy a na papier nastriekajte 3 cm kolieska.",
+    "Pečte pri 150 °C 15 minút, potom pri 100 °C sušte 20 minút.",
+    "Pusinky spojte [parížskou šľahačkou](recept:parizska-slahacka)."
+  ],
+  "tipy": [
+    "Upravené z receptu Lieskovoorieškové pečivo s pusinkou: lieskové orechy sú nahradené vlašskými."
+  ],
+  "zdroj": {
+    "nazov": "najrecept.topky.sk",
+    "url": "https://najrecept.topky.sk/recept/lieskovoorieskove-pecivo-na-vianoce-pecivo-ktore-nesmie-chybat-na-vasom-vianocnom-sto-r2737"
+  },
+  "pridane": "2026-12-20",
+  "zalozky": [
+    "Sladké"
+  ]
+}

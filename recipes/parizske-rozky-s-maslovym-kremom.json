@@ -1,41 +1,14 @@
 {
   "id": "parizske-rozky-s-maslovym-kremom",
-  "nazov": "Parížske rožky s maslovo-kakaovým krémom",
-  "kategoria": "Vianočné pečivo",
+  "nazov": "Kakaovo maslový krém s rozpusteným maslom",
+  "kategoria": "Krémy a plnky",
   "stitky": [
-    "Vianoce",
-    "orechy",
-    "drobné"
+    "krém",
+    "čokoláda"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
-  "casVarenia": 15,
   "ingrediencie": [
-    {
-      "skupina": "Cesto",
-      "polozky": [
-        {
-          "mnozstvo": 2,
-          "jednotka": "ks",
-          "nazov": "vajce"
-        },
-        {
-          "mnozstvo": 200,
-          "jednotka": "g",
-          "nazov": "práškový cukor"
-        },
-        {
-          "mnozstvo": 200,
-          "jednotka": "g",
-          "nazov": "mleté vlašské orechy"
-        },
-        {
-          "mnozstvo": 30,
-          "jednotka": "g",
-          "nazov": "hladká múka"
-        }
-      ]
-    },
     {
       "skupina": "Krém a poleva",
       "polozky": [
@@ -81,12 +54,7 @@
     "Vajcia s cukrami a kakaom šľahajte nad parou asi 20 minút do zhustnutia.",
     "Do mierne vychladnutej hmoty rozpustite 100 g masla.",
     "250 g masla vyšľahajte do peny a postupne pridajte kakaovú hmotu.",
-    "Suroviny na cesto zmiešajte a na plech nastriekajte rožky s rozostupmi.",
-    "Pečte pri 160 °C asi 15 minút a vychlaďte.",
-    "Nastriekajte krém, nechajte poriadne stuhnúť a namáčajte do polevy."
-  ],
-  "tipy": [
-    "Rozdelenie surovín na cesto a krém som odvodil z postupu, zdroj ich uvádza v jednom zozname."
+    "Krém nastriekajte na rožky, nechajte poriadne stuhnúť a namáčajte do čokoládovej polevy."
   ],
   "zdroj": {
     "nazov": "najrecept.topky.sk",

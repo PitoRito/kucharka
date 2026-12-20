@@ -1,45 +1,15 @@
 {
   "id": "parizske-rohlicky-z-bilkove-hmoty",
-  "nazov": "Pařížské rohlíčky z bílkové hmoty",
-  "kategoria": "Vianočné pečivo",
+  "nazov": "Kakaový krém s maslom a stuženým tukom",
+  "kategoria": "Krémy a plnky",
   "stitky": [
-    "Vianoce",
-    "drobné",
-    "orechy",
-    "bielky",
     "krém"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
   "ingrediencie": [
     {
-      "skupina": "Těsto",
-      "polozky": [
-        {
-          "mnozstvo": 4,
-          "jednotka": "ks",
-          "nazov": "bielok"
-        },
-        {
-          "mnozstvo": 280,
-          "jednotka": "g",
-          "nazov": "kryštálový cukor"
-        },
-        {
-          "mnozstvo": 150,
-          "jednotka": "g",
-          "nazov": "mleté vlašské orechy"
-        },
-        {
-          "mnozstvo": 10,
-          "jednotka": "g",
-          "nazov": "polohrubá múka",
-          "poznamka": "opravdu jen 10 g"
-        }
-      ]
-    },
-    {
-      "skupina": "Pařížský krém",
+      "skupina": "Krém",
       "polozky": [
         {
           "mnozstvo": 6,
@@ -74,7 +44,7 @@
       ]
     },
     {
-      "skupina": "Dokončení",
+      "skupina": "Poleva",
       "polozky": [
         {
           "nazov": "čokoláda",
@@ -84,8 +54,6 @@
     }
   ],
   "postup": [
-    "Bílky s cukrem šlehejte nad párou do zhoustnutí (10–15 minut). Odstavte a vmíchejte ořechy a mouku.",
-    "Stříkejte rohlíčky na papír a pečte při 150 °C asi 10 minut, pak dosušte asi 5 minut při 120 °C.",
     "Vejce, cukry a kakao šlehejte ve vodní lázni do zhoustnutí (asi 20 minut), po vychladnutí zašlehejte do másla s tukem.",
     "Krém nastříkejte na rohlíčky a polijte čokoládou."
   ],

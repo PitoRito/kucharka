@@ -1,44 +1,14 @@
 {
   "id": "parizske-rozky-z-formicky",
-  "nazov": "Parížske rožky z formičky",
-  "kategoria": "Vianočné pečivo",
+  "nazov": "Kakaovo-kávový maslový krém s rumom",
+  "kategoria": "Krémy a plnky",
   "stitky": [
-    "Vianoce",
-    "orechy",
-    "drobné"
+    "krém",
+    "čokoláda"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
   "ingrediencie": [
-    {
-      "skupina": "Cesto",
-      "polozky": [
-        {
-          "mnozstvo": 140,
-          "jednotka": "g",
-          "nazov": "mleté vlašské orechy"
-        },
-        {
-          "mnozstvo": 140,
-          "jednotka": "g",
-          "nazov": "práškový cukor"
-        },
-        {
-          "mnozstvo": 70,
-          "jednotka": "g",
-          "nazov": "hrubá múka"
-        },
-        {
-          "mnozstvo": 1,
-          "jednotka": "ks",
-          "nazov": "vajce",
-          "poznamka": "malé"
-        },
-        {
-          "nazov": "mletá škorica"
-        }
-      ]
-    },
     {
       "skupina": "Krém a poleva",
       "polozky": [
@@ -70,14 +40,9 @@
     }
   ],
   "postup": [
-    "Spracujte cesto, po kúskoch ho vtláčajte do formičky a hneď vyklepávajte na plech.",
-    "Pomaly upečte pri miernej teplote.",
     "Vajcia s cukrom šľahajte v pare na hustú penu.",
     "Zvlášť vyšľahajte maslo a po troškách doň zašľahajte penu, rum a kakao alebo kávu.",
     "Krém nastriekajte na rožky a polejte polevou."
-  ],
-  "tipy": [
-    "Teplotu a čas pečenia zdroj neuvádza."
   ],
   "zdroj": {
     "nazov": "mamincinyrecepty.cz",

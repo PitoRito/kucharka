@@ -1,40 +1,14 @@
 {
   "id": "parizske-rozky-orechove",
-  "nazov": "Parížske rožky orechové s kakaovým krémom",
-  "kategoria": "Vianočné pečivo",
+  "nazov": "Kakaovo maslový krém",
+  "kategoria": "Krémy a plnky",
   "stitky": [
-    "Vianoce",
-    "drobné"
+    "krém",
+    "čokoláda"
   ],
   "porcie": 1,
   "jednotkaPorcii": "Násobok receptu:",
-  "casVarenia": 10,
   "ingrediencie": [
-    {
-      "skupina": "Cesto",
-      "polozky": [
-        {
-          "mnozstvo": 1,
-          "jednotka": "ks",
-          "nazov": "vajce"
-        },
-        {
-          "mnozstvo": 100,
-          "jednotka": "g",
-          "nazov": "práškový cukor"
-        },
-        {
-          "mnozstvo": 100,
-          "jednotka": "g",
-          "nazov": "mleté vlašské orechy"
-        },
-        {
-          "mnozstvo": 1,
-          "jednotka": "PL",
-          "nazov": "hladká múka"
-        }
-      ]
-    },
     {
       "skupina": "Krém a poleva",
       "polozky": [
@@ -72,10 +46,8 @@
     }
   ],
   "postup": [
-    "Suroviny na cesto vymiešajte mixérom a na plech s papierom nastriekajte rožky.",
-    "Pečte pri 180 °C asi 10 minút.",
     "Vajce s cukrom šľahajte nad parou na hustú penu, vmiešajte kakao a nechajte vychladnúť.",
-    "Zašľahajte maslo izbovej teploty a krém nastriekajte na vychladnuté rožky.",
+    "Zašľahajte maslo izbovej teploty a krém nastriekajte na rožky.",
     "Nechajte v chlade stuhnúť a polejte čokoládou rozpustenou s olejom."
   ],
   "zdroj": {
