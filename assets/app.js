@@ -290,7 +290,8 @@ function zobrazZoznam() {
         }
       }, "✓ Petra odskúšala"),
       prepinacVyskusane("nevyskusane", "vyskusane", "Nevyskúšané"),
-      prihlasena() ? el("button", { onclick: () => { location.hash = "#/novy"; } }, "+ Nový recept") : null
+      prihlasena() ? el("button", { onclick: () => { location.hash = "#/novy"; } }, "+ Nový recept") : null,
+      prihlasena() ? el("button", { onclick: () => { location.hash = "#/fronta"; } }, "+ Z odkazu alebo fotky") : null
     ),
     skupiny,
     pocet,
@@ -647,6 +648,7 @@ function smeruj(pozicia) {
   else if (stranka === "zaloha") zobrazZalohu();
   else if (stranka === "upravit") zobrazUpravu(id);
   else if (stranka === "novy") zobrazUpravu();
+  else if (stranka === "fronta") zobrazFrontu();
   else zobrazZoznam();
   if (pozicia !== true) window.scrollTo(0, 0);
 }

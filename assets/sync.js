@@ -430,3 +430,136 @@ function pouziUpravy() {
   recepty.sort((a, b) => a.nazov.localeCompare(b.nazov, "sk"));
   uloz("upravy", upravy);
 }
+
+
+/* ---------- recepty z odkazu alebo fotky (fronta pre Claude) ---------- */
+
+const FRONTA = "fronta.json";
+
+// Fotka sa zmenší a znova uloží ako JPEG, čím zmizne aj poloha a ďalšie metadáta.
+async function zmensiFotku(subor) {
+  const obrazok = await createImageBitmap(subor);
+  const mierka = Math.min(1, 1800 / Math.max(obrazok.width, obrazok.height));
+  const platno = document.createElement("canvas");
+  platno.width = Math.round(obrazok.width * mierka);
+  platno.height = Math.round(obrazok.height * mierka);
+  platno.getContext("2d").drawImage(obrazok, 0, 0, platno.width, platno.height);
+  for (const kvalita of [0.85, 0.7, 0.55]) {
+    const blob = await new Promise((hotovo) => platno.toBlob(hotovo, "image/jpeg", kvalita));
+    if (blob.size < 700000 || kvalita === 0.55) {
+      const bajty = new Uint8Array(await blob.arrayBuffer());
+      let text = "";
+      for (let i = 0; i < bajty.length; i += 0x8000) text += String.fromCharCode(...bajty.subarray(i, i + 0x8000));
+      return btoa(text);
+    }
+  }
+}
+
+// Upraví zoznam žiadostí v súkromnom úložisku, pri súbehu to skúsi znova.
+async function upravFrontu(zmena) {
+  for (let pokus = 0; pokus < 3; pokus++) {
+    const tam = await citajSubor(GH.udaje, FRONTA);
+    const novy = zmena(tam.data ?? []);
+    try {
+      await zapisSubor(GH.udaje, FRONTA, novy, tam.sha, "Zmena fronty receptov");
+      return novy;
+    } catch (chyba) {
+      if (chyba.status !== 409 && chyba.status !== 422) throw chyba;
+    }
+  }
+  throw new Error("zoznam sa stále mení");
+}
+
+async function zmazSuborZFronty(cesta) {
+  try {
+    const subor = await github(GH.udaje, "/contents/" + cesta);
+    await github(GH.udaje, "/contents/" + cesta, { method: "DELETE", body: JSON.stringify({ message: "Fotka zrušená", sha: subor.sha }) });
+  } catch (chyba) {
+    if (chyba.status !== 404) throw chyba;
+  }
+}
+
+async function zobrazFrontu() {
+  if (!prihlasena()) {
+    obsah.replaceChildren(el("p", {}, "Pridávať recepty sa dá po prihlásení v Nastaveniach. ", el("a", { href: "#/" }, "Späť na recepty")));
+    return;
+  }
+  const hlaska = el("p", { "aria-live": "polite" });
+  const zoznam = el("div");
+  const url = el("input", { type: "url", placeholder: "https://…", "aria-label": "Odkaz na recept" });
+  const fotky = el("input", { type: "file", accept: "image/*", multiple: true, "aria-label": "Fotky receptu" });
+  const poznamka = el("input", { type: "text", placeholder: "Poznámka (nepovinné), napr. „len krém“", "aria-label": "Poznámka" });
+  let polozky = [];
+
+  function vykresli() {
+    zoznam.replaceChildren(
+      el("h2", {}, `Čaká na spracovanie (${polozky.length})`),
+      polozky.length ? el("ul", {}, polozky.map((p) => el("li", {},
+        p.url ? el("span", {}, "Odkaz: " + p.url) : el("span", {}, `Fotky: ${p.fotky.length}`),
+        p.poznamka ? el("span", { className: "tlmeny" }, " – " + p.poznamka) : null, " ",
+        el("button", { onclick: async () => {
+          hlaska.textContent = "Ruším…";
+          try {
+            polozky = await upravFrontu((v) => v.filter((x) => x.id !== p.id));
+            for (const f of p.fotky ?? []) await zmazSuborZFronty(f);
+            hlaska.textContent = "";
+            vykresli();
+          } catch (chyba) { hlaska.textContent = "Nepodarilo sa zrušiť: " + chyba.message; }
+        } }, "Zrušiť"))))
+        : el("p", { className: "tlmeny" }, "Nič nečaká.")
+    );
+  }
+
+  async function pridaj(polozka, nahraj) {
+    hlaska.textContent = "Ukladám…";
+    try {
+      await nahraj?.();
+      polozky = await upravFrontu((v) => [...v, polozka]);
+      hlaska.textContent = "Uložené. Napíšte Claude „spracuj recepty“.";
+      url.value = ""; fotky.value = ""; poznamka.value = "";
+      vykresli();
+    } catch (chyba) {
+      hlaska.textContent = "Nepodarilo sa uložiť: " + chyba.message;
+    }
+  }
+
+  obsah.replaceChildren(
+    el("h1", {}, "Pridať recept z odkazu alebo fotky"),
+    el("p", { className: "tlmeny" }, "Odkaz a fotky sa uložia súkromne. Keď Claude napíšete „spracuj recepty“, prepíše ich do receptu v rovnakom štýle ako ostatné a zverejní."),
+    el("div", { className: "uprava" },
+      pole("Odkaz na recept", url),
+      pole("Fotky receptu (jeden recept, viac fotiek naraz)", fotky),
+      pole("Poznámka", poznamka),
+      el("div", { className: "akcie" },
+        el("button", { className: "hlavne", onclick: () => {
+          const adresa = url.value.trim();
+          if (!/^https?:\/\//.test(adresa)) { hlaska.textContent = "Zadajte odkaz, ktorý začína na http:// alebo https://."; return; }
+          pridaj({ id: Date.now().toString(36), typ: "url", url: adresa, poznamka: poznamka.value.trim(), cas: new Date().toISOString() });
+        } }, "Pridať odkaz"),
+        el("button", { className: "hlavne", onclick: () => {
+          const subory = [...fotky.files];
+          if (!subory.length) { hlaska.textContent = "Najprv vyberte fotky."; return; }
+          const id = Date.now().toString(36);
+          const cesty = subory.map((_, n) => `fronta/${id}-${n + 1}.jpg`);
+          pridaj({ id, typ: "foto", fotky: cesty, poznamka: poznamka.value.trim(), cas: new Date().toISOString() }, async () => {
+            for (const [n, subor] of subory.entries()) {
+              hlaska.textContent = `Nahrávam fotku ${n + 1} z ${subory.length}…`;
+              await github(GH.udaje, "/contents/" + cesty[n], {
+                method: "PUT", body: JSON.stringify({ message: "Fotka receptu", content: await zmensiFotku(subor) })
+              });
+            }
+          });
+        } }, "Nahrať fotky")
+      )
+    ),
+    hlaska, zoznam,
+    el("p", {}, el("a", { href: "#/" }, "Späť na recepty"))
+  );
+  vykresli();
+  try {
+    polozky = (await citajSubor(GH.udaje, FRONTA)).data ?? [];
+    vykresli();
+  } catch (chyba) {
+    hlaska.textContent = "Zoznam sa nepodarilo načítať: " + chyba.message;
+  }
+}
